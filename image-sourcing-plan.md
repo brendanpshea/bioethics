@@ -44,6 +44,8 @@ Drawn for Lecture 1B: `ventilators_two_rules.svg` (invented numbers) and
 `tuskegee_forty_years.svg` (to scale). Drawn for Lecture 2B: `patients_who_decides.svg` and
 `telling_cancer_1961_1979.svg`. Drawn for Lecture 3A: `semmelweis_two_clinics.svg`,
 `polio_1954_result.svg`, `cast_deaths.svg`, and `who_is_missing.svg` (an invented example).
+Drawn for Lecture 3B: `azt_long_course.svg`, `azt_short_course.svg`, and `did_it_hold_up.svg`.
+Drawn for Lecture 4A: `forty_weeks.svg` and `abortion_when.svg` (both to scale).
 
 ### Corrections to this plan
 

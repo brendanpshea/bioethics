@@ -13,578 +13,443 @@ format:
     output-file: 04a-abortion-slides.html
 ---
 
-## You Wake Up Connected
+## You Wake Up Connected {.unnumbered}
 
-::: {.thought-question}
-You wake up in a hospital bed. In the bed beside you is a famous, unconscious violinist. The Society of Music Lovers has discovered that you alone have the right blood type to keep his failing kidneys filtering. Overnight they kidnapped you, sedated you, and plugged his circulatory system into yours. The hospital director apologizes. The violinist will die if you unplug. He needs you for nine months.
-
-**Write or discuss:**
-
-1. Are you morally *required* to stay plugged in for nine months?
-2. If you unplug, have you *killed* him — or simply *refused to save* him?
-3. Where, exactly, does this scenario stop resembling a pregnancy?
+:::: {.columns}
+::: {.column width="40%"}
+![](../images/objects/violin-iv.png){.nostretch width="330px" fig-alt="A violin with a hospital IV line running from it to an IV bag"}
 :::
+::: {.column width="60%"}
+You wake up in a hospital, back to back with a stranger. A tube runs from his body into yours.
+
+He is a famous violinist, and his kidneys have failed. Only you have the right blood type. His fans kidnapped you last night.
+
+"We're so sorry," says the hospital director. "But if you unplug, he dies. It's only for **nine months**."
+:::
+::::
 
 ::: {.aside-note}
-This is Judith Jarvis Thomson's 1971 case. We reconstruct it as an explicit argument later in the chapter.
+The philosopher Judith Jarvis Thomson made up this story in 1971. We come back to it later.
 :::
 
-## After You've Discussed
+## Do You Stay? {.ask .unnumbered}
 
-::: {.callout-note}
-- **A right to life is not automatically a right to *use someone else's body*.** These are two different rights, and people slide between them.
-- **There is a moral difference between "killing" and "letting die."** Where you draw that line will decide many other cases in this course.
+::: {.thought-question}
+It would be kind to stay. That's not the question.
+
+1. Do you *have to*? Would your answer change if it were nine hours? Nine years?
+2. If you unplug, did you **kill** him, or did you **stop helping** him? Does the difference matter?
 :::
 
-## Today
+## Before We Go On {.unnumbered}
+
+Abortion isn't only a debate topic. In most classrooms, it is part of someone's life, or their sister's, or their mother's.
+
+- **Nobody has to share** anything personal, today or ever.
+- We will look at **arguments**, not at each other.
+- You don't have to change your mind. You do have to be able to explain the other side **fairly**.
+- The four thinkers today disagree with each other. Each has a reason worth taking seriously.
+
+## Today's Question {.unnumbered}
+
+**What are people really disagreeing about?**
 
 ::: {.learning-outcomes}
 By the end of Part A, you will be able to:
 
-- Tell *validity* from *soundness*, and spot the equivocation on "human" that runs through abortion arguments
-- State Don Marquis's future-like-ours argument and the strongest objection to it
-- Apply Mary Anne Warren's five marks of personhood to borderline cases (zygote, newborn, adult with advanced dementia, dolphin, AI)
-- Reconstruct Judith Jarvis Thomson's violinist case as a formal argument and locate at least two disanalogies critics press against it
-- Explain how Rosalind Hursthouse's virtue-ethics approach reframes the abortion question away from the status of the fetus
-- Identify, for any abortion argument, the *load-bearing premise* — the one premise the disagreement actually turns on
+- Describe the basic facts of pregnancy and abortion in the US
+- Spot two common tricks in arguments about abortion
+- Explain four famous arguments, and the best reply to each
+- Find the one premise that each argument depends on
 :::
-
-## Standard Form, Recapped
-
-Earlier in the course we treated an argument as premises plus a conclusion. Today we write them in **standard form**: numbered premises, then the conclusion.
-
-- An argument is **valid** when the conclusion *follows*: if the premises were true, the conclusion would have to be.
-- It is **sound** when it is valid *and* every premise is actually true.
-- Most serious abortion arguments are valid. The fight is over whether one premise is true, so the skill is finding that premise.
-
-## The Equivocation Trap
-
-The word **"human"** has two very different senses, and arguments about abortion routinely slide between them without anyone noticing.
-
-::: {.columns}
-::: {.column width="48%"}
-**Biological sense.** "Human" = a living member of the species *Homo sapiens*. A zygote, a fingernail clipping, a tumor of human tissue — all *human* in this sense.
-:::
-::: {.column width="4%"}
-:::
-::: {.column width="48%"}
-**Moral sense.** "Human" = a being with the kind of mental and moral life that grounds a right to life. An adult patient, plausibly a newborn — *human* in this sense.
-:::
-::::
-
-::: {.context-box}
-**The trap.** "The fetus is human" is true in the biological sense — but the conclusion "it is wrong to kill the fetus" only follows if "human" means *the moral sense*. Sliding between the two senses inside a single argument is the fallacy of **equivocation**, and it is the single most common error in abortion debates on both sides.
-:::
-
-:::: {.content-hidden when-format="revealjs"}
-
-## Two Traps to Watch For — Begging the Question
-
-An argument **begs the question** when one of its premises already assumes the very conclusion it is trying to establish. The argument doesn't *prove* anything; it just restates.
-
-::: {.columns}
-::: {.column width="48%"}
-**Anti-abortion version:**
-
-1. Abortion is the murder of an innocent person.
-2. Murder is wrong.
-3. ∴ Abortion is wrong.
-
-The word **"murder"** has already done all the work — it means *wrongful killing of a person*. Premise 1 *is* the conclusion.
-:::
-::: {.column width="4%"}
-:::
-::: {.column width="48%"}
-**Pro-choice version:**
-
-1. The fetus is just a clump of tissue in the woman's body.
-2. People can do as they wish with tissue in their own bodies.
-3. ∴ Abortion is permissible.
-
-**"Just a clump of tissue"** assumes the fetus has *no* moral status — which is the very point in dispute.
-:::
-::::
 
 ::: {.aside-note}
-Once you can see equivocation and question-begging, you hear them everywhere. These two are worth the effort: they transfer to every chapter that follows.
+The law comes in Part B. Today is about right and wrong, which is a different question from what should be legal.
 :::
 
-::::
+# Facts First {.section-divider}
 
-:::: {.content-hidden when-format="revealjs"}
+## Forty Weeks
 
-## Activity — Reconstruct It
+![](../images/forty_weeks.svg){width="100%" fig-align="center" fig-alt="A line from week 0 to week 40. Week 2, fertilization. Week 6, heart activity seen on ultrasound. Week 10, called a fetus. Weeks 16 to 22, first movements felt. Weeks 22 to 24, viability. Week 40, due date."}
+
+Doctors count from the **first day of the last period**. That is about two weeks *before* fertilization.
+
+So at "six weeks," a person's period is only about two weeks late, and many people don't know yet.
+
+::: {.aside-note}
+**The words.** A [zygote]{.key-term} is the single cell formed at fertilization. An [embryo]{.key-term} is the name used until about week 10 on this scale, while the main organs first form. After that it is called a [fetus]{.key-term} until birth. [Viability]{.key-term} is when a fetus could survive outside the womb with intensive care. It is a range, and it depends on the hospital. [Quickening]{.key-term} is the first time movement is felt.
+:::
+
+## How It's Done {.big}
+
+::: {.principle-grid}
+
+::: {.pg-card .pg-autonomy}
+[With pills]{.pg-name}
+[Up to about 10 weeks. **Mifepristone** stops the pregnancy. **Misoprostol**, a day or two later, empties the uterus, much like a miscarriage. Usually at home.]{.pg-gloss}
+:::
+
+::: {.pg-card .pg-beneficence}
+[With a procedure]{.pg-name}
+[In a clinic or hospital. Early on, gentle suction through a thin tube takes 5 to 10 minutes. Later, it also takes instruments and more time.]{.pg-gloss}
+:::
+
+:::
+
+Pills now account for **nearly two-thirds** of US abortions [@guttmacher2026_scotus_mifepristone].
+
+::: {.aside-note}
+The later procedure is called dilation and evacuation, or D&E. What a patient can actually get depends heavily on the state, which is the subject of Part B.
+:::
+
+## When It Happens
+
+![](../images/abortion_when.svg){width="94%" fig-align="center" fig-alt="93 percent at 13 weeks or earlier, 6 percent at 14 to 20 weeks, 1 percent at 21 weeks or later."}
+
+The very late ones get most of the attention. They are about **1 in 100** [@cdc2024_abortion2022].
+
+People have them for different reasons: serious news about the fetus, danger to their own health, or delays while finding the money, the trip, or a clinic [@foster_kimport2013].
+
+::: {.aside-note}
+These are 2022 figures from the areas that report to the CDC. A few states, including California, do not.
+:::
+
+## Who Has Abortions {.big}
+
+About **1 in 4** US women will have an abortion. Among those who do:
+
+::: {.principle-grid}
+
+::: {.pg-card .pg-autonomy}
+[6 in 10 are already mothers]{.pg-name}
+[Caring for those kids is a common reason.]{.pg-gloss}
+:::
+
+::: {.pg-card .pg-beneficence}
+[3 in 4 have low incomes]{.pg-name}
+[Money is the reason people give most often.]{.pg-gloss}
+:::
+
+::: {.pg-card .pg-nonmal}
+[More than half are in their 20s]{.pg-name}
+[Teenagers are a small share.]{.pg-gloss}
+:::
+
+::: {.pg-card .pg-justice}
+[More than half are Christian]{.pg-name}
+[About 4 in 10 have no religion.]{.pg-gloss}
+:::
+
+:::
+
+::: {.aside-note}
+Sources: CDC for motherhood and age, 2022 [@cdc2024_abortion2022]; the Guttmacher Institute for religion, 2014 [@guttmacher2016_patients], and for income (below twice the poverty line), 2021–22. Reasons come from a study of 954 women, most of whom gave more than one: money (40%), timing (36%), the partner (31%), and the need to care for other children (29%) [@biggs2013].
+:::
+
+## Where Did Your Picture Come From? {.ask}
 
 ::: {.thought-question}
-Here is a passage in the style philosophers actually write in. Pull it apart into standard form on paper or in a text box.
+Think of the "typical" abortion in a movie, an ad, or a speech.
 
-> *"Look — every one of us was once a fetus. If our mothers had ended those pregnancies, none of us would be here to argue about it. The fetus you are talking about already has a future ahead of it, the same kind of future you and I value in our own lives. To cut that future off is no different in principle from cutting yours off. That is why abortion is wrong."*
-
-**Write or discuss:**
-
-1. What is the **conclusion** of this passage? (One sentence.)
-2. What are the **premises** — the claims the author needs you to accept to get to that conclusion? (Number them 1, 2, 3.)
-3. Which premise do you find **least secure**, and why?
+1. Which fact surprised you most? What had you pictured?
+2. Do these facts settle anything about right and wrong? If not, what are they good for?
 :::
+
+# How to Argue About It {.section-divider}
+
+## An Argument Has Parts
+
+[Standard form]{.key-term} is a list: the reasons (**premises**), then the **conclusion**.
+
+::: {.argument}
+1. Every student in this room is over 16.
+2. Sam is a student in this room.
+3. So Sam is over 16.
+:::
+
+- [Valid]{.key-term}: *if* the premises are true, the conclusion has to be.
+- [Sound]{.key-term}: it's valid, **and** the premises really are true.
+
+Don't just say "I disagree." Find the premise you reject. The one that everything rests on is the **load-bearing premise**.
+
+## One Word, Two Meanings {.big}
+
+::: {.principle-grid}
+
+::: {.pg-card .pg-autonomy}
+["Human" in biology]{.pg-name}
+[A living member of our species. An embryo is human in this sense.]{.pg-gloss}
+:::
+
+::: {.pg-card .pg-beneficence}
+["Human" in morality]{.pg-name}
+[Someone with a full right to life, like you. This is what people disagree about.]{.pg-gloss}
+:::
+
+:::
+
+"It's human, so it has a right to life" slides from the first meaning to the second. It may be **true**, but it needs a reason in between.
+
+Switching meanings partway through is called [equivocation]{.key-term}.
+
+## Winning Before You Start {.big}
+
+| What someone says | What it takes for granted |
+|---|---|
+| "Abortion is **murder**, and murder is wrong." | That it's a wrongful killing. That's what we were asking! |
+| "It's just a **clump of tissue**, and it's her body." | That the fetus doesn't matter. That's what we were asking! |
+
+This is called [begging the question]{.key-term}: using your conclusion as one of your reasons.
+
+Both sides do it. Usually they don't notice.
+
+## What Makes Someone Count? {.big}
+
+To have [moral status]{.key-term} is to matter for your own sake.
+
+| You count if you… | Does an early embryo count? |
+|---|---|
+| …are a living human being | **Yes** |
+| …could grow into a person | **Yes** |
+| …can feel anything | **No.** When feeling starts is disputed. |
+| …can think and know yourself | **No** |
+
+Pick a different row, and you get a different answer.
 
 ::: {.aside-note}
-This is a paraphrase of Marquis, not his exact words. We formalize it carefully in the next section — you will see it again.
+**On feeling.** Large medical groups say that a fetus probably cannot feel pain before about 24 weeks, because the needed brain connections are not there yet. Some researchers think that it might be possible earlier.
+
+**On religion.** Many people's views on abortion come from their faith, and religious traditions differ. The Catholic Church teaches that human life must be protected from conception. In much of Jewish tradition, the fetus gains full status only at birth, and the mother's life comes first. Many Protestant and Muslim teachers disagree among themselves. The four arguments that follow don't rely on any religion, so people of any faith, or none, can weigh them.
 :::
-
-::::
-
-## A Short Biological Primer
-
-- A [zygote]{.key-term} is the single cell formed at fertilization, when sperm and egg fuse.
-- An [embryo]{.key-term} is the developing organism from implantation (~2 weeks) through the eighth week, when the major organ systems first form.
-- A [fetus]{.key-term} is the developing human from the ninth week of gestation until birth.
-- [Viability]{.key-term} is the point at which a fetus could plausibly survive outside the womb with intensive medical support — currently around 22–24 weeks.
-
-::: {.context-box}
-**Gestational age vs. fertilization age.** Clinicians count pregnancy from the first day of the last menstrual period (LMP), about two weeks *before* fertilization. So a "12-week pregnancy" describes a roughly 10-week-old embryo or early fetus.
-:::
-
-## Timeline of Fetal Development
-
-![](../images/fetal_development_timeline.png){width="100%" fig-alt="Timeline of fetal development from fertilization through term, showing zygote, embryo, fetus stages with major developmental milestones"}
-
-::: {.attribution}
-Adapted from clinically standard developmental timelines.
-:::
-
-:::: {.content-hidden when-format="revealjs"}
-
-## Trimester at a Glance — What Patients Are Actually Experiencing
-
-| Trimester | Weeks (LMP) | What is developing | What care typically looks like |
-|---|---|---|---|
-| **First** | 0–13 | Implantation; neural tube closes (~wk 4); cardiac activity detectable (~wk 6); limb buds; basic organ systems | Confirmation of pregnancy, prenatal vitamins, first ultrasound, ~80% of US abortions occur here |
-| **Second** | 14–27 | Quickening (felt movement, ~16–22 wk); anatomy scan (~20 wk); viability threshold approaches (~22–24 wk) | Anatomy ultrasound; diagnostic testing for fetal anomalies; most pregnancy losses here are not elective |
-| **Third** | 28–40 | Rapid weight gain; lung maturation; final neurological wiring; positioning for birth | Frequent prenatal visits; delivery planning; elective abortion is *extremely* rare and almost always for fetal anomaly or maternal life |
-
-::: {.context-box}
-**Why this matters for nursing.** Patients use clinical week counts, not fertilization counts. A "six-week pregnancy" is a roughly four-week-old embryo, smaller than a grain of rice. Some recent state laws are written to take effect at clinical week 6 — before many people realize they are pregnant.
-:::
-
-::::
-
-## How Abortion Is Actually Performed
-
-::: {.columns}
-::: {.column width="48%"}
-**Medication abortion** (up to ~10–11 wk; ~63% of US abortions in 2023). Often at home.
-
-- **Mifepristone** blocks progesterone, ending the pregnancy.
-- **Misoprostol**, taken 24–48 hours later, causes the uterus to contract and expel the pregnancy.
-:::
-::: {.column width="4%"}
-:::
-::: {.column width="48%"}
-**Procedural abortion** in clinics (any gestational age; ~37% of US abortions). 
-
-- **Aspiration / vacuum** (most first-trimester procedures): the uterine contents are removed through a thin tube; takes ~5–10 minutes.
-- **Dilation and evacuation (D&E)** (second trimester): cervix dilated; instruments and suction used to empty the uterus.
-
-:::
-::::
-
-::: {.context-box}
-**The pre-2022 picture is shifting.** After *Dobbs* (2022), state-by-state law has become the dominant variable in what is actually available to a given patient. Part B picks this up.
-:::
-
-## Who Actually Has Abortions
-
-- About **1 in 4** US women will have an abortion by age 45.
-- About **60%** of those obtaining abortions are already mothers.
-- The typical patient is in her 20s, low-income, and identifies as Christian.
-- The most-cited reasons are **economic instability**, **timing**, and **responsibilities to existing children**.
-- About **80%** of US abortions occur in the first trimester; about **1%** occur at 21 weeks or later. Reasons include serious fetal diagnoses, threats to health, and delays from cost, travel, or finding a provider [@foster_kimport2013].
-
-::: {.aside-note}
-Public images of abortion often imagine a single, young, childless patient making a quick decision. The data describe a different population: women already raising children, deciding from inside the constraints of an existing family.
-:::
-
-::: {.attribution}
-Figures from Guttmacher Institute and CDC Abortion Surveillance, 2020–2023.
-:::
-
-## What Makes Something Matter Morally?
-
-To have [moral status]{.key-term} is to count, in your own right, in moral reasoning. Each candidate criterion gives a *different* verdict on the early fetus.
-
-| Criterion | What it means | Early fetus? | Lines up with |
-|---|---|:---:|---|
-| **Biological humanity** | A living member of *Homo sapiens* | **Yes** | The conservative right-to-life argument |
-| **Potentiality** | Will become a person if not killed | **Yes** | Marquis |
-| **Sentience** | Able to feel pleasure and pain | **No**, until ~24 weeks | Most pro-choice arguments |
-| **Personhood** | Consciousness, reasoning, self-awareness | **No** | Warren |
 
 # Four Arguments {.section-divider}
 
-## Argument 1 — The Future-Like-Ours Argument
+## Marquis: The Stolen Future {.big}
 
 ::: {.argument}
-::: {.arg-name}
-Marquis: Abortion Deprives a Fetus of a Future Like Ours
-:::
 ::: {.arg-source}
-Don Marquis, "Why Abortion Is Immoral" (1989)
+Don Marquis, "Why Abortion Is Immoral" (1989) [@marquis1989]
 :::
 
-1. What makes killing an adult human being seriously wrong is that it *deprives* the victim of all the experiences, projects, activities, and relationships that would otherwise have made up their future.
-2. Whatever it is that makes killing wrong in adults is what makes it wrong in any case.
-3. A standard human fetus, if not killed, has a future containing experiences, projects, activities, and relationships of the same general kind — a *future like ours*.
-4. Therefore, killing a standard human fetus is seriously wrong, for the same reason killing an adult is.
+1. Killing you is wrong because it takes away **your whole future**: everything you would have done, felt, and loved.
+2. A typical fetus has a future like that too, a [future like ours]{.key-term}.
+3. So killing a typical fetus is wrong, for the same reason.
 :::
 
-[@marquis1989]
+Notice what he **doesn't** say. Nothing about souls, religion, heartbeats, or whether a fetus is a "person" yet.
 
-## The Strange Company Marquis's Principle Keeps {.shrink}
-Marquis's principle — *killing is wrong when it deprives a being of a valuable future* — has consequences that surprise people on both sides of the debate. 
+## Follow It Wherever It Goes {.big}
 
-::: {.columns}
-::: {.column width="48%"}
+A good test of any idea: what *else* does it say?
 
-- **Contraception is not wrong.** There is no being yet to be deprived; sperm + egg = no subject of a future.
-- **Removing life support from a permanently comatose patient** may not be wrong — there is no valuable future to lose.
-- **Abortion of an anencephalic fetus** (no brain development possible) is permissible — no future of the relevant kind.
-:::
-::: {.column width="4%"}
-:::
-::: {.column width="48%"}
+| On Marquis's view… | |
+|----------|----------|
+| Killing a sleeping or unconscious person | **Wrong.** The future is still there. |
+| Using birth control | **Fine.** No one exists yet to lose a future. |
+| Ending life support when someone will never wake | **May be fine.** |
+| Abortion because money is tight | **Wrong.** The future is just as big. |
+| Killing some animals | **Maybe wrong**, if they have futures too. |
 
-- **Most abortions for socioeconomic reasons are seriously wrong** — the fetus's future doesn't care about the mother's circumstances.
-- **Abortion for fetal Down syndrome is wrong** — those futures are valuable too.
-- **Killing many animals may be wrong** if they have futures of value (Marquis himself is cautious here).
-:::
-::::
-
-:::: {.content-hidden when-format="revealjs"}
-
-## Marquis: Unpacking "a Future Like Ours"
-
-Marquis's argument is unusual: it does **not** depend on the fetus being a "person" right now, or on having a soul, or on a heartbeat. It depends only on the fetus *having a valuable future*.
-
-That move has two consequences worth noticing:
-
-- It explains why killing a temporarily unconscious adult is wrong: their future is still *there*, waiting for them, even though they are not currently conscious. The same logic, Marquis says, covers the fetus.
-- It does **not** automatically cover a permanently comatose patient, or a fertilized egg in a clinic freezer that no one will implant — because those entities arguably have no future to be deprived *of*.
-
-The premise doing the heavy lifting is **P3** — that the fetus's future is "of the same general kind" as yours. That is where critics push.
-
-::::
-
-## Objection to Marquis
+## The Reply: Whose Future? {.big}
 
 ::: {.objection}
-::: {.arg-name}
-The Identity Objection (targets P3)
-:::
-::: {.arg-source}
-A common reply in the secondary literature [@harman_sep_abortion, §2.2]
+1. You can lose a future only if it is **yours**.
+2. An early embryo has never had a thought, a feeling, or a point of view.
+3. So there is no "someone" there yet to lose anything.
 :::
 
-1. For losing a future to be a harm *to me*, the future being lost must be *mine* — it must belong to a continuous psychological subject who can be deprived.
-2. A zygote or early embryo has no psychological life at all — no memories, no plans, no point of view from which a future could be "lost."
-3. So the early embryo is not the *subject* of any future; talk of "its future" is more like talk of the future of a sperm-and-egg pair before they meet.
-4. Therefore, even granting Marquis's general principle, it does not yet show that early abortion deprives *anyone* of a future.
+**Marquis answers:** when you're deeply unconscious, you aren't thinking or feeling either. Your future is still yours.
+
+**The critics answer:** yes, but *you* were someone before that. An embryo hasn't been anyone yet.
+
+::: {.aside-note}
+This is a common reply in the philosophical literature, along with several others. See the *Stanford Encyclopedia of Philosophy* entry for a survey [@harman_sep_abortion].
 :::
 
-:::: {.content-hidden when-format="revealjs"}
-
-## Activity — Whose Future Counts?
+## Twenty and Ninety-Five {.ask}
 
 ::: {.thought-question}
-Marquis's argument stands or falls on **who counts as having "a future like ours."**
+People often say that it is sadder when a 20-year-old dies than when a 95-year-old does.
 
-**Write or discuss.** For each entity below, does Marquis's argument apply? Why or why not?
-
-1. A 26-year-old in a coma expected to wake up in three weeks.
-2. A 70-year-old with advanced Alzheimer's, no memory of yesterday, who will likely die within the year.
-3. A 6-week embryo conceived through IVF that the couple has decided not to implant.
-4. A frozen embryo that will be donated for stem-cell research with no chance of implantation.
+1. Do you agree? Is it because of the years they lost, or something else?
+2. If it *is* the lost years, does an embryo lose even more? If that sounds wrong to you, what is missing?
 :::
 
-::::
-
-## Argument 2 — The Personhood Argument
+## Warren: Not Yet a Person {.big}
 
 ::: {.argument}
-::: {.arg-name}
-Warren: A Fetus Is Not Yet a Person
-:::
 ::: {.arg-source}
-Mary Anne Warren, "On the Moral and Legal Status of Abortion" (1973)
+Mary Anne Warren, "On the Moral and Legal Status of Abortion" (1973) [@warren1973]
 :::
 
-1. The right to life belongs to **persons** — beings with a recognizable mental and moral life — not to every member of the biological species *Homo sapiens*.
-2. To be a person in this morally relevant sense is to possess (some significant set of) **consciousness, reasoning, self-motivated activity, the capacity to communicate, and self-awareness**.
-3. A fetus, at any stage of development, possesses none of these traits to any meaningful degree.
-4. Therefore, a fetus is not a person and does not yet have the *right to life* that persons have.
+1. The right to life belongs to **persons**.
+2. A person has most of these: **feeling, reasoning, acting on purpose, communicating, and knowing yourself**.
+3. A fetus has almost none of them.
+4. So a fetus is not yet a person, and doesn't have a person's right to life.
 :::
 
-[@warren1973]
+For Warren, [personhood]{.key-term} is about what you can **do**, not what species you are. A friendly alien could be a person.
 
-:::: {.content-hidden when-format="revealjs"}
+## Who's a Person? {.big}
 
-## Warren, in Her Own Words
+Score each on Warren's list: **0** (no), **½** (some), **1** (yes).
 
-::: {.quote-card}
-> "A fetus, even a fully developed one, is considerably less personlike than is the average mature mammal, indeed the average fish. And I think that a rational person must conclude that if the right to life of a fetus is to be based upon its resemblance to a person, then it cannot be said to have any more right to life then, let us say, a newborn guppy."
-
-::: {.attribution}
-Mary Anne Warren, "On the Moral and Legal Status of Abortion" (1973), §III.
-:::
-:::
-
-::::
-
-:::: {.content-hidden when-format="revealjs"}
-
-## Warren: The Five Criteria
-
-Warren argues that a fetus might have *some* moral value, but is not yet a person, since it lacks most of the following:
-
-| Criterion | Plain-language gloss |
-|---|---|
-| **Consciousness** | Aware of things; can feel pain or pleasure |
-| **Reasoning** | Can solve new and reasonably complex problems |
-| **Self-motivated activity** | Acts on its own, not just by reflex or external cue |
-| **Capacity to communicate** | Can convey many kinds of messages, on many topics |
-| **Self-awareness** | Has a concept of itself as a continuing subject |
-
-Critics argue that newborn infants also fail most of these tests, yet killing them is plainly murder. 
-
-::::
-
-## Objection to Warren
-
-::: {.objection}
-::: {.arg-name}
-The Infanticide Objection (targets P2 and P3)
-:::
-::: {.arg-source}
-A standard reply, pressed in many forms since Warren's paper
-:::
-
-1. A newborn infant lacks all five of Warren's marks of personhood to any greater degree than a third-trimester fetus does.
-2. So if Warren's criteria are correct, killing a newborn is not killing a person, and is therefore *not* a violation of the right to life.
-3. But killing a newborn is *obviously* a grave moral wrong.
-4. Therefore, either Warren's criteria are wrong, or Warren's account is missing something — full moral status cannot rest on present psychological capacities alone.
-:::
-
-::: {.context-box}
-**Warren's reply** (1982): infanticide is wrong because *others* want and can care for the infant. That moves the moral weight off the infant and onto social facts.
-:::
-
-## Activity — Personhood Scoreboard
-
-::: {.thought-question}
-Score each entity on each of Warren's five criteria using **0** (none), **½** (some), or **1** (clearly present). Then write a one-sentence verdict: is this entity a person, on Warren's account?
-
-| Entity | Conscious | Reasons | Self-motivated | Communicates | Self-aware |
-|---|:---:|:---:|:---:|:---:|:---:|
-| Zygote (day 1) | | | | | |
+| | Feels | Reasons | Acts | Signals | Self-aware |
+|--------------------|:------:|:------:|:------:|:------:|:------:|
 | Fetus, 24 weeks | | | | | |
-| Newborn infant | | | | | |
-| Adult dolphin | | | | | |
-| Adult with advanced dementia | | | | | |
-| Large language model (ChatGPT) | | | | | |
+| Newborn baby | | | | | |
+| Severe dementia | | | | | |
+| Dolphin | | | | | |
+| Your dog | | | | | |
+| An AI chatbot | | | | | |
 
-**Write or discuss.** Which row was hardest? What does that suggest about Warren's criteria?
-:::
+Which row did you argue about? What does that say about the list?
 
-## Argument 3 — The Bodily Autonomy Argument
-
-::: {.argument}
-::: {.arg-name}
-Thomson: A Right to Life Is Not a Right to Use Another's Body
-:::
-::: {.arg-source}
-Judith Jarvis Thomson, "A Defense of Abortion" (1971)
-:::
-
-1. **Even granting** that the fetus is a person with a full right to life, a right to life does not include the right to *use another person's body* without that person's ongoing consent.
-2. A pregnant person who has not consented to the pregnancy (e.g., rape, contraceptive failure) has not granted the fetus the use of her body.
-3. Withdrawing the use of one's body from another is not unjust killing; it is the refusal to extend an extraordinary form of aid.
-4. Therefore, in at least some cases, abortion does not violate any right of the fetus and is morally permissible.
-:::
-
-[@thomson1971]
-
-:::: {.content-hidden when-format="revealjs"}
-
-## Thomson, in Her Own Words
-
-::: {.quote-card}
-> "I propose, then, that we grant that the fetus is a person from the moment of conception.… I am inclined to think also that we shall probably have to agree that the fetus has already become a human person well before birth.… [But] having a right to life does not guarantee having either a right to be given the use of or a right to be allowed continued use of another person's body — even if one needs it for life itself."
-
-::: {.attribution}
-Judith Jarvis Thomson, "A Defense of Abortion" (1971), §§1, 4.
-:::
-:::
-
-::::
-
-:::: {.content-hidden when-format="revealjs"}
-
-## Thomson: The Move That Shocked Everyone
-
-The brilliance of Thomson's argument is the phrase **"even granting"** in premise 1. Nearly every prior debate had assumed that *if* the fetus is a person, abortion is obviously wrong. Thomson said: fine, grant it — and abortion is *still* sometimes permissible.
-
-This reframes the entire debate. The question is no longer *only* "Is the fetus a person?" It becomes: "What does a right to life actually entitle you to?"
-
-::: {.context-box}
-**A right to life is narrower than people assume.** Thomson points out that you cannot, for instance, demand that Henry Fonda fly across the country to put his cool hand on your fevered brow — even if it is the only thing that will save your life. Your right to life does not give you a right to *whatever* you need to keep living.
-:::
-
-::::
-
-## Objection to Thomson
+## The Reply: What About Newborns? {.big}
 
 ::: {.objection}
-::: {.arg-name}
-The Responsibility Objection (targets P2)
-:::
-::: {.arg-source}
-A standard reply [@harman_sep_abortion, §1.2]
-:::
-
-1. If you voluntarily engage in an activity knowing it has a foreseeable chance of producing a dependent being, you have *implicitly* taken on responsibility for that being.
-2. Consensual sex is such an activity, even with contraception: pregnancy is a known, foreseeable possibility.
-3. Therefore, in the typical case of pregnancy from consensual sex, P2 is false — the pregnant person *has* implicitly granted the fetus the use of her body, the way the violinist analogy does *not* assume.
-4. So Thomson's argument, even if sound in the rape case, does not generalize to most actual abortions.
+1. A newborn can't reason, plan, or know itself either.
+2. So on Warren's list, a newborn isn't a person.
+3. But killing a newborn is plainly a terrible wrong.
+4. So the list must be missing something.
 :::
 
-:::: {.content-hidden when-format="revealjs"}
+**Warren answers:** it *is* wrong, because other people want that baby and can care for it.
 
-## Activity — Disanalogy Hunt
+Is that the right **reason**? What about a baby nobody wants?
 
-::: {.thought-question}
-An analogy is only as strong as its weakest joint. Thomson's case is built on a structural likeness between *being plugged into the violinist* and *being pregnant*.
-
-**Write or discuss.** List **three concrete disanalogies** between Thomson's violinist case and a typical pregnancy. For each one, answer:
-
-1. What is the difference?
-2. Does the difference make the violinist case *more* like an easy case (where unplugging seems obviously fine) or *less* like an easy case?
-3. Does the difference, in your judgment, *defeat* Thomson's argument, or only *limit* the range of pregnancies it covers?
-:::
-
-::::
-
-## Argument 4 — The Virtue-Ethics Argument
+## Thomson: Not Your Body to Use {.big}
 
 ::: {.argument}
-::: {.arg-name}
-Hursthouse: The Question Is About Character, Not Status
-:::
 ::: {.arg-source}
-Rosalind Hursthouse, "Virtue Theory and Abortion" (1991)
+Judith Jarvis Thomson, "A Defense of Abortion" (1971) [@thomson1971]
 :::
 
-1. An action is right if and only if it is what a fully **virtuous** person (honest, courageous, just, practically wise) would characteristically do in the circumstances.
-2. Whether having an abortion is what a virtuous person would do depends on the agent's motives, circumstances, and what the choice *expresses* about her character.
-3. Some abortions plainly express *vices* — callousness, vanity, irresponsibility, refusal to face the seriousness of what is happening.
-4. Other abortions plainly express *virtues* — clear-eyed acknowledgment of a serious matter, care for existing children or dependents, honesty about one's own limits.
-5. Therefore, whether a particular abortion is morally right or wrong is not settled by the metaphysical status of the fetus alone; it turns on the character and circumstances of the choice.
+1. Let's say the fetus **is** a person, with a full right to life.
+2. A right to life doesn't give you the right to **use someone else's body**, even if you'll die without it.
+3. So ending a pregnancy doesn't always violate the fetus's rights.
 :::
 
-[@hursthouse1991]
+That's what the violinist is for. He's a person. You can still unplug.
 
-:::: {.content-hidden when-format="revealjs"}
+Most people had argued only about whether the fetus is a person. Thomson changed the subject to [bodily autonomy]{.key-term}.
 
-## Hursthouse, in Her Own Words
-
-::: {.quote-card}
-> "To think of abortion as nothing but the killing of something that does not matter, or as nothing but the exercise of some right or rights one has, or as the incidental means to some desirable state of affairs, is to do something callous and light-minded, the sort of thing that no virtuous and wise person would do. It is to have the wrong attitude not only to fetuses, but more generally to human life and death, parenthood, and family relationships."
-
-::: {.attribution}
-Rosalind Hursthouse, "Virtue Theory and Abortion" (1991), §III.
-:::
-:::
-
-::::
-
-:::: {.content-hidden when-format="revealjs"}
-
-## Hursthouse: What a Virtuous Person Notices
-
-Hursthouse's move is to **change the subject** of the question. Marquis, Warren, and Thomson all ask: *what kind of thing is the fetus, and what follows?* Hursthouse asks: *what kind of person decides this way, in these circumstances?*
-
-::: {.context-box}
-**Two things she insists on.** First, even if abortion is sometimes permissible, the loss of a potential human life is a *grave* matter — to treat it as trivial is itself a moral failing. Second, character is judged not just on the act but on the *motivations and attitudes* around it: the same outward act, done flippantly or done with sorrow, is not morally the same.
-:::
-
-::::
-
-## Objection to Hursthouse
+## The Reply: You Weren't Kidnapped {.big}
 
 ::: {.objection}
-::: {.arg-name}
-The Action-Guidance Objection (targets P1)
+1. The violinist was forced on you. Most pregnancies come from sex that people chose.
+2. If you take a risk that could make someone depend on you, you owe that person something.
+3. So the story may fit **rape**, but not most pregnancies.
 :::
+
+**Thomson answers:** if you open a window for fresh air and a burglar climbs in, did you agree to have a burglar? What if you had put bars on the window, and one was broken?
+
+## Where Does the Story Break? {.ask}
+
+::: {.thought-question}
+Being plugged into a stranger is like being pregnant in some ways and not in others.
+
+1. What is the **biggest** difference? Does it make unplugging easier to defend, or harder?
+2. Now a father is told that his child will die without one of his kidneys. Should the law make him give it? Should *he*?
+:::
+
+## Hursthouse: What Kind of Person? {.big}
+
+::: {.argument}
 ::: {.arg-source}
-A standard line of criticism of virtue ethics generally
+Rosalind Hursthouse, "Virtue Theory and Abortion" (1991) [@hursthouse1991]
 :::
 
-1. A pregnant person facing this decision needs *guidance*: a way to tell what to do *now*, not a description of what some idealized virtuous person would do.
-2. "Do what a virtuous person would do" is unhelpful — if I knew what the virtuous person would do, I would not need the theory; and if I do not know, the theory does not tell me.
-3. Hursthouse offers vocabulary (*callous, light-minded, courageous*) rather than rules, but two thoughtful people can apply that vocabulary to the same case and reach opposite verdicts.
-4. Therefore, virtue ethics may describe what we *admire* in decisions about abortion, but it does not actually *guide* the decision itself.
+1. The right thing is what a **good and wise person** would do in your place.
+2. A good person sees that ending a pregnancy is **serious**: it involves life, family, and who you are.
+3. So the same choice can be right for one person and wrong for another. It depends on their reasons and their life.
 :::
 
-::: {.context-box}
-**Hursthouse's reply:** no theory escapes this. Utilitarians must predict consequences they cannot know; Kantians must interpret maxims.
-:::
+This is [virtue ethics]{.key-term}. It doesn't ask "What is a fetus?" or "What are my rights?" It asks, **"How would a good person decide?"**
 
-## Activity — A Different Question
+## Same Choice, Three People {.ask}
 
 ::: {.thought-question}
-Hursthouse refuses to settle abortion at the level of the fetus's status. Instead, she asks what the *decision* expresses about a person.
+All three are ten weeks pregnant, and all three choose abortion. One is 16 and scared. One can barely feed the two kids she has. One says a baby would spoil a trip she's been planning.
 
-**Write or discuss.** Consider three pregnant people, each at 10 weeks, each choosing to terminate:
-
-- **A**: a 16-year-old who became pregnant the first time she had sex, terrified to tell her parents, sees no way to continue school.
-- **B**: a 32-year-old who already has two young children, is barely paying rent, and knows another child would mean none of them eat enough.
-- **C**: a 26-year-old who would have to cancel a long-planned European vacation if she carried to term.
-
-1. On Hursthouse's view, does her *judgment of the decision* differ across the three cases? Why?
-2. Does it differ in ways that Marquis, Warren, or Thomson could even *talk about*?
-3. Is anything important *missed* by Hursthouse's focus on character?
+1. Do you see these choices differently? *Should* you?
+2. Is it fair to judge people's reasons here? Do we ask people to justify *having* a baby?
 :::
 
-## The Landscape So Far
+## The Reply: That's No Help {.big}
 
-Four arguments, side by side, each with the premise its disagreement turns on.
+::: {.objection}
+1. Someone facing this choice needs to know **what to do**.
+2. Two wise people could look at the same case and disagree.
+3. So "do what a wise person would do" doesn't tell her enough.
+:::
 
-| Argument | Verdict | Load-bearing premise | What you'd have to deny |
-|---|---|---|---|
-| **Marquis** (FLO) | Most abortion is seriously wrong | P3: the fetus has a future "like ours" | That a being with no current psychology is the *subject* of a future |
-| **Warren** (personhood) | Early-fetus abortion is permissible | P2: personhood is defined by these five marks | That consciousness-style criteria are the right ones (also worry: infants) |
-| **Thomson** (autonomy) | Abortion is permissible even if the fetus is a person | P3: refusing body-use is not killing | That there's a meaningful difference between killing and refusing aid |
-| **Hursthouse** (virtue) | "It depends" — on motives and circumstances | P1: rightness *is* what the virtuous person would do | That morality reduces to character and not to rules or rights |
+**Hursthouse answers:** no theory hands you the answer. You also have to work out what a "right" covers, or what a "future" is worth.
 
-## Activity — Circle the Weakest Premise
+Maybe wise people *would* disagree. Some choices are just hard.
+
+## All Four, Side by Side {.big}
+
+| | Says about abortion | It all rests on… |
+|-----|--------|----------|
+| **Marquis** | Usually wrong | An embryo already *has* a future |
+| **Warren** | Permissible | Being a person means *doing* certain things |
+| **Thomson** | Often permissible, even if the fetus is a person | Refusing to help isn't the same as killing |
+| **Hursthouse** | It depends | A good person's judgment is the standard |
+
+If you disagree with one, start with the last column.
+
+## Say It Better Than They Would {.ask}
 
 ::: {.thought-question}
-For **each** of the four arguments above, name the **single premise** you find weakest and explain in **one sentence** why.
+Pick the argument you disagree with **most**.
 
-**Write or discuss.**
-
-1. *Marquis:* The premise I would push back on is __________ because __________.
-2. *Warren:* The premise I would push back on is __________ because __________.
-3. *Thomson:* The premise I would push back on is __________ because __________.
-4. *Hursthouse:* The premise I would push back on is __________ because __________.
-
-Then: do your four "weakest" premises share something? If they do, that shared thing is your deepest commitment in this debate.
+1. Say it so well that someone who believes it would answer, "Yes, that's what I mean."
+2. Now give your best reply. Which premise are you going after?
 :::
 
-## Mini-Recap
+## Wrapping Up Part A
 
 ::: {.recap}
-We learned a tool — standard form — and used it on four classical arguments. Marquis grounds the wrongness of abortion in a *future like ours*; Warren denies that the fetus is yet a *person*; Thomson grants personhood and still defends *bodily autonomy*; Hursthouse refuses to settle the question at the level of the fetus at all and looks instead to *character*. In Part B we ask a different question: should the law track *any* of these arguments?
+- Watch for words with two meanings, and for arguments that assume what they set out to prove.
+- **Marquis:** killing takes away a future. **Warren:** a fetus isn't a person yet. **Thomson:** even a person can't use your body without your consent. **Hursthouse:** ask how a good person would choose.
+- People can agree on every fact and still disagree, because they start from different premises.
 :::
 
+**Next, in Part B:** suppose you've decided what's *right*. What should be *legal*?
+
+::: {.attribution}
+The violin is an AI-generated illustration.
+:::
+
+:::: {.content-hidden when-format="revealjs"}
+
+### In their own words
+
+> "A fetus, even a fully developed one, is considerably less personlike than is the average mature mammal, indeed the average fish."
+
+Mary Anne Warren (1973)
+
+> "[H]aving a right to life does not guarantee having either a right to be given the use of or a right to be allowed continued use of another person's body — even if one needs it for life itself."
+
+Judith Jarvis Thomson (1971)
+
+> "To think of abortion as nothing but the killing of something that does not matter, or as nothing but the exercise of some right or rights one has, or as the incidental means to some desirable state of affairs, is to do something callous and light-minded, the sort of thing that no virtuous and wise person would do."
+
+Rosalind Hursthouse (1991)
+
+### Practice: put this one in standard form
+
+> "Look, every one of us was once a fetus. If our mothers had ended those pregnancies, none of us would be here to argue about it. The fetus you are talking about already has a future ahead of it, the same kind of future you and I value in our own lives. To cut that future off is no different in principle from cutting yours off. That is why abortion is wrong."
+
+1. What is the conclusion, in one sentence?
+2. What are the premises? Number them.
+3. Which premise is the least secure, and why?
+
+*(This is a paraphrase of Marquis, not his exact words.)*
+
+::::
 
 ## Review Questions
 
@@ -612,6 +477,8 @@ Some critics charge that Thomson's violinist case proves too much: if it justifi
 
 :::
 
+:::: {.content-hidden when-format="revealjs"}
+
 ## Key Terms
 
 - **Standard form** — an argument written as numbered premises and a marked conclusion, so the inference is visible.
@@ -621,8 +488,6 @@ Some critics charge that Thomson's violinist case proves too much: if it justifi
 - **Future like ours (Marquis)** — a future containing the kinds of experiences and projects that make adult human futures valuable.
 - **Bodily autonomy (Thomson)** — the right to determine what may be done with and to one's body, even when another's life depends on it.
 - **Virtue ethics (Hursthouse)** — the view that right action is what a fully virtuous person would characteristically do.
-
-:::: {.content-hidden when-format="revealjs"}
 
 ## Further Reading
 
@@ -637,7 +502,7 @@ Accessible follow-ups beyond the works cited.
 
 ::::
 
-## References
+## References {.small-refs}
 
 ::: {#refs}
 :::

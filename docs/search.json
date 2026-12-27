@@ -7828,7 +7828,7 @@
     "href": "chapters/03b-protecting-research-subjects.html",
     "title": "Lecture 3 — Research Ethics",
     "section": "",
-    "text": "You sit on a research review board. This protocol lands on your desk:\n\nA 12-month placebo-controlled trial of a new Alzheimer’s drug. Participants: residents of one memory-care facility. Consent: signed by adult children as surrogates. Site chosen because “follow-up is easy — they don’t move.”\n\n\nWould you approve it? What bothers you, if anything?\nWhat single change would you require first?\nIs “easy follow-up” ever a fair reason to pick a population?",
+    "text": "You sit on a review board. This plan lands on your desk:\n\nA 12-month test of a new Alzheimer’s drug. Half the people get a placebo.\n\nWho: everyone at one memory-care home\nConsent: their grown children will sign\nWhy this home? “Follow-up is easy. They don’t move.”\n\n\nAlzheimer’s needs research badly. Millions of families are waiting.",
     "crumbs": [
       "Home",
       "3. Research Ethics",
@@ -8127,8 +8127,8 @@
     "objectID": "chapters/03b-protecting-research-subjects.html#henrietta-lacks",
     "href": "chapters/03b-protecting-research-subjects.html#henrietta-lacks",
     "title": "Lecture 3 — Research Ethics",
-    "section": "6.1 Henrietta Lacks",
-    "text": "6.1 Henrietta Lacks\n\n\n\nIn 1951 Henrietta Lacks, a Black woman, was treated for cervical cancer at Johns Hopkins\nWithout her knowledge, cells from her tumor were taken and grown\nThey became HeLa, the first immortal human cell line, used in countless studies and products\nShe was never asked. Her family was not told for decades. Her estate later sued companies that profited, and settled with Thermo Fisher (2023) and Novartis (2026).\nNo drug, no placebo, no “arm,” and still a major research-ethics failure. The vulnerability here was never being asked at all.\n\n\n\n\nHeLa cells, fluorescence micrograph. National Institutes of Health. Public domain.\n\n\n\n\nThe image is of her cells, not of her. That is a choice, given what this slide is about.",
+    "section": "3.1 Henrietta Lacks",
+    "text": "3.1 Henrietta Lacks\n\n\nIn 1951 Henrietta Lacks, a Black mother of five, went to Johns Hopkins Hospital with cervical cancer. Doctors took a piece of her tumor. They didn’t ask.\nHer cells did what no human cells had done before: they kept growing in the lab. She died that year, at 31.\nResearchers named the cells HeLa and sent them around the world. Her family didn’t find out for more than 20 years.\n\n\n\nHeLa cells. National Institutes of Health, public domain.\n\n\n\n\nThe picture shows her cells and not her, which is part of the point. Rebecca Skloot’s book The Immortal Life of Henrietta Lacks tells the whole story (Skloot 2010).",
     "crumbs": [
       "Home",
       "3. Research Ethics",
@@ -8391,8 +8391,8 @@
     "objectID": "chapters/03b-protecting-research-subjects.html#review-questions",
     "href": "chapters/03b-protecting-research-subjects.html#review-questions",
     "title": "Lecture 3 — Research Ethics",
-    "section": "9.2 Review Questions",
-    "text": "9.2 Review Questions\nWrite a brief answer to each, or use them as discussion prompts.\n\n\nRecall\nWhat does Belmont’s Justice principle ask an IRB to check when it picks who gets studied? Then give one example each of cognitive and allocational vulnerability.\n\n\nApply\nA biotech company wants to collect DNA from children in foster care to study rare brain conditions. State caseworkers — not the children’s parents — will sign the consent. Name two things an IRB should worry about before approving this study.\n\n\nDebate\nA drug that works is standard care in rich countries but unavailable in a poor country. Is it acceptable to run a placebo-controlled trial of a new drug there, given that the standard drug is out of reach anyway? Defend your answer.",
+    "section": "5.7 Review Questions",
+    "text": "5.7 Review Questions\nWrite a brief answer to each, or use them as discussion prompts.\n\n\nRecall\nWhat does Belmont’s Justice principle ask an IRB to check when it picks who gets studied? Then give one example each of cognitive and allocational vulnerability.\n\n\nApply\nA biotech company wants to collect DNA from children in foster care to study rare brain conditions. State caseworkers — not the children’s parents — will sign the consent. Name two things an IRB should worry about before approving this study.\n\n\nDebate\nA drug that works is standard care in rich countries but unavailable in a poor country. Is it acceptable to run a placebo-controlled trial of a new drug there, given that the standard drug is out of reach anyway? Defend your answer.",
     "crumbs": [
       "Home",
       "3. Research Ethics",
@@ -8403,8 +8403,8 @@
     "objectID": "chapters/03b-protecting-research-subjects.html#key-terms",
     "href": "chapters/03b-protecting-research-subjects.html#key-terms",
     "title": "Lecture 3 — Research Ethics",
-    "section": "9.3 Key Terms",
-    "text": "9.3 Key Terms\n\nBelmont Report (1979) — names the three principles for human-subjects research: respect for persons, beneficence, and justice.\nRespect for persons — the Belmont principle requiring informed consent and extra protections for those with limited autonomy.\nBeneficence (in research) — minimize risks, maximize benefits, keep a favorable risk-benefit ratio.\nJustice (Belmont) — fair distribution of the benefits and burdens of research. Operationalized as Fair Subject Selection.\nFair Subject Selection — recruiting populations because they bear on the scientific question. Not because they are convenient or powerless.\nVulnerability — features of a subject or group that limit their ability to protect their own interests in a study.\nCognitive vulnerability (Kipnis) — limits on capacity to understand or evaluate the study (e.g., children, intellectual disability).\nAllocational vulnerability (Kipnis) — being in a position where study participation is hard to refuse because resources, services, or status depend on it.\nClinical equipoise — real uncertainty in the expert community about whether one trial arm is better than the other. The standard license for randomizing in comparative trials; contested at the edges (Phase I, early stopping, the Miller-Brody critique).\nDeclaration of Helsinki — the WMA’s evolving statement of physicians’ duties in research, including consent and post-trial obligations.\nCommon Rule — the US federal regulation (45 CFR 46) governing federally funded human-subjects research. The framework IRBs apply.\nIRB (Institutional Review Board) — the local committee that reviews protocols against these principles before research may proceed.",
+    "section": "5.8 Key Terms",
+    "text": "5.8 Key Terms\n\nBelmont Report (1979) — names the three principles for human-subjects research: respect for persons, beneficence, and justice.\nRespect for persons — the Belmont principle requiring informed consent and extra protections for those with limited autonomy.\nBeneficence (in research) — minimize risks, maximize benefits, keep a favorable risk-benefit ratio.\nJustice (Belmont) — fair distribution of the benefits and burdens of research. Operationalized as Fair Subject Selection.\nFair Subject Selection — recruiting populations because they bear on the scientific question. Not because they are convenient or powerless.\nVulnerability — features of a subject or group that limit their ability to protect their own interests in a study.\nCognitive vulnerability (Kipnis) — limits on capacity to understand or evaluate the study (e.g., children, intellectual disability).\nAllocational vulnerability (Kipnis) — being in a position where study participation is hard to refuse because resources, services, or status depend on it.\nClinical equipoise — real uncertainty in the expert community about whether one trial arm is better than the other. The standard license for randomizing in comparative trials; contested at the edges (Phase I, early stopping, the Miller-Brody critique).\nDeclaration of Helsinki — the WMA’s evolving statement of physicians’ duties in research, including consent and post-trial obligations.\nCommon Rule — the US federal regulation (45 CFR 46) governing federally funded human-subjects research. The framework IRBs apply.\nIRB (Institutional Review Board) — the local committee that reviews protocols against these principles before research may proceed.",
     "crumbs": [
       "Home",
       "3. Research Ethics",
@@ -8415,8 +8415,8 @@
     "objectID": "chapters/03b-protecting-research-subjects.html#references",
     "href": "chapters/03b-protecting-research-subjects.html#references",
     "title": "Lecture 3 — Research Ethics",
-    "section": "9.4 References",
-    "text": "9.4 References\n\n\nAl-Lamee, Rasha, David Thompson, Hakim-Moulay Dehbi, et al. 2018. “Percutaneous Coronary Intervention in Stable Angina (ORBITA): A Double-Blind, Randomised Controlled Trial.” The Lancet 391 (10115): 31–40.\n\n\nBegley, C. Glenn, and Lee M. Ellis. 2012. “Raise Standards for Preclinical Cancer Research.” Nature 483 (7391): 531–33. https://doi.org/10.1038/483531a.\n\n\nBrandt, Allan M. 1978. “Racism and Research: The Case of the Tuskegee Syphilis Study.” Hastings Center Report 8 (6): 21–29. https://doi.org/10.2307/3561468.\n\n\nElliott, Carl. 2010. The Deadly Corruption of Clinical Trials. Mother Jones, September/October 2010. https://www.motherjones.com/environment/2010/09/dan-markingson-drug-trial-astrazeneca/.\n\n\nEmanuel, Ezekiel J., David Wendler, Jack Killen, and Christine Grady. 2004. “What Makes Clinical Research in Developing Countries Ethical? The Benchmarks of Ethical Research.” The Journal of Infectious Diseases 189 (5): 930–37. https://doi.org/10.1086/381709.\n\n\nFreedman, Benjamin. 1987. “Equipoise and the Ethics of Clinical Research.” New England Journal of Medicine 317 (3): 141–45. https://doi.org/10.1056/NEJM198707163170304.\n\n\nIoannidis, John P. A. 2005. “Why Most Published Research Findings Are False.” PLoS Medicine 2 (8): e124. https://doi.org/10.1371/journal.pmed.0020124.\n\n\nJonsen, Albert R. 1998. The Birth of Bioethics. Oxford University Press.\n\n\nKallmes, David F., Bryan A. Comstock, Patrick J. Heagerty, et al. 2009. “A Randomized Trial of Vertebroplasty for Osteoporotic Spinal Fractures.” New England Journal of Medicine 361 (6): 569–79. https://doi.org/10.1056/NEJMoa0900563.\n\n\nKipnis, Kenneth. 2001. “Vulnerability in Research Subjects: A Bioethical Taxonomy.” In Ethical and Policy Issues in Research Involving Human Participants, Volume II. National Bioethics Advisory Commission.\n\n\nLurie, Peter, and Sidney M. Wolfe. 1997. “Unethical Trials of Interventions to Reduce Perinatal Transmission of the Human Immunodeficiency Virus in Developing Countries.” New England Journal of Medicine 337 (12): 853–56. https://doi.org/10.1056/NEJM199709183371212.\n\n\nMiller, Franklin G., and Howard Brody. 2003. “A Critique of Clinical Equipoise: Therapeutic Misconception in the Ethics of Clinical Trials.” Hastings Center Report 33 (3): 19–28.\n\n\nMoseley, J. Bruce, Kimberly O’Malley, Nancy J. Petersen, et al. 2002. “A Controlled Trial of Arthroscopic Surgery for Osteoarthritis of the Knee.” New England Journal of Medicine 347 (2): 81–88. https://doi.org/10.1056/NEJMoa013259.\n\n\nNational Commission for the Protection of Human Subjects of Biomedical and Behavioral Research. 1979. The Belmont Report: Ethical Principles and Guidelines for the Protection of Human Subjects of Research. U.S. Department of Health, Education, and Welfare. https://www.hhs.gov/ohrp/regulations-and-policy/belmont-report/index.html.\n\n\nNuremberg Military Tribunals. 1947. The Nuremberg Code. Trials of War Criminals before the Nuremberg Military Tribunals under Control Council Law No. 10.\n\n\nOffice of the Legislative Auditor, State of Minnesota. 2015. A Clinical Drug Study at the University of Minnesota Department of Psychiatry: The Dan Markingson Case. Special Review, March 19, 2015. https://www.auditor.leg.state.mn.us/sreview/markingson.pdf.\n\n\nOpen Science Collaboration. 2015. “Estimating the Reproducibility of Psychological Science.” Science 349 (6251): aac4716. https://doi.org/10.1126/science.aac4716.\n\n\nPiller, Charles. 2022. “Blots on a Field?” Science 377 (6604): 358–63. https://doi.org/10.1126/science.add9993.\n\n\nPrasad, Vinay, Andrae Vandross, Caitlin Toomey, et al. 2013. “A Decade of Reversal: An Analysis of 146 Contradicted Medical Practices.” Mayo Clinic Proceedings 88 (8): 790–98. https://doi.org/10.1016/j.mayocp.2013.05.012.\n\n\nSimmons, Joseph P., Leif D. Nelson, and Uri Simonsohn. 2011. “False-Positive Psychology: Undisclosed Flexibility in Data Collection and Analysis Allows Presenting Anything as Significant.” Psychological Science 22 (11): 1359–66. https://doi.org/10.1177/0956797611417632.\n\n\nUS Department of Health and Human Services. 2018. Federal Policy for the Protection of Human Subjects (“the Common Rule”). Code of Federal Regulations, Title 45, Part 46. https://www.hhs.gov/ohrp/regulations-and-policy/regulations/common-rule/index.html.\n\n\nVarmus, Harold, and David Satcher. 1997. “Ethical Complexities of Conducting Research in Developing Countries.” New England Journal of Medicine 337 (14): 1003–5. https://doi.org/10.1056/NEJM199710023371411.\n\n\nWorld Medical Association. 2024. WMA Declaration of Helsinki – Ethical Principles for Medical Research Involving Human Participants. Adopted by the 75th WMA General Assembly, Helsinki, Finland. https://www.wma.net/policies-post/wma-declaration-of-helsinki/.\n\n\nWriting Group for the Women’s Health Initiative Investigators. 2002. “Risks and Benefits of Estrogen Plus Progestin in Healthy Postmenopausal Women: Principal Results from the Women’s Health Initiative Randomized Controlled Trial.” JAMA 288 (3): 321–33. https://doi.org/10.1001/jama.288.3.321.",
+    "section": "5.9 References",
+    "text": "5.9 References\n\n\nBegley, C. Glenn, and Lee M. Ellis. 2012. “Raise Standards for Preclinical Cancer Research.” Nature 483 (7391): 531–33. https://doi.org/10.1038/483531a.\n\n\nConnor, Edward M., Rhoda S. Sperling, Richard Gelber, et al. 1994. “Reduction of Maternal-Infant Transmission of Human Immunodeficiency Virus Type 1 with Zidovudine Treatment.” New England Journal of Medicine 331 (18): 1173–80. https://doi.org/10.1056/NEJM199411033311801.\n\n\nElliott, Carl. 2010. The Deadly Corruption of Clinical Trials. Mother Jones, September/October 2010. https://www.motherjones.com/environment/2010/09/dan-markingson-drug-trial-astrazeneca/.\n\n\nFreedman, Benjamin. 1987. “Equipoise and the Ethics of Clinical Research.” New England Journal of Medicine 317 (3): 141–45. https://doi.org/10.1056/NEJM198707163170304.\n\n\nIoannidis, John P. A. 2005. “Why Most Published Research Findings Are False.” PLoS Medicine 2 (8): e124. https://doi.org/10.1371/journal.pmed.0020124.\n\n\nKallmes, David F., Bryan A. Comstock, Patrick J. Heagerty, et al. 2009. “A Randomized Trial of Vertebroplasty for Osteoporotic Spinal Fractures.” New England Journal of Medicine 361 (6): 569–79. https://doi.org/10.1056/NEJMoa0900563.\n\n\nKipnis, Kenneth. 2001. “Vulnerability in Research Subjects: A Bioethical Taxonomy.” In Ethical and Policy Issues in Research Involving Human Participants, Volume II. National Bioethics Advisory Commission.\n\n\nLurie, Peter, and Sidney M. Wolfe. 1997. “Unethical Trials of Interventions to Reduce Perinatal Transmission of the Human Immunodeficiency Virus in Developing Countries.” New England Journal of Medicine 337 (12): 853–56. https://doi.org/10.1056/NEJM199709183371212.\n\n\nMiller, Franklin G., and Howard Brody. 2003. “A Critique of Clinical Equipoise: Therapeutic Misconception in the Ethics of Clinical Trials.” Hastings Center Report 33 (3): 19–28.\n\n\nMoseley, J. Bruce, Kimberly O’Malley, Nancy J. Petersen, et al. 2002. “A Controlled Trial of Arthroscopic Surgery for Osteoarthritis of the Knee.” New England Journal of Medicine 347 (2): 81–88. https://doi.org/10.1056/NEJMoa013259.\n\n\nMPR News. 2015. Legislative Auditor Blasts U over Ethics, Conflicts in Drug Trial Patient’s Suicide. Https://www.mprnews.org/story/2015/03/19/auditor-ethics-issues.\n\n\nNational Commission for the Protection of Human Subjects of Biomedical and Behavioral Research. 1979. The Belmont Report: Ethical Principles and Guidelines for the Protection of Human Subjects of Research. U.S. Department of Health, Education, and Welfare. https://www.hhs.gov/ohrp/regulations-and-policy/belmont-report/index.html.\n\n\nOffice of the Legislative Auditor, State of Minnesota. 2015. A Clinical Drug Study at the University of Minnesota Department of Psychiatry: The Dan Markingson Case. Special Review, March 19, 2015. https://www.auditor.leg.state.mn.us/sreview/markingson.pdf.\n\n\nOpen Science Collaboration. 2015. “Estimating the Reproducibility of Psychological Science.” Science 349 (6251): aac4716. https://doi.org/10.1126/science.aac4716.\n\n\nPBS NewsHour and Associated Press. 2026. Novartis Settles with Henrietta Lacks Estate over Use of Her Cancer Cells to Advance Medicine. https://www.pbs.org/newshour/science/novartis-settles-with-henrietta-lacks-estate-over-use-of-her-cancer-cells-to-advance-medicine.\n\n\nPiller, Charles. 2022. “Blots on a Field?” Science 377 (6604): 358–63. https://doi.org/10.1126/science.add9993.\n\n\nPrasad, Vinay, Andrae Vandross, Caitlin Toomey, et al. 2013. “A Decade of Reversal: An Analysis of 146 Contradicted Medical Practices.” Mayo Clinic Proceedings 88 (8): 790–98. https://doi.org/10.1016/j.mayocp.2013.05.012.\n\n\nReuters. 2023. Family of Henrietta Lacks Settles Lawsuit over HeLa Cells. Reuters Business News, August 1, 2023. https://www.reuters.com/legal/litigation/family-henrietta-lacks-settles-lawsuit-over-hela-cells-2023-08-01/.\n\n\nShaffer, Nathan, Rutt Chuachoowong, Philip A. Mock, et al. 1999. “Short-Course Zidovudine for Perinatal HIV-1 Transmission in Bangkok, Thailand: A Randomised Controlled Trial.” The Lancet 353 (9155): 773–80.\n\n\nSkloot, Rebecca. 2010. The Immortal Life of Henrietta Lacks. Crown Publishing Group.\n\n\nUS Department of Health and Human Services. 2018. Federal Policy for the Protection of Human Subjects (“the Common Rule”). Code of Federal Regulations, Title 45, Part 46. https://www.hhs.gov/ohrp/regulations-and-policy/regulations/common-rule/index.html.\n\n\nVarmus, Harold, and David Satcher. 1997. “Ethical Complexities of Conducting Research in Developing Countries.” New England Journal of Medicine 337 (14): 1003–5. https://doi.org/10.1056/NEJM199710023371411.\n\n\nWorld Medical Association. 2024. WMA Declaration of Helsinki – Ethical Principles for Medical Research Involving Human Participants. Adopted by the 75th WMA General Assembly, Helsinki, Finland. https://www.wma.net/policies-post/wma-declaration-of-helsinki/.\n\n\nWriting Group for the Women’s Health Initiative Investigators. 2002. “Risks and Benefits of Estrogen Plus Progestin in Healthy Postmenopausal Women: Principal Results from the Women’s Health Initiative Randomized Controlled Trial.” JAMA 288 (3): 321–33. https://doi.org/10.1001/jama.288.3.321.",
     "crumbs": [
       "Home",
       "3. Research Ethics",
@@ -8596,7 +8596,7 @@
     "href": "chapters/03b-protecting-research-subjects-slides.html#henrietta-lacks",
     "title": "Lecture 3 — Research Ethics",
     "section": "Henrietta Lacks",
-    "text": "Henrietta Lacks\n\n\n\nIn 1951 Henrietta Lacks, a Black woman, was treated for cervical cancer at Johns Hopkins\nWithout her knowledge, cells from her tumor were taken and grown\nThey became HeLa, the first immortal human cell line, used in countless studies and products\nShe was never asked. Her family was not told for decades. Her estate later sued companies that profited, and settled with Thermo Fisher (2023) and Novartis (2026).\nNo drug, no placebo, no “arm,” and still a major research-ethics failure. The vulnerability here was never being asked at all.\n\n\n\n\nHeLa cells, fluorescence micrograph. National Institutes of Health. Public domain.\n\n\n\nThe image is of her cells, not of her. That is a choice, given what this slide is about."
+    "text": "Henrietta Lacks\n\n\nIn 1951 Henrietta Lacks, a Black mother of five, went to Johns Hopkins Hospital with cervical cancer. Doctors took a piece of her tumor. They didn’t ask.\nHer cells did what no human cells had done before: they kept growing in the lab. She died that year, at 31.\nResearchers named the cells HeLa and sent them around the world. Her family didn’t find out for more than 20 years.\n\n\n\nHeLa cells. National Institutes of Health, public domain.\n\n\n\nThe picture shows her cells and not her, which is part of the point. Rebecca Skloot’s book The Immortal Life of Henrietta Lacks tells the whole story (Skloot 2010)."
   },
   {
     "objectID": "chapters/03b-protecting-research-subjects-slides.html#what-the-rules-now-require",
@@ -8764,7 +8764,7 @@
     "href": "chapters/03b-protecting-research-subjects-slides.html#references",
     "title": "Lecture 3 — Research Ethics",
     "section": "References",
-    "text": "References\n\n\nAl-Lamee, Rasha, David Thompson, Hakim-Moulay Dehbi, et al. 2018. “Percutaneous Coronary Intervention in Stable Angina (ORBITA): A Double-Blind, Randomised Controlled Trial.” The Lancet 391 (10115): 31–40.\n\n\nBegley, C. Glenn, and Lee M. Ellis. 2012. “Raise Standards for Preclinical Cancer Research.” Nature 483 (7391): 531–33. https://doi.org/10.1038/483531a.\n\n\nBrandt, Allan M. 1978. “Racism and Research: The Case of the Tuskegee Syphilis Study.” Hastings Center Report 8 (6): 21–29. https://doi.org/10.2307/3561468.\n\n\nElliott, Carl. 2010. The Deadly Corruption of Clinical Trials. Mother Jones, September/October 2010. https://www.motherjones.com/environment/2010/09/dan-markingson-drug-trial-astrazeneca/.\n\n\nEmanuel, Ezekiel J., David Wendler, Jack Killen, and Christine Grady. 2004. “What Makes Clinical Research in Developing Countries Ethical? The Benchmarks of Ethical Research.” The Journal of Infectious Diseases 189 (5): 930–37. https://doi.org/10.1086/381709.\n\n\nFreedman, Benjamin. 1987. “Equipoise and the Ethics of Clinical Research.” New England Journal of Medicine 317 (3): 141–45. https://doi.org/10.1056/NEJM198707163170304.\n\n\nIoannidis, John P. A. 2005. “Why Most Published Research Findings Are False.” PLoS Medicine 2 (8): e124. https://doi.org/10.1371/journal.pmed.0020124.\n\n\nJonsen, Albert R. 1998. The Birth of Bioethics. Oxford University Press.\n\n\nKallmes, David F., Bryan A. Comstock, Patrick J. Heagerty, et al. 2009. “A Randomized Trial of Vertebroplasty for Osteoporotic Spinal Fractures.” New England Journal of Medicine 361 (6): 569–79. https://doi.org/10.1056/NEJMoa0900563.\n\n\nKipnis, Kenneth. 2001. “Vulnerability in Research Subjects: A Bioethical Taxonomy.” In Ethical and Policy Issues in Research Involving Human Participants, Volume II. National Bioethics Advisory Commission.\n\n\nLurie, Peter, and Sidney M. Wolfe. 1997. “Unethical Trials of Interventions to Reduce Perinatal Transmission of the Human Immunodeficiency Virus in Developing Countries.” New England Journal of Medicine 337 (12): 853–56. https://doi.org/10.1056/NEJM199709183371212.\n\n\nMiller, Franklin G., and Howard Brody. 2003. “A Critique of Clinical Equipoise: Therapeutic Misconception in the Ethics of Clinical Trials.” Hastings Center Report 33 (3): 19–28.\n\n\nMoseley, J. Bruce, Kimberly O’Malley, Nancy J. Petersen, et al. 2002. “A Controlled Trial of Arthroscopic Surgery for Osteoarthritis of the Knee.” New England Journal of Medicine 347 (2): 81–88. https://doi.org/10.1056/NEJMoa013259.\n\n\nNational Commission for the Protection of Human Subjects of Biomedical and Behavioral Research. 1979. The Belmont Report: Ethical Principles and Guidelines for the Protection of Human Subjects of Research. U.S. Department of Health, Education, and Welfare. https://www.hhs.gov/ohrp/regulations-and-policy/belmont-report/index.html.\n\n\nNuremberg Military Tribunals. 1947. The Nuremberg Code. Trials of War Criminals before the Nuremberg Military Tribunals under Control Council Law No. 10.\n\n\nOffice of the Legislative Auditor, State of Minnesota. 2015. A Clinical Drug Study at the University of Minnesota Department of Psychiatry: The Dan Markingson Case. Special Review, March 19, 2015. https://www.auditor.leg.state.mn.us/sreview/markingson.pdf.\n\n\nOpen Science Collaboration. 2015. “Estimating the Reproducibility of Psychological Science.” Science 349 (6251): aac4716. https://doi.org/10.1126/science.aac4716.\n\n\nPiller, Charles. 2022. “Blots on a Field?” Science 377 (6604): 358–63. https://doi.org/10.1126/science.add9993.\n\n\nPrasad, Vinay, Andrae Vandross, Caitlin Toomey, et al. 2013. “A Decade of Reversal: An Analysis of 146 Contradicted Medical Practices.” Mayo Clinic Proceedings 88 (8): 790–98. https://doi.org/10.1016/j.mayocp.2013.05.012.\n\n\nSimmons, Joseph P., Leif D. Nelson, and Uri Simonsohn. 2011. “False-Positive Psychology: Undisclosed Flexibility in Data Collection and Analysis Allows Presenting Anything as Significant.” Psychological Science 22 (11): 1359–66. https://doi.org/10.1177/0956797611417632.\n\n\nUS Department of Health and Human Services. 2018. Federal Policy for the Protection of Human Subjects (“the Common Rule”). Code of Federal Regulations, Title 45, Part 46. https://www.hhs.gov/ohrp/regulations-and-policy/regulations/common-rule/index.html.\n\n\nVarmus, Harold, and David Satcher. 1997. “Ethical Complexities of Conducting Research in Developing Countries.” New England Journal of Medicine 337 (14): 1003–5. https://doi.org/10.1056/NEJM199710023371411.\n\n\nWorld Medical Association. 2024. WMA Declaration of Helsinki – Ethical Principles for Medical Research Involving Human Participants. Adopted by the 75th WMA General Assembly, Helsinki, Finland. https://www.wma.net/policies-post/wma-declaration-of-helsinki/.\n\n\nWriting Group for the Women’s Health Initiative Investigators. 2002. “Risks and Benefits of Estrogen Plus Progestin in Healthy Postmenopausal Women: Principal Results from the Women’s Health Initiative Randomized Controlled Trial.” JAMA 288 (3): 321–33. https://doi.org/10.1001/jama.288.3.321."
+    "text": "References\n\n\nBegley, C. Glenn, and Lee M. Ellis. 2012. “Raise Standards for Preclinical Cancer Research.” Nature 483 (7391): 531–33. https://doi.org/10.1038/483531a.\n\n\nConnor, Edward M., Rhoda S. Sperling, Richard Gelber, et al. 1994. “Reduction of Maternal-Infant Transmission of Human Immunodeficiency Virus Type 1 with Zidovudine Treatment.” New England Journal of Medicine 331 (18): 1173–80. https://doi.org/10.1056/NEJM199411033311801.\n\n\nElliott, Carl. 2010. The Deadly Corruption of Clinical Trials. Mother Jones, September/October 2010. https://www.motherjones.com/environment/2010/09/dan-markingson-drug-trial-astrazeneca/.\n\n\nIoannidis, John P. A. 2005. “Why Most Published Research Findings Are False.” PLoS Medicine 2 (8): e124. https://doi.org/10.1371/journal.pmed.0020124.\n\n\nKallmes, David F., Bryan A. Comstock, Patrick J. Heagerty, et al. 2009. “A Randomized Trial of Vertebroplasty for Osteoporotic Spinal Fractures.” New England Journal of Medicine 361 (6): 569–79. https://doi.org/10.1056/NEJMoa0900563.\n\n\nKipnis, Kenneth. 2001. “Vulnerability in Research Subjects: A Bioethical Taxonomy.” In Ethical and Policy Issues in Research Involving Human Participants, Volume II. National Bioethics Advisory Commission.\n\n\nLurie, Peter, and Sidney M. Wolfe. 1997. “Unethical Trials of Interventions to Reduce Perinatal Transmission of the Human Immunodeficiency Virus in Developing Countries.” New England Journal of Medicine 337 (12): 853–56. https://doi.org/10.1056/NEJM199709183371212.\n\n\nMoseley, J. Bruce, Kimberly O’Malley, Nancy J. Petersen, et al. 2002. “A Controlled Trial of Arthroscopic Surgery for Osteoarthritis of the Knee.” New England Journal of Medicine 347 (2): 81–88. https://doi.org/10.1056/NEJMoa013259.\n\n\nMPR News. 2015. Legislative Auditor Blasts U over Ethics, Conflicts in Drug Trial Patient’s Suicide. Https://www.mprnews.org/story/2015/03/19/auditor-ethics-issues.\n\n\nNational Commission for the Protection of Human Subjects of Biomedical and Behavioral Research. 1979. The Belmont Report: Ethical Principles and Guidelines for the Protection of Human Subjects of Research. U.S. Department of Health, Education, and Welfare. https://www.hhs.gov/ohrp/regulations-and-policy/belmont-report/index.html.\n\n\nOffice of the Legislative Auditor, State of Minnesota. 2015. A Clinical Drug Study at the University of Minnesota Department of Psychiatry: The Dan Markingson Case. Special Review, March 19, 2015. https://www.auditor.leg.state.mn.us/sreview/markingson.pdf.\n\n\nOpen Science Collaboration. 2015. “Estimating the Reproducibility of Psychological Science.” Science 349 (6251): aac4716. https://doi.org/10.1126/science.aac4716.\n\n\nPBS NewsHour and Associated Press. 2026. Novartis Settles with Henrietta Lacks Estate over Use of Her Cancer Cells to Advance Medicine. https://www.pbs.org/newshour/science/novartis-settles-with-henrietta-lacks-estate-over-use-of-her-cancer-cells-to-advance-medicine.\n\n\nPiller, Charles. 2022. “Blots on a Field?” Science 377 (6604): 358–63. https://doi.org/10.1126/science.add9993.\n\n\nPrasad, Vinay, Andrae Vandross, Caitlin Toomey, et al. 2013. “A Decade of Reversal: An Analysis of 146 Contradicted Medical Practices.” Mayo Clinic Proceedings 88 (8): 790–98. https://doi.org/10.1016/j.mayocp.2013.05.012.\n\n\nReuters. 2023. Family of Henrietta Lacks Settles Lawsuit over HeLa Cells. Reuters Business News, August 1, 2023. https://www.reuters.com/legal/litigation/family-henrietta-lacks-settles-lawsuit-over-hela-cells-2023-08-01/.\n\n\nShaffer, Nathan, Rutt Chuachoowong, Philip A. Mock, et al. 1999. “Short-Course Zidovudine for Perinatal HIV-1 Transmission in Bangkok, Thailand: A Randomised Controlled Trial.” The Lancet 353 (9155): 773–80.\n\n\nSkloot, Rebecca. 2010. The Immortal Life of Henrietta Lacks. Crown Publishing Group.\n\n\nUS Department of Health and Human Services. 2018. Federal Policy for the Protection of Human Subjects (“the Common Rule”). Code of Federal Regulations, Title 45, Part 46. https://www.hhs.gov/ohrp/regulations-and-policy/regulations/common-rule/index.html.\n\n\nVarmus, Harold, and David Satcher. 1997. “Ethical Complexities of Conducting Research in Developing Countries.” New England Journal of Medicine 337 (14): 1003–5. https://doi.org/10.1056/NEJM199710023371411.\n\n\nWorld Medical Association. 2024. WMA Declaration of Helsinki – Ethical Principles for Medical Research Involving Human Participants. Adopted by the 75th WMA General Assembly, Helsinki, Finland. https://www.wma.net/policies-post/wma-declaration-of-helsinki/.\n\n\nWriting Group for the Women’s Health Initiative Investigators. 2002. “Risks and Benefits of Estrogen Plus Progestin in Healthy Postmenopausal Women: Principal Results from the Women’s Health Initiative Randomized Controlled Trial.” JAMA 288 (3): 321–33. https://doi.org/10.1001/jama.288.3.321."
   },
   {
     "objectID": "chapters/02b-clinical-relationship.html",
@@ -14207,7 +14207,7 @@
     "href": "chapters/04a-abortion-slides.html#you-wake-up-connected",
     "title": "Lecture 4 — Abortion",
     "section": "You Wake Up Connected",
-    "text": "You Wake Up Connected\n\nYou wake up in a hospital bed. In the bed beside you is a famous, unconscious violinist. The Society of Music Lovers has discovered that you alone have the right blood type to keep his failing kidneys filtering. Overnight they kidnapped you, sedated you, and plugged his circulatory system into yours. The hospital director apologizes. The violinist will die if you unplug. He needs you for nine months.\nWrite or discuss:\n\nAre you morally required to stay plugged in for nine months?\nIf you unplug, have you killed him — or simply refused to save him?\nWhere, exactly, does this scenario stop resembling a pregnancy?\n\n\n\nThis is Judith Jarvis Thomson’s 1971 case. We reconstruct it as an explicit argument later in the chapter."
+    "text": "You Wake Up Connected\n\n\n\n\nYou wake up in a hospital, back to back with a stranger. A tube runs from his body into yours.\nHe is a famous violinist, and his kidneys have failed. Only you have the right blood type. His fans kidnapped you last night.\n“We’re so sorry,” says the hospital director. “But if you unplug, he dies. It’s only for nine months.”\n\n\nThe philosopher Judith Jarvis Thomson made up this story in 1971. We come back to it later."
   },
   {
     "objectID": "chapters/04a-abortion-slides.html#after-youve-discussed",
@@ -14501,14 +14501,14 @@
     "href": "chapters/04a-abortion-slides.html#references",
     "title": "Lecture 4 — Abortion",
     "section": "References",
-    "text": "References\n\n\nFoster, Diana Greene, and Katrina Kimport. 2013. “Who Seeks Abortions at or After 20 Weeks?” Perspectives on Sexual and Reproductive Health 45 (4): 210–18. https://doi.org/10.1363/4521013.\n\n\nHarman, Elizabeth. 2025. “The Ethics of Abortion.” In The Stanford Encyclopedia of Philosophy, Summer 2025, edited by Edward N. Zalta and Uri Nodelman. Metaphysics Research Lab, Stanford University. https://plato.stanford.edu/archives/sum2025/entries/abortion-ethics/.\n\n\nHursthouse, Rosalind. 1991. “Virtue Theory and Abortion.” Philosophy & Public Affairs 20 (3): 223–46. https://www.jstor.org/stable/2265432.\n\n\nMarquis, Don. 1989. “Why Abortion Is Immoral.” The Journal of Philosophy 86 (4): 183–202. https://doi.org/10.2307/2026961.\n\n\nThomson, Judith Jarvis. 1971. “A Defense of Abortion.” Philosophy & Public Affairs 1 (1): 47–66. https://www.jstor.org/stable/2265091.\n\n\nWarren, Mary Anne. 1973. “On the Moral and Legal Status of Abortion.” The Monist 57 (1): 43–61. https://doi.org/10.5840/monist197357133."
+    "text": "References\n\n\nBiggs, M. Antonia, Heather Gould, and Diana Greene Foster. 2013. “Understanding Why Women Seek Abortions in the US.” BMC Women’s Health 13: 29. https://doi.org/10.1186/1472-6874-13-29.\n\n\nCenters for Disease Control and Prevention. 2024. “Abortion Surveillance — United States, 2022.” MMWR Surveillance Summaries 73 (7). https://www.cdc.gov/mmwr/volumes/73/ss/ss7307a1.htm.\n\n\nFoster, Diana Greene, and Katrina Kimport. 2013. “Who Seeks Abortions at or After 20 Weeks?” Perspectives on Sexual and Reproductive Health 45 (4): 210–18. https://doi.org/10.1363/4521013.\n\n\nGuttmacher Institute. 2026. US Supreme Court Blocks Fifth Circuit Decision on Mifepristone. Guttmacher Institute news release. https://www.guttmacher.org/news-release/2026/us-supreme-courts-blocks-fifth-circuit-decision-mifepristone.\n\n\nHarman, Elizabeth. 2025. “The Ethics of Abortion.” In The Stanford Encyclopedia of Philosophy, Summer 2025, edited by Edward N. Zalta and Uri Nodelman. Metaphysics Research Lab, Stanford University. https://plato.stanford.edu/archives/sum2025/entries/abortion-ethics/.\n\n\nHursthouse, Rosalind. 1991. “Virtue Theory and Abortion.” Philosophy & Public Affairs 20 (3): 223–46. https://www.jstor.org/stable/2265432.\n\n\nJerman, Jenna, Rachel K. Jones, and Tsuyoshi Onda. 2016. Characteristics of U.S. Abortion Patients in 2014 and Changes Since 2008. Guttmacher Institute. https://www.guttmacher.org/report/characteristics-us-abortion-patients-2014.\n\n\nMarquis, Don. 1989. “Why Abortion Is Immoral.” The Journal of Philosophy 86 (4): 183–202. https://doi.org/10.2307/2026961.\n\n\nThomson, Judith Jarvis. 1971. “A Defense of Abortion.” Philosophy & Public Affairs 1 (1): 47–66. https://www.jstor.org/stable/2265091.\n\n\nWarren, Mary Anne. 1973. “On the Moral and Legal Status of Abortion.” The Monist 57 (1): 43–61. https://doi.org/10.5840/monist197357133."
   },
   {
     "objectID": "chapters/04a-abortion.html",
     "href": "chapters/04a-abortion.html",
     "title": "Lecture 4 — Abortion",
     "section": "",
-    "text": "You wake up in a hospital bed. In the bed beside you is a famous, unconscious violinist. The Society of Music Lovers has discovered that you alone have the right blood type to keep his failing kidneys filtering. Overnight they kidnapped you, sedated you, and plugged his circulatory system into yours. The hospital director apologizes. The violinist will die if you unplug. He needs you for nine months.\nWrite or discuss:\n\nAre you morally required to stay plugged in for nine months?\nIf you unplug, have you killed him — or simply refused to save him?\nWhere, exactly, does this scenario stop resembling a pregnancy?\n\n\n\nThis is Judith Jarvis Thomson’s 1971 case. We reconstruct it as an explicit argument later in the chapter.",
+    "text": "You wake up in a hospital, back to back with a stranger. A tube runs from his body into yours.\nHe is a famous violinist, and his kidneys have failed. Only you have the right blood type. His fans kidnapped you last night.\n“We’re so sorry,” says the hospital director. “But if you unplug, he dies. It’s only for nine months.”\n\n\n\nThe philosopher Judith Jarvis Thomson made up this story in 1971. We come back to it later.",
     "crumbs": [
       "Home",
       "4. Abortion",
@@ -14520,7 +14520,7 @@
     "href": "chapters/04a-abortion.html#you-wake-up-connected",
     "title": "Lecture 4 — Abortion",
     "section": "",
-    "text": "You wake up in a hospital bed. In the bed beside you is a famous, unconscious violinist. The Society of Music Lovers has discovered that you alone have the right blood type to keep his failing kidneys filtering. Overnight they kidnapped you, sedated you, and plugged his circulatory system into yours. The hospital director apologizes. The violinist will die if you unplug. He needs you for nine months.\nWrite or discuss:\n\nAre you morally required to stay plugged in for nine months?\nIf you unplug, have you killed him — or simply refused to save him?\nWhere, exactly, does this scenario stop resembling a pregnancy?\n\n\n\nThis is Judith Jarvis Thomson’s 1971 case. We reconstruct it as an explicit argument later in the chapter.",
+    "text": "You wake up in a hospital, back to back with a stranger. A tube runs from his body into yours.\nHe is a famous violinist, and his kidneys have failed. Only you have the right blood type. His fans kidnapped you last night.\n“We’re so sorry,” says the hospital director. “But if you unplug, he dies. It’s only for nine months.”\n\n\n\nThe philosopher Judith Jarvis Thomson made up this story in 1971. We come back to it later.",
     "crumbs": [
       "Home",
       "4. Abortion",
@@ -14987,8 +14987,8 @@
     "objectID": "chapters/04a-abortion.html#review-questions",
     "href": "chapters/04a-abortion.html#review-questions",
     "title": "Lecture 4 — Abortion",
-    "section": "1.24 Review Questions",
-    "text": "1.24 Review Questions\nWrite a brief answer to each, or use them as discussion prompts.\n\n\nRecall\nState Marquis’s future-like-ours argument in standard form (three or four premises). Then identify the single premise that is doing the most work — and explain in one sentence why critics target it.\n\n\nApply\nA patient at 11 weeks is terminating because prenatal testing revealed Tay-Sachs disease, which kills affected children in early childhood. Which of our four thinkers (Marquis, Warren, Thomson, Hursthouse) would most support her decision, and which would most resist it?\n\n\nDebate\nSome critics charge that Thomson’s violinist case proves too much: if it justifies abortion, it also seems to justify a parent unplugging from a sick child who depends on continued bodily aid. Is there a principled difference between the two cases? Defend your answer using the standard-form tools from today.",
+    "section": "3.17 Review Questions",
+    "text": "3.17 Review Questions\nWrite a brief answer to each, or use them as discussion prompts.\n\n\nRecall\nState Marquis’s future-like-ours argument in standard form (three or four premises). Then identify the single premise that is doing the most work — and explain in one sentence why critics target it.\n\n\nApply\nA patient at 11 weeks is terminating because prenatal testing revealed Tay-Sachs disease, which kills affected children in early childhood. Which of our four thinkers (Marquis, Warren, Thomson, Hursthouse) would most support her decision, and which would most resist it?\n\n\nDebate\nSome critics charge that Thomson’s violinist case proves too much: if it justifies abortion, it also seems to justify a parent unplugging from a sick child who depends on continued bodily aid. Is there a principled difference between the two cases? Defend your answer using the standard-form tools from today.",
     "crumbs": [
       "Home",
       "4. Abortion",
@@ -14999,8 +14999,8 @@
     "objectID": "chapters/04a-abortion.html#key-terms",
     "href": "chapters/04a-abortion.html#key-terms",
     "title": "Lecture 4 — Abortion",
-    "section": "1.25 Key Terms",
-    "text": "1.25 Key Terms\n\nStandard form — an argument written as numbered premises and a marked conclusion, so the inference is visible.\nValid / sound — valid = conclusion follows from premises; sound = valid plus all premises true.\nMoral status — the property of mattering, morally, in one’s own right.\nPersonhood (Warren’s sense) — having a significant set of consciousness, reasoning, self-motivated activity, communication, self-awareness.\nFuture like ours (Marquis) — a future containing the kinds of experiences and projects that make adult human futures valuable.\nBodily autonomy (Thomson) — the right to determine what may be done with and to one’s body, even when another’s life depends on it.\nVirtue ethics (Hursthouse) — the view that right action is what a fully virtuous person would characteristically do.",
+    "section": "3.18 Key Terms",
+    "text": "3.18 Key Terms\n\nStandard form — an argument written as numbered premises and a marked conclusion, so the inference is visible.\nValid / sound — valid = conclusion follows from premises; sound = valid plus all premises true.\nMoral status — the property of mattering, morally, in one’s own right.\nPersonhood (Warren’s sense) — having a significant set of consciousness, reasoning, self-motivated activity, communication, self-awareness.\nFuture like ours (Marquis) — a future containing the kinds of experiences and projects that make adult human futures valuable.\nBodily autonomy (Thomson) — the right to determine what may be done with and to one’s body, even when another’s life depends on it.\nVirtue ethics (Hursthouse) — the view that right action is what a fully virtuous person would characteristically do.",
     "crumbs": [
       "Home",
       "4. Abortion",
@@ -15011,8 +15011,8 @@
     "objectID": "chapters/04a-abortion.html#further-reading",
     "href": "chapters/04a-abortion.html#further-reading",
     "title": "Lecture 4 — Abortion",
-    "section": "1.26 Further Reading",
-    "text": "1.26 Further Reading\nAccessible follow-ups beyond the works cited.\n\nBeckwith, Francis J. Defending Life: A Moral and Legal Case Against Abortion Choice. Cambridge University Press, 2007.\nBoonin, David. A Defense of Abortion. Cambridge University Press, 2003.\nKamm, Frances M. Creation and Abortion. Oxford University Press, 1992.\nLittle, Margaret Olivia. “Abortion, Intimacy, and the Duty to Gestate.” Ethical Theory and Moral Practice 2 (1999): 295–312.\nHarman, Elizabeth. “The Ethics of Abortion.” Stanford Encyclopedia of Philosophy (2025). (Harman 2025)\nGordon, John-Stewart. “Abortion.” Internet Encyclopedia of Philosophy. (Gordon, n.d.)",
+    "section": "3.19 Further Reading",
+    "text": "3.19 Further Reading\nAccessible follow-ups beyond the works cited.\n\nBeckwith, Francis J. Defending Life: A Moral and Legal Case Against Abortion Choice. Cambridge University Press, 2007.\nBoonin, David. A Defense of Abortion. Cambridge University Press, 2003.\nKamm, Frances M. Creation and Abortion. Oxford University Press, 1992.\nLittle, Margaret Olivia. “Abortion, Intimacy, and the Duty to Gestate.” Ethical Theory and Moral Practice 2 (1999): 295–312.\nHarman, Elizabeth. “The Ethics of Abortion.” Stanford Encyclopedia of Philosophy (2025). (Harman 2025)\nGordon, John-Stewart. “Abortion.” Internet Encyclopedia of Philosophy. (Gordon, n.d.)",
     "crumbs": [
       "Home",
       "4. Abortion",
@@ -15023,8 +15023,8 @@
     "objectID": "chapters/04a-abortion.html#references",
     "href": "chapters/04a-abortion.html#references",
     "title": "Lecture 4 — Abortion",
-    "section": "1.27 References",
-    "text": "1.27 References\n\n\nFoster, Diana Greene, and Katrina Kimport. 2013. “Who Seeks Abortions at or After 20 Weeks?” Perspectives on Sexual and Reproductive Health 45 (4): 210–18. https://doi.org/10.1363/4521013.\n\n\nGordon, John-Stewart. n.d. Abortion. Internet Encyclopedia of Philosophy. https://iep.utm.edu/abortion/.\n\n\nHarman, Elizabeth. 2025. “The Ethics of Abortion.” In The Stanford Encyclopedia of Philosophy, Summer 2025, edited by Edward N. Zalta and Uri Nodelman. Metaphysics Research Lab, Stanford University. https://plato.stanford.edu/archives/sum2025/entries/abortion-ethics/.\n\n\nHursthouse, Rosalind. 1991. “Virtue Theory and Abortion.” Philosophy & Public Affairs 20 (3): 223–46. https://www.jstor.org/stable/2265432.\n\n\nMarquis, Don. 1989. “Why Abortion Is Immoral.” The Journal of Philosophy 86 (4): 183–202. https://doi.org/10.2307/2026961.\n\n\nThomson, Judith Jarvis. 1971. “A Defense of Abortion.” Philosophy & Public Affairs 1 (1): 47–66. https://www.jstor.org/stable/2265091.\n\n\nWarren, Mary Anne. 1973. “On the Moral and Legal Status of Abortion.” The Monist 57 (1): 43–61. https://doi.org/10.5840/monist197357133.",
+    "section": "3.20 References",
+    "text": "3.20 References\n\n\nBiggs, M. Antonia, Heather Gould, and Diana Greene Foster. 2013. “Understanding Why Women Seek Abortions in the US.” BMC Women’s Health 13: 29. https://doi.org/10.1186/1472-6874-13-29.\n\n\nCenters for Disease Control and Prevention. 2024. “Abortion Surveillance — United States, 2022.” MMWR Surveillance Summaries 73 (7). https://www.cdc.gov/mmwr/volumes/73/ss/ss7307a1.htm.\n\n\nFoster, Diana Greene, and Katrina Kimport. 2013. “Who Seeks Abortions at or After 20 Weeks?” Perspectives on Sexual and Reproductive Health 45 (4): 210–18. https://doi.org/10.1363/4521013.\n\n\nGordon, John-Stewart. n.d. Abortion. Internet Encyclopedia of Philosophy. https://iep.utm.edu/abortion/.\n\n\nGuttmacher Institute. 2026. US Supreme Court Blocks Fifth Circuit Decision on Mifepristone. Guttmacher Institute news release. https://www.guttmacher.org/news-release/2026/us-supreme-courts-blocks-fifth-circuit-decision-mifepristone.\n\n\nHarman, Elizabeth. 2025. “The Ethics of Abortion.” In The Stanford Encyclopedia of Philosophy, Summer 2025, edited by Edward N. Zalta and Uri Nodelman. Metaphysics Research Lab, Stanford University. https://plato.stanford.edu/archives/sum2025/entries/abortion-ethics/.\n\n\nHursthouse, Rosalind. 1991. “Virtue Theory and Abortion.” Philosophy & Public Affairs 20 (3): 223–46. https://www.jstor.org/stable/2265432.\n\n\nJerman, Jenna, Rachel K. Jones, and Tsuyoshi Onda. 2016. Characteristics of U.S. Abortion Patients in 2014 and Changes Since 2008. Guttmacher Institute. https://www.guttmacher.org/report/characteristics-us-abortion-patients-2014.\n\n\nMarquis, Don. 1989. “Why Abortion Is Immoral.” The Journal of Philosophy 86 (4): 183–202. https://doi.org/10.2307/2026961.\n\n\nThomson, Judith Jarvis. 1971. “A Defense of Abortion.” Philosophy & Public Affairs 1 (1): 47–66. https://www.jstor.org/stable/2265091.\n\n\nWarren, Mary Anne. 1973. “On the Moral and Legal Status of Abortion.” The Monist 57 (1): 43–61. https://doi.org/10.5840/monist197357133.",
     "crumbs": [
       "Home",
       "4. Abortion",
@@ -27337,5 +27337,1088 @@
     "title": "Lecture 3 — Research Ethics",
     "section": "Wrapping Up Part A",
     "text": "Wrapping Up Part A\n\n\nCare is for you. Research is for the answer. They can look the same.\nA fair test compares groups, lets chance decide, and keeps people from knowing.\nBefore you trust a result, ask: What did they measure? Could it be luck? Who is missing? What kind of study was it?\nHope is fine. People who join should know it is a study, not a treatment picked for them.\n\n\nNext, in Part B: some people find it very hard to say no to a study. Who protects them?\n\nThe pill bottles are an AI-generated illustration."
+  },
+  {
+    "objectID": "chapters/03b-protecting-research-subjects.html#they-dont-move",
+    "href": "chapters/03b-protecting-research-subjects.html#they-dont-move",
+    "title": "Lecture 3 — Research Ethics",
+    "section": "",
+    "text": "You sit on a review board. This plan lands on your desk:\n\nA 12-month test of a new Alzheimer’s drug. Half the people get a placebo.\n\nWho: everyone at one memory-care home\nConsent: their grown children will sign\nWhy this home? “Follow-up is easy. They don’t move.”\n\n\nAlzheimer’s needs research badly. Millions of families are waiting.",
+    "crumbs": [
+      "Home",
+      "3. Research Ethics",
+      "Part B — Protecting Research Subjects"
+    ]
+  },
+  {
+    "objectID": "chapters/03b-protecting-research-subjects.html#do-you-approve-it",
+    "href": "chapters/03b-protecting-research-subjects.html#do-you-approve-it",
+    "title": "Lecture 3 — Research Ethics",
+    "section": "Do You Approve It?",
+    "text": "Do You Approve It?\n\nYou can say yes, no, or “yes, if you change this.”\n\nHow do you vote? What is the first thing you would change?\nSuppose it is your grandmother in that home, and she can’t follow what the study is. Do you sign for her? What would she have wanted?",
+    "crumbs": [
+      "Home",
+      "3. Research Ethics",
+      "Part B — Protecting Research Subjects"
+    ]
+  },
+  {
+    "objectID": "chapters/03b-protecting-research-subjects.html#todays-question",
+    "href": "chapters/03b-protecting-research-subjects.html#todays-question",
+    "title": "Lecture 3 — Research Ethics",
+    "section": "Today’s Question",
+    "text": "Today’s Question\nWho finds it hard to say no, and who protects them?\n\nBy the end of Part B, you will be able to:\n\nSpot the pressures that make it hard to refuse a study\nArgue both sides of a famous fight over placebos in poor countries\nExplain what went wrong for Henrietta Lacks and Dan Markingson\nSay why a study can be false even when nobody lied\n\n\n\n\n\n\n\n\nOne of today’s stories involves mental illness and suicide.",
+    "crumbs": [
+      "Home",
+      "3. Research Ethics",
+      "Part B — Protecting Research Subjects"
+    ]
+  },
+  {
+    "objectID": "chapters/03b-protecting-research-subjects.html#its-the-situation-not-the-person",
+    "href": "chapters/03b-protecting-research-subjects.html#its-the-situation-not-the-person",
+    "title": "Lecture 3 — Research Ethics",
+    "section": "1.1 It’s the Situation, Not the Person",
+    "text": "1.1 It’s the Situation, Not the Person\nVulnerability doesn’t mean weak. It means that something about your situation makes it hard to protect yourself.\nAnyone can be in one. Think of a surgeon, rich and well educated, lying in a hospital gown and asking her own doctor what to do.\nThree questions find it fast:\n\nWho holds power over whom?\nCan this person walk away?\nWhat would saying no cost them?",
+    "crumbs": [
+      "Home",
+      "3. Research Ethics",
+      "Part B — Protecting Research Subjects"
+    ]
+  },
+  {
+    "objectID": "chapters/03b-protecting-research-subjects.html#six-kinds-of-pressure",
+    "href": "chapters/03b-protecting-research-subjects.html#six-kinds-of-pressure",
+    "title": "Lecture 3 — Research Ethics",
+    "section": "1.2 Six Kinds of Pressure",
+    "text": "1.2 Six Kinds of Pressure\n\n\n\n\n\n\n\n\nKind\nWhat makes it hard to say no\nExample\n\n\n\n\nCognitive\nCan’t fully follow the choice\nA person with dementia\n\n\nJuridic\nSomeone has legal power over you\nA prisoner\n\n\nDeferential\nYou don’t say no to this person\nYour own doctor asks\n\n\nMedical\nNothing else has worked\nLate-stage cancer\n\n\nAllocational\nYou need what they’re offering\nThe study pays the rent\n\n\nInfrastructural\nThe place can’t keep its promises\nNo clinic once it ends\n\n\n\n\nThe list comes from the philosopher Kenneth Kipnis (Kipnis 2001). The labels matter less than the habit: ask what kind of pressure this is, and then design the study to remove it.",
+    "crumbs": [
+      "Home",
+      "3. Research Ethics",
+      "Part B — Protecting Research Subjects"
+    ]
+  },
+  {
+    "objectID": "chapters/03b-protecting-research-subjects.html#a-vaccine-study-in-prison",
+    "href": "chapters/03b-protecting-research-subjects.html#a-vaccine-study-in-prison",
+    "title": "Lecture 3 — Research Ethics",
+    "section": "1.3 A Vaccine Study in Prison",
+    "text": "1.3 A Vaccine Study in Prison\n\nA disease is spreading in prisons. Researchers want to test a vaccine there. They offer a little money and better medical care to anyone who joins.\n\nDo you allow it? Which pressures from the list do you see?\nSomeone says, “Then just ban studies in prisons.” Who does that help? Who does it hurt?",
+    "crumbs": [
+      "Home",
+      "3. Research Ethics",
+      "Part B — Protecting Research Subjects"
+    ]
+  },
+  {
+    "objectID": "chapters/03b-protecting-research-subjects.html#leaving-people-out-hurts-too",
+    "href": "chapters/03b-protecting-research-subjects.html#leaving-people-out-hurts-too",
+    "title": "Lecture 3 — Research Ethics",
+    "section": "1.4 Leaving People Out Hurts Too",
+    "text": "1.4 Leaving People Out Hurts Too\n\n\nWho was left out\nFrom 1977, US guidelines kept most women who could get pregnant out of early drug studies. The aim was to protect them.\nThat began to change in 1993.\n\nWhat it cost\nIn 2013, after more than 20 years on the market, the FDA cut the dose of a common sleeping pill in half for women. Many still had enough of it in their blood the next morning to make driving risky.\n\n\nSo fairness has two sides. Don’t use people because they can’t refuse. And don’t leave them out of the answers.\n\nThe drug is zolpidem, sold as Ambien. Some researchers think the lower dose for women was not needed, so the science is still argued about. The wider point stands: if a group isn’t studied, nobody knows what works for them.",
+    "crumbs": [
+      "Home",
+      "3. Research Ethics",
+      "Part B — Protecting Research Subjects"
+    ]
+  },
+  {
+    "objectID": "chapters/03b-protecting-research-subjects.html#belmont-becomes-a-checklist",
+    "href": "chapters/03b-protecting-research-subjects.html#belmont-becomes-a-checklist",
+    "title": "Lecture 3 — Research Ethics",
+    "section": "1.5 Belmont Becomes a Checklist",
+    "text": "1.5 Belmont Becomes a Checklist\n\n\nAn IRB turns the three Belmont principles into questions:\n\nRespect for persons: Do they really understand? Can they really say no?\nBeneficence: Is the risk as low as we can make it? Is the answer worth it?\nJustice: Why these people?\n\nThe last one is called fair subject selection. “They’re easy to study” is not a reason.\n\n\n\nThe Belmont Report (1979). Public domain.",
+    "crumbs": [
+      "Home",
+      "3. Research Ethics",
+      "Part B — Protecting Research Subjects"
+    ]
+  },
+  {
+    "objectID": "chapters/03b-protecting-research-subjects.html#the-good-news",
+    "href": "chapters/03b-protecting-research-subjects.html#the-good-news",
+    "title": "Lecture 3 — Research Ethics",
+    "section": "2.1 1994: The Good News",
+    "text": "2.1 1994: The Good News\nA mother with HIV can pass it to her baby. A drug called AZT, taken for months, cut that risk by two-thirds (Connor et al. 1994).\n\n\n\n\n\nThe study was stopped early, so that everyone in it could get the drug.\nIt cost about $800 per mother. Some of the hardest-hit countries spent less than $25 a year on each person’s health care.",
+    "crumbs": [
+      "Home",
+      "3. Research Ethics",
+      "Part B — Protecting Research Subjects"
+    ]
+  },
+  {
+    "objectID": "chapters/03b-protecting-research-subjects.html#then-came-the-placebos",
+    "href": "chapters/03b-protecting-research-subjects.html#then-came-the-placebos",
+    "title": "Lecture 3 — Research Ethics",
+    "section": "2.2 Then Came the Placebos",
+    "text": "2.2 Then Came the Placebos\nResearchers thought a shorter, cheaper course might work in poor countries. They began testing it in Africa and Asia.\nIn 15 of 16 studies, some of the mothers got a placebo.\n\n\nCritics: Lurie and Wolfe “We already know AZT works. You would never do this to women in the US.”\n\n\nDefenders: Varmus and Satcher “These mothers get nothing now. We need to know if a cheaper plan beats nothing.”\n\n\n(Their arguments, in our words.) (Lurie and Wolfe 1997; Varmus and Satcher 1997)",
+    "crumbs": [
+      "Home",
+      "3. Research Ethics",
+      "Part B — Protecting Research Subjects"
+    ]
+  },
+  {
+    "objectID": "chapters/03b-protecting-research-subjects.html#youre-on-the-committee",
+    "href": "chapters/03b-protecting-research-subjects.html#youre-on-the-committee",
+    "title": "Lecture 3 — Research Ethics",
+    "section": "2.3 You’re on the Committee",
+    "text": "2.3 You’re on the Committee\n\nUganda, 1997. Half the mothers in the study will get the short course. Half will get a placebo. Outside the study, nobody gets anything.\n\nDo you approve it? What do you say to a mother who asks, “Is there a medicine that works?”\nWhat if your own country’s health minister says, “Please, we need this answer”?",
+    "crumbs": [
+      "Home",
+      "3. Research Ethics",
+      "Part B — Protecting Research Subjects"
+    ]
+  },
+  {
+    "objectID": "chapters/03b-protecting-research-subjects.html#what-the-studies-found",
+    "href": "chapters/03b-protecting-research-subjects.html#what-the-studies-found",
+    "title": "Lecture 3 — Research Ethics",
+    "section": "2.4 What the Studies Found",
+    "text": "2.4 What the Studies Found\n\n\n\n\n\nIn Bangkok, the short course cut the risk in half (Shaffer et al. 1999). It was cheap enough to use.\nGood results don’t settle whether it was right. They do raise a new question: who gets the drug when the study is over?\nThe Declaration of Helsinki now says to plan for that before you start. It also says to test new treatments against the best proven one, with few exceptions (World Medical Association 2024).\n\n2.4.1 When is a placebo all right?\nA review board works through three questions:\n\nIs there already a treatment that works? If not, a placebo is much easier to defend.\nIf there is, could going without it cause serious or lasting harm? If so, a placebo is a major red flag.\nIf not, is a placebo really needed to get a clear answer? If it isn’t, compare the new treatment with the old one.\n\nThe AZT fight was about question 1. Does “already a treatment” mean one that exists somewhere, or one that these patients could actually get?\n\n\n2.4.2 Clinical equipoise, and its limits\nPart A said that a coin flip is fair only while experts honestly don’t know which treatment is better. Benjamin Freedman named that idea clinical equipoise in 1987 (Freedman 1987). It has limits.\n\nPhase I studies often have no groups to compare, so there is no coin flip to justify. The questions there are about risk and consent.\nFranklin Miller and Howard Brody think the idea itself is confused. It treats the researcher as the patient’s doctor, who must never offer a worse option. But research is not care, and they say we should not blur the two (Miller and Brody 2003).\nStopping early has a price. A study that stops the moment the results look good may have stopped on a lucky streak, so early results tend to look better than the truth. That is why monitoring boards set strict rules in advance.",
+    "crumbs": [
+      "Home",
+      "3. Research Ethics",
+      "Part B — Protecting Research Subjects"
+    ]
+  },
+  {
+    "objectID": "chapters/03b-protecting-research-subjects.html#what-her-cells-did",
+    "href": "chapters/03b-protecting-research-subjects.html#what-her-cells-did",
+    "title": "Lecture 3 — Research Ethics",
+    "section": "3.2 What Her Cells Did",
+    "text": "3.2 What Her Cells Did\n\n\nFor medicine They helped test the polio vaccine and led to work on cancer, HIV, and more.\n\n\nFor business Companies sold them, and products made with them, for decades.\n\n\nFor her family Nothing. Some of her children couldn’t afford health insurance.\n\n\nHer estate sued. Thermo Fisher settled in 2023, and Novartis in 2026 (Reuters 2023; PBS NewsHour and Associated Press 2026). The amounts are secret.\nNo fake pill. No coin flip. Was she a “research subject” at all?",
+    "crumbs": [
+      "Home",
+      "3. Research Ethics",
+      "Part B — Protecting Research Subjects"
+    ]
+  },
+  {
+    "objectID": "chapters/03b-protecting-research-subjects.html#what-the-rules-say-now",
+    "href": "chapters/03b-protecting-research-subjects.html#what-the-rules-say-now",
+    "title": "Lecture 3 — Research Ethics",
+    "section": "3.3 What the Rules Say Now",
+    "text": "3.3 What the Rules Say Now\n\n\n\n\nUS research follows the Common Rule, updated in 2018 (US Department of Health and Human Services 2018).\n\nConsent forms must start with the key facts, in plain words.\nYou may be asked for broad consent: one yes to any future study of your sample.\nIf your name is taken off a leftover sample, researchers can often use it without asking.\n\n\n\nBroad consent beats silence. But can you really agree to a study nobody has thought of yet?",
+    "crumbs": [
+      "Home",
+      "3. Research Ethics",
+      "Part B — Protecting Research Subjects"
+    ]
+  },
+  {
+    "objectID": "chapters/03b-protecting-research-subjects.html#your-leftover-blood",
+    "href": "chapters/03b-protecting-research-subjects.html#your-leftover-blood",
+    "title": "Lecture 3 — Research Ethics",
+    "section": "3.4 Your Leftover Blood",
+    "text": "3.4 Your Leftover Blood\n\nYou had a routine blood test years ago. The extra was saved with your name taken off. It has now helped a company make a test worth millions.\n\nDoes this bother you? Did they owe you a question, a share, or nothing?\nHave you ever mailed in a DNA kit, or do you know someone who has? What did that person agree to, and who else in the family did it involve?",
+    "crumbs": [
+      "Home",
+      "3. Research Ethics",
+      "Part B — Protecting Research Subjects"
+    ]
+  },
+  {
+    "objectID": "chapters/03b-protecting-research-subjects.html#dan-markingson",
+    "href": "chapters/03b-protecting-research-subjects.html#dan-markingson",
+    "title": "Lecture 3 — Research Ethics",
+    "section": "4.1 Dan Markingson",
+    "text": "4.1 Dan Markingson\n\n\n2003 Dan, 26, is having delusions. A Minnesota court can order him into a hospital unless he follows his treatment plan.\n\n\nDays later His own psychiatrist enrolls him in a drug company’s study, which that doctor runs.\n\n\nFor months His mother, Mary Weiss, warns them again and again that he is in danger.\n\n\nMay 2004 Dan dies by suicide while still in the study.\n\n\nThis happened at the University of Minnesota.\nCould he have said no?\n\nThe university was paid for each person who took part. Look back at the six kinds of pressure: how many applied to him? If you or someone you know is struggling, you can call or text 988 in the US at any time.",
+    "crumbs": [
+      "Home",
+      "3. Research Ethics",
+      "Part B — Protecting Research Subjects"
+    ]
+  },
+  {
+    "objectID": "chapters/03b-protecting-research-subjects.html#what-the-state-found",
+    "href": "chapters/03b-protecting-research-subjects.html#what-the-state-found",
+    "title": "Lecture 3 — Research Ethics",
+    "section": "4.2 What the State Found",
+    "text": "4.2 What the State Found\nIt took eleven years. In 2015 Minnesota’s Legislative Auditor reported (Office of the Legislative Auditor, State of Minnesota 2015):\n\n\n“The Markingson case raises serious ethical issues and numerous conflicts of interest, which University leaders have been consistently unwilling to acknowledge.”\n\n\nJames Nobles, Legislative Auditor, quoted by MPR News (MPR News 2015)\n\n\n\nHis mother’s warnings were not taken seriously.\nThe university’s own review of his death interviewed no one.\nNobody can say for sure whether the study caused his death.\n\n\nCarl Elliott, a bioethicist at the same university, spent years pressing for an outside investigation (Elliott 2010). After the 2015 report, the university stopped enrolling patients in new psychiatric drug studies until changes were made.",
+    "crumbs": [
+      "Home",
+      "3. Research Ethics",
+      "Part B — Protecting Research Subjects"
+    ]
+  },
+  {
+    "objectID": "chapters/03b-protecting-research-subjects.html#telling-isnt-fixing",
+    "href": "chapters/03b-protecting-research-subjects.html#telling-isnt-fixing",
+    "title": "Lecture 3 — Research Ethics",
+    "section": "4.3 Telling Isn’t Fixing",
+    "text": "4.3 Telling Isn’t Fixing\nA conflict of interest is when someone has a reason to choose badly for you. Most drug studies are paid for by the company that makes the drug. That isn’t wrong, but good intentions aren’t enough.\n\n\n\n\n\n\n\nWeak fix\nStronger fix\n\n\n\n\n“I’m paid by the company.”\nSomeone with no stake asks you to join\n\n\nThe company checks its own numbers\nOutside experts check them\n\n\nYour doctor also runs the study\nSplit the two jobs\n\n\nThe hospital investigates itself\nAn outside group does",
+    "crumbs": [
+      "Home",
+      "3. Research Ethics",
+      "Part B — Protecting Research Subjects"
+    ]
+  },
+  {
+    "objectID": "chapters/03b-protecting-research-subjects.html#paid-for-each-patient",
+    "href": "chapters/03b-protecting-research-subjects.html#paid-for-each-patient",
+    "title": "Lecture 3 — Research Ethics",
+    "section": "4.4 Paid for Each Patient",
+    "text": "4.4 Paid for Each Patient\n\nYou’ve just been told you have a serious illness. The specialist you trust most offers you a study and says, “I should tell you, the company pays my office for each person who joins.”\n\nDoes knowing that help you? What would you do with it?\nHave you ever been given advice by someone who made money from your answer? How did you handle it?",
+    "crumbs": [
+      "Home",
+      "3. Research Ethics",
+      "Part B — Protecting Research Subjects"
+    ]
+  },
+  {
+    "objectID": "chapters/03b-protecting-research-subjects.html#the-alzheimers-paper",
+    "href": "chapters/03b-protecting-research-subjects.html#the-alzheimers-paper",
+    "title": "Lecture 3 — Research Ethics",
+    "section": "5.1 The Alzheimer’s Paper",
+    "text": "5.1 The Alzheimer’s Paper\n\n\nIn 2006 a famous study from a Minnesota lab said it had found a protein that causes memory loss in rats. Thousands of papers cited it.\nIn 2022 Science reported that images in it looked altered (Piller 2022). The paper was retracted (taken back) in 2024.\nDrugs aimed at that family of proteins failed again and again. Volunteers risked brain swelling and bleeding to test them.\n\n\n\nProtein clumps between brain cells. National Institute on Aging, public domain.\n\n\n\nThree kinds of cheating: fabrication (making data up), falsification (changing it), plagiarism (stealing it).\n\nCase 3 tells this story in full. The images were altered, but nobody has publicly established who did it or why. One paper also did not cause every failed drug: many other labs were working on the same broad idea.",
+    "crumbs": [
+      "Home",
+      "3. Research Ethics",
+      "Part B — Protecting Research Subjects"
+    ]
+  },
+  {
+    "objectID": "chapters/03b-protecting-research-subjects.html#nobody-lied-and-its-still-wrong",
+    "href": "chapters/03b-protecting-research-subjects.html#nobody-lied-and-its-still-wrong",
+    "title": "Lecture 3 — Research Ethics",
+    "section": "5.2 Nobody Lied, and It’s Still Wrong",
+    "text": "5.2 Nobody Lied, and It’s Still Wrong\nMost false results aren’t fraud (Ioannidis 2005).\n\n\nToo small With 20 people, luck can look like a cure.\n\n\nLong shots Most new ideas are wrong. Test enough of them, and some will look right.\n\n\nP-hacking Slicing the data again and again until something “works.”\n\n\nPublication bias “It worked!” gets printed. “It didn’t” goes in a drawer.",
+    "crumbs": [
+      "Home",
+      "3. Research Ethics",
+      "Part B — Protecting Research Subjects"
+    ]
+  },
+  {
+    "objectID": "chapters/03b-protecting-research-subjects.html#do-it-again-and-see",
+    "href": "chapters/03b-protecting-research-subjects.html#do-it-again-and-see",
+    "title": "Lecture 3 — Research Ethics",
+    "section": "5.3 Do It Again, and See",
+    "text": "5.3 Do It Again, and See\nThe best test of a result is whether someone else gets it too. That is called replication.\n\n\n\n\n\n“It was published” is where checking starts, not where it ends (Open Science Collaboration 2015; Begley and Ellis 2012).\n\nThe cancer studies were checked by scientists at the drug company Amgen. They chose famous studies that were unusually new or surprising, so the share would probably be higher for ordinary ones.\nAI makes this harder. In 2020 two top journals withdrew COVID-19 papers built on a huge hospital database that no one was allowed to check. AI tools can now produce fake images, fake data, and smooth, confident papers in minutes. A polished paper is not the same as a true one.",
+    "crumbs": [
+      "Home",
+      "3. Research Ethics",
+      "Part B — Protecting Research Subjects"
+    ]
+  },
+  {
+    "objectID": "chapters/03b-protecting-research-subjects.html#the-fake-knee-surgery",
+    "href": "chapters/03b-protecting-research-subjects.html#the-fake-knee-surgery",
+    "title": "Lecture 3 — Research Ethics",
+    "section": "5.4 The Fake Knee Surgery",
+    "text": "5.4 The Fake Knee Surgery\nBy 2002, US surgeons were doing more than 650,000 operations a year to clean out sore, arthritic knees.\nThen Bruce Moseley, a surgeon, did a daring study. Some patients got the real operation. Others got only small cuts in the skin, and the sounds of surgery (Moseley et al. 2002).\nBoth groups felt the same.\nOne review looked at 146 such reversals: standard treatments that turned out to be no better, or worse, once someone tested them (Prasad et al. 2013).\n\nThe knee patients agreed to the study, and each one wrote in the chart that they might get only a pretend operation. Many people who were asked said no.\nOther examples: hormone pills given to older women to protect the heart, which raised the risk of heart disease, stroke, and breast cancer (Writing Group for the Women’s Health Initiative Investigators 2002); and cement injected into broken bones in the spine, which did no better than a pretend procedure (Kallmes et al. 2009).",
+    "crumbs": [
+      "Home",
+      "3. Research Ethics",
+      "Part B — Protecting Research Subjects"
+    ]
+  },
+  {
+    "objectID": "chapters/03b-protecting-research-subjects.html#who-was-wronged",
+    "href": "chapters/03b-protecting-research-subjects.html#who-was-wronged",
+    "title": "Lecture 3 — Research Ethics",
+    "section": "5.5 Who Was Wronged?",
+    "text": "5.5 Who Was Wronged?\n\nYour aunt had that knee surgery in 2001. It cost thousands of dollars and weeks of recovery. Her surgeon truly believed in it.\n\nWas she wronged? By whom?\nSome patients in the study got cuts in their skin for a pretend operation. Was that wrong, if it spared thousands of others?",
+    "crumbs": [
+      "Home",
+      "3. Research Ethics",
+      "Part B — Protecting Research Subjects"
+    ]
+  },
+  {
+    "objectID": "chapters/03b-protecting-research-subjects.html#wrapping-up-part-b",
+    "href": "chapters/03b-protecting-research-subjects.html#wrapping-up-part-b",
+    "title": "Lecture 3 — Research Ethics",
+    "section": "5.6 Wrapping Up Part B",
+    "text": "5.6 Wrapping Up Part B\n\n\nVulnerability is about the situation. Ask who has power, who can leave, and what “no” costs.\n“They’re easy to study” is not a reason. Neither is “they’re poor anyway.” But leaving people out hurts them too.\nTelling people about a conflict of interest doesn’t fix it. Changing who does what does.\nBad science hurts people as well, even when nobody meant it to.\n\n\nGo back to the memory-care home. Would you vote the same way now?\n\nThe blood tubes are an AI-generated illustration.",
+    "crumbs": [
+      "Home",
+      "3. Research Ethics",
+      "Part B — Protecting Research Subjects"
+    ]
+  },
+  {
+    "objectID": "chapters/03b-protecting-research-subjects-slides.html#they-dont-move",
+    "href": "chapters/03b-protecting-research-subjects-slides.html#they-dont-move",
+    "title": "Lecture 3 — Research Ethics",
+    "section": "“They Don’t Move”",
+    "text": "“They Don’t Move”\nYou sit on a review board. This plan lands on your desk:\n\nA 12-month test of a new Alzheimer’s drug. Half the people get a placebo.\n\nWho: everyone at one memory-care home\nConsent: their grown children will sign\nWhy this home? “Follow-up is easy. They don’t move.”\n\n\nAlzheimer’s needs research badly. Millions of families are waiting."
+  },
+  {
+    "objectID": "chapters/03b-protecting-research-subjects-slides.html#do-you-approve-it",
+    "href": "chapters/03b-protecting-research-subjects-slides.html#do-you-approve-it",
+    "title": "Lecture 3 — Research Ethics",
+    "section": "Do You Approve It?",
+    "text": "Do You Approve It?\n\nYou can say yes, no, or “yes, if you change this.”\n\nHow do you vote? What is the first thing you would change?\nSuppose it is your grandmother in that home, and she can’t follow what the study is. Do you sign for her? What would she have wanted?"
+  },
+  {
+    "objectID": "chapters/03b-protecting-research-subjects-slides.html#todays-question",
+    "href": "chapters/03b-protecting-research-subjects-slides.html#todays-question",
+    "title": "Lecture 3 — Research Ethics",
+    "section": "Today’s Question",
+    "text": "Today’s Question\nWho finds it hard to say no, and who protects them?\n\nBy the end of Part B, you will be able to:\n\nSpot the pressures that make it hard to refuse a study\nArgue both sides of a famous fight over placebos in poor countries\nExplain what went wrong for Henrietta Lacks and Dan Markingson\nSay why a study can be false even when nobody lied\n\n\n\n\n\n\n\n\nOne of today’s stories involves mental illness and suicide."
+  },
+  {
+    "objectID": "chapters/03b-protecting-research-subjects-slides.html#its-the-situation-not-the-person",
+    "href": "chapters/03b-protecting-research-subjects-slides.html#its-the-situation-not-the-person",
+    "title": "Lecture 3 — Research Ethics",
+    "section": "It’s the Situation, Not the Person",
+    "text": "It’s the Situation, Not the Person\nVulnerability doesn’t mean weak. It means that something about your situation makes it hard to protect yourself.\nAnyone can be in one. Think of a surgeon, rich and well educated, lying in a hospital gown and asking her own doctor what to do.\nThree questions find it fast:\n\nWho holds power over whom?\nCan this person walk away?\nWhat would saying no cost them?"
+  },
+  {
+    "objectID": "chapters/03b-protecting-research-subjects-slides.html#six-kinds-of-pressure",
+    "href": "chapters/03b-protecting-research-subjects-slides.html#six-kinds-of-pressure",
+    "title": "Lecture 3 — Research Ethics",
+    "section": "Six Kinds of Pressure",
+    "text": "Six Kinds of Pressure\n\n\n\n\n\n\n\n\nKind\nWhat makes it hard to say no\nExample\n\n\n\n\nCognitive\nCan’t fully follow the choice\nA person with dementia\n\n\nJuridic\nSomeone has legal power over you\nA prisoner\n\n\nDeferential\nYou don’t say no to this person\nYour own doctor asks\n\n\nMedical\nNothing else has worked\nLate-stage cancer\n\n\nAllocational\nYou need what they’re offering\nThe study pays the rent\n\n\nInfrastructural\nThe place can’t keep its promises\nNo clinic once it ends\n\n\n\n\nThe list comes from the philosopher Kenneth Kipnis (Kipnis 2001). The labels matter less than the habit: ask what kind of pressure this is, and then design the study to remove it."
+  },
+  {
+    "objectID": "chapters/03b-protecting-research-subjects-slides.html#a-vaccine-study-in-prison",
+    "href": "chapters/03b-protecting-research-subjects-slides.html#a-vaccine-study-in-prison",
+    "title": "Lecture 3 — Research Ethics",
+    "section": "A Vaccine Study in Prison",
+    "text": "A Vaccine Study in Prison\n\nA disease is spreading in prisons. Researchers want to test a vaccine there. They offer a little money and better medical care to anyone who joins.\n\nDo you allow it? Which pressures from the list do you see?\nSomeone says, “Then just ban studies in prisons.” Who does that help? Who does it hurt?"
+  },
+  {
+    "objectID": "chapters/03b-protecting-research-subjects-slides.html#leaving-people-out-hurts-too",
+    "href": "chapters/03b-protecting-research-subjects-slides.html#leaving-people-out-hurts-too",
+    "title": "Lecture 3 — Research Ethics",
+    "section": "Leaving People Out Hurts Too",
+    "text": "Leaving People Out Hurts Too\n\n\nWho was left out\nFrom 1977, US guidelines kept most women who could get pregnant out of early drug studies. The aim was to protect them.\nThat began to change in 1993.\n\nWhat it cost\nIn 2013, after more than 20 years on the market, the FDA cut the dose of a common sleeping pill in half for women. Many still had enough of it in their blood the next morning to make driving risky.\n\nSo fairness has two sides. Don’t use people because they can’t refuse. And don’t leave them out of the answers.\n\nThe drug is zolpidem, sold as Ambien. Some researchers think the lower dose for women was not needed, so the science is still argued about. The wider point stands: if a group isn’t studied, nobody knows what works for them."
+  },
+  {
+    "objectID": "chapters/03b-protecting-research-subjects-slides.html#belmont-becomes-a-checklist",
+    "href": "chapters/03b-protecting-research-subjects-slides.html#belmont-becomes-a-checklist",
+    "title": "Lecture 3 — Research Ethics",
+    "section": "Belmont Becomes a Checklist",
+    "text": "Belmont Becomes a Checklist\n\n\nAn IRB turns the three Belmont principles into questions:\n\nRespect for persons: Do they really understand? Can they really say no?\nBeneficence: Is the risk as low as we can make it? Is the answer worth it?\nJustice: Why these people?\n\nThe last one is called fair subject selection. “They’re easy to study” is not a reason.\n\n\n\nThe Belmont Report (1979). Public domain."
+  },
+  {
+    "objectID": "chapters/03b-protecting-research-subjects-slides.html#the-good-news",
+    "href": "chapters/03b-protecting-research-subjects-slides.html#the-good-news",
+    "title": "Lecture 3 — Research Ethics",
+    "section": "1994: The Good News",
+    "text": "1994: The Good News\nA mother with HIV can pass it to her baby. A drug called AZT, taken for months, cut that risk by two-thirds (Connor et al. 1994).\n\nThe study was stopped early, so that everyone in it could get the drug.\nIt cost about $800 per mother. Some of the hardest-hit countries spent less than $25 a year on each person’s health care."
+  },
+  {
+    "objectID": "chapters/03b-protecting-research-subjects-slides.html#then-came-the-placebos",
+    "href": "chapters/03b-protecting-research-subjects-slides.html#then-came-the-placebos",
+    "title": "Lecture 3 — Research Ethics",
+    "section": "Then Came the Placebos",
+    "text": "Then Came the Placebos\nResearchers thought a shorter, cheaper course might work in poor countries. They began testing it in Africa and Asia.\nIn 15 of 16 studies, some of the mothers got a placebo.\n\n\nCritics: Lurie and Wolfe “We already know AZT works. You would never do this to women in the US.”\n\n\nDefenders: Varmus and Satcher “These mothers get nothing now. We need to know if a cheaper plan beats nothing.”\n\n\n(Their arguments, in our words.) (Lurie and Wolfe 1997; Varmus and Satcher 1997)"
+  },
+  {
+    "objectID": "chapters/03b-protecting-research-subjects-slides.html#youre-on-the-committee",
+    "href": "chapters/03b-protecting-research-subjects-slides.html#youre-on-the-committee",
+    "title": "Lecture 3 — Research Ethics",
+    "section": "You’re on the Committee",
+    "text": "You’re on the Committee\n\nUganda, 1997. Half the mothers in the study will get the short course. Half will get a placebo. Outside the study, nobody gets anything.\n\nDo you approve it? What do you say to a mother who asks, “Is there a medicine that works?”\nWhat if your own country’s health minister says, “Please, we need this answer”?"
+  },
+  {
+    "objectID": "chapters/03b-protecting-research-subjects-slides.html#what-the-studies-found",
+    "href": "chapters/03b-protecting-research-subjects-slides.html#what-the-studies-found",
+    "title": "Lecture 3 — Research Ethics",
+    "section": "What the Studies Found",
+    "text": "What the Studies Found\n\nIn Bangkok, the short course cut the risk in half (Shaffer et al. 1999). It was cheap enough to use.\nGood results don’t settle whether it was right. They do raise a new question: who gets the drug when the study is over?\nThe Declaration of Helsinki now says to plan for that before you start. It also says to test new treatments against the best proven one, with few exceptions (World Medical Association 2024)."
+  },
+  {
+    "objectID": "chapters/03b-protecting-research-subjects-slides.html#what-her-cells-did",
+    "href": "chapters/03b-protecting-research-subjects-slides.html#what-her-cells-did",
+    "title": "Lecture 3 — Research Ethics",
+    "section": "What Her Cells Did",
+    "text": "What Her Cells Did\n\n\nFor medicine They helped test the polio vaccine and led to work on cancer, HIV, and more.\n\n\nFor business Companies sold them, and products made with them, for decades.\n\n\nFor her family Nothing. Some of her children couldn’t afford health insurance.\n\n\nHer estate sued. Thermo Fisher settled in 2023, and Novartis in 2026 (Reuters 2023; PBS NewsHour and Associated Press 2026). The amounts are secret.\nNo fake pill. No coin flip. Was she a “research subject” at all?"
+  },
+  {
+    "objectID": "chapters/03b-protecting-research-subjects-slides.html#what-the-rules-say-now",
+    "href": "chapters/03b-protecting-research-subjects-slides.html#what-the-rules-say-now",
+    "title": "Lecture 3 — Research Ethics",
+    "section": "What the Rules Say Now",
+    "text": "What the Rules Say Now\n\n\n\n\nUS research follows the Common Rule, updated in 2018 (US Department of Health and Human Services 2018).\n\nConsent forms must start with the key facts, in plain words.\nYou may be asked for broad consent: one yes to any future study of your sample.\nIf your name is taken off a leftover sample, researchers can often use it without asking.\n\n\nBroad consent beats silence. But can you really agree to a study nobody has thought of yet?"
+  },
+  {
+    "objectID": "chapters/03b-protecting-research-subjects-slides.html#your-leftover-blood",
+    "href": "chapters/03b-protecting-research-subjects-slides.html#your-leftover-blood",
+    "title": "Lecture 3 — Research Ethics",
+    "section": "Your Leftover Blood",
+    "text": "Your Leftover Blood\n\nYou had a routine blood test years ago. The extra was saved with your name taken off. It has now helped a company make a test worth millions.\n\nDoes this bother you? Did they owe you a question, a share, or nothing?\nHave you ever mailed in a DNA kit, or do you know someone who has? What did that person agree to, and who else in the family did it involve?"
+  },
+  {
+    "objectID": "chapters/03b-protecting-research-subjects-slides.html#dan-markingson",
+    "href": "chapters/03b-protecting-research-subjects-slides.html#dan-markingson",
+    "title": "Lecture 3 — Research Ethics",
+    "section": "Dan Markingson",
+    "text": "Dan Markingson\n\n\n2003 Dan, 26, is having delusions. A Minnesota court can order him into a hospital unless he follows his treatment plan.\n\n\nDays later His own psychiatrist enrolls him in a drug company’s study, which that doctor runs.\n\n\nFor months His mother, Mary Weiss, warns them again and again that he is in danger.\n\n\nMay 2004 Dan dies by suicide while still in the study.\n\n\nThis happened at the University of Minnesota.\nCould he have said no?\n\nThe university was paid for each person who took part. Look back at the six kinds of pressure: how many applied to him? If you or someone you know is struggling, you can call or text 988 in the US at any time."
+  },
+  {
+    "objectID": "chapters/03b-protecting-research-subjects-slides.html#what-the-state-found",
+    "href": "chapters/03b-protecting-research-subjects-slides.html#what-the-state-found",
+    "title": "Lecture 3 — Research Ethics",
+    "section": "What the State Found",
+    "text": "What the State Found\nIt took eleven years. In 2015 Minnesota’s Legislative Auditor reported (Office of the Legislative Auditor, State of Minnesota 2015):\n\n\n“The Markingson case raises serious ethical issues and numerous conflicts of interest, which University leaders have been consistently unwilling to acknowledge.”\n\n\nJames Nobles, Legislative Auditor, quoted by MPR News (MPR News 2015)\n\n\n\nHis mother’s warnings were not taken seriously.\nThe university’s own review of his death interviewed no one.\nNobody can say for sure whether the study caused his death.\n\n\nCarl Elliott, a bioethicist at the same university, spent years pressing for an outside investigation (Elliott 2010). After the 2015 report, the university stopped enrolling patients in new psychiatric drug studies until changes were made."
+  },
+  {
+    "objectID": "chapters/03b-protecting-research-subjects-slides.html#telling-isnt-fixing",
+    "href": "chapters/03b-protecting-research-subjects-slides.html#telling-isnt-fixing",
+    "title": "Lecture 3 — Research Ethics",
+    "section": "Telling Isn’t Fixing",
+    "text": "Telling Isn’t Fixing\nA conflict of interest is when someone has a reason to choose badly for you. Most drug studies are paid for by the company that makes the drug. That isn’t wrong, but good intentions aren’t enough.\n\n\n\n\n\n\n\nWeak fix\nStronger fix\n\n\n\n\n“I’m paid by the company.”\nSomeone with no stake asks you to join\n\n\nThe company checks its own numbers\nOutside experts check them\n\n\nYour doctor also runs the study\nSplit the two jobs\n\n\nThe hospital investigates itself\nAn outside group does"
+  },
+  {
+    "objectID": "chapters/03b-protecting-research-subjects-slides.html#paid-for-each-patient",
+    "href": "chapters/03b-protecting-research-subjects-slides.html#paid-for-each-patient",
+    "title": "Lecture 3 — Research Ethics",
+    "section": "Paid for Each Patient",
+    "text": "Paid for Each Patient\n\nYou’ve just been told you have a serious illness. The specialist you trust most offers you a study and says, “I should tell you, the company pays my office for each person who joins.”\n\nDoes knowing that help you? What would you do with it?\nHave you ever been given advice by someone who made money from your answer? How did you handle it?"
+  },
+  {
+    "objectID": "chapters/03b-protecting-research-subjects-slides.html#the-alzheimers-paper",
+    "href": "chapters/03b-protecting-research-subjects-slides.html#the-alzheimers-paper",
+    "title": "Lecture 3 — Research Ethics",
+    "section": "The Alzheimer’s Paper",
+    "text": "The Alzheimer’s Paper\n\n\nIn 2006 a famous study from a Minnesota lab said it had found a protein that causes memory loss in rats. Thousands of papers cited it.\nIn 2022 Science reported that images in it looked altered (Piller 2022). The paper was retracted (taken back) in 2024.\nDrugs aimed at that family of proteins failed again and again. Volunteers risked brain swelling and bleeding to test them.\n\n\n\nProtein clumps between brain cells. National Institute on Aging, public domain.\n\n\nThree kinds of cheating: fabrication (making data up), falsification (changing it), plagiarism (stealing it).\n\nCase 3 tells this story in full. The images were altered, but nobody has publicly established who did it or why. One paper also did not cause every failed drug: many other labs were working on the same broad idea."
+  },
+  {
+    "objectID": "chapters/03b-protecting-research-subjects-slides.html#nobody-lied-and-its-still-wrong",
+    "href": "chapters/03b-protecting-research-subjects-slides.html#nobody-lied-and-its-still-wrong",
+    "title": "Lecture 3 — Research Ethics",
+    "section": "Nobody Lied, and It’s Still Wrong",
+    "text": "Nobody Lied, and It’s Still Wrong\nMost false results aren’t fraud (Ioannidis 2005).\n\n\nToo small With 20 people, luck can look like a cure.\n\n\nLong shots Most new ideas are wrong. Test enough of them, and some will look right.\n\n\nP-hacking Slicing the data again and again until something “works.”\n\n\nPublication bias “It worked!” gets printed. “It didn’t” goes in a drawer."
+  },
+  {
+    "objectID": "chapters/03b-protecting-research-subjects-slides.html#do-it-again-and-see",
+    "href": "chapters/03b-protecting-research-subjects-slides.html#do-it-again-and-see",
+    "title": "Lecture 3 — Research Ethics",
+    "section": "Do It Again, and See",
+    "text": "Do It Again, and See\nThe best test of a result is whether someone else gets it too. That is called replication.\n\n“It was published” is where checking starts, not where it ends (Open Science Collaboration 2015; Begley and Ellis 2012).\n\nThe cancer studies were checked by scientists at the drug company Amgen. They chose famous studies that were unusually new or surprising, so the share would probably be higher for ordinary ones.\nAI makes this harder. In 2020 two top journals withdrew COVID-19 papers built on a huge hospital database that no one was allowed to check. AI tools can now produce fake images, fake data, and smooth, confident papers in minutes. A polished paper is not the same as a true one."
+  },
+  {
+    "objectID": "chapters/03b-protecting-research-subjects-slides.html#the-fake-knee-surgery",
+    "href": "chapters/03b-protecting-research-subjects-slides.html#the-fake-knee-surgery",
+    "title": "Lecture 3 — Research Ethics",
+    "section": "The Fake Knee Surgery",
+    "text": "The Fake Knee Surgery\nBy 2002, US surgeons were doing more than 650,000 operations a year to clean out sore, arthritic knees.\nThen Bruce Moseley, a surgeon, did a daring study. Some patients got the real operation. Others got only small cuts in the skin, and the sounds of surgery (Moseley et al. 2002).\nBoth groups felt the same.\nOne review looked at 146 such reversals: standard treatments that turned out to be no better, or worse, once someone tested them (Prasad et al. 2013).\n\nThe knee patients agreed to the study, and each one wrote in the chart that they might get only a pretend operation. Many people who were asked said no.\nOther examples: hormone pills given to older women to protect the heart, which raised the risk of heart disease, stroke, and breast cancer (Writing Group for the Women’s Health Initiative Investigators 2002); and cement injected into broken bones in the spine, which did no better than a pretend procedure (Kallmes et al. 2009)."
+  },
+  {
+    "objectID": "chapters/03b-protecting-research-subjects-slides.html#who-was-wronged",
+    "href": "chapters/03b-protecting-research-subjects-slides.html#who-was-wronged",
+    "title": "Lecture 3 — Research Ethics",
+    "section": "Who Was Wronged?",
+    "text": "Who Was Wronged?\n\nYour aunt had that knee surgery in 2001. It cost thousands of dollars and weeks of recovery. Her surgeon truly believed in it.\n\nWas she wronged? By whom?\nSome patients in the study got cuts in their skin for a pretend operation. Was that wrong, if it spared thousands of others?"
+  },
+  {
+    "objectID": "chapters/03b-protecting-research-subjects-slides.html#wrapping-up-part-b",
+    "href": "chapters/03b-protecting-research-subjects-slides.html#wrapping-up-part-b",
+    "title": "Lecture 3 — Research Ethics",
+    "section": "Wrapping Up Part B",
+    "text": "Wrapping Up Part B\n\n\nVulnerability is about the situation. Ask who has power, who can leave, and what “no” costs.\n“They’re easy to study” is not a reason. Neither is “they’re poor anyway.” But leaving people out hurts them too.\nTelling people about a conflict of interest doesn’t fix it. Changing who does what does.\nBad science hurts people as well, even when nobody meant it to.\n\n\nGo back to the memory-care home. Would you vote the same way now?\n\nThe blood tubes are an AI-generated illustration."
+  },
+  {
+    "objectID": "chapters/04a-abortion.html#do-you-stay",
+    "href": "chapters/04a-abortion.html#do-you-stay",
+    "title": "Lecture 4 — Abortion",
+    "section": "Do You Stay?",
+    "text": "Do You Stay?\n\nIt would be kind to stay. That’s not the question.\n\nDo you have to? Would your answer change if it were nine hours? Nine years?\nIf you unplug, did you kill him, or did you stop helping him? Does the difference matter?",
+    "crumbs": [
+      "Home",
+      "4. Abortion",
+      "Part A — Moral Status"
+    ]
+  },
+  {
+    "objectID": "chapters/04a-abortion.html#before-we-go-on",
+    "href": "chapters/04a-abortion.html#before-we-go-on",
+    "title": "Lecture 4 — Abortion",
+    "section": "Before We Go On",
+    "text": "Before We Go On\nAbortion isn’t only a debate topic. In most classrooms, it is part of someone’s life, or their sister’s, or their mother’s.\n\nNobody has to share anything personal, today or ever.\nWe will look at arguments, not at each other.\nYou don’t have to change your mind. You do have to be able to explain the other side fairly.\nThe four thinkers today disagree with each other. Each has a reason worth taking seriously.",
+    "crumbs": [
+      "Home",
+      "4. Abortion",
+      "Part A — Moral Status"
+    ]
+  },
+  {
+    "objectID": "chapters/04a-abortion.html#todays-question",
+    "href": "chapters/04a-abortion.html#todays-question",
+    "title": "Lecture 4 — Abortion",
+    "section": "Today’s Question",
+    "text": "Today’s Question\nWhat are people really disagreeing about?\n\nBy the end of Part A, you will be able to:\n\nDescribe the basic facts of pregnancy and abortion in the US\nSpot two common tricks in arguments about abortion\nExplain four famous arguments, and the best reply to each\nFind the one premise that each argument depends on\n\n\n\nThe law comes in Part B. Today is about right and wrong, which is a different question from what should be legal.",
+    "crumbs": [
+      "Home",
+      "4. Abortion",
+      "Part A — Moral Status"
+    ]
+  },
+  {
+    "objectID": "chapters/04a-abortion.html#forty-weeks",
+    "href": "chapters/04a-abortion.html#forty-weeks",
+    "title": "Lecture 4 — Abortion",
+    "section": "1.1 Forty Weeks",
+    "text": "1.1 Forty Weeks\n\n\n\n\n\nDoctors count from the first day of the last period. That is about two weeks before fertilization.\nSo at “six weeks,” a person’s period is only about two weeks late, and many people don’t know yet.\n\nThe words. A zygote is the single cell formed at fertilization. An embryo is the name used until about week 10 on this scale, while the main organs first form. After that it is called a fetus until birth. Viability is when a fetus could survive outside the womb with intensive care. It is a range, and it depends on the hospital. Quickening is the first time movement is felt.",
+    "crumbs": [
+      "Home",
+      "4. Abortion",
+      "Part A — Moral Status"
+    ]
+  },
+  {
+    "objectID": "chapters/04a-abortion.html#how-its-done",
+    "href": "chapters/04a-abortion.html#how-its-done",
+    "title": "Lecture 4 — Abortion",
+    "section": "1.2 How It’s Done",
+    "text": "1.2 How It’s Done\n\n\nWith pills Up to about 10 weeks. Mifepristone stops the pregnancy. Misoprostol, a day or two later, empties the uterus, much like a miscarriage. Usually at home.\n\n\nWith a procedure In a clinic or hospital. Early on, gentle suction through a thin tube takes 5 to 10 minutes. Later, it also takes instruments and more time.\n\n\nPills now account for nearly two-thirds of US abortions (Guttmacher Institute 2026).\n\nThe later procedure is called dilation and evacuation, or D&E. What a patient can actually get depends heavily on the state, which is the subject of Part B.",
+    "crumbs": [
+      "Home",
+      "4. Abortion",
+      "Part A — Moral Status"
+    ]
+  },
+  {
+    "objectID": "chapters/04a-abortion.html#when-it-happens",
+    "href": "chapters/04a-abortion.html#when-it-happens",
+    "title": "Lecture 4 — Abortion",
+    "section": "1.3 When It Happens",
+    "text": "1.3 When It Happens\n\n\n\n\n\nThe very late ones get most of the attention. They are about 1 in 100 (Centers for Disease Control and Prevention 2024).\nPeople have them for different reasons: serious news about the fetus, danger to their own health, or delays while finding the money, the trip, or a clinic (Foster and Kimport 2013).\n\nThese are 2022 figures from the areas that report to the CDC. A few states, including California, do not.",
+    "crumbs": [
+      "Home",
+      "4. Abortion",
+      "Part A — Moral Status"
+    ]
+  },
+  {
+    "objectID": "chapters/04a-abortion.html#who-has-abortions",
+    "href": "chapters/04a-abortion.html#who-has-abortions",
+    "title": "Lecture 4 — Abortion",
+    "section": "1.4 Who Has Abortions",
+    "text": "1.4 Who Has Abortions\nAbout 1 in 4 US women will have an abortion. Among those who do:\n\n\n6 in 10 are already mothers Caring for those kids is a common reason.\n\n\n3 in 4 have low incomes Money is the reason people give most often.\n\n\nMore than half are in their 20s Teenagers are a small share.\n\n\nMore than half are Christian About 4 in 10 have no religion.\n\n\n\nSources: CDC for motherhood and age, 2022 (Centers for Disease Control and Prevention 2024); the Guttmacher Institute for religion, 2014 (Jerman et al. 2016), and for income (below twice the poverty line), 2021–22. Reasons come from a study of 954 women, most of whom gave more than one: money (40%), timing (36%), the partner (31%), and the need to care for other children (29%) (Biggs et al. 2013).",
+    "crumbs": [
+      "Home",
+      "4. Abortion",
+      "Part A — Moral Status"
+    ]
+  },
+  {
+    "objectID": "chapters/04a-abortion.html#where-did-your-picture-come-from",
+    "href": "chapters/04a-abortion.html#where-did-your-picture-come-from",
+    "title": "Lecture 4 — Abortion",
+    "section": "1.5 Where Did Your Picture Come From?",
+    "text": "1.5 Where Did Your Picture Come From?\n\nThink of the “typical” abortion in a movie, an ad, or a speech.\n\nWhich fact surprised you most? What had you pictured?\nDo these facts settle anything about right and wrong? If not, what are they good for?",
+    "crumbs": [
+      "Home",
+      "4. Abortion",
+      "Part A — Moral Status"
+    ]
+  },
+  {
+    "objectID": "chapters/04a-abortion.html#an-argument-has-parts",
+    "href": "chapters/04a-abortion.html#an-argument-has-parts",
+    "title": "Lecture 4 — Abortion",
+    "section": "2.1 An Argument Has Parts",
+    "text": "2.1 An Argument Has Parts\nStandard form is a list: the reasons (premises), then the conclusion.\n\n\nEvery student in this room is over 16.\nSam is a student in this room.\nSo Sam is over 16.\n\n\n\nValid: if the premises are true, the conclusion has to be.\nSound: it’s valid, and the premises really are true.\n\nDon’t just say “I disagree.” Find the premise you reject. The one that everything rests on is the load-bearing premise.",
+    "crumbs": [
+      "Home",
+      "4. Abortion",
+      "Part A — Moral Status"
+    ]
+  },
+  {
+    "objectID": "chapters/04a-abortion.html#one-word-two-meanings",
+    "href": "chapters/04a-abortion.html#one-word-two-meanings",
+    "title": "Lecture 4 — Abortion",
+    "section": "2.2 One Word, Two Meanings",
+    "text": "2.2 One Word, Two Meanings\n\n\n“Human” in biology A living member of our species. An embryo is human in this sense.\n\n\n“Human” in morality Someone with a full right to life, like you. This is what people disagree about.\n\n\n“It’s human, so it has a right to life” slides from the first meaning to the second. It may be true, but it needs a reason in between.\nSwitching meanings partway through is called equivocation.",
+    "crumbs": [
+      "Home",
+      "4. Abortion",
+      "Part A — Moral Status"
+    ]
+  },
+  {
+    "objectID": "chapters/04a-abortion.html#winning-before-you-start",
+    "href": "chapters/04a-abortion.html#winning-before-you-start",
+    "title": "Lecture 4 — Abortion",
+    "section": "2.3 Winning Before You Start",
+    "text": "2.3 Winning Before You Start\n\n\n\n\n\n\n\nWhat someone says\nWhat it takes for granted\n\n\n\n\n“Abortion is murder, and murder is wrong.”\nThat it’s a wrongful killing. That’s what we were asking!\n\n\n“It’s just a clump of tissue, and it’s her body.”\nThat the fetus doesn’t matter. That’s what we were asking!\n\n\n\nThis is called begging the question: using your conclusion as one of your reasons.\nBoth sides do it. Usually they don’t notice.",
+    "crumbs": [
+      "Home",
+      "4. Abortion",
+      "Part A — Moral Status"
+    ]
+  },
+  {
+    "objectID": "chapters/04a-abortion.html#what-makes-someone-count",
+    "href": "chapters/04a-abortion.html#what-makes-someone-count",
+    "title": "Lecture 4 — Abortion",
+    "section": "2.4 What Makes Someone Count?",
+    "text": "2.4 What Makes Someone Count?\nTo have moral status is to matter for your own sake.\n\n\n\nYou count if you…\nDoes an early embryo count?\n\n\n\n\n…are a living human being\nYes\n\n\n…could grow into a person\nYes\n\n\n…can feel anything\nNo. When feeling starts is disputed.\n\n\n…can think and know yourself\nNo\n\n\n\nPick a different row, and you get a different answer.\n\nOn feeling. Large medical groups say that a fetus probably cannot feel pain before about 24 weeks, because the needed brain connections are not there yet. Some researchers think that it might be possible earlier.\nOn religion. Many people’s views on abortion come from their faith, and religious traditions differ. The Catholic Church teaches that human life must be protected from conception. In much of Jewish tradition, the fetus gains full status only at birth, and the mother’s life comes first. Many Protestant and Muslim teachers disagree among themselves. The four arguments that follow don’t rely on any religion, so people of any faith, or none, can weigh them.",
+    "crumbs": [
+      "Home",
+      "4. Abortion",
+      "Part A — Moral Status"
+    ]
+  },
+  {
+    "objectID": "chapters/04a-abortion.html#the-stolen-future",
+    "href": "chapters/04a-abortion.html#the-stolen-future",
+    "title": "Lecture 4 — Abortion",
+    "section": "3.1 1. The Stolen Future",
+    "text": "3.1 1. The Stolen Future\n\n\nDon Marquis, “Why Abortion Is Immoral” (1989) (Marquis 1989)\n\n\nKilling you is wrong because it takes away your whole future: everything you would have done, felt, and loved.\nA typical fetus has a future like that too, a future like ours.\nSo killing a typical fetus is wrong, for the same reason.\n\n\nNotice what he doesn’t say. Nothing about souls, religion, heartbeats, or whether a fetus is a “person” yet.",
+    "crumbs": [
+      "Home",
+      "4. Abortion",
+      "Part A — Moral Status"
+    ]
+  },
+  {
+    "objectID": "chapters/04a-abortion.html#follow-it-wherever-it-goes",
+    "href": "chapters/04a-abortion.html#follow-it-wherever-it-goes",
+    "title": "Lecture 4 — Abortion",
+    "section": "3.2 Follow It Wherever It Goes",
+    "text": "3.2 Follow It Wherever It Goes\nA good test of any idea: what else does it say?\n\n\n\n\n\n\n\nOn Marquis’s view…\n\n\n\n\n\nKilling a sleeping or unconscious person\nWrong. The future is still there.\n\n\nUsing birth control\nFine. No one exists yet to lose a future.\n\n\nEnding life support when someone will never wake\nMay be fine.\n\n\nAbortion because money is tight\nWrong. The future is just as big.\n\n\nKilling some animals\nMaybe wrong, if they have futures too.",
+    "crumbs": [
+      "Home",
+      "4. Abortion",
+      "Part A — Moral Status"
+    ]
+  },
+  {
+    "objectID": "chapters/04a-abortion.html#the-reply-whose-future",
+    "href": "chapters/04a-abortion.html#the-reply-whose-future",
+    "title": "Lecture 4 — Abortion",
+    "section": "3.3 The Reply: Whose Future?",
+    "text": "3.3 The Reply: Whose Future?\n\n\nYou can lose a future only if it is yours.\nAn early embryo has never had a thought, a feeling, or a point of view.\nSo there is no “someone” there yet to lose anything.\n\n\nMarquis answers: when you’re deeply unconscious, you aren’t thinking or feeling either. Your future is still yours.\nThe critics answer: yes, but you were someone before that. An embryo hasn’t been anyone yet.\n\nThis is a common reply in the philosophical literature, along with several others. See the Stanford Encyclopedia of Philosophy entry for a survey (Harman 2025).",
+    "crumbs": [
+      "Home",
+      "4. Abortion",
+      "Part A — Moral Status"
+    ]
+  },
+  {
+    "objectID": "chapters/04a-abortion.html#twenty-and-ninety-five",
+    "href": "chapters/04a-abortion.html#twenty-and-ninety-five",
+    "title": "Lecture 4 — Abortion",
+    "section": "3.4 Twenty and Ninety-Five",
+    "text": "3.4 Twenty and Ninety-Five\n\nPeople often say that it is sadder when a 20-year-old dies than when a 95-year-old does.\n\nDo you agree? Is it because of the years they lost, or something else?\nIf it is the lost years, does an embryo lose even more? If that sounds wrong to you, what is missing?",
+    "crumbs": [
+      "Home",
+      "4. Abortion",
+      "Part A — Moral Status"
+    ]
+  },
+  {
+    "objectID": "chapters/04a-abortion.html#not-yet-a-person",
+    "href": "chapters/04a-abortion.html#not-yet-a-person",
+    "title": "Lecture 4 — Abortion",
+    "section": "3.5 2. Not Yet a Person",
+    "text": "3.5 2. Not Yet a Person\n\n\nMary Anne Warren, “On the Moral and Legal Status of Abortion” (1973) (Warren 1973)\n\n\nThe right to life belongs to persons.\nA person has most of these: feeling, reasoning, acting on purpose, communicating, and knowing yourself.\nA fetus has almost none of them.\nSo a fetus is not yet a person, and doesn’t have a person’s right to life.\n\n\nFor Warren, personhood is about what you can do, not what species you are. A friendly alien could be a person.",
+    "crumbs": [
+      "Home",
+      "4. Abortion",
+      "Part A — Moral Status"
+    ]
+  },
+  {
+    "objectID": "chapters/04a-abortion.html#whos-a-person",
+    "href": "chapters/04a-abortion.html#whos-a-person",
+    "title": "Lecture 4 — Abortion",
+    "section": "3.6 Who’s a Person?",
+    "text": "3.6 Who’s a Person?\nScore each on Warren’s list: 0 (no), ½ (some), 1 (yes).\n\n\n\n\nFeels\nReasons\nActs\nSignals\nSelf-aware\n\n\n\n\nFetus, 24 weeks\n\n\n\n\n\n\n\nNewborn baby\n\n\n\n\n\n\n\nSevere dementia\n\n\n\n\n\n\n\nDolphin\n\n\n\n\n\n\n\nYour dog\n\n\n\n\n\n\n\nAn AI chatbot\n\n\n\n\n\n\n\n\nWhich row did you argue about? What does that say about the list?",
+    "crumbs": [
+      "Home",
+      "4. Abortion",
+      "Part A — Moral Status"
+    ]
+  },
+  {
+    "objectID": "chapters/04a-abortion.html#the-reply-what-about-newborns",
+    "href": "chapters/04a-abortion.html#the-reply-what-about-newborns",
+    "title": "Lecture 4 — Abortion",
+    "section": "3.7 The Reply: What About Newborns?",
+    "text": "3.7 The Reply: What About Newborns?\n\n\nA newborn can’t reason, plan, or know itself either.\nSo on Warren’s list, a newborn isn’t a person.\nBut killing a newborn is plainly a terrible wrong.\nSo the list must be missing something.\n\n\nWarren answers: it is wrong, because other people want that baby and can care for it.\nIs that the right reason? What about a baby nobody wants?",
+    "crumbs": [
+      "Home",
+      "4. Abortion",
+      "Part A — Moral Status"
+    ]
+  },
+  {
+    "objectID": "chapters/04a-abortion.html#not-your-body-to-use",
+    "href": "chapters/04a-abortion.html#not-your-body-to-use",
+    "title": "Lecture 4 — Abortion",
+    "section": "3.8 3. Not Your Body to Use",
+    "text": "3.8 3. Not Your Body to Use\n\n\nJudith Jarvis Thomson, “A Defense of Abortion” (1971) (Thomson 1971)\n\n\nLet’s say the fetus is a person, with a full right to life.\nA right to life doesn’t give you the right to use someone else’s body, even if you’ll die without it.\nSo ending a pregnancy doesn’t always violate the fetus’s rights.\n\n\nThat’s what the violinist is for. He’s a person. You can still unplug.\nMost people had argued only about whether the fetus is a person. Thomson changed the subject to bodily autonomy.",
+    "crumbs": [
+      "Home",
+      "4. Abortion",
+      "Part A — Moral Status"
+    ]
+  },
+  {
+    "objectID": "chapters/04a-abortion.html#the-reply-you-werent-kidnapped",
+    "href": "chapters/04a-abortion.html#the-reply-you-werent-kidnapped",
+    "title": "Lecture 4 — Abortion",
+    "section": "3.9 The Reply: You Weren’t Kidnapped",
+    "text": "3.9 The Reply: You Weren’t Kidnapped\n\n\nThe violinist was forced on you. Most pregnancies come from sex that people chose.\nIf you take a risk that could make someone depend on you, you owe that person something.\nSo the story may fit rape, but not most pregnancies.\n\n\nThomson answers: if you open a window for fresh air and a burglar climbs in, did you agree to have a burglar? What if you had put bars on the window, and one was broken?",
+    "crumbs": [
+      "Home",
+      "4. Abortion",
+      "Part A — Moral Status"
+    ]
+  },
+  {
+    "objectID": "chapters/04a-abortion.html#where-does-the-story-break",
+    "href": "chapters/04a-abortion.html#where-does-the-story-break",
+    "title": "Lecture 4 — Abortion",
+    "section": "3.10 Where Does the Story Break?",
+    "text": "3.10 Where Does the Story Break?\n\nBeing plugged into a stranger is like being pregnant in some ways and not in others.\n\nWhat is the biggest difference? Does it make unplugging easier to defend, or harder?\nNow a father is told that his child will die without one of his kidneys. Should the law make him give it? Should he?",
+    "crumbs": [
+      "Home",
+      "4. Abortion",
+      "Part A — Moral Status"
+    ]
+  },
+  {
+    "objectID": "chapters/04a-abortion.html#what-kind-of-person",
+    "href": "chapters/04a-abortion.html#what-kind-of-person",
+    "title": "Lecture 4 — Abortion",
+    "section": "3.11 4. What Kind of Person?",
+    "text": "3.11 4. What Kind of Person?\n\n\nRosalind Hursthouse, “Virtue Theory and Abortion” (1991) (Hursthouse 1991)\n\n\nThe right thing is what a good and wise person would do in your place.\nA good person sees that ending a pregnancy is serious: it involves life, family, and who you are.\nSo the same choice can be right for one person and wrong for another. It depends on their reasons and their life.\n\n\nThis is virtue ethics. It doesn’t ask “What is a fetus?” or “What are my rights?” It asks, “How would a good person decide?”",
+    "crumbs": [
+      "Home",
+      "4. Abortion",
+      "Part A — Moral Status"
+    ]
+  },
+  {
+    "objectID": "chapters/04a-abortion.html#same-choice-three-people",
+    "href": "chapters/04a-abortion.html#same-choice-three-people",
+    "title": "Lecture 4 — Abortion",
+    "section": "3.12 Same Choice, Three People",
+    "text": "3.12 Same Choice, Three People\n\nAll three are ten weeks pregnant, and all three choose abortion. One is 16 and scared. One can barely feed the two kids she has. One says a baby would spoil a trip she’s been planning.\n\nDo you see these choices differently? Should you?\nIs it fair to judge people’s reasons here? Do we ask people to justify having a baby?",
+    "crumbs": [
+      "Home",
+      "4. Abortion",
+      "Part A — Moral Status"
+    ]
+  },
+  {
+    "objectID": "chapters/04a-abortion.html#the-reply-thats-no-help",
+    "href": "chapters/04a-abortion.html#the-reply-thats-no-help",
+    "title": "Lecture 4 — Abortion",
+    "section": "3.13 The Reply: That’s No Help",
+    "text": "3.13 The Reply: That’s No Help\n\n\nSomeone facing this choice needs to know what to do.\nTwo wise people could look at the same case and disagree.\nSo “do what a wise person would do” doesn’t tell her enough.\n\n\nHursthouse answers: no theory hands you the answer. You also have to work out what a “right” covers, or what a “future” is worth.\nMaybe wise people would disagree. Some choices are just hard.",
+    "crumbs": [
+      "Home",
+      "4. Abortion",
+      "Part A — Moral Status"
+    ]
+  },
+  {
+    "objectID": "chapters/04a-abortion.html#all-four-side-by-side",
+    "href": "chapters/04a-abortion.html#all-four-side-by-side",
+    "title": "Lecture 4 — Abortion",
+    "section": "3.14 All Four, Side by Side",
+    "text": "3.14 All Four, Side by Side\n\n\n\n\n\n\n\n\n\nSays about abortion\nIt all rests on…\n\n\n\n\nMarquis\nUsually wrong\nAn embryo already has a future\n\n\nWarren\nPermissible\nBeing a person means doing certain things\n\n\nThomson\nOften permissible, even if the fetus is a person\nRefusing to help isn’t the same as killing\n\n\nHursthouse\nIt depends\nA good person’s judgment is the standard\n\n\n\nIf you disagree with one, start with the last column.",
+    "crumbs": [
+      "Home",
+      "4. Abortion",
+      "Part A — Moral Status"
+    ]
+  },
+  {
+    "objectID": "chapters/04a-abortion.html#say-it-better-than-they-would",
+    "href": "chapters/04a-abortion.html#say-it-better-than-they-would",
+    "title": "Lecture 4 — Abortion",
+    "section": "3.15 Say It Better Than They Would",
+    "text": "3.15 Say It Better Than They Would\n\nPick the argument you disagree with most.\n\nSay it so well that someone who believes it would answer, “Yes, that’s what I mean.”\nNow give your best reply. Which premise are you going after?",
+    "crumbs": [
+      "Home",
+      "4. Abortion",
+      "Part A — Moral Status"
+    ]
+  },
+  {
+    "objectID": "chapters/04a-abortion.html#wrapping-up-part-a",
+    "href": "chapters/04a-abortion.html#wrapping-up-part-a",
+    "title": "Lecture 4 — Abortion",
+    "section": "3.16 Wrapping Up Part A",
+    "text": "3.16 Wrapping Up Part A\n\n\nWatch for words with two meanings, and for arguments that assume what they set out to prove.\nMarquis: killing takes away a future. Warren: a fetus isn’t a person yet. Thomson: even a person can’t use your body without your consent. Hursthouse: ask how a good person would choose.\nPeople can agree on every fact and still disagree, because they start from different premises.\n\n\nNext, in Part B: suppose you’ve decided what’s right. What should be legal?\n\nThe violin is an AI-generated illustration.\n\n\n3.16.1 In their own words\n\n“A fetus, even a fully developed one, is considerably less personlike than is the average mature mammal, indeed the average fish.”\n\nMary Anne Warren (1973)\n\n“[H]aving a right to life does not guarantee having either a right to be given the use of or a right to be allowed continued use of another person’s body — even if one needs it for life itself.”\n\nJudith Jarvis Thomson (1971)\n\n“To think of abortion as nothing but the killing of something that does not matter, or as nothing but the exercise of some right or rights one has, or as the incidental means to some desirable state of affairs, is to do something callous and light-minded, the sort of thing that no virtuous and wise person would do.”\n\nRosalind Hursthouse (1991)\n\n\n3.16.2 Practice: put this one in standard form\n\n“Look, every one of us was once a fetus. If our mothers had ended those pregnancies, none of us would be here to argue about it. The fetus you are talking about already has a future ahead of it, the same kind of future you and I value in our own lives. To cut that future off is no different in principle from cutting yours off. That is why abortion is wrong.”\n\n\nWhat is the conclusion, in one sentence?\nWhat are the premises? Number them.\nWhich premise is the least secure, and why?\n\n(This is a paraphrase of Marquis, not his exact words.)",
+    "crumbs": [
+      "Home",
+      "4. Abortion",
+      "Part A — Moral Status"
+    ]
+  },
+  {
+    "objectID": "chapters/04a-abortion-slides.html#do-you-stay",
+    "href": "chapters/04a-abortion-slides.html#do-you-stay",
+    "title": "Lecture 4 — Abortion",
+    "section": "Do You Stay?",
+    "text": "Do You Stay?\n\nIt would be kind to stay. That’s not the question.\n\nDo you have to? Would your answer change if it were nine hours? Nine years?\nIf you unplug, did you kill him, or did you stop helping him? Does the difference matter?"
+  },
+  {
+    "objectID": "chapters/04a-abortion-slides.html#before-we-go-on",
+    "href": "chapters/04a-abortion-slides.html#before-we-go-on",
+    "title": "Lecture 4 — Abortion",
+    "section": "Before We Go On",
+    "text": "Before We Go On\nAbortion isn’t only a debate topic. In most classrooms, it is part of someone’s life, or their sister’s, or their mother’s.\n\nNobody has to share anything personal, today or ever.\nWe will look at arguments, not at each other.\nYou don’t have to change your mind. You do have to be able to explain the other side fairly.\nThe four thinkers today disagree with each other. Each has a reason worth taking seriously."
+  },
+  {
+    "objectID": "chapters/04a-abortion-slides.html#todays-question",
+    "href": "chapters/04a-abortion-slides.html#todays-question",
+    "title": "Lecture 4 — Abortion",
+    "section": "Today’s Question",
+    "text": "Today’s Question\nWhat are people really disagreeing about?\n\nBy the end of Part A, you will be able to:\n\nDescribe the basic facts of pregnancy and abortion in the US\nSpot two common tricks in arguments about abortion\nExplain four famous arguments, and the best reply to each\nFind the one premise that each argument depends on\n\n\n\nThe law comes in Part B. Today is about right and wrong, which is a different question from what should be legal."
+  },
+  {
+    "objectID": "chapters/04a-abortion-slides.html#forty-weeks",
+    "href": "chapters/04a-abortion-slides.html#forty-weeks",
+    "title": "Lecture 4 — Abortion",
+    "section": "Forty Weeks",
+    "text": "Forty Weeks\n\nDoctors count from the first day of the last period. That is about two weeks before fertilization.\nSo at “six weeks,” a person’s period is only about two weeks late, and many people don’t know yet.\n\nThe words. A zygote is the single cell formed at fertilization. An embryo is the name used until about week 10 on this scale, while the main organs first form. After that it is called a fetus until birth. Viability is when a fetus could survive outside the womb with intensive care. It is a range, and it depends on the hospital. Quickening is the first time movement is felt."
+  },
+  {
+    "objectID": "chapters/04a-abortion-slides.html#how-its-done",
+    "href": "chapters/04a-abortion-slides.html#how-its-done",
+    "title": "Lecture 4 — Abortion",
+    "section": "How It’s Done",
+    "text": "How It’s Done\n\n\nWith pills Up to about 10 weeks. Mifepristone stops the pregnancy. Misoprostol, a day or two later, empties the uterus, much like a miscarriage. Usually at home.\n\n\nWith a procedure In a clinic or hospital. Early on, gentle suction through a thin tube takes 5 to 10 minutes. Later, it also takes instruments and more time.\n\n\nPills now account for nearly two-thirds of US abortions (Guttmacher Institute 2026).\n\nThe later procedure is called dilation and evacuation, or D&E. What a patient can actually get depends heavily on the state, which is the subject of Part B."
+  },
+  {
+    "objectID": "chapters/04a-abortion-slides.html#when-it-happens",
+    "href": "chapters/04a-abortion-slides.html#when-it-happens",
+    "title": "Lecture 4 — Abortion",
+    "section": "When It Happens",
+    "text": "When It Happens\n\nThe very late ones get most of the attention. They are about 1 in 100 (Centers for Disease Control and Prevention 2024).\nPeople have them for different reasons: serious news about the fetus, danger to their own health, or delays while finding the money, the trip, or a clinic (Foster and Kimport 2013).\n\nThese are 2022 figures from the areas that report to the CDC. A few states, including California, do not."
+  },
+  {
+    "objectID": "chapters/04a-abortion-slides.html#who-has-abortions",
+    "href": "chapters/04a-abortion-slides.html#who-has-abortions",
+    "title": "Lecture 4 — Abortion",
+    "section": "Who Has Abortions",
+    "text": "Who Has Abortions\nAbout 1 in 4 US women will have an abortion. Among those who do:\n\n\n6 in 10 are already mothers Caring for those kids is a common reason.\n\n\n3 in 4 have low incomes Money is the reason people give most often.\n\n\nMore than half are in their 20s Teenagers are a small share.\n\n\nMore than half are Christian About 4 in 10 have no religion.\n\n\n\nSources: CDC for motherhood and age, 2022 (Centers for Disease Control and Prevention 2024); the Guttmacher Institute for religion, 2014 (Jerman et al. 2016), and for income (below twice the poverty line), 2021–22. Reasons come from a study of 954 women, most of whom gave more than one: money (40%), timing (36%), the partner (31%), and the need to care for other children (29%) (Biggs et al. 2013)."
+  },
+  {
+    "objectID": "chapters/04a-abortion-slides.html#where-did-your-picture-come-from",
+    "href": "chapters/04a-abortion-slides.html#where-did-your-picture-come-from",
+    "title": "Lecture 4 — Abortion",
+    "section": "Where Did Your Picture Come From?",
+    "text": "Where Did Your Picture Come From?\n\nThink of the “typical” abortion in a movie, an ad, or a speech.\n\nWhich fact surprised you most? What had you pictured?\nDo these facts settle anything about right and wrong? If not, what are they good for?"
+  },
+  {
+    "objectID": "chapters/04a-abortion-slides.html#an-argument-has-parts",
+    "href": "chapters/04a-abortion-slides.html#an-argument-has-parts",
+    "title": "Lecture 4 — Abortion",
+    "section": "An Argument Has Parts",
+    "text": "An Argument Has Parts\nStandard form is a list: the reasons (premises), then the conclusion.\n\n\nEvery student in this room is over 16.\nSam is a student in this room.\nSo Sam is over 16.\n\n\n\nValid: if the premises are true, the conclusion has to be.\nSound: it’s valid, and the premises really are true.\n\nDon’t just say “I disagree.” Find the premise you reject. The one that everything rests on is the load-bearing premise."
+  },
+  {
+    "objectID": "chapters/04a-abortion-slides.html#one-word-two-meanings",
+    "href": "chapters/04a-abortion-slides.html#one-word-two-meanings",
+    "title": "Lecture 4 — Abortion",
+    "section": "One Word, Two Meanings",
+    "text": "One Word, Two Meanings\n\n\n“Human” in biology A living member of our species. An embryo is human in this sense.\n\n\n“Human” in morality Someone with a full right to life, like you. This is what people disagree about.\n\n\n“It’s human, so it has a right to life” slides from the first meaning to the second. It may be true, but it needs a reason in between.\nSwitching meanings partway through is called equivocation."
+  },
+  {
+    "objectID": "chapters/04a-abortion-slides.html#winning-before-you-start",
+    "href": "chapters/04a-abortion-slides.html#winning-before-you-start",
+    "title": "Lecture 4 — Abortion",
+    "section": "Winning Before You Start",
+    "text": "Winning Before You Start\n\n\n\n\n\n\n\nWhat someone says\nWhat it takes for granted\n\n\n\n\n“Abortion is murder, and murder is wrong.”\nThat it’s a wrongful killing. That’s what we were asking!\n\n\n“It’s just a clump of tissue, and it’s her body.”\nThat the fetus doesn’t matter. That’s what we were asking!\n\n\n\nThis is called begging the question: using your conclusion as one of your reasons.\nBoth sides do it. Usually they don’t notice."
+  },
+  {
+    "objectID": "chapters/04a-abortion-slides.html#what-makes-someone-count",
+    "href": "chapters/04a-abortion-slides.html#what-makes-someone-count",
+    "title": "Lecture 4 — Abortion",
+    "section": "What Makes Someone Count?",
+    "text": "What Makes Someone Count?\nTo have moral status is to matter for your own sake.\n\n\n\nYou count if you…\nDoes an early embryo count?\n\n\n\n\n…are a living human being\nYes\n\n\n…could grow into a person\nYes\n\n\n…can feel anything\nNo. When feeling starts is disputed.\n\n\n…can think and know yourself\nNo\n\n\n\nPick a different row, and you get a different answer.\n\nOn feeling. Large medical groups say that a fetus probably cannot feel pain before about 24 weeks, because the needed brain connections are not there yet. Some researchers think that it might be possible earlier.\nOn religion. Many people’s views on abortion come from their faith, and religious traditions differ. The Catholic Church teaches that human life must be protected from conception. In much of Jewish tradition, the fetus gains full status only at birth, and the mother’s life comes first. Many Protestant and Muslim teachers disagree among themselves. The four arguments that follow don’t rely on any religion, so people of any faith, or none, can weigh them."
+  },
+  {
+    "objectID": "chapters/04a-abortion-slides.html#the-stolen-future",
+    "href": "chapters/04a-abortion-slides.html#the-stolen-future",
+    "title": "Lecture 4 — Abortion",
+    "section": "1. The Stolen Future",
+    "text": "1. The Stolen Future\n\n\nDon Marquis, “Why Abortion Is Immoral” (1989) (Marquis 1989)\n\n\nKilling you is wrong because it takes away your whole future: everything you would have done, felt, and loved.\nA typical fetus has a future like that too, a future like ours.\nSo killing a typical fetus is wrong, for the same reason.\n\n\nNotice what he doesn’t say. Nothing about souls, religion, heartbeats, or whether a fetus is a “person” yet."
+  },
+  {
+    "objectID": "chapters/04a-abortion-slides.html#follow-it-wherever-it-goes",
+    "href": "chapters/04a-abortion-slides.html#follow-it-wherever-it-goes",
+    "title": "Lecture 4 — Abortion",
+    "section": "Follow It Wherever It Goes",
+    "text": "Follow It Wherever It Goes\nA good test of any idea: what else does it say?\n\n\n\n\n\n\n\nOn Marquis’s view…\n\n\n\n\n\nKilling a sleeping or unconscious person\nWrong. The future is still there.\n\n\nUsing birth control\nFine. No one exists yet to lose a future.\n\n\nEnding life support when someone will never wake\nMay be fine.\n\n\nAbortion because money is tight\nWrong. The future is just as big.\n\n\nKilling some animals\nMaybe wrong, if they have futures too."
+  },
+  {
+    "objectID": "chapters/04a-abortion-slides.html#the-reply-whose-future",
+    "href": "chapters/04a-abortion-slides.html#the-reply-whose-future",
+    "title": "Lecture 4 — Abortion",
+    "section": "The Reply: Whose Future?",
+    "text": "The Reply: Whose Future?\n\n\nYou can lose a future only if it is yours.\nAn early embryo has never had a thought, a feeling, or a point of view.\nSo there is no “someone” there yet to lose anything.\n\n\nMarquis answers: when you’re deeply unconscious, you aren’t thinking or feeling either. Your future is still yours.\nThe critics answer: yes, but you were someone before that. An embryo hasn’t been anyone yet.\n\nThis is a common reply in the philosophical literature, along with several others. See the Stanford Encyclopedia of Philosophy entry for a survey (Harman 2025)."
+  },
+  {
+    "objectID": "chapters/04a-abortion-slides.html#twenty-and-ninety-five",
+    "href": "chapters/04a-abortion-slides.html#twenty-and-ninety-five",
+    "title": "Lecture 4 — Abortion",
+    "section": "Twenty and Ninety-Five",
+    "text": "Twenty and Ninety-Five\n\nPeople often say that it is sadder when a 20-year-old dies than when a 95-year-old does.\n\nDo you agree? Is it because of the years they lost, or something else?\nIf it is the lost years, does an embryo lose even more? If that sounds wrong to you, what is missing?"
+  },
+  {
+    "objectID": "chapters/04a-abortion-slides.html#not-yet-a-person",
+    "href": "chapters/04a-abortion-slides.html#not-yet-a-person",
+    "title": "Lecture 4 — Abortion",
+    "section": "2. Not Yet a Person",
+    "text": "2. Not Yet a Person\n\n\nMary Anne Warren, “On the Moral and Legal Status of Abortion” (1973) (Warren 1973)\n\n\nThe right to life belongs to persons.\nA person has most of these: feeling, reasoning, acting on purpose, communicating, and knowing yourself.\nA fetus has almost none of them.\nSo a fetus is not yet a person, and doesn’t have a person’s right to life.\n\n\nFor Warren, personhood is about what you can do, not what species you are. A friendly alien could be a person."
+  },
+  {
+    "objectID": "chapters/04a-abortion-slides.html#whos-a-person",
+    "href": "chapters/04a-abortion-slides.html#whos-a-person",
+    "title": "Lecture 4 — Abortion",
+    "section": "Who’s a Person?",
+    "text": "Who’s a Person?\nScore each on Warren’s list: 0 (no), ½ (some), 1 (yes).\n\n\n\n\nFeels\nReasons\nActs\nSignals\nSelf-aware\n\n\n\n\nFetus, 24 weeks\n\n\n\n\n\n\n\nNewborn baby\n\n\n\n\n\n\n\nSevere dementia\n\n\n\n\n\n\n\nDolphin\n\n\n\n\n\n\n\nYour dog\n\n\n\n\n\n\n\nAn AI chatbot\n\n\n\n\n\n\n\n\nWhich row did you argue about? What does that say about the list?"
+  },
+  {
+    "objectID": "chapters/04a-abortion-slides.html#the-reply-what-about-newborns",
+    "href": "chapters/04a-abortion-slides.html#the-reply-what-about-newborns",
+    "title": "Lecture 4 — Abortion",
+    "section": "The Reply: What About Newborns?",
+    "text": "The Reply: What About Newborns?\n\n\nA newborn can’t reason, plan, or know itself either.\nSo on Warren’s list, a newborn isn’t a person.\nBut killing a newborn is plainly a terrible wrong.\nSo the list must be missing something.\n\n\nWarren answers: it is wrong, because other people want that baby and can care for it.\nIs that the right reason? What about a baby nobody wants?"
+  },
+  {
+    "objectID": "chapters/04a-abortion-slides.html#not-your-body-to-use",
+    "href": "chapters/04a-abortion-slides.html#not-your-body-to-use",
+    "title": "Lecture 4 — Abortion",
+    "section": "3. Not Your Body to Use",
+    "text": "3. Not Your Body to Use\n\n\nJudith Jarvis Thomson, “A Defense of Abortion” (1971) (Thomson 1971)\n\n\nLet’s say the fetus is a person, with a full right to life.\nA right to life doesn’t give you the right to use someone else’s body, even if you’ll die without it.\nSo ending a pregnancy doesn’t always violate the fetus’s rights.\n\n\nThat’s what the violinist is for. He’s a person. You can still unplug.\nMost people had argued only about whether the fetus is a person. Thomson changed the subject to bodily autonomy."
+  },
+  {
+    "objectID": "chapters/04a-abortion-slides.html#the-reply-you-werent-kidnapped",
+    "href": "chapters/04a-abortion-slides.html#the-reply-you-werent-kidnapped",
+    "title": "Lecture 4 — Abortion",
+    "section": "The Reply: You Weren’t Kidnapped",
+    "text": "The Reply: You Weren’t Kidnapped\n\n\nThe violinist was forced on you. Most pregnancies come from sex that people chose.\nIf you take a risk that could make someone depend on you, you owe that person something.\nSo the story may fit rape, but not most pregnancies.\n\n\nThomson answers: if you open a window for fresh air and a burglar climbs in, did you agree to have a burglar? What if you had put bars on the window, and one was broken?"
+  },
+  {
+    "objectID": "chapters/04a-abortion-slides.html#where-does-the-story-break",
+    "href": "chapters/04a-abortion-slides.html#where-does-the-story-break",
+    "title": "Lecture 4 — Abortion",
+    "section": "Where Does the Story Break?",
+    "text": "Where Does the Story Break?\n\nBeing plugged into a stranger is like being pregnant in some ways and not in others.\n\nWhat is the biggest difference? Does it make unplugging easier to defend, or harder?\nNow a father is told that his child will die without one of his kidneys. Should the law make him give it? Should he?"
+  },
+  {
+    "objectID": "chapters/04a-abortion-slides.html#what-kind-of-person",
+    "href": "chapters/04a-abortion-slides.html#what-kind-of-person",
+    "title": "Lecture 4 — Abortion",
+    "section": "4. What Kind of Person?",
+    "text": "4. What Kind of Person?\n\n\nRosalind Hursthouse, “Virtue Theory and Abortion” (1991) (Hursthouse 1991)\n\n\nThe right thing is what a good and wise person would do in your place.\nA good person sees that ending a pregnancy is serious: it involves life, family, and who you are.\nSo the same choice can be right for one person and wrong for another. It depends on their reasons and their life.\n\n\nThis is virtue ethics. It doesn’t ask “What is a fetus?” or “What are my rights?” It asks, “How would a good person decide?”"
+  },
+  {
+    "objectID": "chapters/04a-abortion-slides.html#same-choice-three-people",
+    "href": "chapters/04a-abortion-slides.html#same-choice-three-people",
+    "title": "Lecture 4 — Abortion",
+    "section": "Same Choice, Three People",
+    "text": "Same Choice, Three People\n\nAll three are ten weeks pregnant, and all three choose abortion. One is 16 and scared. One can barely feed the two kids she has. One says a baby would spoil a trip she’s been planning.\n\nDo you see these choices differently? Should you?\nIs it fair to judge people’s reasons here? Do we ask people to justify having a baby?"
+  },
+  {
+    "objectID": "chapters/04a-abortion-slides.html#the-reply-thats-no-help",
+    "href": "chapters/04a-abortion-slides.html#the-reply-thats-no-help",
+    "title": "Lecture 4 — Abortion",
+    "section": "The Reply: That’s No Help",
+    "text": "The Reply: That’s No Help\n\n\nSomeone facing this choice needs to know what to do.\nTwo wise people could look at the same case and disagree.\nSo “do what a wise person would do” doesn’t tell her enough.\n\n\nHursthouse answers: no theory hands you the answer. You also have to work out what a “right” covers, or what a “future” is worth.\nMaybe wise people would disagree. Some choices are just hard."
+  },
+  {
+    "objectID": "chapters/04a-abortion-slides.html#all-four-side-by-side",
+    "href": "chapters/04a-abortion-slides.html#all-four-side-by-side",
+    "title": "Lecture 4 — Abortion",
+    "section": "All Four, Side by Side",
+    "text": "All Four, Side by Side\n\n\n\n\n\n\n\n\n\nSays about abortion\nIt all rests on…\n\n\n\n\nMarquis\nUsually wrong\nAn embryo already has a future\n\n\nWarren\nPermissible\nBeing a person means doing certain things\n\n\nThomson\nOften permissible, even if the fetus is a person\nRefusing to help isn’t the same as killing\n\n\nHursthouse\nIt depends\nA good person’s judgment is the standard\n\n\n\nIf you disagree with one, start with the last column."
+  },
+  {
+    "objectID": "chapters/04a-abortion-slides.html#say-it-better-than-they-would",
+    "href": "chapters/04a-abortion-slides.html#say-it-better-than-they-would",
+    "title": "Lecture 4 — Abortion",
+    "section": "Say It Better Than They Would",
+    "text": "Say It Better Than They Would\n\nPick the argument you disagree with most.\n\nSay it so well that someone who believes it would answer, “Yes, that’s what I mean.”\nNow give your best reply. Which premise are you going after?"
+  },
+  {
+    "objectID": "chapters/04a-abortion-slides.html#wrapping-up-part-a",
+    "href": "chapters/04a-abortion-slides.html#wrapping-up-part-a",
+    "title": "Lecture 4 — Abortion",
+    "section": "Wrapping Up Part A",
+    "text": "Wrapping Up Part A\n\n\nWatch for words with two meanings, and for arguments that assume what they set out to prove.\nMarquis: killing takes away a future. Warren: a fetus isn’t a person yet. Thomson: even a person can’t use your body without your consent. Hursthouse: ask how a good person would choose.\nPeople can agree on every fact and still disagree, because they start from different premises.\n\n\nNext, in Part B: suppose you’ve decided what’s right. What should be legal?\n\nThe violin is an AI-generated illustration."
+  },
+  {
+    "objectID": "chapters/04a-abortion.html#marquis-the-stolen-future",
+    "href": "chapters/04a-abortion.html#marquis-the-stolen-future",
+    "title": "Lecture 4 — Abortion",
+    "section": "3.1 Marquis: The Stolen Future",
+    "text": "3.1 Marquis: The Stolen Future\n\n\nDon Marquis, “Why Abortion Is Immoral” (1989) (Marquis 1989)\n\n\nKilling you is wrong because it takes away your whole future: everything you would have done, felt, and loved.\nA typical fetus has a future like that too, a future like ours.\nSo killing a typical fetus is wrong, for the same reason.\n\n\nNotice what he doesn’t say. Nothing about souls, religion, heartbeats, or whether a fetus is a “person” yet.",
+    "crumbs": [
+      "Home",
+      "4. Abortion",
+      "Part A — Moral Status"
+    ]
+  },
+  {
+    "objectID": "chapters/04a-abortion.html#warren-not-yet-a-person",
+    "href": "chapters/04a-abortion.html#warren-not-yet-a-person",
+    "title": "Lecture 4 — Abortion",
+    "section": "3.5 Warren: Not Yet a Person",
+    "text": "3.5 Warren: Not Yet a Person\n\n\nMary Anne Warren, “On the Moral and Legal Status of Abortion” (1973) (Warren 1973)\n\n\nThe right to life belongs to persons.\nA person has most of these: feeling, reasoning, acting on purpose, communicating, and knowing yourself.\nA fetus has almost none of them.\nSo a fetus is not yet a person, and doesn’t have a person’s right to life.\n\n\nFor Warren, personhood is about what you can do, not what species you are. A friendly alien could be a person.",
+    "crumbs": [
+      "Home",
+      "4. Abortion",
+      "Part A — Moral Status"
+    ]
+  },
+  {
+    "objectID": "chapters/04a-abortion.html#thomson-not-your-body-to-use",
+    "href": "chapters/04a-abortion.html#thomson-not-your-body-to-use",
+    "title": "Lecture 4 — Abortion",
+    "section": "3.8 Thomson: Not Your Body to Use",
+    "text": "3.8 Thomson: Not Your Body to Use\n\n\nJudith Jarvis Thomson, “A Defense of Abortion” (1971) (Thomson 1971)\n\n\nLet’s say the fetus is a person, with a full right to life.\nA right to life doesn’t give you the right to use someone else’s body, even if you’ll die without it.\nSo ending a pregnancy doesn’t always violate the fetus’s rights.\n\n\nThat’s what the violinist is for. He’s a person. You can still unplug.\nMost people had argued only about whether the fetus is a person. Thomson changed the subject to bodily autonomy.",
+    "crumbs": [
+      "Home",
+      "4. Abortion",
+      "Part A — Moral Status"
+    ]
+  },
+  {
+    "objectID": "chapters/04a-abortion.html#hursthouse-what-kind-of-person",
+    "href": "chapters/04a-abortion.html#hursthouse-what-kind-of-person",
+    "title": "Lecture 4 — Abortion",
+    "section": "3.11 Hursthouse: What Kind of Person?",
+    "text": "3.11 Hursthouse: What Kind of Person?\n\n\nRosalind Hursthouse, “Virtue Theory and Abortion” (1991) (Hursthouse 1991)\n\n\nThe right thing is what a good and wise person would do in your place.\nA good person sees that ending a pregnancy is serious: it involves life, family, and who you are.\nSo the same choice can be right for one person and wrong for another. It depends on their reasons and their life.\n\n\nThis is virtue ethics. It doesn’t ask “What is a fetus?” or “What are my rights?” It asks, “How would a good person decide?”",
+    "crumbs": [
+      "Home",
+      "4. Abortion",
+      "Part A — Moral Status"
+    ]
+  },
+  {
+    "objectID": "chapters/04a-abortion-slides.html#marquis-the-stolen-future",
+    "href": "chapters/04a-abortion-slides.html#marquis-the-stolen-future",
+    "title": "Lecture 4 — Abortion",
+    "section": "Marquis: The Stolen Future",
+    "text": "Marquis: The Stolen Future\n\n\nDon Marquis, “Why Abortion Is Immoral” (1989) (Marquis 1989)\n\n\nKilling you is wrong because it takes away your whole future: everything you would have done, felt, and loved.\nA typical fetus has a future like that too, a future like ours.\nSo killing a typical fetus is wrong, for the same reason.\n\n\nNotice what he doesn’t say. Nothing about souls, religion, heartbeats, or whether a fetus is a “person” yet."
+  },
+  {
+    "objectID": "chapters/04a-abortion-slides.html#warren-not-yet-a-person",
+    "href": "chapters/04a-abortion-slides.html#warren-not-yet-a-person",
+    "title": "Lecture 4 — Abortion",
+    "section": "Warren: Not Yet a Person",
+    "text": "Warren: Not Yet a Person\n\n\nMary Anne Warren, “On the Moral and Legal Status of Abortion” (1973) (Warren 1973)\n\n\nThe right to life belongs to persons.\nA person has most of these: feeling, reasoning, acting on purpose, communicating, and knowing yourself.\nA fetus has almost none of them.\nSo a fetus is not yet a person, and doesn’t have a person’s right to life.\n\n\nFor Warren, personhood is about what you can do, not what species you are. A friendly alien could be a person."
+  },
+  {
+    "objectID": "chapters/04a-abortion-slides.html#thomson-not-your-body-to-use",
+    "href": "chapters/04a-abortion-slides.html#thomson-not-your-body-to-use",
+    "title": "Lecture 4 — Abortion",
+    "section": "Thomson: Not Your Body to Use",
+    "text": "Thomson: Not Your Body to Use\n\n\nJudith Jarvis Thomson, “A Defense of Abortion” (1971) (Thomson 1971)\n\n\nLet’s say the fetus is a person, with a full right to life.\nA right to life doesn’t give you the right to use someone else’s body, even if you’ll die without it.\nSo ending a pregnancy doesn’t always violate the fetus’s rights.\n\n\nThat’s what the violinist is for. He’s a person. You can still unplug.\nMost people had argued only about whether the fetus is a person. Thomson changed the subject to bodily autonomy."
+  },
+  {
+    "objectID": "chapters/04a-abortion-slides.html#hursthouse-what-kind-of-person",
+    "href": "chapters/04a-abortion-slides.html#hursthouse-what-kind-of-person",
+    "title": "Lecture 4 — Abortion",
+    "section": "Hursthouse: What Kind of Person?",
+    "text": "Hursthouse: What Kind of Person?\n\n\nRosalind Hursthouse, “Virtue Theory and Abortion” (1991) (Hursthouse 1991)\n\n\nThe right thing is what a good and wise person would do in your place.\nA good person sees that ending a pregnancy is serious: it involves life, family, and who you are.\nSo the same choice can be right for one person and wrong for another. It depends on their reasons and their life.\n\n\nThis is virtue ethics. It doesn’t ask “What is a fetus?” or “What are my rights?” It asks, “How would a good person decide?”"
   }
 ]

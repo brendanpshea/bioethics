@@ -701,3 +701,9 @@ $code-block-border-color: $rule;
 .reveal .cr-item img { max-height: 235px; }
 // A long reference list: `## References {.small-refs}`
 .reveal section.small-refs #refs { font-size: 0.66em; line-height: 1.25; }
+.reveal section.big .argument,
+.reveal section.big .objection { font-size: 0.98em; padding-top: 1.2em; }
+.reveal section.big .argument .arg-source,
+.reveal section.big .objection .arg-source { font-size: 0.72em; }
+// For the few decks whose reference list still doesn't fit with .small-refs
+.reveal section.small-refs.tiny-refs #refs { zoom: 0.82; }

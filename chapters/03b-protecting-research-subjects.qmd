@@ -13,488 +13,454 @@ format:
     output-file: 03b-protecting-research-subjects-slides.html
 ---
 
-## Before We Start
+## "They Don't Move" {.unnumbered}
 
-::: {.thought-question}
-You sit on a research review board. This protocol lands on your desk:
+You sit on a review board. This plan lands on your desk:
 
-> A 12-month placebo-controlled trial of a new Alzheimer's drug. Participants: residents of one memory-care facility. Consent: signed by adult children as surrogates. Site chosen because "follow-up is easy — they don't move."
+::: {.quote-card}
+**A 12-month test of a new Alzheimer's drug.** Half the people get a placebo.
 
-- Would you approve it? What bothers you, if anything?
-- What single change would you require first?
-- Is "easy follow-up" ever a fair reason to pick a population?
+- **Who:** everyone at one memory-care home
+- **Consent:** their grown children will sign
+- **Why this home?** "Follow-up is easy. They don't move."
 :::
 
-# Where We Left Off {.section-divider}
+Alzheimer's needs research badly. Millions of families are waiting.
 
-## The New Question
+## Do You Approve It? {.ask .unnumbered}
 
-- Part A explained how trials work and how to read their results
-- The rules that protect participants were written *after* real abuses
-- Part B asks a harder question: when does reviewed, legal, well-funded research still wrong people?
-- One idea organizes the whole lecture: **vulnerability** — who can be pressured, and who pays when knowledge is the goal
+::: {.thought-question}
+You can say yes, no, or "yes, if you change this."
 
-## Today
+1. How do you vote? What is the first thing you would change?
+2. Suppose it is your grandmother in that home, and she can't follow what the study is. Do you sign for her? What would she have wanted?
+:::
+
+## Today's Question {.unnumbered}
+
+**Who finds it hard to say no, and who protects them?**
 
 ::: {.learning-outcomes}
 By the end of Part B, you will be able to:
 
-- Define [vulnerability]{.key-term} as a matter of power and pressure, not personality, using a working list of types
-- Apply the Belmont principles as concrete IRB review questions
-- Explain [clinical equipoise]{.key-term} as the moral license that both starts and ends a trial
-- Judge when placebo controls are and are not defensible, including across rich and poor settings
-- Show how commercial funding distorts research, using the Markingson case
-- Explain why so many published findings fail to replicate — and how AI magnifies the threat
+- Spot the pressures that make it hard to refuse a study
+- Argue both sides of a famous fight over placebos in poor countries
+- Explain what went wrong for Henrietta Lacks and Dan Markingson
+- Say why a study can be false even when nobody lied
 :::
 
-## Three Abuses, Three Protections
+::: {.callout-note appearance="simple"}
+One of today's stories involves mental illness and suicide.
+:::
 
-Modern research protections were built one scandal at a time.
+# Who Can't Easily Say No? {.section-divider}
 
-| Case | The wrong | What it forced into place |
-|---|---|---|
-| **Nazi experiments** | No real consent; extreme harm | Voluntary consent; Nuremberg [@nuremberg1947] |
-| **Willowbrook** | Dependent children; coercive setting | Vulnerable-population protection; independent review [@jonsen1998] |
-| **Tuskegee** | Deception; withheld treatment; racist selection | Belmont: respect, beneficence, justice [@brandt1978; @belmont1979] |
+## It's the Situation, Not the Person
 
-# What Makes a Subject Vulnerable? {.section-divider}
+[Vulnerability]{.key-term} doesn't mean weak. It means that something about your **situation** makes it hard to protect yourself.
 
-## Vulnerability Is Pressure, Not Personality
+Anyone can be in one. Think of a surgeon, rich and well educated, lying in a hospital gown and asking *her own* doctor what to do.
 
-- Every case above shares one feature. The people studied could not freely say no.
-- [Vulnerability]{.key-term} is not a kind of person. It is a kind of situation.
-- The questions that matter: who depends on whom? Who can walk away? What would refusing cost?
-- Justice cuts both ways. Wrongful **exploitation** of the vulnerable *and* wrongful **exclusion** from research are both failures.
+Three questions find it fast:
 
-## A Working List of Vulnerabilities
+- Who holds power over whom?
+- Can this person walk away?
+- What would saying no **cost** them?
 
-**Kenneth Kipnis**'s types name *what kind of pressure* a participant is under [@kipnis2001].
+## Six Kinds of Pressure {.big}
 
-| Type | The pressure | Example |
-|---|---|---|
-| **Cognitive** | Cannot fully understand or weigh the choice | Dementia; acute psychosis |
-| **Juridic** | Under the authority of someone who wants enrollment | Prisoners; committed patients |
-| **Deferential** | Socially unable to refuse a trusted figure | Patient recruited by own physician |
-| **Medical** | Desperate; no good alternative | Terminal illness, "nothing left to try" |
-| **Allocational** | Poor; the study is a path to care or money | Payment covers rent; trial is the only clinic |
-| **Infrastructural** | The setting cannot deliver on promises | Weak health system; no drug supply after the trial |
+| Kind | What makes it hard to say no | Example |
+|-----|----------|--------|
+| **Cognitive** | Can't fully follow the choice | A person with dementia |
+| **Juridic** | Someone has legal power over you | A prisoner |
+| **Deferential** | You don't say no to this person | Your own doctor asks |
+| **Medical** | Nothing else has worked | Late-stage cancer |
+| **Allocational** | You need what they're offering | The study pays the rent |
+| **Infrastructural** | The place can't keep its promises | No clinic once it ends |
 
-A wealthy patient recruited by her own oncologist is **deferentially** and **medically** vulnerable, though she is on no protected list.
+::: {.aside-note}
+The list comes from the philosopher Kenneth Kipnis [@kipnis2001]. The labels matter less than the habit: ask what kind of pressure this is, and then design the study to remove it.
+:::
 
-## Thought Question
+## A Vaccine Study in Prison {.ask}
 
 ::: {.thought-question}
-You are on an IRB reviewing a vaccine study.
+A disease is spreading in prisons. Researchers want to test a vaccine there. They offer a little money and better medical care to anyone who joins.
 
-- Disease rates are high in prisons.
-- Researchers want to recruit incarcerated people because follow-up will be easy.
-- They plan a modest payment and better clinic access for participants.
-
-1. Which *types* of vulnerability are in play here at once?
-2. Is this fair inclusion, opportunistic targeting, or both?
-3. Would excluding prisoners entirely also create a justice problem?
+1. Do you allow it? Which pressures from the list do you see?
+2. Someone says, "Then just ban studies in prisons." Who does that help? Who does it hurt?
 :::
 
-## After You've Discussed
-
-::: {.callout-note}
-- **Name the pressures, then design against them.** This study mixes juridic (incarceration), allocational (payment, clinic access), and infrastructural (will the vaccine reach them afterward?) vulnerability.
-- **Inclusion and protection can conflict.** Banning prison research protects against coercion. It can also deny prisoners the benefits of studies aimed at their own disease.
-:::
-
-# Belmont, Put to Work {.section-divider}
-
-## Belmont in One Slide
+## Leaving People Out Hurts Too
 
 :::: {.columns}
-
-::: {.column width="64%"}
-- The [Belmont Report]{.key-term} (1979) named three principles [@belmont1979]
-- **Respect for persons** → real consent; extra care where vulnerability is highest
-- **Beneficence** → minimize harm; justify risk against benefit
-- **Justice** → who bears the burdens, who gets the benefits
-- Each becomes a concrete question an IRB must ask of every study
-:::
-
-::: {.column width="36%"}
-![](../images/belmont_report_cover.jpg){width="88%" fig-alt="Cover page of the 1979 Belmont Report"}
-
-::: {.attribution}
-*The Belmont Report*, 1979. U.S. Department of Health, Education, and Welfare. Public domain.
-:::
-:::
-
-::::
-
-## Back to the Memory-Care Protocol
-
-::: {.thought-question}
-Return to the Alzheimer's trial from the start of class: one memory-care facility, consent signed by adult children, a site chosen because "they don't move."
-
-1. Which vulnerability types apply?
-2. Score it on each Belmont principle. Where is it weakest?
-3. Has your answer about approving it changed?
-:::
-
-# Equipoise: The Moral Clock on a Trial {.section-divider}
-
-## The Clock Runs Out
-
-- Part A's license to randomize was [clinical equipoise]{.key-term}: the expert community's honest "we do not yet know," a standard **Benjamin Freedman** named in 1987 [@freedman1987]
-- Equipoise is not permanent. Evidence builds up while the trial runs.
-- An independent monitoring board can **stop a trial early** for three reasons:
-
-| Trigger | What it means | Why stopping is required |
-|---|---|---|
-| **Harm** | One arm is clearly hurting people | Continuing knowingly harms participants |
-| **Benefit** | One arm is clearly better | Keeping the other arm is no longer fair |
-| **Futility** | The question cannot be answered | More risk buys no knowledge |
-
-- When the uncertainty resolves, the moral license expires. The trial must end.
-
-## Stopping Early Is Not Free
-
-::: {.context-box}
-**A counterintuitive fact.** Trials stopped early *for benefit* tend to **overstate** how well the treatment works.
-
-Random luck swings hardest in small samples. A trial that stops the moment results look great may have stopped on a lucky high point. This is why monitoring boards use strict statistical rules, not "it looks good enough." Stopping early is both an ethical *and* a scientific judgment: it protects participants and leaves the public with weaker evidence.
-:::
-
-## Where Equipoise Runs Out
-
-Equipoise does not answer every research-ethics question.
-
-- **Phase I trials have no arms to compare.** A first-in-human dose-finding study exposes participants to risk for little personal benefit. The framework there is *risk-benefit plus informed consent*.
-- **Miller and Brody's critique.** Equipoise treats the investigator as the participant's *doctor*, with a duty not to give a worse option. But research aims at knowledge for *future* patients. On their view, equipoise imports the therapeutic misconception into the rulebook [@miller2003].
-- Equipoise fits the *middle* of research ethics, comparative trials of real treatments, and fits the edges poorly.
-
-# Placebo, Poverty, and Global Research {.section-divider}
-
-## Helsinki's Placebo Rule
-
-- The [Declaration of Helsinki]{.key-term} says new treatments should usually be tested against the **best proven** option [@helsinki2024]
-- Placebo is acceptable if no proven treatment exists, or for strong scientific reasons, but **not** if participants risk serious or permanent harm by going without proven treatment
-- Most fights about that last condition are fights about whether equipoise exists
-- "A proven treatment already exists" means there is no real uncertainty, so a placebo arm sends people to a known-worse option
-- "The proven treatment cannot be delivered here" means uncertainty about *feasible* options remains
-
-## The AZT Trials in Five Lines
-
-:::: {.columns}
-
-::: {.column width="60%"}
-- In 1994, a long-course **AZT** regimen reduced mother-to-baby HIV transmission
-- That regimen was expensive and hard to deliver in many low-resource settings
-- Later trials tested shorter, cheaper regimens, often against placebo
-- Critics: this withheld a known effective treatment [@lurie1997]
-- Defenders: the real question was what feasible strategy could work where the long regimen was not available [@varmus1997]
-:::
-
-::: {.column width="40%"}
-![](../images/hiv_budding_cdc.jpg){width="100%" fig-alt="Scanning electron micrograph of HIV-1 budding from a cultured lymphocyte"}
-
-::: {.attribution}
-HIV-1 budding from a lymphocyte. CDC Public Health Image Library, #10000 (C. Goldsmith). Public domain.
-:::
-:::
-
-::::
-
-## Two Famous Positions
-
-:::: {.columns}
-
 ::: {.column width="50%"}
-**Lurie and Wolfe** [@lurie1997]
+**Who was left out**
 
-- A proven regimen already existed
-- Placebo meant withholding known benefit
-- Poverty must not lower the ethical standard
-- Poorer countries should not get weaker protections
+From 1977, US guidelines kept most women who could get pregnant out of early drug studies. The aim was to protect them.
+
+That began to change in 1993.
 :::
-
 ::: {.column width="50%"}
-**Varmus and Satcher** [@varmus1997]
+**What it cost**
 
-- The long regimen was not realistically deliverable
-- A shorter regimen might still save lives at scale
-- The relevant comparison had to include feasibility
-- Blocking the trial preserves principle but blocks benefit
+In 2013, after more than 20 years on the market, the FDA **cut the dose of a common sleeping pill in half for women**. Many still had enough of it in their blood the next morning to make driving risky.
 :::
+::::
+
+So fairness has two sides. Don't **use** people because they can't refuse. And don't **leave them out** of the answers.
+
+::: {.aside-note}
+The drug is zolpidem, sold as Ambien. Some researchers think the lower dose for women was not needed, so the science is still argued about. The wider point stands: if a group isn't studied, nobody knows what works for them.
+:::
+
+## Belmont Becomes a Checklist
+
+:::: {.columns}
+::: {.column width="66%"}
+An [IRB]{.key-term} turns the three *Belmont* principles into questions:
+
+- **Respect for persons:** Do they really understand? Can they really say no?
+- **Beneficence:** Is the risk as low as we can make it? Is the answer worth it?
+- **Justice:** Why *these* people?
+
+The last one is called [fair subject selection]{.key-term}. "They're easy to study" is not a reason.
+:::
+::: {.column width="34%"}
+![](../images/belmont_report_cover.jpg){.nostretch width="250px" fig-alt="Cover of the 1979 Belmont Report"}
+
+::: {.attribution}
+*The Belmont Report* [-@belmont1979]. Public domain.
+:::
+:::
+::::
+
+# A Medicine They Can't Afford {.section-divider}
+
+HIV, 1994–1999
+
+## 1994: The Good News
+
+A mother with HIV can pass it to her baby. A drug called **AZT**, taken for months, cut that risk by two-thirds [@connor1994].
+
+![](../images/azt_long_course.svg){width="94%" fig-align="center" fig-alt="With placebo, 1 in 4 babies got HIV. With the long course of AZT, 1 in 12."}
+
+The study was stopped early, so that everyone in it could get the drug.
+
+It cost about **$800** per mother. Some of the hardest-hit countries spent less than **$25** a year on each person's health care.
+
+## Then Came the Placebos
+
+Researchers thought a **shorter, cheaper** course might work in poor countries. They began testing it in Africa and Asia.
+
+In 15 of 16 studies, some of the mothers got a **placebo**.
+
+::: {.voices}
+::: {.voice}
+[Critics: Lurie and Wolfe]{.voice-who}
+"We already know AZT works. You would never do this to women in the US."
+:::
+::: {.voice .other}
+[Defenders: Varmus and Satcher]{.voice-who}
+"These mothers get nothing now. We need to know if a cheaper plan beats nothing."
+:::
+:::
+
+*(Their arguments, in our words.)* [@lurie1997; @varmus1997]
+
+## You're on the Committee {.ask}
+
+::: {.thought-question}
+Uganda, 1997. Half the mothers in the study will get the short course. Half will get a placebo. Outside the study, nobody gets anything.
+
+1. Do you approve it? What do you say to a mother who asks, "Is there a medicine that works?"
+2. What if your own country's health minister says, "Please, we need this answer"?
+:::
+
+## What the Studies Found
+
+![](../images/azt_short_course.svg){width="94%" fig-align="center" fig-alt="In Bangkok, 19 in 100 babies got HIV with placebo, 9 in 100 with the short course."}
+
+In Bangkok, the short course cut the risk in half [@shaffer1999]. It was cheap enough to use.
+
+Good results don't settle whether it was right. They do raise a new question: **who gets the drug when the study is over?**
+
+The [Declaration of Helsinki]{.key-term} now says to plan for that *before* you start. It also says to test new treatments against the **best proven** one, with few exceptions [@helsinki2024].
+
+:::: {.content-hidden when-format="revealjs"}
+
+### When is a placebo all right?
+
+A review board works through three questions:
+
+1. **Is there already a treatment that works?** If not, a placebo is much easier to defend.
+2. **If there is, could going without it cause serious or lasting harm?** If so, a placebo is a major red flag.
+3. **If not, is a placebo really needed to get a clear answer?** If it isn't, compare the new treatment with the old one.
+
+The AZT fight was about question 1. Does "already a treatment" mean one that exists *somewhere*, or one that these patients could actually get?
+
+### Clinical equipoise, and its limits
+
+Part A said that a coin flip is fair only while experts honestly don't know which treatment is better. Benjamin Freedman named that idea *clinical equipoise* in 1987 [@freedman1987]. It has limits.
+
+- **Phase I** studies often have no groups to compare, so there is no coin flip to justify. The questions there are about risk and consent.
+- **Franklin Miller and Howard Brody** think the idea itself is confused. It treats the researcher as the patient's doctor, who must never offer a worse option. But research is not care, and they say we should not blur the two [@miller2003].
+- **Stopping early has a price.** A study that stops the moment the results look good may have stopped on a lucky streak, so early results tend to look better than the truth. That is why monitoring boards set strict rules in advance.
 
 ::::
 
-## A Placebo Decision Tree
+# Never Asked {.section-divider}
 
-```{dot}
-//| fig-width: 10.6
-//| fig-height: 3.5
-//| fig-cap: "A simple placebo decision tree. Each diamond is really a question about whether genuine equipoise exists. Real IRB review is more detailed."
-digraph placebo {
-  rankdir=LR;
-  bgcolor="transparent";
-  graph [nodesep=0.45, ranksep=0.7];
-  node [fontname="Inter", fontsize=10, margin="0.14,0.10"];
-  edge [color="#64748b", fontname="Inter", fontsize=9, arrowsize=0.7];
-
-  A [label="Does a best proven\nintervention exist?", shape=diamond, style=filled,
-     fillcolor="#f8fafc", color="#94a3b8"];
-  B [label="Placebo may be\neasier to justify", shape=box, style="rounded,filled",
-     fillcolor="#cfe9ec", color="#0e7c86", fontcolor="#0e7c86", penwidth=2];
-  C [label="Would withholding it risk\nserious or permanent harm?", shape=diamond, style=filled,
-     fillcolor="#f8fafc", color="#94a3b8"];
-  D [label="Placebo is a major\nethical red flag", shape=box, style="rounded,filled",
-     fillcolor="#fad7d2", color="#c0392b", fontcolor="#9d2f23"];
-  E [label="Is placebo genuinely\nneeded for the science?", shape=diamond, style=filled,
-     fillcolor="#f8fafc", color="#94a3b8"];
-  F [label="Use active-control\ndesign instead", shape=box, style="rounded,filled",
-     fillcolor="#fce9d6", color="#b07d1a"];
-  G [label="Approve only with\nstrong reasons and protections", shape=box, style="rounded,filled",
-     fillcolor="#dfe6ee", color="#475569"];
-
-  A -> B [label="no", color="#0e7c86", fontcolor="#0e7c86"];
-  A -> C [label="yes"];
-  C -> D [label="yes", color="#c0392b", fontcolor="#c0392b"];
-  C -> E [label="no"];
-  E -> F [label="no", color="#b07d1a", fontcolor="#b07d1a"];
-  E -> G [label="yes"];
-}
-```
-
-## Thought Question
-
-::: {.thought-question}
-You are on an ethics committee in 1997 reviewing a short-course AZT trial in Uganda.
-
-- In the sponsor country, the long-course regimen already works.
-- In the host country, that regimen is too expensive and complex for everyday use.
-- The study compares a shorter regimen to placebo.
-
-1. Is there real equipoise here — and equipoise about *what*?
-2. Does local unavailability change what researchers ethically owe participants?
-3. What is owed *after* the study — do participants keep what worked?
-:::
-
-## After You've Discussed
-
-::: {.callout-note}
-This is **allocational** and **infrastructural** vulnerability by design.
-
-- **"Local standard" describes the world; it does not settle what is owed.** A study can be feasible, even locally standard, and still exploitative — poverty is not a discount on human protections.
-- **Post-trial access is part of the ethics, not cleanup.** Proving a regimen works and then taking it away uses the host community [@emanuel2004benchmarks; @helsinki2024].
-:::
-
-# Research Without a Trial: Tissue and Data {.section-divider}
-
-## Henrietta Lacks {.dense}
+## Henrietta Lacks
 
 :::: {.columns}
+::: {.column width="58%"}
+In 1951 **Henrietta Lacks**, a Black mother of five, went to Johns Hopkins Hospital with cervical cancer. Doctors took a piece of her tumor. **They didn't ask.**
 
-::: {.column width="60%"}
-- In 1951 **Henrietta Lacks**, a Black woman, was treated for cervical cancer at Johns Hopkins
-- Without her knowledge, cells from her tumor were taken and grown
-- They became **HeLa**, the first immortal human cell line, used in countless studies and products
-- She was never asked. Her family was not told for decades. Her estate later sued companies that profited, and settled with Thermo Fisher (2023) and Novartis (2026).
-- No drug, no placebo, no "arm," and still a major research-ethics failure. The vulnerability here was *never being asked at all*.
+Her cells did what no human cells had done before: they kept growing in the lab. She died that year, at 31.
+
+Researchers named the cells **HeLa** and sent them around the world. Her family didn't find out for more than 20 years.
 :::
-
-::: {.column width="40%"}
-![](../images/hela_cells_nih.jpg){width="100%" fig-alt="Fluorescence micrograph of cultured HeLa cells"}
+::: {.column width="42%"}
+![](../images/hela_cells_nih.jpg){width="100%" fig-alt="HeLa cells under a microscope, glowing in bright colors"}
 
 ::: {.attribution}
-HeLa cells, fluorescence micrograph. National Institutes of Health. Public domain.
+HeLa cells. National Institutes of Health, public domain.
 :::
 :::
-
 ::::
 
 ::: {.aside-note}
-The image is of her cells, not of her. That is a choice, given what this slide is about.
+The picture shows her cells and not her, which is part of the point. Rebecca Skloot's book *The Immortal Life of Henrietta Lacks* tells the whole story [@skloot2010].
 :::
 
-## What the Rules Now Require
+## What Her Cells Did {.big}
 
-- US human-subjects research follows the [Common Rule]{.key-term}, rewritten in 2018 [@commonrule_hhs]
-- Consent forms must open with a short **"key information"** summary in plain language
-- **Broad consent**: a person can agree once to future, unspecified research on stored samples and data
-- Most multi-site studies now use a **single IRB** instead of one per site
-- Broad consent is more honest than silence. It is also ethically thinner than asking each time.
+::: {.timeline-strip}
+::: {.tl-step}
+[For medicine]{.tl-date}
+They helped test the polio vaccine and led to work on cancer, HIV, and more.
+:::
+::: {.tl-step}
+[For business]{.tl-date}
+Companies sold them, and products made with them, for decades.
+:::
+::: {.tl-step}
+[For her family]{.tl-date}
+Nothing. Some of her children couldn't afford health insurance.
+:::
+:::
 
-## Thought Question
+Her estate sued. **Thermo Fisher** settled in 2023, and **Novartis** in 2026 [@thermofisher2023; @pbs2026_novartis]. The amounts are secret.
+
+No fake pill. No coin flip. Was she a "research subject" at all?
+
+## What the Rules Say Now
+
+:::: {.columns}
+::: {.column width="34%"}
+![](../images/objects/blood-tubes.png){.nostretch width="290px" fig-alt="A small rack of blood sample tubes, with one lying in front"}
+:::
+::: {.column width="66%"}
+US research follows the [Common Rule]{.key-term}, updated in 2018 [@commonrule_hhs].
+
+- Consent forms must start with the **key facts**, in plain words.
+- You may be asked for [broad consent]{.key-term}: one yes to *any* future study of your sample.
+- If your name is taken off a leftover sample, researchers can often use it **without asking**.
+:::
+::::
+
+Broad consent beats silence. But can you really agree to a study nobody has thought of yet?
+
+## Your Leftover Blood {.ask}
 
 ::: {.thought-question}
-You give a blood sample for a routine test. A leftover vial is stored. Years later it is used — with your name removed — in genetic research and a profitable diagnostic. You were never asked. A broad intake form said "samples may be used for research."
+You had a routine blood test years ago. The extra was saved with your name taken off. It has now helped a company make a test worth millions.
 
-1. Was that consent meaningful?
-2. Do you have a claim to a say — or a share — in what was discovered?
-3. Is "deidentified" enough, when the sample is DNA that can re-identify you and your relatives?
+1. Does this bother you? Did they owe you a question, a share, or nothing?
+2. Have you ever mailed in a DNA kit, or do you know someone who has? What did that person agree to, and who else in the family did it involve?
 :::
 
-## After You've Discussed
+# Follow the Money {.section-divider}
 
-::: {.callout-note}
-- **Consent for *this study* is not consent for *all future research*.** Tissue and data banks rely on broad consent. Useful, but ethically thinner than specific consent.
-- **Benefit-sharing is part of justice.** If people make a discovery possible, who profits is an ethical question, not an afterthought.
-- **"Deidentified" weakens but does not erase the stake.** Genomic data can re-identify, and can implicate relatives who never agreed.
+## Dan Markingson {.big}
+
+::: {.timeline-strip}
+::: {.tl-step}
+[2003]{.tl-date}
+Dan, 26, is having delusions. A Minnesota court can order him into a hospital unless he follows his treatment plan.
+:::
+::: {.tl-step}
+[Days later]{.tl-date}
+**His own psychiatrist** enrolls him in a drug company's study, which that doctor runs.
+:::
+::: {.tl-step}
+[For months]{.tl-date}
+His mother, Mary Weiss, warns them again and again that he is in danger.
+:::
+::: {.tl-step}
+[May 2004]{.tl-date}
+Dan dies by suicide while still in the study.
+:::
 :::
 
-# When Money Recruits: Commercial Funding {.section-divider}
+This happened at the **University of Minnesota**.
 
-## The Structural Conflict
+Could he have said no?
 
-- Most clinical trials are now funded by the companies that profit if the drug succeeds
-- Industry funding is not wrong by itself. But it builds in a conflict of interest.
-- Watch three roles: **who funds**, **who recruits**, and **who reviews**
-- The danger peaks when the same people, paid by the sponsor, also treat and enroll the patient
-- This is **deferential** and **medical** vulnerability meeting a financial incentive
-
-## The Markingson Case
-
-::: {.context-box}
-**Dan Markingson, University of Minnesota, 2003–2004.** A young man with acute psychosis was placed under an involuntary commitment order. His **treating psychiatrist** enrolled him in the industry-funded CAFÉ antipsychotic trial. He was facing commitment to a state hospital if he did not cooperate with his treatment team. His mother repeatedly warned that he was getting worse. He died by suicide during the study.
+::: {.aside-note}
+The university was paid for each person who took part. Look back at the six kinds of pressure: how many applied to him? If you or someone you know is struggling, you can call or text **988** in the US at any time.
 :::
 
-## What the 2015 Review Found
+## What the State Found
 
-- Markingson was, in the state auditor's words, **"extraordinarily vulnerable"** — committed, psychotic, with no real freedom to refuse [@mn_legaudit2015]
-- Investigators and the IRB chair had **financial ties** to the sponsor. That gave them a reason to enroll and keep subjects [@mn_legaudit2015]
-- The University's review of his death was **shallow**. It did not look at medical records or seek outside information.
-- Bioethicist **Carl Elliott** spent years pressing for accountability. The university pushed back [@elliott2010].
-- Every vulnerability type from earlier is here at once: cognitive, juridic, deferential, medical
+It took eleven years. In 2015 Minnesota's Legislative Auditor reported [@mn_legaudit2015]:
 
-## Disclosure Is Not a Firewall
+::: {.quote-card}
+> "The Markingson case raises serious ethical issues and numerous conflicts of interest, which University leaders have been consistently unwilling to acknowledge."
 
-A well-designed system does not rely on good intentions. It builds **structure**.
+::: {.attribution}
+James Nobles, Legislative Auditor, quoted by MPR News [@mpr2015_markingson]
+:::
+:::
 
-| Weak safeguard | Stronger safeguard |
+- His mother's warnings were not taken seriously.
+- The university's own review of his death interviewed no one.
+- Nobody can say for sure whether the study caused his death.
+
+::: {.aside-note}
+Carl Elliott, a bioethicist at the same university, spent years pressing for an outside investigation [@elliott2010]. After the 2015 report, the university stopped enrolling patients in new psychiatric drug studies until changes were made.
+:::
+
+## Telling Isn't Fixing {.big}
+
+A [conflict of interest]{.key-term} is when someone has a reason to choose badly for you. Most drug studies are paid for by the company that makes the drug. That isn't wrong, but good intentions aren't enough.
+
+| Weak fix | Stronger fix |
 |---|---|
-| Investigator discloses COI on a form | Recruitment done by someone with **no stake** in enrollment |
-| Sponsor analyzes its own data | **Independent** monitoring board and statisticians |
-| Treating doctor also enrolls the patient | Separation of the **care role** from the **research role** |
-| Institution investigates itself | **Outside**, empowered review when harm occurs |
+| "I'm paid by the company." | Someone **with no stake** asks you to join |
+| The company checks its own numbers | **Outside** experts check them |
+| Your doctor also runs the study | **Split** the two jobs |
+| The hospital investigates itself | An **outside** group does |
 
-## Thought Question
+## Paid for Each Patient {.ask}
 
 ::: {.thought-question}
-A patient newly diagnosed with a serious illness is offered a trial by the physician she trusts most — her own specialist. The specialist receives per-patient payments from the sponsor for each person enrolled.
+You've just been told you have a serious illness. The specialist you trust most offers you a study and says, "I should tell you, the company pays my office for each person who joins."
 
-1. Which vulnerability types is she under, before any form is signed?
-2. Is disclosure of the payment enough to fix the problem? Why or why not?
-3. What single structural change would most reduce the conflict?
+1. Does knowing that help you? What would you do with it?
+2. Have you ever been given advice by someone who made money from your answer? How did you handle it?
 :::
 
-## After You've Discussed
+# When the Answer Is Wrong {.section-divider}
 
-::: {.callout-note}
-- **Conflict of interest is structural, not just moral.** Honest people in a bad structure still produce biased enrollment.
-- **Disclosure is the floor, not the fix.** Telling someone about a conflict does not neutralize it. Separating the roles does.
-- **The treating clinician is the highest-pressure recruiter**, which is why independent recruitment and review exist.
-:::
+Protecting future patients
 
-# When the Knowledge Is the Problem {.section-divider}
-
-## Protecting Participants Is Not Enough
-
-- A clean consent process does not guarantee **trustworthy knowledge**
-- The US Office of Research Integrity names three core wrongs:
-  - **Fabrication** — making up data
-  - **Falsification** — manipulating data, images, or results
-  - **Plagiarism** — passing off others' work as your own
-- A faked study can change treatment for millions before anyone notices. The wronged party is now the **future patient**.
-
-## Why So Many Findings Are False
-
-A landmark paper by **John Ioannidis** argued that most published findings can be wrong [@ioannidis2005]. Four reasons:
-
-- **Low base rate** — most hypotheses tested are false to start with
-- **Small studies** — easily swung by chance
-- **Researcher flexibility** — **p-hacking** (trying analyses until one crosses the line) and **HARKing** (hypothesizing after the results are known). Neither requires lying [@simmons2011]. Part A's ISIS-2 showed the mechanism: test enough subgroups and aspirin "fails" for Geminis.
-- **Publication bias** — positive results get printed. Null results vanish.
-
-## It Is Systemic, Not Rare
-
-- **Psychology:** a large replication project reproduced only about **39%** of published findings [@osc2015]. In separate retests, famous ideas such as **power posing**, **ego depletion**, and **social priming** also failed to hold up.
-- **Preclinical cancer:** one team could confirm just **6 of 53** landmark studies [@begley2012]
-- These are not fringe journals. They are the literature clinicians rely on.
-- "Published" and "peer-reviewed" are a **floor, not a guarantee**
-
-::: {.aside-note}
-Power posing: a "confident" stance was said to change hormones and risk-taking; large replications found no reliable effect. Ego depletion: willpower as a fuel that runs out; a 23-lab preregistered test found the effect near zero. Social priming: reading "elderly" words was said to make people walk slower; it did not replicate.
-:::
-
-## The Alzheimer's Case
+## The Alzheimer's Paper
 
 :::: {.columns}
-
 ::: {.column width="60%"}
-::: {.context-box}
-In **2006**, a *Nature* paper named a specific amyloid protein, **Aβ\*56**, as a cause of memory loss. It became one of the most-cited Alzheimer's papers of its era and helped lock in the "amyloid hypothesis" that steered roughly **16 years** of funding and drug development.
+In **2006** a famous study from a **Minnesota** lab said it had found a protein that causes memory loss in rats. Thousands of papers cited it.
 
-In **2022**, a six-month *Science* investigation found that key images in that paper, and in many related ones, appear to have been **manipulated** [@piller2022].
-:::
-:::
+In **2022** *Science* reported that images in it looked **altered** [@piller2022]. The paper was retracted (taken back) in 2024.
 
+Drugs aimed at that family of proteins failed again and again. Volunteers risked brain swelling and bleeding to test them.
+:::
 ::: {.column width="40%"}
-![](../images/amyloid_plaque_nia.jpg){width="100%" fig-alt="Illustration of beta-amyloid fragments forming a plaque between neurons"}
+![](../images/amyloid_plaque_nia.jpg){width="100%" fig-alt="Drawing of protein clumps building up between brain cells"}
 
 ::: {.attribution}
-Beta-amyloid plaque formation. National Institute on Aging, NIH. Public domain.
+Protein clumps between brain cells. National Institute on Aging, public domain.
 :::
 :::
-
 ::::
 
-- Through those years amyloid-targeting drugs **failed trial after trial**, and participants received infusions with real risks: brain swelling and microbleeds
-- An unreliable result may have redirected a field while patients volunteered for drugs built on it
+Three kinds of cheating: **fabrication** (making data up), **falsification** (changing it), **plagiarism** (stealing it).
 
-## Medicine: Treatments Patients Received That Didn't Work
+::: {.aside-note}
+Case 3 tells this story in full. The images were altered, but nobody has publicly established who did it or why. One paper also did not cause every failed drug: many other labs were working on the same broad idea.
+:::
 
-A review led by **Vinay Prasad** found that about **40%** of established practices tested over a decade were later **contradicted** [@prasad2013].
+## Nobody Lied, and It's Still Wrong {.big}
 
-| Treatment | What patients went through | What rigorous trials showed |
-|---|---|---|
-| Knee arthroscopy for arthritis | Real surgery, anesthesia, recovery | No better than **sham surgery** [@moseley2002] |
-| Hormone therapy "for the heart" | Years of daily medication | **Raised** heart disease, stroke, breast cancer [@whi2002] |
-| Vertebroplasty (spinal fracture) | Cement injected into the spine | No better than a sham procedure [@kallmes2009] |
-| Stents for stable chest pain | An invasive cardiac procedure | No better than a **placebo procedure** at improving exercise time [@orbita2018] |
+Most false results aren't fraud [@ioannidis2005].
 
-Each was standard, paid for, and sincerely recommended.
+::: {.principle-grid}
 
-## The AI Turn
+::: {.pg-card .pg-autonomy}
+[Too small]{.pg-name}
+[With 20 people, luck can look like a cure.]{.pg-gloss}
+:::
 
-- **Surgisphere, 2020:** *The Lancet* and *NEJM* pulled COVID papers built on a huge hospital database. **No one could audit** it. It likely never existed. Faked big data, accepted because it looked official.
-- AI now makes this cheaper. Faked images. Synthetic "data." Fluent **paper-mill** manuscripts at scale.
-- It also makes p-hacking faster — an automated search across thousands of model variants
-- Counter-tools exist (image forensics, statistical screening). But **detection lags creation**.
-- For a clinician: source and replication matter more than polish. A confident, well-written result is not a true one.
+::: {.pg-card .pg-beneficence}
+[Long shots]{.pg-name}
+[Most new ideas are wrong. Test enough of them, and some will look right.]{.pg-gloss}
+:::
 
-## Thought Question
+::: {.pg-card .pg-nonmal}
+[P-hacking]{.pg-name}
+[Slicing the data again and again until something "works."]{.pg-gloss}
+:::
+
+::: {.pg-card .pg-justice}
+[Publication bias]{.pg-name}
+["It worked!" gets printed. "It didn't" goes in a drawer.]{.pg-gloss}
+:::
+
+:::
+
+## Do It Again, and See
+
+The best test of a result is whether someone else gets it too. That is called [replication]{.key-term}.
+
+![](../images/did_it_hold_up.svg){width="96%" fig-align="center" fig-alt="Of 100 psychology studies repeated, 39 gave the same result. Of 53 famous cancer lab studies, 6 did."}
+
+"It was published" is where checking **starts**, not where it ends [@osc2015; @begley2012].
+
+::: {.aside-note}
+The cancer studies were checked by scientists at the drug company Amgen. They chose famous studies that were unusually new or surprising, so the share would probably be higher for ordinary ones.
+
+**AI makes this harder.** In 2020 two top journals withdrew COVID-19 papers built on a huge hospital database that no one was allowed to check. AI tools can now produce fake images, fake data, and smooth, confident papers in minutes. A polished paper is not the same as a true one.
+:::
+
+## The Fake Knee Surgery
+
+By 2002, US surgeons were doing more than **650,000** operations a year to clean out sore, arthritic knees.
+
+Then **Bruce Moseley**, a surgeon, did a daring study. Some patients got the real operation. Others got only small cuts in the skin, and the sounds of surgery [@moseley2002].
+
+**Both groups felt the same.**
+
+One review looked at 146 such reversals: standard treatments that turned out to be no better, or worse, once someone tested them [@prasad2013].
+
+::: {.aside-note}
+The knee patients agreed to the study, and each one wrote in the chart that they might get only a pretend operation. Many people who were asked said no.
+
+Other examples: hormone pills given to older women to protect the heart, which raised the risk of heart disease, stroke, and breast cancer [@whi2002]; and cement injected into broken bones in the spine, which did no better than a pretend procedure [@kallmes2009].
+:::
+
+## Who Was Wronged? {.ask}
 
 ::: {.thought-question}
-A landmark drug trial is later found to contain manipulated data. Thousands of patients were treated based on it. (Recall the opioid story from Part A: a single misread letter, heavily promoted, helped launch a crisis.)
+Your aunt had that knee surgery in 2001. It cost thousands of dollars and weeks of recovery. Her surgeon truly believed in it.
 
-1. Who was wronged — the study's participants, future patients, or both?
-2. Is faking data a worse research-ethics violation than a consent failure, or just a different one?
-3. Why does the system usually catch this slowly — and what would catch it sooner?
+1. Was she wronged? By whom?
+2. Some patients in the study got cuts in their skin for a pretend operation. Was that wrong, if it spared thousands of others?
 :::
-
-## After You've Discussed
-
-::: {.callout-note}
-- **Integrity is a subject-protection issue too.** A false result is not just an academic error. It is the knee surgery, the hormone pill, the amyloid infusion that thousands of real people endured for nothing.
-- **The safeguards are thin by design** — science runs on trust and occasional replication — so the fixes are structural: preregistration, data sharing, independent replication, faster retractions.
-:::
-
-# Wrapping Up Part B {.section-divider}
 
 ## Wrapping Up Part B
 
 ::: {.recap}
-Research ethics is the study of how the search for knowledge can wrong people — and how to design against it.
+- **Vulnerability** is about the situation. Ask who has power, who can leave, and what "no" costs.
+- "They're easy to study" is not a reason. Neither is "they're poor anyway." But leaving people out hurts them too.
+- Telling people about a conflict of interest doesn't fix it. **Changing who does what** does.
+- Bad science hurts people as well, even when nobody meant it to.
+:::
 
-Vulnerability is the spine. It is power and pressure, not personality. That is why consent must be real. It is why equipoise — the standard, if contested, license for most RCTs — both starts and ends a trial. It is why placebo and global trials turn on feasibility and post-trial duties. It is why commercial funding needs structural firewalls, not just disclosure. And it is why a replication crisis amplified by AI is itself a subject-protection problem.
+Go back to the memory-care home. **Would you vote the same way now?**
 
-Ethical research is not research with a signature. It is research designed so that the people who make knowledge possible — and the future patients who will rely on it — are treated as persons first.
+::: {.attribution}
+The blood tubes are an AI-generated illustration.
 :::
 
 ## Review Questions
@@ -523,6 +489,8 @@ A drug that works is standard care in rich countries but unavailable in a poor c
 
 :::
 
+:::: {.content-hidden when-format="revealjs"}
+
 ## Key Terms
 
 - **Belmont Report (1979)** — names the three principles for human-subjects research: respect for persons, beneficence, and justice.
@@ -538,7 +506,9 @@ A drug that works is standard care in rich countries but unavailable in a poor c
 - **Common Rule** — the US federal regulation (45 CFR 46) governing federally funded human-subjects research. The framework IRBs apply.
 - **IRB (Institutional Review Board)** — the local committee that reviews protocols against these principles before research may proceed.
 
-## References
+::::
+
+## References {.small-refs .tiny-refs}
 
 ::: {#refs}
 :::
