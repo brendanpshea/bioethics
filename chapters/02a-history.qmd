@@ -13,499 +13,511 @@ format:
     output-file: 02a-history-slides.html
 ---
 
-# A Case to Open With {.section-divider}
+## "Don't Tell Him" {.unnumbered}
 
-## A Study You Should Refuse
+It is 1961. A man has cancer. His doctor has just told his wife.
+
+:::: {.columns}
+::: {.column width="38%"}
+![](../images/objects/doctors-bag.png){.nostretch width="310px" fig-alt="A worn, old-fashioned leather doctor's bag"}
+:::
+::: {.column width="62%"}
+::: {.voices .stacked}
+::: {.voice}
+[The doctor]{.voice-who}
+"I wouldn't tell him yet. He'll give up."
+:::
+::: {.voice .other}
+[His wife]{.voice-who}
+"He asked me what you said. What do I tell him?"
+:::
+:::
+:::
+::::
+
+That year, **9 in 10** doctors in one survey said they would rather not tell a patient he had cancer [@oken1961].
+
+::: {.aside-note}
+The scene is invented. The survey is real: Donald Oken asked physicians at a Chicago hospital, and 90 percent of those who answered preferred not to tell. Most thought of it as kindness. Lecture 2B shows how far the profession has moved since then.
+:::
+
+## Kindness or Control? {.ask .unnumbered}
 
 ::: {.thought-question}
-You are a physician asked to help run a syphilis study.
+Everyone in that conversation means well. The patient is the only one who is not in it.
 
-- The subjects are poor Black men in Alabama.
-- They are told they have "bad blood," not syphilis.
-- Penicillin now works, but the study keeps going.
-- Your supervisors say the knowledge will help future patients.
-
-Do you stay in the study? If not, what principle tells you to walk away?
+1. If you were the patient, would you want to know? Would you want your family told first?
+2. Has your family ever kept health news from someone "for their own good"? How did it turn out?
 :::
 
-## After You've Discussed
+## Today's Question {.unnumbered}
 
-::: {.callout-note}
-**The study was never secret.** Between 1936 and 1973 the researchers published thirteen reports on it in medical journals, the first in 1936 and roughly one every four to six years after that. The men were sometimes described in print as volunteers. No one in the medical community objected in print.
-
-So the question is not only whether you would refuse. It is whether you would have noticed anything to refuse.
-:::
-
-## Today
+**Why did medicine stop saying "trust us"?**
 
 ::: {.learning-outcomes}
 By the end of Part A, you will be able to:
 
-- Trace the move from "doctor knows best" to patient consent
-- Tell what actually happened in the Carrie Buck, Nuremberg, Willowbrook, and Tuskegee cases
-- Explain which protection each scandal forced into existence
-- Compare the Nuremberg Code, Helsinki, and the Belmont Report
-- Explain why IRBs and ethics committees exist today
+- Say what [paternalism]{.key-term} is, and why it lasted so long
+- Tell what happened to Carrie Buck, and at Nuremberg, Willowbrook, and Tuskegee
+- Match each one to the rule that came after it
 :::
 
-# The Old Deal: Doctor Knows Best {.section-divider}
+::: {.callout-note appearance="simple"}
+Some of what follows is hard to hear: racism, abuse of disabled children, and forced sterilization.
+:::
 
-## The Default for 2,400 Years
+# Doctor Knows Best {.section-divider}
+
+## The Rule for 2,400 Years
 
 :::: {.columns}
+::: {.column width="64%"}
+The **Hippocratic Oath** comes from ancient Greece. Doctors promised to help the sick, avoid harm, and keep secrets.
 
-::: {.column width="58%"}
-- For most of Western medical history the doctor decided, the patient trusted, and no one else asked questions.
-- The **Hippocratic tradition** (5th century BCE) gave medicine real duties: help the sick, avoid harm, keep confidences.
-- Consent, disclosure, and patient choice appear nowhere in the **Hippocratic Oath**. The patient in it is silent.
-- What it never included was any idea that the patient should be informed, or asked.
-- [Paternalism]{.key-term} is caring *for* someone by deciding *for* them, and it was the default for roughly 2,400 years.
+It says nothing about asking the patient [@hippocraticoath_nlm].
+
+[Paternalism]{.key-term} means deciding *for* people, for their own good, the way a parent decides for a small child.
 :::
+::: {.column width="36%"}
+::: {.portrait}
+![](../images/hippocrates.jpg){fig-alt="Engraving of a bust of Hippocrates"}
 
-::: {.column width="42%"}
-![](../images/hippocrates.jpg){width="78%" fig-alt="Engraving of Hippocrates"}
-
-::: {.attribution}
-Hippocrates of Kos. Public domain. [@hippocraticoath_nlm]
+Hippocrates
 :::
 :::
-
 ::::
 
-## What Paternalism Got Right — and Wrong
+## What Was Good About It, and What Wasn't {.big}
 
-:::: {.columns}
+::: {.principle-grid}
 
-::: {.column width="50%"}
-**What it got right**
-
-- Clinicians genuinely did know more.
-- Emergencies genuinely do demand fast judgment.
-- Frightened patients often *want* a confident recommendation, not a menu of options.
-- Medicine cannot function without expert judgment.
+::: {.pg-card .pg-autonomy}
+[What it got right]{.pg-name}
+[Doctors do know more. Emergencies need fast calls. Scared people often want advice, not a menu.]{.pg-gloss}
 :::
 
-::: {.column width="50%"}
-**Where it failed**
-
-- Expertise slid easily into domination.
-- Good intentions could quietly mask coercion.
-- The patient became an object medicine acted *upon*, not a person it reasoned *with*.
-- A profession that policed only itself protected its own reputation first.
+::: {.pg-card .pg-nonmal}
+[Where it went wrong]{.pg-name}
+[Knowing more turned into being in charge. Nobody outside the profession was checking.]{.pg-gloss}
 :::
 
-::::
-
-## A Bedside Moment
-
-::: {.context-box}
-**Protective lying.** A physician tells the family of a seriously ill man, "Don't tell him it's cancer yet — he'll give up." Everyone in the room means well, and for most of medical history this was considered good practice, even kind.
-
-- Is this kindness, or is it control?
-- Is it beneficence — or a failure of respect dressed up as beneficence?
-- The patient is the only person not in the conversation about his own life. What is missing from this encounter?
 :::
 
-::: {.aside-note}
-Paternalism was usually defended as expertise plus benevolence, not cruelty. That is exactly why it lasted so long — and why the abuses ahead were so hard to see from the inside.
-:::
+Most of the people in today's lecture thought they were doing good. That is what makes it worth studying.
 
 # When Medicine Serves the State {.section-divider}
 
-## The Idea Called Eugenics
+## The Idea Called Eugenics {.big}
 
-- [Eugenics]{.key-term} was the belief that society could be improved by controlling who reproduces: encouraging the "fit," preventing the "unfit."
-- Not fringe pseudoscience. It was taught at major universities, funded by foundations, and run from the **Eugenics Record Office** at Cold Spring Harbor (1910).
-- Some 32 states passed sterilization laws; more than 60,000 Americans were sterilized without meaningful consent.
-- Its targets had the least power: disabled people, the poor, immigrants, and Black and Indigenous Americans.
-- Nazi Germany's 1933 sterilization law drew on these American statutes, especially California's.
+[Eugenics]{.key-term} was the belief that society could be "improved" by controlling who has children. It was mainstream. Top universities taught it.
 
-## Carrie Buck, Age 17
+::: {.timeline-strip}
+::: {.tl-step}
+[32 states]{.tl-date}
+passed laws allowing forced sterilization.
+:::
+::: {.tl-step}
+[60,000+ people]{.tl-date}
+in the US were sterilized without real consent.
+:::
+::: {.tl-step}
+[1933]{.tl-date}
+Nazi Germany passed its own law, drawing on American ones.
+:::
+:::
 
-- In Virginia in 1924, **Carrie Buck** was a poor 17-year-old placed with a foster family.
-- She became pregnant after being raped by a relative of that family.
-- To hide the family's shame, she was labeled "feebleminded" and committed to a state institution.
-- Her infant daughter Vivian was judged "defective" by a social worker who watched the baby for a few minutes.
-- Carrie was in fact of ordinary intelligence, and Vivian later made her school's honor roll before dying young.
+**Who was chosen?** People with the least power: disabled people, poor people, immigrants, and Black and Indigenous Americans.
 
-## "Three Generations of Imbeciles"
+::: {.aside-note}
+The Eugenics Record Office at Cold Spring Harbor, New York, opened in 1910 with money from wealthy families and foundations. California's law was the most heavily used in the country, and German officials studied it.
+:::
+
+## Carrie Buck {.big}
+
+::: {.timeline-strip}
+::: {.tl-step}
+[Age 17]{.tl-date}
+Carrie is a poor foster child in Virginia. A relative of her foster family rapes her. She is pregnant.
+:::
+::: {.tl-step}
+[1924]{.tl-date}
+The family hides it. She is labeled "feebleminded" and sent to a state institution.
+:::
+::: {.tl-step}
+[Her baby]{.tl-date}
+A social worker looks at Vivian, a few months old, and says something is "not quite normal."
+:::
+::: {.tl-step}
+[1927]{.tl-date}
+Virginia wants to sterilize Carrie. The case reaches the Supreme Court.
+:::
+:::
+
+The label was false. Carrie had ordinary intelligence. Vivian later made her school's honor roll. She died at age eight.
+
+## The Supreme Court Says Yes, 8 to 1
 
 ::: {.quote-card}
-> "It is better for all the world if, instead of waiting to execute degenerate offspring for crime or to let them starve for their imbecility, society can prevent those who are manifestly unfit from continuing their kind.… Three generations of imbeciles are enough."
+> "It is better for all the world if … society can prevent those who are manifestly unfit from continuing their kind. … Three generations of imbeciles are enough."
 
 ::: {.attribution}
-Justice Oliver Wendell Holmes Jr., *Buck v. Bell* (1927), 8–1 decision [@buck1927]
+Justice Oliver Wendell Holmes Jr., *Buck v. Bell* (1927) [@buck1927]
 :::
 :::
 
-The Court did not merely permit Carrie's sterilization — it endorsed the reasoning. *Buck v. Bell* has never been formally overturned. Here, the law did not fail to stop the harm; the law **ordered** it, and no protective rule followed for decades.
+- Carrie was sterilized that year.
+- *Buck v. Bell* has **never been formally overturned**.
+- Here the law did not fail to stop the harm. The law approved it.
 
-## Thought Question
+## Thirty Days Off Your Sentence {.ask}
 
 ::: {.thought-question}
-You are the physician at the Virginia institution in 1927. The court order to sterilize Carrie has arrived.
+In 2017, a Tennessee judge offered people in jail 30 days off their sentence if they got a vasectomy or a birth-control implant. Dozens signed up. After an outcry, he took it back.
 
-- Your supervisor calls it legal, routine, and "kind to society."
-- You suspect Carrie's "feeblemindedness" is really poverty and a pregnancy from rape.
-
-1. Do you perform the operation? If you refuse, what are you appealing to — the law says *you* are the one in the wrong.
-2. Would it change anything if Carrie herself said yes? Could she give real consent in this situation?
-3. The state's reasoning is "fewer 'unfit' children means a better society." What is wrong with that argument even when it is sincere?
-4. Not safely in the past: 150 women sterilized in California prisons (2006—2010), and a Tennessee judge offering reduced jail time for a vasectomy (2017). Where is the line between an offer, pressure, and coercion?
+1. Was that a fair offer, pressure, or something worse?
+2. Have you ever said yes to something because saying no would have cost too much?
 :::
 
-## After You've Discussed
-
-::: {.callout-note}
-- **"Legal" did not mean "right."** *Buck v. Bell* has never been formally overturned — law can lag ethics by decades.
-- **Consent does not erase coercion.** A "yes" from a confined, dependent person may not be free. Ask *who is asking* and *what saying no would cost*.
-- **"For the good of society" is the move to watch.** Trading one person's body for a population-level gain treats her as a means, the reasoning later codes were written to block.
+::: {.aside-note}
+About 70 people had signed up, 32 women and 38 men, by the time he withdrew the order. The state judicial board later reprimanded him [@cbs2017_benningfield]. Nor was this the only recent case: reporters found that nearly 150 women had been sterilized in California prisons between 2006 and 2010, many without the approvals the state required.
 :::
 
-# Atrocity and the First Rule {.section-divider}
+# The First Rule: Ask {.section-divider}
 
-## Medicine Inside the Camps
-
-- In Nazi concentration camps, physicians used prisoners as experimental material. Refusal was not possible.
-- The experiments included immersion in ice water, low-pressure chambers, forced seawater ingestion, deliberate wound infection, and mass sterilization.
-- They were run by credentialed doctors and presented as legitimate military and scientific research.
-- Many subjects were permanently injured. Many were killed, sometimes by the experiment itself.
-- "Scientific progress" was the justification offered, which is why progress alone can never be one.
-
-## The Doctors' Trial (1946–1947)
+## Doctors on Trial
 
 :::: {.columns}
-
 ::: {.column width="56%"}
-At Nuremberg, a U.S. military tribunal tried 23 defendants — 20 of them physicians — in *United States v. Karl Brandt et al.* The charges were war crimes and crimes against humanity. Sixteen were convicted and seven sentenced to death, including **Karl Brandt**, Hitler's escort physician. The judges had outrage but no agreed international standard to point to, so with expert medical advisers they wrote one.
-:::
+In Nazi camps, doctors froze prisoners, infected them, and starved them of air. They called it research. Many of the prisoners died.
 
+After the war, an American court at **Nuremberg** tried 23 people. Twenty were doctors.
+
+- 16 were found guilty.
+- 7 were hanged.
+
+The judges looked for an agreed set of rules on human experiments. There wasn't one, so they wrote one.
+:::
 ::: {.column width="44%"}
-![](../images/nuremberg_trial.jpg){width="96%" fig-alt="Nuremberg Doctors' Trial photograph"}
+![](../images/nuremberg_trial.jpg){width="98%" fig-alt="Courtroom at the Nuremberg Doctors' Trial"}
 
 ::: {.attribution}
-Nuremberg Doctors' Trial. Public domain.
+The Doctors' Trial, 1946–47. Public domain.
 :::
 :::
-
 ::::
 
-## Nuremberg Code: The First Principle
+## The Nuremberg Code (1947) {.big}
 
 ::: {.quote-card}
-> "The voluntary consent of the human subject is absolutely essential. This means that the person involved should have legal capacity to give consent; should be so situated as to be able to exercise free power of choice, without the intervention of any element of force, fraud, deceit, duress, over-reaching, or other ulterior form of constraint or coercion; and should have sufficient knowledge and comprehension of the elements of the subject matter involved, as to enable him to make an understanding and enlightened decision."
+> "The voluntary consent of the human subject is absolutely essential."
 
 ::: {.attribution}
-The Nuremberg Code, Principle 1 (1947) [@nuremberg1947]
+The first of the Code's ten rules [@nuremberg1947]
 :::
 :::
 
-## The Code's Nine Other Rules
+::: {.timeline-strip}
+::: {.tl-step}
+[Able]{.tl-date}
+The person can make this decision.
+:::
+::: {.tl-step}
+[Free]{.tl-date}
+No force, tricks, or pressure.
+:::
+::: {.tl-step}
+[Informed]{.tl-date}
+They know and understand what will happen.
+:::
+:::
 
-- The Code has ten points. Voluntary consent is only the first.
-- Research must promise real social value, unobtainable another way, resting on prior animal study and sound science.
-- Risks must be minimized, and never disproportionate to the expected benefit.
-- The subject may withdraw at any time; the investigator must halt a study that becomes dangerous.
-- Its weakness: the Code had little legal force, and American physicians read it as a verdict on Nazis, not rules for themselves.
+The other nine rules cover things like good science, low risk, and the right to quit at any time.
 
-## The Rules So Far
+::: {.aside-note}
+The full first principle says the person "should have legal capacity to give consent; should be so situated as to be able to exercise free power of choice, without the intervention of any element of force, fraud, deceit, duress, over-reaching, or other ulterior form of constraint or coercion; and should have sufficient knowledge and comprehension of the elements of the subject matter involved, as to enable him to make an understanding and enlightened decision."
+:::
 
-| Scandal | What was missing | The rule we got |
-|---|---|---|
-| Eugenics & Carrie Buck (1927) | Your body is yours | *(gap still open)* |
-| **Nazi experiments → Nuremberg Code (1947)** | The subject's free "yes" | **Voluntary consent is absolutely essential** |
+## "That's About Nazis, Not Us"
+
+Many American doctors read the Code as a rule for monsters. It had little legal force, and research in the US went on as before.
+
+In 1964 the world's doctors wrote rules for themselves: the [Declaration of Helsinki]{.key-term} [@world1964]. In 1975 they added a big one.
+
+**The new rule: someone outside the study has to review the plan before it starts.**
+
+Why did that take so long? Two American studies show what happens without it.
 
 # "It Can't Happen Here" {.section-divider}
-
-## Why One Code Was Not Enough
-
-- Nuremberg came from judges, about Nazis, so U.S. doctors filed it under "not us."
-- To make research ethics medicine's *own* responsibility, the **World Medical Association** issued the [Declaration of Helsinki]{.key-term} in 1964 [@world1964].
-- Its 1975 Tokyo revision first required review by an independent committee, the seed of the modern IRB.
-- A code on paper changes nothing if no one outside the lab ever checks the work.
-- Two American cases proved that respectable, well-funded medicine could fail just as badly.
 
 ## Willowbrook
 
 :::: {.columns}
+::: {.column width="54%"}
+**Willowbrook** was a New York state institution for children with intellectual disabilities. It was badly overcrowded, and hepatitis was everywhere.
 
-::: {.column width="56%"}
-**Willowbrook State School** on Staten Island was a severely overcrowded institution for children with intellectual disabilities, and hepatitis spread constantly through its wards. Beginning in 1956, a research team deliberately infected newly admitted children with hepatitis to study its course and test gamma globulin as a preventive. The defense offered was that the children would have been infected there anyway.
+Starting in 1956, researchers **gave children hepatitis on purpose**, to study it and to test a treatment.
+
+Their defense: "They would have caught it here anyway."
 :::
-
-::: {.column width="44%"}
-![](../images/willowbrook.jpg){width="96%" fig-alt="Postcard of Willowbrook State School administration building"}
+::: {.column width="46%"}
+![](../images/willowbrook.jpg){width="98%" fig-alt="Postcard of the Willowbrook State School administration building"}
 
 ::: {.attribution}
-Willowbrook State School administration building postcard, via Wikimedia Commons and the New York Public Library, public domain.
+A cheerful postcard of Willowbrook. New York Public Library, via Wikimedia Commons, public domain.
 :::
 :::
+::::
+
+## A Bed, With a Condition
+
+```{dot}
+//| fig-width: 9
+//| fig-height: 2.9
+digraph willow {
+  rankdir=LR; bgcolor="transparent"; nodesep=0.4; ranksep=0.7;
+  node [shape=box, style="rounded,filled", fontname="Inter", fontsize=15, penwidth=1.6, color="#94a3b8", fillcolor="#f8fafc", fontcolor="#0f172a", margin="0.25,0.14"];
+  edge [color="#64748b", penwidth=1.6];
+  P [label="Parents who cannot\nmanage at home"];
+  G [label="Regular ward:\nclosed. Keep waiting.", fillcolor="#fdf1ef", color="#c0392b", fontcolor="#9d2f23"];
+  R [label="Hepatitis study ward:\nhas a bed today", fillcolor="#e6f1f2", color="#0e7c86", fontcolor="#095058"];
+  S [label="Sign here", fillcolor="#fff8ea", color="#b07d1a", fontcolor="#6b4a0c"];
+  P -> G; P -> R; R -> S;
+}
+```
+
+At times, the only open beds were in the study. The parents signed.
+
+Every form was signed. Was anyone's choice **free**?
+
+## You Are the Parent {.ask}
+
+::: {.thought-question}
+You love your son, and you cannot keep him safe at home anymore. There is one bed. It is in the hepatitis ward.
+
+1. Do you sign? If you do, did you really agree?
+2. "He would have caught it here anyway." What would you say to the doctor who told you that?
+:::
+
+:::: {.content-hidden when-format="revealjs"}
+
+### Three ways a "yes" can go wrong
+
+These are easy to mix up, and people disagree about which ones fit Willowbrook.
+
+- **Coercion** is a *threat*: say yes, or something bad will be done to you.
+- **Undue inducement** is an *offer* so good that it clouds your judgment, such as a very large payment for a risky study.
+- **Exploitation** is taking *unfair advantage* of someone's bad situation, even if nobody lied and they agreed.
 
 ::::
 
-## Was the Consent Real?
+## Beecher Counts to 22
 
-::: {.context-box}
-**The catch.** For periods of time, Willowbrook's general wards were closed to new admissions — but the research unit had space.
+![](../images/beecher_22_studies.svg){width="84%" fig-align="center" fig-alt="Twenty-two journal pages in two rows"}
 
-In effect, parents who could not care for a severely disabled child at home were told: enroll your child in the hepatitis study, or keep waiting. Desperate parents signed. A signature obtained under those conditions is what makes the word *voluntary* so hard — it looks like consent, but the choice was not free.
-:::
+In 1966, Harvard doctor **Henry Beecher** described **22 unethical studies**, Willowbrook among them [@beecher1966]. He had not dug up secrets. These came from respected researchers, and most had been printed in medical journals.
 
-## Beecher's Warning (1966)
-
-- **Henry Beecher** was a Harvard anesthesiologist and a respected insider, not an activist critic.
-- In a 1966 *New England Journal of Medicine* article he laid out 22 unethical studies, all already published in reputable journals [@beecher1966].
-- They included penicillin withheld from servicemen, live cancer cells injected into patients at the **Jewish Chronic Disease Hospital** (1963), and Willowbrook.
-- His boldest claim: the consent form is not the real safeguard. A signature can be collected from a frightened patient who understands nothing.
-- He trusted the conscientious investigator. History drew the opposite lesson: character is not enough, and oversight had to become structural.
+His point: this is not about a few bad people. And a signed form proves very little.
 
 ::: {.aside-note}
-The tension is the point. Beecher bet on individual virtue; the system that followed bet on structure. Ask yourself whether we need both — and whether either works without the other. Case 2 gives the question its sharpest test.
+In one study, soldiers with strep throat were not given penicillin. In another, at the Jewish Chronic Disease Hospital in Brooklyn (1963), doctors injected live cancer cells into patients without telling them.
+
+Beecher thought the best protection was a careful, caring, responsible researcher. The rules that followed took a different view: good character is not enough, and someone outside has to check. Do we need both?
 :::
 
-## The Rules So Far
+# Forty Years {.section-divider}
 
-| Scandal | What was missing | The rule we got |
-|---|---|---|
-| Eugenics & Carrie Buck (1927) | Your body is yours | *(gap still open)* |
-| Nazi experiments → Nuremberg (1947) | The subject's free "yes" | Voluntary consent |
-| **Willowbrook & Beecher (1956–66)** | Someone *outside* the team must say yes | **Independent review — the future IRB** |
+The Tuskegee study, 1932–1972
 
-## Thought Question
-
-::: {.thought-question}
-Your child has a severe intellectual disability and you cannot care for him at home.
-
-- The only institution with an open bed will admit him — but only into the hepatitis research ward.
-- The wait for a non-research bed is years.
-
-1. You sign the form. Was your consent *voluntary*? What would have to be true for it to count?
-2. Researchers said the children "would have caught hepatitis here anyway." Is that a good reason to deliberately give it to them?
-3. Suppose instead the research ward simply had better staffing and nicer conditions. Is *that* offer fine, or still a problem?
-:::
-
-## After You've Discussed
-
-::: {.callout-note}
-Three different failures hide in this one case — keep them apart:
-
-- **Coercion** — a *threat* ("no bed unless you enroll"). The choice is not free.
-- **Undue inducement** — an *offer* so strong it clouds judgment: a $5,000 payment for a Phase I study, or simply the better-staffed ward.
-- **Exploitation** — taking unfair advantage of someone's bad situation, *even with* honest consent and no deception.
-
-And the "they'd get it anyway" defense fails: a background risk does not license *deliberately* imposing harm [@jonsen1998].
-:::
-
-# Forty Years: Tuskegee {.section-divider}
-
-## Tuskegee: The Setup
+## The Men of Macon County
 
 :::: {.columns}
+::: {.column width="54%"}
+In 1932 the **US Public Health Service** began a study in Alabama. It enrolled 600 Black men: **399 with syphilis** and **201 without**.
 
-::: {.column width="58%"}
-The **U.S. Public Health Service** began the study in 1932 in Macon County, Alabama. It enrolled 600 Black men — 399 with latent syphilis, 201 uninfected controls — to observe untreated syphilis all the way to autopsy. The men were poor sharecroppers with almost no access to medical care, which is exactly why they were chosen. **Eunice Rivers**, a trusted Black public-health nurse, was the liaison who kept them enrolled for decades.
+The plan was to watch what syphilis does if nobody treats it, until the men died.
+
+Most were poor farmers who had never had a doctor. **That is why they were chosen.** A trusted Black nurse, **Eunice Rivers**, kept them coming back.
 :::
-
-::: {.column width="42%"}
-![](../images/tuskegee.jpg){width="88%" fig-alt="Tuskegee study blood draw"}
+::: {.column width="46%"}
+![](../images/tuskegee_blood_draw_1953.jpg){width="98%" fig-alt="A Public Health Service worker draws blood from a man's arm in 1953 while Nurse Eunice Rivers and two other men stand nearby"}
 
 ::: {.attribution}
-CDC Archives. Public domain.
+Macon County, 1953. Nurse Rivers is at left. National Archives, public domain.
 :::
 :::
+::::
+
+## What They Were Told {.big}
+
+| They were told… | The truth |
+|---|---|
+| You have "bad blood." | They had syphilis. Nobody told them its name. |
+| This "spinal shot" is a free treatment. | It was a painful spinal tap, done only as a test. |
+| We'll pay for your burial. | The researchers wanted the bodies. |
+| *(nothing)* | From the 1940s, penicillin could cure them. |
+
+::: {.aside-note}
+Staff gave local doctors a list of the men and asked them not to treat them. During World War II they asked the draft board to do the same. Wives were infected, and children were born with the disease.
+:::
+
+## Forty Years, Drawn to Scale
+
+![](../images/tuskegee_forty_years.svg){width="100%" fig-align="center" fig-alt="A bar from 1932 to 1972. 1932, study begins. 1936, first results published. 1947, penicillin is the standard cure and the men are not told. 1966, Buxtun objects. 1969, a CDC panel votes to go on. 1972, the press breaks the story and the study ends."}
+
+The study was **never a secret**. The researchers published more than a dozen papers on it. No doctor wrote in to a journal to object.
+
+## One Person Kept Asking
+
+:::: {.columns}
+::: {.column width="66%"}
+**Peter Buxtun** worked for the Public Health Service in San Francisco. He heard about the study from a coworker.
+
+- **1966:** He files a complaint. A senior official scolds him.
+- **1968:** He writes again.
+- **1969:** A panel meets. It decides to keep going.
+- **1972:** He gives the papers to a reporter. **Jean Heller's** story runs across the country, and the study ends within months.
+
+No rule stopped the study. He did.
+:::
+::: {.column width="34%"}
+::: {.portrait}
+![](../images/peter_buxtun.jpg){fig-alt="Peter Buxtun speaking into a microphone"}
+
+Peter Buxtun
+:::
+:::
+::::
+
+::: {.aside-note}
+By 1969 the study was run by the **CDC**, which had absorbed that part of the Public Health Service. In 1997 President Clinton formally apologized to the survivors. Case 2 tells Buxtun's story in full, along with a related study in Guatemala.
+:::
+
+## Would You Have Said Something? {.ask}
+
+::: {.thought-question}
+Many doctors and nurses knew. Most of them did nothing.
+
+1. Have you ever seen something wrong at work or school that everyone treated as normal? What did you do?
+2. What would have made it easier to speak up?
+:::
+
+## What Was the Worst Part? {.ask}
+
+::: {.thought-question}
+The lies? The missing medicine? Choosing poor Black men? Forty years of people looking away?
+
+1. Pick one and defend it. Find someone who picked a different one.
+2. If the men had been told everything, and had agreed, would it have been all right?
+:::
+
+# From Scandal to Rules {.section-divider}
+
+## Congress Steps In {.big}
+
+::: {.principle-grid}
+
+::: {.pg-card .pg-justice}
+[National Research Act (1974)]{.pg-name}
+[Government-funded research must be reviewed first. A commission will name the basic principles.]{.pg-gloss}
+:::
+
+::: {.pg-card .pg-beneficence}
+[*Belmont Report* (1979)]{.pg-name}
+[The commission's answer: three principles, each tied to something researchers must actually do.]{.pg-gloss}
+:::
+
+:::
+
+A new field was growing up around these questions. In 1970 it got a name in English: [bioethics]{.key-term}.
+
+::: {.aside-note}
+Van Rensselaer Potter, a cancer researcher, brought the word into English [@potter1970]. The Hastings Center (1969) and Georgetown's Kennedy Institute of Ethics (1971) gave the field its first homes.
+:::
+
+## Belmont's Three Principles {.big}
+
+| Principle | What it means | What researchers must do |
+|---|---|---|
+| **Respect for persons** | People decide for themselves. Protect those who can't. | Get informed consent |
+| **Beneficence** | Do good. Keep harm low. | Weigh risks against benefits |
+| **Justice** | Share the burdens and the benefits fairly. | Choose people fairly |
+
+Look back at Tuskegee. It broke all three.
+
+::: {.aside-note}
+The report [@belmont1979] was drafted at a 1976 retreat at the Smithsonian's Belmont Conference Center, which gave it its name. It is short on purpose: a framework, not a checklist. Its ideas shaped the federal rules for human research, known as the "Common Rule."
+
+**Justice runs both ways.** Tuskegee put unfair burdens on people with little power. Leaving groups *out* of research is unfair too, because then nobody knows whether a treatment works for them.
+:::
+
+## Who Checks Now? {.big}
+
+::: {.principle-grid}
+
+::: {.pg-card .pg-autonomy}
+[IRB]{.pg-name}
+[Institutional Review Board. Reviews **research** before it starts. Can say no.]{.pg-gloss}
+[*Is it worth doing? Is it safe enough? Are people chosen fairly? Do they really agree?*]{.pg-q}
+:::
+
+::: {.pg-card .pg-beneficence}
+[Hospital ethics committee]{.pg-name}
+[Helps with **patient care**. Usually gives advice.]{.pg-gloss}
+[*Who decides for a patient who can't? What if the family and the team disagree?*]{.pg-q}
+:::
+
+:::
+
+Neither one is made up only of doctors. The rule is no longer "trust us." It is **"show us."**
+
+::: {.aside-note}
+Federal rules require an [IRB]{.key-term} to include at least one member who is not a scientist and at least one who has no other tie to the institution. Hospital ethics committees spread after the Karen Ann Quinlan case in 1976. The Seattle "God committee" from Week 0 was an early and troubling forerunner.
+:::
+
+## The Rulebook You Just Built {.big}
+
+| What happened | What was missing | What we got |
+|---|---|---|
+| **Carrie Buck** (1927) | Your body is yours | *Nothing, for decades* |
+| **Nazi experiments** (1940s) | A free "yes" | The Nuremberg Code |
+| **Willowbrook, Beecher** (1956–66) | An outside check | Review boards (IRBs) |
+| **Tuskegee** (1932–72) | Honesty, treatment, fairness | The *Belmont Report* |
+
+Every rule on this list was written **after** someone was hurt.
+
+:::: {.content-hidden when-format="revealjs"}
+
+### Three documents compared
+
+| Document | Who wrote it | Main idea |
+|---|---|---|
+| **Nuremberg Code** (1947) | Judges at a war-crimes trial | No research without a free "yes" |
+| **Declaration of Helsinki** (1964) | The world's medical associations | Doctors must govern their own research, with outside review |
+| ***Belmont Report*** (1979) | A US national commission | Three principles, each tied to a protection |
 
 ::::
 
-## What They Were Told vs. What Was True
-
-| The men were told… | The reality was… |
-|---|---|
-| They had "bad blood" | They had latent syphilis, never named to them |
-| They were getting "special free treatment" | Painful diagnostic spinal taps were given *as* the "treatment" |
-| The study was for their health | The goal was to observe the disease until they died and could be autopsied |
-| Care was a gift for joining | Free meals, exams, and burial insurance were incentives to stay until death |
-| — | When penicillin became standard (~1947), it was deliberately **withheld**, and the draft board was asked not to treat them |
-
-## Forty Years — and What Finally Broke It
-
-```{dot}
-//| fig-width: 10.5
-//| fig-height: 2.7
-//| fig-cap: "The Tuskegee study ran for forty years. No internal review stopped it; a single whistleblower and the press did."
-digraph tuskegee {
-  rankdir=LR;
-  bgcolor="transparent";
-  graph [nodesep=0.32, ranksep=0.6];
-  node [fontname="Inter", fontsize=10, style="rounded,filled", shape=box,
-        margin="0.14,0.10", color="#94a3b8", fillcolor="#f8fafc"];
-  edge [color="#64748b", arrowsize=0.7, penwidth=1.1];
-
-  A [label="1932\nStudy\nbegins", fillcolor="#fad7d2", color="#c0392b"];
-  B [label="1947\nPenicillin standard\n— still withheld", fillcolor="#fad7d2", color="#c0392b"];
-  C [label="1966–69\nBuxtun objects,\nrebuffed", fillcolor="#fce9d6", color="#b07d1a"];
-  D [label="1972\nAP breaks\nthe story", fillcolor="#fce9d6", color="#b07d1a"];
-  E [label="1972\nStudy\nends", fillcolor="#dfe6ee", color="#475569"];
-  F [label="1974\nNational\nResearch Act", fillcolor="#e6f1f2", color="#0e7c86"];
-  G [label="1997\nFederal\napology", fillcolor="#e6f1f2", color="#0e7c86", penwidth=2];
-
-  A -> B -> C -> D -> E -> F -> G;
-}
-```
-
-## Why Nobody Stopped It
-
-- The subjects were poor, Black, and politically powerless, and racism made their suffering easy for officials to discount.
-- The study was bureaucratically routine, renewed and re-funded for forty years without anyone with power asking whether it should continue.
-- **Peter Buxtun**, a Public Health Service interviewer, filed formal ethical objections in 1966 and pressed them again in 1968.
-- The **CDC**, the federal agency that by then ran the study, convened a panel in 1969 that reviewed it and decided it should continue.
-- Only in 1972 did Buxtun give the documents to journalist **Jean Heller**, whose Associated Press story ended the study.
-
-## Thought Question
+## Would You Sign Up? {.ask}
 
 ::: {.thought-question}
-What was the deepest wrong in Tuskegee?
+A hospital near you is testing a new drug. They ask you to join the study.
 
-- The deception?
-- The withholding of treatment?
-- The racist choice of subjects?
-- The 40 years of institutional indifference?
-
-You can argue for more than one answer, but which wrong seems most central?
+1. What would you want to know before you said yes?
+2. Some families still don't trust doctors, and this history is one reason. What would it take to earn that trust?
 :::
-
-## After You've Discussed
-
-::: {.callout-note}
-- **Map each wrong to a principle.** Deception → respect for persons; withheld penicillin → beneficence; choosing poor Black men → justice. The forty years of silence maps to none of them: codes do not legislate moral courage.
-- **Justice runs both ways.** Tuskegee was wrongful *inclusion*. Modern ethics also worries about wrongful *exclusion*: fair selection means neither dumping risk on the vulnerable nor denying them benefit.
-:::
-
-# Belmont and the Rise of Bioethics {.section-divider}
-
-## From Scandal to a Field, and a Statute
-
-- **Van Rensselaer Potter** brought the word "[bioethics]{.key-term}" into English in 1970, as a "bridge to the future" between scientific knowledge and human values [@potter1970].
-- New institutions gave the field a home: the **Hastings Center** (1969) and Georgetown's **Kennedy Institute of Ethics** (1971).
-- Medicine now faced public, not merely professional, moral questions, and needed a shared public language.
-- Tuskegee's exposure in 1972 created political pressure Congress could not ignore.
-- The **National Research Act** (1974) created a national commission, required IRB review of federally funded research, and told the commission to name the governing principles.
-
-## The Belmont Report (1979)
-
-- The **Belmont Report** was written by that commission, drafted at a 1976 retreat at the Smithsonian's Belmont Conference Center [@belmont1979].
-- It is deliberately brief: a *framework*, not a checklist and not a criminal code.
-- It names three principles: **respect for persons, beneficence, and justice**.
-- Its decisive move is pairing each principle with a concrete protection.
-- Those pairings became the backbone of U.S. human-research regulation (the "Common Rule").
-
-## Belmont's Three Principles
-
-| Principle | Plain meaning | The protection it became | The scandal that exposed the need |
-|---|---|---|---|
-| **Respect for persons** | People are agents; protect those with reduced autonomy | Informed consent | Willowbrook & Tuskegee deception |
-| **Beneficence** | Secure welfare; minimize harm; justify every risk | Risk–benefit assessment | Nazi & Willowbrook harm |
-| **Justice** | Burdens and benefits must be distributed fairly | Fair subject selection | Tuskegee's targeting of the poor and Black |
-
-## Three Foundational Documents Compared
-
-| Document | Origin | Main emphasis | Best one-line summary |
-|---|---|---|---|
-| **Nuremberg Code** | War-crimes tribunal | Voluntary consent | Persons are not raw material |
-| **Helsinki** | Medical profession | Research governance by physicians | Research needs disciplined review |
-| **Belmont** | U.S. national commission | Respect, beneficence, justice | Turn principles into oversight |
-
-## Bioethics Timeline
-
-```{dot}
-//| fig-width: 10.5
-//| fig-height: 2.7
-//| fig-cap: "A slide-sized timeline of the key milestones in this lecture. The sequence matters: atrocity produces a code, ordinary abuses expose deeper problems, and oversight emerges only after repeated failure."
-digraph timeline {
-  rankdir=LR;
-  bgcolor="transparent";
-  graph [nodesep=0.35, ranksep=0.65];
-  node [fontname="Inter", fontsize=10, style="rounded,filled", shape=box,
-        margin="0.15,0.10", color="#94a3b8", fillcolor="#f8fafc"];
-  edge [color="#64748b", arrowsize=0.7, penwidth=1.1];
-
-  A [label="1932\nTuskegee\nbegins", fillcolor="#fad7d2", color="#c0392b"];
-  B [label="1947\nNuremberg\nCode", fillcolor="#e6f1f2", color="#0e7c86"];
-  C [label="1964\nHelsinki", fillcolor="#dfe6ee", color="#475569"];
-  D [label="1966\nBeecher\narticle", fillcolor="#fce9d6", color="#b07d1a"];
-  E [label="1970\n'Bioethics'\npopularized", fillcolor="#e6f1f2", color="#0e7c86"];
-  F [label="1972\nTuskegee\nexposed", fillcolor="#fad7d2", color="#c0392b"];
-  G [label="1974\nNational Research\nAct", fillcolor="#dfe6ee", color="#475569"];
-  H [label="1979\nBelmont\nReport", fillcolor="#e6f1f2", color="#0e7c86", penwidth=2];
-
-  A -> B -> C -> D -> E -> F -> G -> H;
-}
-```
-
-# Oversight Today {.section-divider}
-
-## Two Kinds of Oversight
-
-- An [IRB]{.key-term} (Institutional Review Board) reviews research *before* it begins: are risks minimized, subjects fairly selected, consent adequate?
-- A clinical ethics committee works *during* care, advising on bedside conflicts: capacity, surrogates, end-of-life decisions, team disagreement.
-- Both are deliberately multidisciplinary. One person's conscience is an unreliable safeguard.
-- Hospital ethics committees spread after the 1976 **Karen Ann Quinlan** case. The 1962 Seattle **"God committee,"** which rationed dialysis, was a troubling forerunner.
-- The common thread is structural review: not "trust the good doctor" but "make the reasoning answerable to others."
-
-## How an IRB Thinks
-
-```{dot}
-//| fig-width: 10
-//| fig-height: 2.8
-//| fig-cap: "An IRB turns Belmont-style principles into review questions. Each gate reflects a lesson learned from earlier research abuses."
-digraph irb {
-  rankdir=LR;
-  bgcolor="transparent";
-  graph [nodesep=0.45, ranksep=0.65];
-  node [fontname="Inter", fontsize=10, margin="0.14,0.10"];
-  edge [color="#64748b", fontname="Inter", fontsize=9, arrowsize=0.7];
-
-  A [label="Protocol\nsubmitted", shape=box, style="rounded,filled",
-      fillcolor="#e6f1f2", color="#0e7c86"];
-  B [label="Scientific\nvalue?", shape=diamond, style=filled,
-      fillcolor="#f8fafc", color="#94a3b8"];
-  C [label="Risks\nminimized?", shape=diamond, style=filled,
-      fillcolor="#f8fafc", color="#94a3b8"];
-  D [label="Selection\nfair?", shape=diamond, style=filled,
-      fillcolor="#f8fafc", color="#94a3b8"];
-  E [label="Consent\nstrong enough?", shape=diamond, style=filled,
-      fillcolor="#f8fafc", color="#94a3b8"];
-  R [label="Revise or\nreject", shape=box, style="rounded,filled",
-      fillcolor="#fad7d2", color="#c0392b", fontcolor="#9d2f23"];
-  F [label="Approve and\nmonitor", shape=box, style="rounded,filled",
-      fillcolor="#cfe9ec", color="#0e7c86", fontcolor="#0e7c86", penwidth=2];
-
-  A -> B;
-  B -> R [label="no", color="#c0392b", fontcolor="#c0392b"];
-  B -> C [label="yes"];
-  C -> R [label="no", color="#c0392b", fontcolor="#c0392b"];
-  C -> D [label="yes"];
-  D -> R [label="no", color="#c0392b", fontcolor="#c0392b"];
-  D -> E [label="yes"];
-  E -> R [label="no", color="#c0392b", fontcolor="#c0392b"];
-  E -> F [label="yes", color="#0e7c86", fontcolor="#0e7c86"];
-}
-```
-
-## The Rulebook You Just Built
-
-| Scandal | What was missing | What it became |
-|---|---|---|
-| Carrie Buck (1927) | Your body is yours | The body-autonomy idea the law had skipped |
-| Nuremberg (1947) | The subject's free "yes" | **Voluntary consent** |
-| Willowbrook & Beecher (1956–66) | An outside check | **Independent review (IRBs)** |
-| Tuskegee (1932–72) | Honesty, treatment, fair selection | **Belmont: respect, beneficence, justice** |
-
-: Together, these are why research today requires documented consent and independent review.
 
 ## Wrapping Up Part A
 
 ::: {.recap}
-Medical ethics moved from professional paternalism toward explicit respect for persons because abuse made the older model impossible to defend. Nuremberg named consent. Willowbrook and Beecher showed abuse can look respectable. Tuskegee exposed racism, deception, and 40 years of institutional failure. Belmont turned these lessons into a framework that still governs research and echoes through bedside care. The same shift reshaped ordinary clinical ethics: the governing question moved from "What should the doctor do?" to "How should clinicians decide *with* patients?" That is where Part B begins.
+- For most of history, doctors decided and patients were not asked. That is **paternalism**.
+- Good intentions, respected people, and even the law can all go badly wrong.
+- **Nuremberg** gave us consent. **Willowbrook** and **Beecher** showed why someone outside must check. **Tuskegee** led to *Belmont*: respect, beneficence, justice.
+:::
+
+**Next, in Part B:** if "doctor knows best" is over, what should take its place?
+
+::: {.attribution}
+The doctor's bag is an AI-generated illustration.
 :::
 
 ## Review Questions
@@ -534,11 +546,13 @@ Do health systems and governments owe material repair for past medical abuses su
 
 :::
 
+:::: {.content-hidden when-format="revealjs"}
+
 ## Key Terms
 
 - **Paternalism** — overriding a person's choices for what is judged to be their own good.
 - **Eugenics** — the early-20th-century project of "improving" the population by controlling who reproduces; underwrote forced sterilization laws.
-- **Nuremberg Code (1947)** — the ten-point statement issued after the Nazi doctors' trial; first to require voluntary consent of the human subject.
+- **Nuremberg Code (1947)** — the ten-point statement issued after the Nazi doctors' trial; the first widely known international code to require voluntary consent.
 - **Declaration of Helsinki** — the World Medical Association's research-ethics statement (1964, repeatedly revised), addressing consent, risk, and obligations to subjects.
 - **Willowbrook hepatitis study** — research at a NY institution for children with intellectual disabilities, criticized for coerced consent and deliberate infection.
 - **Beecher's exposé (1966)** — Henry Beecher's *NEJM* article cataloguing 22 unethical studies in mainstream U.S. medicine.
@@ -546,6 +560,8 @@ Do health systems and governments owe material repair for past medical abuses su
 - **Belmont Report (1979)** — National Commission report naming the three principles of research ethics: respect for persons, beneficence, justice.
 - **IRB (Institutional Review Board)** — the committee that reviews and approves human-subjects research at an institution.
 - **Bioethics** — the field that emerged in the 1970s in response to these scandals and to new biomedical capacities.
+
+::::
 
 ## References
 

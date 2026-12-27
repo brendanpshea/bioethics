@@ -13,660 +13,599 @@ format:
     output-file: 01b-theories-slides.html
 ---
 
-## Before We Start
+## Two Cities, One Plague {.unnumbered .big}
 
-::: {.thought-question}
-Plague reached Sicily in the autumn of 1347 and the Italian mainland that winter, then moved north city by city. Florence and Milan both knew it was coming, and both already believed it travelled with the sick, their belongings, and travellers from infected towns.
+It is early 1348. A deadly plague is moving north through Italy, city by city. Two cities know it is coming.
 
-**Florence** did not act until the plague was already inside its walls, and could not enforce what it then ordered. It buried half its people, and possibly far more.
+::: {.principle-grid}
 
-**Milan** sealed its gates early. When plague appeared in three houses, the ruling archbishop had them walled up with the occupants still inside, the healthy along with the sick and the dead. Milan came through comparatively lightly.
+::: {.pg-card .pg-beneficence}
+[Florence waits]{.pg-name}
+[It acts after the plague is inside the walls, and cannot enforce its own rules. At least half the city dies.]{.pg-gloss}
+:::
 
-- You advise one of these cities before the plague arrives. Which policy do you adopt?
-- You live in Milan and wake with a fever. Do you tell anyone?
-- What would a good neighbor do, in either city?
+::: {.pg-card .pg-justice}
+[Milan shuts its gates]{.pg-name}
+[Plague appears in three houses. The ruler has them walled up with everyone inside, sick and healthy. Most of the city lives.]{.pg-gloss}
+:::
+
 :::
 
 ::: {.aside-note}
 **Sources and caveats.** The walling-up is Barbara Tuchman's account, which credits Archbishop Giovanni Visconti; she draws no causal conclusion from it, writing only that "whether or not owing to his promptitude, Milan escaped lightly in the roll of the dead" [@tuchman1978]. Milan's escape was noticed at the time: the Florentine chronicler Matteo Villani recorded that the pestilence took the whole peninsula "with the exception of Milan and some Alpine districts of northern Lombardy" [@gasquet1893]. How much of that was policy, and how much Milan's inland position and thinner sea trade, is unsettled. Florence was not idle, but it was late: its measures came in April 1348, after its first cases in March, and included a 500-lire fine on arrivals from Genoa and Pisa, a ban on selling the clothing of the sick, street clearing, and a magistracy with emergency powers [@henderson1992]. Estimates of Florentine mortality range from about half to four-fifths; the city's population is usually put near 110,000 before the plague and about 50,000 by 1351. Benedictow is the standard survey of the mortality evidence [@benedictow2021].
 :::
 
-## Three Kinds of Reason
+## You Advise the Next City {.ask .unnumbered}
 
-Each of those questions asks for a different kind of reason:
+::: {.thought-question}
+The plague will reach your city in a month. The rulers want your advice.
 
-- **How it turns out.** A policy is judged by its results, meaning how many people lived under it. Milan's death toll was lower than Florence's.
-- **What you owe.** Some acts are wrong whatever they achieve. Sealing healthy people into a house uses them to protect other people.
-- **Who you would be.** The question is what a decent person does. In Milan, warning your neighbors and shielding your own family pull in opposite directions.
+1. Would you do what Milan did? What would you say to a healthy person in one of those houses?
+2. Think back to 2020. Was there a COVID rule you thought went too far, or not far enough?
+:::
 
-The three do not always agree. Which kind of reason a case turns on is often disputed, and here the dispute starts with whether Milan's policy is the reason Milan survived.
+## Three Kinds of Reason {.unnumbered .big}
 
-## Bridge from Part A
+![](../images/objects/lenses.png){.nostretch width="250px" fig-align="center" fig-alt="Three magnifying lenses, one teal, one amber, and one gray"}
 
-In Part A we asked: *what* are the four principles, and how do you read a moral argument?  Part B asks:
+::: {.timeline-strip}
+::: {.tl-step}
+[How it turns out]{.tl-date}
+"Milan saved more people."
+:::
+::: {.tl-step}
+[What you owe people]{.tl-date}
+"You can't wall up healthy people. Ever."
+:::
+::: {.tl-step}
+[Who you are]{.tl-date}
+"What would a good neighbor do?"
+:::
+:::
 
-> **Where do the principles come from — and how do we weigh them when they conflict?**
+You probably used at least one of these. An **ethical theory** takes one kind of reason and follows it all the way.
 
+::: {.aside-note}
+In Milan, a good neighbor is pulled two ways: warn the street, or protect the family inside the house. And the first kind of reason depends on a fact that is not settled, namely whether Milan's policy is why Milan survived.
+:::
+
+## Today's Question {.unnumbered}
+
+**When principles collide, what tells us which one should win?**
 
 ::: {.learning-outcomes}
 By the end of Part B, you will be able to:
 
-- State the core commitment of utilitarian, Kantian, and character/tradition ethics (virtue, care, Confucian, natural law)
-- Explain how each grounds or prioritizes the four principles differently
-- Trace one contemporary debate — Singer versus O'Neill and Kamm — across global obligation, animals, and the end of life
-- Apply at least two lenses to one clinical case and show they diverge
+- Look at a case through three lenses: **outcomes**, **duties**, and **character**
+- Say what each lens sees well, and what it can miss
+- Use two lenses on one case and show where they disagree
 :::
-
-# Why Theory? {.section-divider}
-
-The four principles tell you *what* to weigh. Theories tell you *how.*
-
-## What Theories Do
-
-The four principles — autonomy, beneficence, non-maleficence, justice — give us a shared vocabulary. But they do not, by themselves, tell us which principle to prioritize when they conflict [@beauchamp2019].
-
-Ethical theories fill that gap. Think of them as **lenses**:
-
-- Each focuses on something real
-- Each has blind spots
-- No single lens sees everything
-
-We will use these lenses throughout the course — not to pick a winner, but to see more of the problem.
-
-## A Roadmap
-
-| Lens | Core question | Key figures |
-|---|---|---|
-| **Utilitarianism** | What produces the best outcomes for all affected? | Bentham, Mill; Singer |
-| **Kantian ethics** | What do we owe persons, regardless of outcome? | Kant; O'Neill, Kamm |
-| **Character & traditions** | What kind of person, relationship, and community is good? | Aristotle; Gilligan/Held, Confucius, Aquinas |
-
-The four principles are the shared backdrop all of these lenses interpret — differently.
 
 ::: {.aside-note}
-These four theories reappear in almost every chapter that follows. Abortion, end of life, justice — each one sets them pulling in different directions. Noticing *which* theory is doing the work in an argument is half of reading it well.
+Part A gave you the four principles. They name what matters, but they do not say which one wins when they pull apart [@beauchamp2019]. Theories try to answer that. We will not pick a winner. These three lenses come back in almost every later chapter, and spotting *which* one an argument is using is half of reading it well.
 :::
 
-# Utilitarianism {.section-divider}
+# Outcomes {.section-divider}
 
-*The right action produces the greatest good for the greatest number.*
+![](../images/objects/lens-outcomes.png){.divider-lens .nostretch fig-alt="A teal magnifying lens"}
 
-## Mill States the Principle
+What will help the most?
+
+## Count Everyone, Then Add It Up
 
 :::: {.columns}
+::: {.column width="70%"}
+[Utilitarianism]{.key-term} says the right act is the one that does the **most good** for everyone it affects.
 
-::: {.column width="74%"}
+- Only results count.
+- Everyone counts the same: you, your family, a stranger.
+- "Good" means happiness, or people getting what they want.
+
 ::: {.quote-card}
-> "The creed which accepts as the foundation of morals, Utility, or the Greatest Happiness Principle, holds that actions are right in proportion as they tend to promote happiness, wrong as they tend to produce the reverse of happiness. By happiness is intended pleasure, and the absence of pain; by unhappiness, pain, and the privation of pleasure."
+> "[A]ctions are right in proportion as they tend to promote happiness."
 
 ::: {.attribution}
 J. S. Mill, *Utilitarianism* (1863) [@mill1863]
 :::
 :::
 :::
+::: {.column width="30%"}
+::: {.portrait}
+![](../images/mill.jpg){fig-alt="Photograph of John Stuart Mill"}
 
-::: {.column width="24%"}
-![John Stuart Mill](../images/mill.jpg){width="100%" fig-alt="Photograph of John Stuart Mill"}
+John Stuart Mill
 :::
-
+:::
 ::::
-
-## The Greatest Happiness Principle
-
-:::: {.columns}
-
-::: {.column width="72%"}
-Utilitarianism judges actions entirely by their **consequences**:
-
-- What matters is **welfare** — happiness, well-being, the absence of suffering
-- All individuals count equally; no one gets extra weight
-- The morally required action is the one that **maximizes** total welfare
-
-Bentham called this the **hedonic calculus** — weigh the pleasures and pains produced, add them up, choose the highest score [@bentham1789].
-:::
-
-::: {.column width="26%"}
-![Jeremy Bentham](../images/bentham.jpg){width="100%" fig-alt="Portrait of Jeremy Bentham"}
-:::
-
-::::
-
-## Utilitarianism and the Four Principles
-
-[Beneficence]{.pill .pill-beneficence} is central — acting to maximize welfare just *is* acting beneficently.
-
-[Justice]{.pill .pill-justice} emerges from **impartiality**: each person counts as one, so unfair distributions that reduce total welfare are wrong.
-
-[Autonomy]{.pill .pill-autonomy} is valued **instrumentally** — respecting autonomy usually maximizes welfare — but can be overridden when it doesn't.
-
-[Non-Maleficence]{.pill .pill-nonmal} is captured under the harm side of the ledger.
-
-::: {.callout-note}
-**The tension.** A strict utilitarian could justify deceiving a patient if the deception produces better outcomes. Most clinicians resist this — which is why other theories matter.
-:::
-
-:::: {.content-hidden when-format="revealjs"}
-
-## Utilitarianism: Weighing Harms and Benefits
-
-```{dot}
-//| fig-width: 8.5
-//| fig-height: 2.5
-//| fig-cap: "Utilitarian decision procedure: for each option, estimate the probability and magnitude of every likely outcome (benefits and harms), sum the weighted results, and choose the option with the highest overall expected benefit."
-digraph util {
-  rankdir=LR;
-  bgcolor="transparent";
-  graph [nodesep=0.35, ranksep=0.65];
-  node [fontname="Inter", fontsize=11, style="rounded,filled", color="#94a3b8",
-        fillcolor="#f8fafc", margin="0.14,0.10", shape=box];
-  edge [color="#64748b", fontname="Inter", fontsize=10, arrowsize=0.65];
-
-  Q  [label="Which option produces\nbetter expected outcomes?",
-      fillcolor="#e6f1f2", color="#0e7c86"];
-
-  A  [label="Drug A\n(aggressive)", fillcolor="#fce9d6", color="#b07d1a"];
-  B  [label="Drug B\n(conservative)", fillcolor="#dfe6ee", color="#475569"];
-
-  EA [label="Recovery: likely, benefit large\nSide effects: unlikely, harm serious\n→ Weighted benefit: HIGH",
-      fillcolor="#e6f1f2", color="#0e7c86", fontcolor="#0e7c86"];
-  EB [label="Recovery: possible, benefit moderate\nSide effects: likely, harm minor\n→ Weighted benefit: MODERATE",
-      fillcolor="#f8fafc", color="#94a3b8"];
-
-  R  [label="Prescribe Drug A\n(higher weighted benefit)",
-      fillcolor="#cfe9ec", color="#0e7c86", fontcolor="#0e7c86", penwidth=2];
-
-  Q -> A;
-  Q -> B;
-  A -> EA;
-  B -> EB;
-  EA -> R [color="#0e7c86", penwidth=1.5];
-  EB -> R;
-
-  {rank=same; A; B}
-  {rank=same; EA; EB}
-}
-```
-
-::::
-
-## Thought Question
-
-::: {.thought-question}
-A city has 10 ventilators and 15 patients who need one to survive. Five of the fifteen have a much higher probability of surviving with ventilator support.
-
-A utilitarian protocol would allocate ventilators to maximize lives saved — which likely means the five highest-probability patients get priority.
-
-- Is that fair to the other ten, who must compete for the five machines left?
-- Does it matter *why* some patients have lower survival odds — age, disability, underlying illness?
-- What would the principle of justice say that utilitarianism might miss?
-:::
-
-## After You've Discussed
-
-::: {.callout-note}
-**The utilitarian reply.** A sophisticated utilitarian can say: the protocol maximizes welfare across the *group*, which is what justice requires. 
-
-**The critique** is that it treats some lives as worth less, and that the reasons behind lower survival odds (disability, chronic illness) are often tied to existing inequities. We will return to this when we take up public health ethics and the just allocation of care.
-:::
-
-# Utilitarianism in Practice: Peter Singer {.section-divider}
-
-## Utilitarianism, Followed All the Way
-
-- Peter Singer is the most influential living utilitarian, known for following the theory's logic wherever it leads [@singer_practical].
-- He defends [preference utilitarianism]{.key-term}: an act is right if it best satisfies the preferences of everyone affected, counted impartially. (He has since moved toward the classical view that what matters is happiness.)
-- His master rule is the [principle of equal consideration of interests]{.key-term}: like interests get equal weight no matter whose they are.
-- Impartiality is literal — your interests get no extra weight for being *yours*, your family's, your country's, or your species'.
-- This makes the theory powerful *and* uncomfortable: it generates strong, sometimes radical, real-world obligations.
-
-## Singer on Global Obligations
-
-::: {.context-box}
-**The drowning child.** You pass a shallow pond where a small child is drowning. Wading in ruins your expensive shoes — obviously you must save her. Singer asks: why is a child dying of a preventable disease overseas any different? [@singer_famine]
-:::
-
-- His principle: if we can prevent something very bad **without sacrificing anything of comparable importance**, we must — and distance does not change that.
-- It launched the **effective altruism** movement: give substantially, where each dollar does the most good.
-- The standard pushback is the **demandingness objection** — strictly applied, it seems to require giving until you are nearly as badly off as those you help.
-
-## Singer on Animals
-
-- In *Animal Liberation* (1975), Singer extended equal consideration beyond our own species [@singer_animal].
-- The morally relevant feature is **sentience** — the capacity to suffer — not intelligence, language, or species.
-- Giving humans' interests automatic priority over animals' like interests is [speciesism]{.key-term}, which he argues is, in form, like racism or sexism.
-- This is *not* the claim that animals and humans are equal in all respects — only that comparable suffering deserves comparable weight.
-- On these grounds he judges factory farming and much animal research to be vast, unjustified harm.
-
-## Singer at the Edges of Life
-
-- Singer separates being **biologically human** from being a [person]{.key-term} — a self-aware being with preferences about its own future.
-- The wrongness of killing then tracks personhood and preferences, not species membership by itself.
-- So he holds **abortion** permissible (an early fetus is not yet a person) and defends **voluntary euthanasia**.
-- Most controversially, he argues that for some severely impaired newborns, ending life may be permissible, given the suffering that is likely to characterize these lives.
 
 ::: {.aside-note}
-Singer matters precisely because he refuses to stop where intuition gets uncomfortable. This is the hinge of the chapter: the next section asks whether "follow the calculation wherever it leads" is the right method at all.
+Utilitarianism is the best-known kind of [consequentialism]{.key-term}, the family of theories that judge acts by their results. Jeremy Bentham, who came before Mill, imagined a "hedonic calculus": list the pleasures and pains an act will cause, add them up, and choose the highest score [@bentham1789].
 :::
 
-# Kantian Ethics {.section-divider}
+## Five Machines, Ten Patients
 
-*Act from duty — treat persons always as ends, never merely as means.*
+Ten patients will die without a ventilator. You have five.
 
-## Kant
+![](../images/ventilators_two_rules.svg){width="92%" fig-align="center" fig-alt="Ten patients, five with good odds and five with poor odds. If the five machines go to those with the best odds, four people live. If names are drawn from a hat, two or three live."}
 
-::: {.columns}
+A utilitarian picks the top row. It saves more people.
 
-::: {.column width="42%"}
-![Immanuel Kant](../images/kant.jpg){width="80%" fig-alt="Painted portrait of Immanuel Kant"}
+::: {.aside-note}
+The numbers are made up for the example. With a machine, eight in ten of the "good odds" patients live, and two in ten of the "poor odds" patients do. Without one, nobody lives. Drawing names saves 2.5 people on average.
 :::
 
-::: {.column width="55%"}
-**Immanuel Kant (1724–1804)** argued that morality is grounded in **reason**, not consequences.
-
-The key test is his [Categorical Imperative]{.key-term} — a rule for whether an action is morally permissible, applied *before* you look at outcomes.
-:::
-
-::::
-
-## The Humanity Formulation
-
-The most clinically relevant form of the Categorical Imperative [@kant1785]:
-
-::: {.quote-card}
-> "Now I say: man and generally any rational being exists as an end in himself, not merely as a means to be arbitrarily used by this or that will.… So act as to treat humanity, whether in thine own person or in that of any other, in every case as an end withal, never as means only."
-
-::: {.attribution}
-Kant, *Groundwork of the Metaphysic of Morals* (1785), trans. T. K. Abbott [@kant1785]
-:::
-:::
-
-## What the Formula Demands
-
-- Every person has **dignity** — an unconditional worth that cannot be weighed against anyone else's benefit.
-- To deceive, manipulate, or coerce a patient is to use them as a *mere means*, even when the outcome is good.
-- **Informed consent** is therefore not mere policy or paperwork; it is a direct moral requirement.
-- A competent patient may decline what is medically best, because respect does not depend on agreeing with the choice.
-- The duty has a limit: where rational agency is genuinely impaired, treating someone as an end can require *protecting* them, not only deferring to them.
-
-## Kantian Ethics and the Four Principles
-
-[Autonomy]{.pill .pill-autonomy} is Kant's **central** principle — respecting autonomy is what it means to treat persons as ends.
-
-[Non-Maleficence]{.pill .pill-nonmal} reflects the duty not to harm persons who have inherent dignity.
-
-[Beneficence]{.pill .pill-beneficence} is a genuine duty, but cannot override autonomy — benefiting someone by deceiving them is still wrong.
-
-[Justice]{.pill .pill-justice} flows from treating persons equally as ends — no one's dignity is worth more than another's.
-
-::: {.callout-note}
-**Contrast with utilitarianism.** Kant would say: you must never lie to the Jehovah's Witness patient about her prognosis to get her to consent, *even if* lying would save her life.
-:::
-
-## Kantian Ethics: Perfect and Imperfect Duties
-
-```{dot}
-//| fig-width: 9.5
-//| fig-height: 2.8
-//| fig-cap: "Perfect duties (amber, from the humanity principle) are absolute constraints checked first — any violation makes the action impermissible. The imperfect duty to benefit the patient comes after: it must be fulfilled in some form, but the clinician has latitude in how."
-digraph kant {
-  rankdir=LR;
-  bgcolor="transparent";
-  graph [nodesep=0.5, ranksep=0.65];
-  node [fontname="Inter", fontsize=11, margin="0.13,0.10"];
-  edge [color="#64748b", fontname="Inter", fontsize=10, arrowsize=0.65];
-
-  A  [label="Proposed clinical action\n(e.g., withhold\nbad news to spare distress)",
-      shape=box, style="rounded,filled", fillcolor="#e6f1f2", color="#0e7c86"];
-
-  Q  [label="Perfect duties\n(humanity principle):\nRespect autonomy?\nAvoid harm?\nTreat justly?",
-      shape=diamond, style=filled, fillcolor="#fff3cd", color="#b07d1a", fontsize=10];
-
-  W  [label="IMPERMISSIBLE\nPatient treated as\nmere means",
-      shape=box, style="rounded,filled", fillcolor="#fad7d2",
-      color="#c0392b", fontcolor="#9d2f23", penwidth=2];
-
-  Imp [label="Imperfect duty:\nbenefit / aid the patient\n(must be fulfilled;\nhow is flexible)",
-       shape=box, style="rounded,filled", fillcolor="#fce9d6", color="#b07d1a"];
-
-  How [label="Deliberate:\nhow to best fulfill\nthis duty here",
-       shape=box, style="rounded,filled", fillcolor="#dfe6ee", color="#475569"];
-
-  Act [label="ACT\n(latitude in method,\ntiming, approach)",
-       shape=box, style="rounded,filled",
-       fillcolor="#e6f1f2", color="#0e7c86", fontcolor="#0e7c86", penwidth=2];
-
-  A   -> Q;
-  Q   -> W   [label="Any violated", color="#c0392b", fontcolor="#c0392b"];
-  Q   -> Imp [label="All pass"];
-  Imp -> How;
-  How -> Act;
-
-  {rank=same; Q; W}
-}
-```
-
-## Thought Question
+## Who Gets the Machine? {.ask}
 
 ::: {.thought-question}
-A patient with severe depression has been refusing an antidepressant. His psychiatrist suspects the refusal is itself a symptom of the illness — that his depression is preventing him from appreciating how treatment could help him.
+Many of the "poor odds" patients have a disability or a long-term illness. Some never had good health care.
 
-- Does the Kantian view help here — or complicate it?
-- When, if ever, does treating the illness require overriding the patient's expressed wishes?
-- How is this different from the Jehovah's Witness case?
+1. Best odds, first come, or names from a hat: which rule would you want if you did not know which patient you were?
+2. Your brother has poor odds. Does that change your answer? Should it?
 :::
 
-## After You've Discussed
+## The Child in the Pond {.big}
 
-::: {.callout-note}
-**The Kantian tension.** Kant's framework requires that the patient be capable of rational self-governance for autonomy to apply fully. If the illness itself impairs that capacity, overriding expressed wishes *may* be consistent with treating him as an end — but this reasoning can also be abused to justify paternalism. 
+Philosopher **Peter Singer** asks you to compare two children [@singer_famine].
 
-**Decision-making capacity assessment** is how clinical ethics tries to hold this line carefully. 
+::: {.principle-grid}
+
+::: {.pg-card .pg-autonomy}
+[A child in front of you]{.pg-name}
+[She is drowning in a shallow pond. Saving her will ruin your expensive shoes. Of course you wade in.]{.pg-gloss}
+:::
+
+::: {.pg-card .pg-justice}
+[A child far away]{.pg-name}
+[He is dying of a disease that is cheap to prevent. Helping him costs about the same as the shoes.]{.pg-gloss}
+:::
 
 :::
 
-# The Nonconsequentialist Reply {.section-divider}
+Singer says distance makes no difference. If you must save the first child, you must help the second.
 
-## Answering Singer
-
-- If Singer is utilitarianism with the gloves off, the Kantian tradition is the main reply.
-- The **separateness of persons**: people are not interchangeable vessels of welfare, so a serious harm to one is not cancelled by benefits to others.
-- Morality includes **constraints**: using, deceiving, or killing an innocent person can be wrong *even when* it would maximize good.
-- **Doing vs. allowing**: actively harming someone differs from failing to benefit a stranger — so the "distance and numbers don't matter" move is contested.
-- The reply is not "ignore consequences"; it is "consequences are not the *only* moral currency."
-
-## Kantian Ethics and "Just Sign Here"
-
-- A utilitarian can accept a rushed or spun consent if the outcome is good; a Kantian cannot.
-- Treating a patient as an *end* means the consent process must be one a reasonable person could actually trust [@oneill_autonomy].
-- That rules out manipulation, euphemism, and "technically true" disclosure — even when they would steer the patient toward the better outcome.
-- It shifts the question from "did they sign?" to "did we give them what they would need to decide for themselves?"
-- Practical upshot: honest disclosure and trustworthy institutions are obligations, not customer service.
-
-## Why You Can't Harvest One to Save Five
-
-- Five patients will die without organs; one healthy person in the waiting room is a match — the arithmetic says harvest.
-- Kantian ethics says no, flatly: a person is not a resource, even when the numbers are overwhelming [@kamm_bioethical].
-- *How* a harm comes about matters — **intending** a death differs from **foreseeing** it, which is why pain relief that may shorten life can still be permissible.
-- You also have **prerogatives**: you need not sacrifice everything to maximize good, so Singer's unlimited demand is rejected.
-- The bedside payoff: some lines — deceiving, using, or killing a patient — hold even when crossing them would help more people.
-
-## Singer vs. Kantian Ethics, Side by Side
-
-| Issue | Singer (preference utilitarian) | Kantian ethics (constraints, dignity) |
-|---|---|---|
-| **Global poverty** | Strong duty to give; distance irrelevant; very demanding | A real but bounded duty to aid; owed first to particular others |
-| **Animals** | Equal consideration of like interests; speciesism is a bias | Treatment is still constrained, but duties often track rational agency |
-| **End of life** | Personhood and preferences decide; voluntary euthanasia permissible | Persons have dignity; you may not use or kill a person for net benefit |
-| **Method** | Sum the interests, choose the maximum | Apply constraints first; numbers do not settle everything |
-
-Same cases, different moral currency — which is why we keep both lenses on the table.
-
-# Character & Traditions {.section-divider}
-
-*The third lens: not "what rule?" or "what calculation?" but "what kind of person, relationship, and community is good?"*
-
-## One Family, Four Traditions
-
-These traditions judge the *agent and the relationship*, not only the isolated act — but they differ sharply:
-
-- **Aristotelian virtue ethics** — flourishing through stable, cultivated traits of character.
-- **Care ethics** — morality begins in concrete, dependent relationships; even Beauchamp and Childress list *care* among the focal virtues [@beauchamp2019].
-- **Confucian ethics** — the self is constituted by roles and relationships, refined through lifelong practice [@fan_confucian].
-- **Natural law** — reason discerns the basic human goods every life needs, and the duty to pursue them [@gomezlobo_naturallaw].
-
-## Aristotle and Eudaimonia
-
-::: {.columns}
-
-::: {.column width="42%"}
-![Aristotle](../images/aristotle.jpg){width="80%" fig-alt="Marble bust of Aristotle"}
+::: {.aside-note}
+Singer's rule: if we can prevent something very bad without giving up anything of comparable importance, we ought to do it. The idea helped launch the **effective altruism** movement, which asks where each dollar does the most good. The usual objection is that the rule asks too much. Taken strictly, it seems to require giving until you are nearly as badly off as the people you help. This is called the **demandingness objection**.
 :::
 
-::: {.column width="55%"}
-Aristotle asked not "what should I do?" but "what kind of person should I be?" [@aristotle_ne]
+## Your Shoes, Their Lives {.ask}
 
-[Eudaimonia]{.key-term} — often translated *flourishing* — is the goal of human life: living and acting in accordance with the virtues of a fully developed human being.
-
-A virtue is a **stable character trait** — developed through practice — that reliably disposes a person to act and feel well.
+::: {.thought-question}
+1. Think of the last time you gave money, time, or blood to someone you didn't know. What got you to do it?
+2. Is there a real difference between the two children, or does it only *feel* different?
 :::
 
+## Singer Follows the Math {.big}
+
+Singer's main rule is [equal consideration of interests]{.key-term}: the same pain counts the same, no matter whose it is.
+
+| Question | Where it leads him |
+|---|---|
+| **Animals** | They can suffer, so their suffering counts. Ignoring it is [speciesism]{.key-term}. |
+| **Ending life** | What matters is whether a being can want a future, not whether it is human. |
+| **You and yours** | Your family's interests get no extra weight. |
+
+Where do you get off this train?
+
+::: {.aside-note}
+Singer is the best-known living utilitarian [@singer_practical]. For most of his career he defended [preference utilitarianism]{.key-term}, on which an act is right if it best satisfies the preferences of everyone affected. He has since moved toward the older view that what matters is happiness.
+
+**Animals.** In *Animal Liberation* (1975) he argued that what gives a being moral standing is **sentience**, the ability to suffer, and not intelligence, language, or species [@singer_animal]. He compares speciesism to racism and sexism. He does not say that humans and animals are equal in every way, only that similar suffering deserves similar weight. On these grounds he condemns factory farming and much animal research.
+
+**The edges of life.** Singer separates being biologically human from being a [person]{.key-term}, a self-aware being with preferences about its own future. He holds that abortion is permissible and defends voluntary euthanasia. Most controversially, he argues that ending the life of some severely impaired newborns may be permissible. Many disability advocates have objected strongly, and Chapter 11 takes up their reasons.
+:::
+
+## What This Lens Shows {.lens-view}
+
+:::: {.columns}
+::: {.column width="28%"}
+![](../images/objects/lens-outcomes.png){.nostretch fig-alt="A teal magnifying lens"}
+:::
+::: {.column width="72%"}
+::: {.principle-grid}
+::: {.pg-card .pg-autonomy}
+[It sees]{.pg-name}
+[Everyone affected, including people who are not in the room. It is why we count lives in a pandemic.]{.pg-gloss}
+:::
+::: {.pg-card .pg-nonmal}
+[It can miss]{.pg-name}
+[The one person who pays for everyone else. If a lie would do more good, why not lie?]{.pg-gloss}
+:::
+:::
+:::
 ::::
 
-## The Virtues of the Good Nurse
+**Of the four principles,** it leans on [Beneficence]{.pill .pill-beneficence}. It respects choices because doing so *usually* works out best.
 
-Virtue ethics is especially useful in professional ethics, because professions define **role-specific excellences**.
+# Duties {.section-divider}
 
-The ANA Code of Ethics (2015, revised in 2025) [@ana2015] describes the good nurse as someone who embodies:
+![](../images/objects/lens-duties.png){.divider-lens .nostretch fig-alt="An amber magnifying lens"}
 
-- **Compassion** — genuine concern for the patient's suffering
-- **Integrity** — consistency between values and actions, even under pressure
-- **Fidelity** — keeping commitments made to patients and profession
-- **Practical wisdom** (*phronesis*) — knowing how to apply general principles to particular situations
+What do we owe each person?
 
-These are not policies. They are traits you develop by practicing them.
+## A Person Is Not a Tool
 
-## Virtue Ethics and the Four Principles
+:::: {.columns}
+::: {.column width="70%"}
+For **Immanuel Kant**, some acts are wrong even when they turn out well. This kind of theory is called [deontology]{.key-term}.
 
-Virtue ethics asks: what would a *person of good character* do in this situation?
+His basic rule is the [Categorical Imperative]{.key-term}. It has no "if" in it: you must follow it whatever you happen to want.
 
-[Beneficence]{.pill .pill-beneficence} — the virtuous clinician genuinely *cares* about the patient's good, not just follows protocols.
+::: {.quote-card}
+> "So act as to treat humanity … in every case as an end withal, never as means only."
 
-[Non-Maleficence]{.pill .pill-nonmal} — integrity means honesty about what you can and cannot do.
+::: {.attribution}
+Kant, *Groundwork* (1785), trans. Abbott [@kant1785]
+:::
+:::
 
-[Autonomy]{.pill .pill-autonomy} — respect for persons flows from compassion and fidelity, not just rules.
+In plain words: **never treat a person as just a tool.**
+:::
+::: {.column width="30%"}
+::: {.portrait}
+![](../images/kant.jpg){fig-alt="Painted portrait of Immanuel Kant"}
 
-[Justice]{.pill .pill-justice} — fairness requires the virtue of impartiality even toward patients you find difficult.
+Immanuel Kant
+:::
+:::
+::::
+
+::: {.aside-note}
+The full sentence reads: "So act as to treat humanity, whether in thine own person or in that of any other, in every case as an end withal, never as means only."
+
+Kant stated the Categorical Imperative in more than one way. Another version asks whether you could want everyone to act on your rule. "I will lie when it helps me" fails, because if everyone did it nobody would believe anyone, and the lie would stop working.
+
+Kant held that every person has **dignity**, a worth that cannot be traded for anyone else's benefit. He also separated **perfect duties**, which must always be kept (do not deceive, do not use people), from **imperfect duties**, which leave room for judgment about when and how (help others, develop your talents).
+:::
+
+## Using Someone, or *Just* Using Them {.big}
+
+We use each other all day. Kant's rule is about the word **only**.
+
+::: {.principle-grid}
+
+::: {.pg-card .pg-autonomy}
+[Fine]{.pg-name}
+[You rely on a nurse to start your IV. The nurse agreed to the job and is paid for it.]{.pg-gloss}
+:::
+
+::: {.pg-card .pg-nonmal}
+[Not fine]{.pg-name}
+[A student practices IVs on a sedated patient. Nobody asked the patient.]{.pg-gloss}
+:::
+
+:::
+
+The difference is whether the person could say **yes or no**. For a Kantian, that is the real point of [informed consent]{.key-term}. The form is just paper.
+
+::: {.aside-note}
+A utilitarian can live with a rushed or one-sided consent talk if the result is good. A Kantian cannot. Onora O'Neill argues that respecting patients means giving them good reason to trust what they are told [@oneill_autonomy]. That rules out pressure, soft words that hide the truth, and statements that are "technically true." The question shifts from "Did they sign?" to "Did we give them what they needed to decide?"
+:::
+
+## A Lie That Would Help {.ask}
+
+::: {.thought-question}
+Remember the woman with the card in her wallet. Suppose she is awake, and you could save her with one lie: "This isn't blood."
+
+1. Would you tell it? Would you ever tell her afterward?
+2. Has anyone lied to you for your own good? How did you feel when you found out?
+:::
+
+## Five Patients, One Visitor
+
+![](../images/five_patients_one_visitor.svg){width="90%" fig-align="center" fig-alt="Five people who need a heart, lungs, a liver, and two kidneys, and one healthy visitor who is a match for all five"}
+
+The math says five is more than one. Almost nobody thinks the visitor should be killed. Kantians say why:
+
+- **People are separate.** A gain for five does not cancel the harm to one.
+- **Killing is not the same as failing to save.**
+- **Some lines hold,** even when crossing them would help more people.
+
+::: {.aside-note}
+These lines are often called **constraints**, and philosophers such as Frances Kamm have worked out in detail where they fall [@kamm_bioethical]. Two more ideas belong here. *Aiming* at a death is different from *foreseeing* one, which returns below under double effect. And you have some room to live your own life: you do not have to give up everything to do the most good, so Singer's demand has a limit.
+
+A utilitarian has a reply. If hospitals killed visitors, everyone would stop going to hospitals, and far more people would die. Is that the real reason it is wrong?
+:::
+
+## When the Illness Says No {.ask}
+
+::: {.thought-question}
+A man with severe depression refuses medicine. His doctor thinks the refusal *is* the depression talking.
+
+1. Does respecting him mean taking his "no," or treating the illness that may be saying it?
+2. How would you tell a sad choice from a sick one? Who should get to decide that?
+:::
+
+::: {.aside-note}
+Kant's idea of respect depends on a person being able to reason about their own life. If illness takes that away, protecting someone may be a way of respecting them. The same argument can also be abused to override anyone we disagree with. Doctors use a **capacity assessment** to try to hold that line, and Lecture 2B shows how it works.
+:::
+
+## What This Lens Shows {.lens-view}
+
+:::: {.columns}
+::: {.column width="28%"}
+![](../images/objects/lens-duties.png){.nostretch fig-alt="An amber magnifying lens"}
+:::
+::: {.column width="72%"}
+::: {.principle-grid}
+::: {.pg-card .pg-autonomy}
+[It sees]{.pg-name}
+[The one person who must not be sacrificed, lied to, or used, even for a good cause.]{.pg-gloss}
+:::
+::: {.pg-card .pg-nonmal}
+[It can miss]{.pg-name}
+[What to do when two duties clash. And how much is lost when we refuse to count.]{.pg-gloss}
+:::
+:::
+:::
+::::
+
+**Of the four principles,** it leans on [Autonomy]{.pill .pill-autonomy}. Helping someone never makes it all right to deceive them.
 
 :::: {.content-hidden when-format="revealjs"}
 
-## Virtue Ethics: The Cycle of Character Development
+### Singer and the Kantians, side by side
+
+| Issue | Singer (outcomes) | Kantian ethics (duties) |
+|---|---|---|
+| **Global poverty** | A strong duty to give. Distance does not matter. Very demanding. | A real duty to help, but one with limits. |
+| **Animals** | Similar suffering gets similar weight. | Cruelty is wrong, but the strongest duties are owed to beings who can reason. |
+| **End of life** | What matters is personhood and preferences. Voluntary euthanasia can be right. | Persons have dignity. You may not kill one for a net benefit. |
+| **Method** | Add up the interests and choose the most good. | Check the limits first. Numbers do not settle everything. |
+
+::::
+
+# Character {.section-divider}
+
+![](../images/objects/lens-character.png){.divider-lens .nostretch fig-alt="A gray magnifying lens"}
+
+What would a good person do here?
+
+## The Best One You Ever Had {.ask}
+
+::: {.thought-question}
+Think of the best nurse, teacher, coach, or boss you have ever had.
+
+1. What did they do that no rule told them to do?
+2. Can that be taught? Or are some people just like that?
+:::
+
+## You Become What You Practice
+
+:::: {.columns}
+::: {.column width="68%"}
+**Aristotle** started with a different question. Not "What should I do?" but **"What kind of person should I be?"** [@aristotle_ne]
+
+- A **virtue** is a stable character trait, like courage or honesty.
+- You get it the way you get good at a sport: by doing it.
+- The goal is [eudaimonia]{.key-term}, or *flourishing*: a human life that goes well.
+
+This approach is called [virtue ethics]{.key-term}.
+:::
+::: {.column width="32%"}
+::: {.portrait}
+![](../images/aristotle.jpg){fig-alt="Marble bust of Aristotle"}
+
+Aristotle
+:::
+:::
+::::
+
+## Who Do You Want at 3 a.m.? {.big}
+
+Nursing's own code of ethics talks about character, not just rules [@ana2015].
+
+::: {.principle-grid}
+
+::: {.pg-card .pg-nonmal}
+[Compassion]{.pg-name}
+[Notices you are scared, and sits down.]{.pg-gloss}
+:::
+
+::: {.pg-card .pg-autonomy}
+[Integrity]{.pg-name}
+[Reports their own mistake, even if nobody saw it.]{.pg-gloss}
+:::
+
+::: {.pg-card .pg-beneficence}
+[Fidelity]{.pg-name}
+[Said "I'll be back at four," and comes back at four.]{.pg-gloss}
+:::
+
+::: {.pg-card .pg-justice}
+[Practical wisdom]{.pg-name}
+[Knows when the usual rule does not fit this patient.]{.pg-gloss}
+:::
+
+:::
+
+::: {.aside-note}
+Aristotle's word for practical wisdom is *phronesis*. It is the skill of seeing what a general principle asks for in this particular situation. The ANA code was revised in 2025.
+:::
+
+## Start With the Relationship
+
+:::: {.columns}
+::: {.column width="68%"}
+In 1982, psychologist **Carol Gilligan** said moral theory had left out a voice: people who ask not "What is the rule?" but **"Who needs me, and what do they need?"** [@gilligan1982]
+
+- [Care ethics]{.key-term} starts from real relationships, where one person depends on another.
+- Most of us have been the one who needs care. Most of us will be again.
+- **The risk:** a caring relationship can also be a controlling one.
+:::
+::: {.column width="32%"}
+::: {.portrait}
+![](../images/gilligan.jpg){fig-alt="Photograph of Carol Gilligan"}
+
+Carol Gilligan
+:::
+:::
+::::
+
+::: {.aside-note}
+Gilligan wrote that "the moral problem arises from conflicting responsibilities rather than from competing rights." Philosopher Virginia Held later built this into a full theory in which relationships and dependency come first [@held2006]. Because relationships can be unfair, many care ethicists say care still needs justice alongside it.
+:::
+
+## "Please Don't Tell My Mother"
+
+:::: {.columns}
+::: {.column width="74%"}
+::: {.voices .stacked}
+::: {.voice}
+[Her son]{.voice-who}
+"Don't tell her it's cancer. Tell me. This is ours to carry, not hers."
+:::
+::: {.voice .other}
+[Her doctor]{.voice-who}
+"She asked me this morning what the scan showed."
+:::
+:::
+
+In **Confucian** ethics you are always someone's child, parent, or neighbor. The son is not being bossy. He is doing what a good son does [@fan_confucian].
+:::
+::: {.column width="26%"}
+::: {.portrait}
+![](../images/confucius.jpg){fig-alt="Stone rubbing of a standing portrait of Confucius"}
+
+Confucius
+:::
+:::
+::::
+
+::: {.aside-note}
+Three Confucian ideas are at work. ***Ren*** is deep concern for other people. ***Li*** is showing that concern in the way that fits the relationship. ***Xiao*** (filial piety) is what children owe their parents. In many families the family, and not the patient alone, makes medical decisions. This challenges the usual Western picture of consent. It does not mean that every family from a Confucian culture wants the same thing, so the first step is to ask the patient how *she* wants decisions made.
+:::
+
+## Who Hears the News First? {.ask}
+
+::: {.thought-question}
+1. In your family, who would hear bad medical news first? Who would be kept in the dark?
+2. She asked, and her son begged. What should the doctor say to her this afternoon?
+:::
+
+## What You Aim At
 
 ```{dot}
 //| fig-width: 9
-//| fig-height: 2.4
-//| fig-cap: "Virtue ethics is developmental — good character is built through repeated intentional action, not rule-following. The dashed return edge marks the cycle: over time, virtuous action becomes more natural and less effortful."
-digraph virtue {
-  rankdir=LR;
-  bgcolor="transparent";
-  graph [nodesep=0.4, ranksep=0.55];
-  node [fontname="Inter", fontsize=11, style="rounded,filled",
-        color="#94a3b8", fillcolor="#f8fafc", margin="0.14,0.10", shape=box];
-  edge [color="#64748b", fontname="Inter", fontsize=9, arrowsize=0.7];
-
-  A [label="Ask: what would a\nvirtuous nurse do?",
-     fillcolor="#e6f1f2", color="#0e7c86"];
-  B [label="Deliberate:\nwhat does this\npatient need?",
-     fillcolor="#fce9d6", color="#b07d1a"];
-  C [label="Act with compassion,\nintegrity, fidelity",
-     fillcolor="#e6f1f2", color="#0e7c86"];
-  D [label="Reflect on outcomes\nand relationships",
-     fillcolor="#dfe6ee", color="#475569"];
-  E [label="Character deepens;\nphronesis grows",
-     fillcolor="#fce9d6", color="#b07d1a"];
-
-  A -> B -> C -> D -> E;
-  E -> A [style=dashed, label="more natural\nover time",
-          fontsize=9, color="#94a3b8", fontcolor="#64748b",
-          constraint=false];
+//| fig-height: 2.5
+digraph dde {
+  rankdir=LR; bgcolor="transparent"; nodesep=0.35; ranksep=0.9;
+  node [shape=box, style="rounded,filled", fontname="Inter", fontsize=15, penwidth=1.6, color="#94a3b8", fillcolor="#f8fafc", fontcolor="#0f172a", margin="0.25,0.14"];
+  edge [color="#64748b", penwidth=1.6, fontname="Inter", fontsize=13];
+  A [label="Nurse gives a dying\npatient more morphine"];
+  B [label="His pain stops", fillcolor="#e6f1f2", color="#0e7c86", fontcolor="#095058"];
+  C [label="He might die sooner", style="rounded,filled,dashed", color="#b07d1a", fillcolor="#fff8ea", fontcolor="#6b4a0c"];
+  A -> B [label="what the nurse aims at", color="#0e7c86", fontcolor="#0e7c86", penwidth=2.6];
+  A -> C [label="what the nurse can foresee", style=dashed, color="#b07d1a", fontcolor="#8a6114"];
 }
 ```
 
-::::
+**Natural law** ethics says: work toward basic human goods like life, health, and friendship, and **never aim to destroy one**. Its best-known tool is the [doctrine of double effect]{.key-term}: a bad side effect can be allowed if you do not aim at it and the good is big enough.
 
-## Gilligan and the Ethics of Care
+::: {.aside-note}
+Natural law goes back to Aristotle and the Catholic theologian Thomas Aquinas. It says that reason, looking at human nature, can work out which goods every life needs [@gomezlobo_naturallaw]. It does not depend on scripture, but it stands behind much Catholic thinking about health care, including the idea that life is sacred.
 
-::: {.columns}
-
-::: {.column width="57%"}
-- Care ethics treats responsiveness — attentiveness, responsibility — as a cultivated **trait**, like an Aristotelian virtue, not a rule to apply.
-- **Gilligan** [@gilligan1982]: the dominant theories prioritize **abstract rules** for strangers, and so missed a whole moral "voice."
-- **Held** [@held2006] built that into a full account in which **relationship and dependency** are morally basic.
-- Its risk mirrors its strength: relationships can be unequal or controlling, so care still needs **justice**.
-
-::: {.quote-card}
-> "[T]he moral problem arises from conflicting responsibilities rather than from competing rights."
->
-> — Gilligan, *In a Different Voice* (1982)
-:::
+Outcome-based theories usually reject the distinction. If the patient dies either way, they ask, what difference does your aim make? In practice, carefully adjusted pain medicine rarely shortens life. The example is about what would justify the risk if it did. We come back to it in Chapter 7.
 :::
 
-::: {.column width="40%"}
-![Carol Gilligan](../images/gilligan.jpg){width="80%" fig-alt="Photograph of Carol Gilligan"}
-:::
-
-:::
-
-:::: {.content-hidden when-format="revealjs"}
-
-## Care Ethics: The Web of Relationships
-
-```{dot}
-//| fig-width: 7.5
-//| fig-height: 2.8
-//| fig-cap: "Care ethics centers the patient within a web of concrete relationships. Moral obligations arise from these particular connections — not from abstract rules applied to strangers. The nurse–patient relationship (bold edge) is the immediate site of care."
-digraph care {
-  rankdir=LR;
-  bgcolor="transparent";
-  graph [nodesep=0.3, ranksep=0.65];
-  node [fontname="Inter", fontsize=9, style="rounded,filled",
-        color="#94a3b8", fillcolor="#f8fafc", margin="0.12,0.09", shape=box];
-  edge [arrowhead=none, color="#94a3b8"];
-
-  // Clinical / professional context (left)
-  N  [label="Nurse /\nClinician",    fillcolor="#fce9d6", color="#b07d1a", penwidth=2];
-  T  [label="Healthcare\nteam",      fillcolor="#fce9d6", color="#b07d1a"];
-  Pr [label="Professional\nobligations", fillcolor="#f8fafc", color="#94a3b8"];
-
-  // Center
-  C  [label="Patient\n(clinical situation)",
-      fillcolor="#e6f1f2", color="#0e7c86", fontcolor="#0e7c86",
-      penwidth=3, fontsize=10];
-
-  // Personal / social context (right)
-  F  [label="Family &\nloved ones",  fillcolor="#dfe6ee", color="#475569"];
-  Cm [label="Community\n& culture",  fillcolor="#dfe6ee", color="#475569"];
-  H  [label="Personal history\n& values", fillcolor="#f8fafc", color="#94a3b8"];
-
-  {rank=same; N; T; Pr}
-  {rank=same; F; Cm; H}
-
-  N  -> C [penwidth=2.5, color="#b07d1a"];
-  T  -> C;
-  Pr -> C;
-  C  -> F;
-  C  -> Cm;
-  C  -> H;
-}
-```
-
-::::
-
-## Confucian Virtue Ethics
-
-::: {.columns}
-
-::: {.column width="65%"}
-- One of the world's oldest virtue traditions, increasingly important as care globalizes [@fan_confucian].
-- **Ren** (benevolence, humaneness) is the central virtue: wholehearted concern for others.
-- **Li** (ritual propriety) governs how that concern is expressed appropriately within each relationship.
-- **Xiao** (filial piety) makes obligations to parents and family morally fundamental, not optional sentiment.
-- The self is **relational and role-constituted** — always someone's child, parent, or clinician — and the exemplar (**junzi**) is formed over a lifetime of practice.
-:::
-
-::: {.column width="22%"}
-![Confucius](../images/confucius.jpg){width="80%" fig-alt="Tang Dynasty drawing of Confucius"}
-:::
-
-:::
-
-## Confucian Ethics in the Clinic
-
-- The Confucian frame changes what "respecting the patient" looks like in practice.
-- Decisions are often **family-determined**: the family, not the solitary patient, is the natural decision unit.
-- This can collide with Western informed consent — e.g., a family asking that a grave diagnosis not be told directly to an elder.
-- It is not simply paternalism: it expresses *xiao* and a duty to shield a loved one from a crushing burden.
-- So it reframes autonomy as **relational** rather than individual — a theme that returns when we discuss cross-cultural truth-telling.
-
-## Natural Law
-
-- Rooted in Aristotle and developed by the Catholic theologian Aquinas: reason can read how we ought to live from the goods proper to human nature [@gomezlobo_naturallaw].
-- Its first principle is to **do good and avoid evil**: pursue, and never act directly against, the basic human goods.
-- Those **basic goods** include life and health, knowledge, friendship, and reasonable practical judgment.
-- Right action respects *every* basic good — you may not destroy one good simply to promote another.
-- It is **secular in form** (argued from reason and human nature) yet underlies the **sanctity-of-life** language especially common in Catholic bioethics.
-
-## Natural Law in Bioethics
-
-- Natural law gives bioethics one of its most-used tools: the **Doctrine of Double Effect (DDE)**.
-- DDE permits an act with a grave bad side effect *if* the harm is foreseen but not intended and the good is proportionate.
-- Classic case: opioid doses that relieve pain (intended) while possibly hastening death (foreseen) — permissible.
-- The same logic shapes Catholic health systems on end-of-life and reproductive care.
-- It draws a line utilitarianism rejects and Kant/Kamm rebuild differently — *intending* harm vs. *foreseeing* it; applied later to palliative sedation in end-of-life care.
-
-:::: {.content-hidden when-format="revealjs"}
-
-## Four Strands of Character Ethics
-
-| Strand | Central idea | Key figure(s) | Bioethics payoff |
-|---|---|---|---|
-| **Aristotelian** | Flourishing through virtuous character | Aristotle | The virtues of the good clinician |
-| **Care** | Morality begins in relationship | Gilligan, Held | The bedside relationship is not a checklist |
-| **Confucian** | The self is role- and family-constituted | Confucius; Fan | Family-centered decisions; relational autonomy |
-| **Natural law** | Reason discerns basic human goods | Aquinas | Double effect; sanctity-of-life arguments |
-
-::::
-
-## Thought Question
+## She Wants to Stay Home {.ask}
 
 ::: {.thought-question}
-A 78-year-old woman with mild cognitive impairment makes decisions that worry her adult children. She insists on living alone; she sometimes forgets meals; she declines the assisted living facility they have arranged.
+She is 78, her memory is slipping, and she sometimes forgets to eat. Her children have found a nice assisted-living place. She says no.
 
-- A utilitarian weighs her risk profile and long-term welfare; a Kantian asks about her decision-making capacity; the character lenses ask what a caring daughter, a virtuous clinician, or a filial family would do.
-- What do the **relationship-centered** traditions (care, Confucian) add that the act-focused theories miss?
-- Is there anything they might **obscure**?
+1. Has your family had a talk like this, about living alone or giving up the car keys? What made it go well or badly?
+2. What would a good daughter do here? Is that different from what a good doctor would do?
 :::
 
-## After You've Discussed
+## What This Lens Shows {.lens-view}
 
-::: {.callout-note}
-**What the relational lenses add.** They center the *relationship* and her embeddedness in family and community — her story, not just her risk score; the Confucian frame even treats the family as a proper decision-maker. 
+:::: {.columns}
+::: {.column width="28%"}
+![](../images/objects/lens-character.png){.nostretch fig-alt="A gray magnifying lens"}
+:::
+::: {.column width="72%"}
+::: {.principle-grid}
+::: {.pg-card .pg-autonomy}
+[It sees]{.pg-name}
+[The person doing the act, the family in the room, and the things no rule can spell out.]{.pg-gloss}
+:::
+::: {.pg-card .pg-nonmal}
+[It can miss]{.pg-name}
+[What to do when good people disagree. And families that control instead of care.]{.pg-gloss}
+:::
+:::
+:::
+::::
 
-**What they can obscure:** a caring family can also be a controlling one, so these lenses still need *justice* to ask whether the relationships are themselves fair. This is why the four principles are used alongside the theories, not replaced by any single one.
+**Of the four principles,** it can use all of them. Wisdom is knowing which one this moment calls for.
+
+:::: {.content-hidden when-format="revealjs"}
+
+### Four strands of character ethics
+
+| Strand | Central idea | Key figures | What it gives bioethics |
+|---|---|---|---|
+| **Virtue ethics** | A good life comes from good character | Aristotle | What makes a good clinician |
+| **Care ethics** | Morality begins in relationships | Gilligan, Held | The bedside is not a checklist |
+| **Confucian ethics** | Family and roles make us who we are | Confucius | Family-centered decisions |
+| **Natural law** | Reason can find the basic human goods | Aquinas | Double effect; the sanctity of life |
+
+::::
+
+# Using All Three {.section-divider}
+
+![](../images/objects/lenses.png){.divider-lens .nostretch fig-alt="Three magnifying lenses, one teal, one amber, and one gray"}
+
+One case, three views
+
+## "Did He Suffer?" {.big}
+
+A man has died in the ER after a crash. His mother asks the nurse, "Did he suffer?" He did.
+
+| Lens | The question it asks |
+|---|---|
+| **Outcomes** | What will the truth do to her? What if she finds out later that you lied? |
+| **Duties** | She asked. Does she have a right to a true answer? |
+| **Character** | What would an honest *and* kind person say? |
+
+What would you say to her?
+
+## Back to the Walled-Up Houses {.ask}
+
+::: {.thought-question}
+Look at Milan again. Which lens were you using at the start of class?
+
+1. Argue the *other* side for one minute, using a different lens. Make it as strong as you can.
+2. Did anything in it move you?
 :::
 
-# Putting It Together {.section-divider}
-
-Several lenses. One case. Different things come into view.
-
-Return to the choice between Florence's policy and Milan's. Which kind of reason carried the most weight for you, and does it still?
-
-## The Theories as Lenses
-
-| Lens | Foundational commitment | Role of the four principles |
-|---|---|---|
-| Utilitarianism | Maximize welfare for all affected | Principles are *derived* — follow them because doing so usually produces the best outcomes |
-| Kantian ethics | Respect persons as ends | Principles are *duties* grounded in rational dignity — especially autonomy |
-| Character & traditions | Cultivate good character and right relationship | Principles are *expressions* of virtue and relationship — wisdom and context tell you how to apply them |
-
-
-## Which Theory Is Right?
-
-Probably none of them — completely. Each illuminates something the others miss:
-
-- Utilitarianism sees the **population** and the aggregate — Singer shows how far that reaches.
-- Kantian ethics sees the **dignity** of the individual that cannot be traded away — O'Neill and Kamm rebuild the constraints.
-- The **character and tradition** lenses see the clinician's virtue, the bedside relationship, and the family and community that abstract rules erase.
-
-The four principles work in part because they are *theory-agnostic*: a Kantian and a utilitarian can both endorse autonomy, beneficence, non-maleficence, and justice — they just disagree about why and how to weight them.
-
-## Wrapping Up
+## Wrapping Up Part B
 
 ::: {.recap}
-Bioethics uses a **four-principle framework** as its shared vocabulary, supported by major ethical theories that answer *how to weigh* those principles differently. Utilitarianism focuses on outcomes and aggregate welfare — Singer pushes that logic to its hardest conclusions. Kantian ethics focuses on duties and the dignity of persons — O'Neill and Kamm answer Singer by rebuilding moral constraints. The character traditions — virtue, care, Confucian, and natural law — focus on the kind of person, relationship, and community we should sustain. No single theory is correct; used as lenses, they let us see more of what is morally at stake in any clinical situation.
-
-**Next**, we turn to the history that gave these principles their urgency, and the clinical relationship where they are daily tested.
-
+- **Outcomes** (Mill, Singer): do the most good, and count everyone.
+- **Duties** (Kant): never treat a person as just a tool.
+- **Character** (Aristotle, Gilligan, Confucius, natural law): be the kind of person, in the kind of relationship, that a good life needs.
+- Each lens shows something real. Each one has a blind spot. Use more than one.
 :::
+
+**Next, in Lecture 2:** what happened when medicine used none of them.
+
+::: {.attribution}
+The lenses are AI-generated illustrations.
+:::
+
+:::: {.content-hidden when-format="revealjs"}
+
+### How each theory uses the four principles
+
+People with different theories can all use the four principles. They disagree about *why* the principles matter and how much each one weighs.
+
+| Lens | What it is built on | Why follow the principles? |
+|---|---|---|
+| **Outcomes** | Do the most good | Following them usually works out best. |
+| **Duties** | Respect every person | They spell out what we owe each other, autonomy above all. |
+| **Character** | Good people in good relationships | They describe what a caring, honest, fair person does anyway. |
+
+::::
 
 ## Review Questions
 
@@ -692,6 +631,8 @@ Should global-health funding be directed mainly by cost-effectiveness calculatio
 
 :::
 
+:::: {.content-hidden when-format="revealjs"}
+
 ## Key Terms
 
 - **Consequentialism** — the family of theories on which the rightness of an act depends on its outcomes.
@@ -705,6 +646,9 @@ Should global-health funding be directed mainly by cost-effectiveness calculatio
 - **Virtue ethics** — the view that ethics centers on character traits (virtues) rather than rules or outcomes.
 - **Eudaimonia** — Aristotle's term for human flourishing, the end virtue serves.
 - **Care ethics** — the view that morality is grounded in concrete relationships of care and responsibility, not impartial rules.
+- **Doctrine of double effect** — the view that a harmful side effect can be permissible if it is foreseen but not intended, and the good achieved is large enough.
+
+::::
 
 ## References
 

@@ -47,3 +47,18 @@ for k, name in enumerate(NAMES):
     out = np.dstack([col, a * 255])[y0:y1, x0:x1].round().clip(0, 255).astype(np.uint8)
     Image.fromarray(out, "RGBA").save(HERE / f"{name}.png", optimize=True)
     print(f"{name}: {out.shape[1]}x{out.shape[0]}  margins {yy.min()},{h//5-yy.max()},{xx.min()},{w//5-xx.max()}")
+
+# Lecture 1B uses the three lenses one at a time, one per family of theories.
+from split_sheets import label_blobs  # noqa: E402
+
+im = np.asarray(Image.open(HERE / "lenses.png")).copy()
+labels, n = label_blobs(im[..., 3] > 90, block=2)
+blobs = sorted((np.nonzero(labels == i) for i in range(1, n + 1)), key=lambda b: -len(b[0]))[:3]
+blobs.sort(key=lambda b: b[1].mean())      # left to right: teal, amber, gray
+for name, (ys, xs) in zip(("lens-outcomes", "lens-duties", "lens-character"), blobs):
+    keep = dilate(labels == labels[ys[0], xs[0]], 2)
+    out = im.copy()
+    out[..., 3] = np.where(keep, out[..., 3], 0)
+    y0, y1, x0, x1 = max(ys.min() - 4, 0), ys.max() + 5, max(xs.min() - 4, 0), xs.max() + 5
+    Image.fromarray(out[y0:y1, x0:x1], "RGBA").save(HERE / f"{name}.png", optimize=True)
+    print(f"{name}: {x1 - x0}x{y1 - y0}")

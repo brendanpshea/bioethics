@@ -39,6 +39,9 @@ candidates** and need a click-through before use.
 Made for the course rather than sourced: `images/objects/*.png` (AI-generated object sheet, see
 `images/objects/prompts.md`), `blood_refusal_card.svg` and `chemo_100_patients.svg` (both drawn
 for Lecture 1A; the chemo numbers are invented for the example).
+Drawn for Lecture 1B: `ventilators_two_rules.svg` (invented numbers) and
+`five_patients_one_visitor.svg`. Drawn for Lecture 2A: `beecher_22_studies.svg` and
+`tuskegee_forty_years.svg` (to scale).
 
 ### Corrections to this plan
 

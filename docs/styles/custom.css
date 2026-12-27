@@ -616,3 +616,16 @@ body:not(.reveal-viewport) .timeline-strip .tl-date {
 .card-from-wallet p:first-child img { width: 72%; }
 .card-from-wallet p:last-child img { width: 94%; margin-top: -2.2em; transform: rotate(-2deg); }
 img.card-again { display: block; width: 300px; margin: 0 0 1em; }
+
+/* Lecture 1B: portraits and single lenses in the HTML notes */
+.portrait img { border-radius: 8px; }
+.portrait p { text-align: center; }
+img.divider-lens { height: 150px; }
+
+/* Diagrams in the HTML notes: shrink to the column instead of being cut off.
+   Quarto sets a fixed width and "max-width: none" inline, hence !important. */
+body:not(.reveal-viewport) main figure svg,
+body:not(.reveal-viewport) main .cell svg {
+  max-width: 100% !important;
+  height: auto !important;
+}
