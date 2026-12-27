@@ -581,3 +581,38 @@ body:not(.reveal-viewport) .timeline-strip .tl-date {
   font-weight: 700;
   color: var(--primary);
 }
+
+/* ===== Voices: what people in a case say, without cartoon figures =====
+   ::: {.voices} holding ::: {.voice} blocks, each with [Name]{.voice-who}.
+   Add .other to the opposing voice; add .stacked to put them in one column. */
+.voices {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  margin: 1em 0;
+}
+.voices.stacked { grid-template-columns: 1fr; }
+.voice {
+  border-left: 5px solid var(--primary);
+  padding: 0.3rem 0 0.3rem 1.1rem;
+  font-size: 1.1em;
+  line-height: 1.4;
+}
+.voice.other { border-left-color: var(--warm); }
+.voice p { margin: 0; }
+.voice-who {
+  display: block;
+  font-family: "Inter", system-ui, sans-serif;
+  font-size: 0.7em;
+  font-weight: 700;
+  color: var(--muted);
+  margin-bottom: 0.2em;
+}
+@media (max-width: 700px) { .voices { grid-template-columns: 1fr; } }
+
+/* The wallet with its card pulled out in front (Lecture 1A) */
+.card-from-wallet p { margin: 0; }
+.card-from-wallet img { display: block; margin: 0 auto; }
+.card-from-wallet p:first-child img { width: 72%; }
+.card-from-wallet p:last-child img { width: 94%; margin-top: -2.2em; transform: rotate(-2deg); }
+img.card-again { display: block; width: 300px; margin: 0 0 1em; }

@@ -36,6 +36,10 @@ candidates** and need a click-through before use.
 | `hog_barn_usda.jpg` | 12B, "What That Number Looks Like" | Public domain (Jeff Vanuga, USDA NRCS) |
 | `lab_mice_nhgri.jpg` | 12B, uplifting thought question | Public domain (Maggie Bartlett, NHGRI) |
 
+Made for the course rather than sourced: `images/objects/*.png` (AI-generated object sheet, see
+`images/objects/prompts.md`), `blood_refusal_card.svg` and `chemo_100_patients.svg` (both drawn
+for Lecture 1A; the chemo numbers are invented for the example).
+
 ### Corrections to this plan
 
 - **`john_snow_map.jpg` was not usable.** It was a 2,186-byte Wikimedia HTML error page saved with a

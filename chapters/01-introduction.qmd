@@ -17,52 +17,40 @@ format:
 
 A 34-year-old woman was in a high-speed crash. She opens her eyes when you say her name, but she cannot follow a question.
 
-::::: {.dialogue}
-:::: {.speaker}
-![](../images/characters/figures/staff-03.png){fig-alt="A surgeon in blue scrubs and cap"}
+:::: {.columns}
+::: {.column width="42%"}
+::: {.card-from-wallet}
+![](../images/objects/wallet-card.png){fig-alt="An open brown leather wallet with a card sliding out"}
 
-[Surgeon]{.who}
+![](../images/blood_refusal_card.svg){fig-alt="A signed and dated card. It reads: No blood. I am one of Jehovah's Witnesses. I refuse all blood transfusions, even if my doctors believe I will die without one."}
+:::
+:::
+::: {.column width="58%"}
+::: {.voices .stacked}
+::: {.voice}
+[The surgeon]{.voice-who}
+"She has lost almost half her blood. I need to operate now, with donated blood."
+:::
+::: {.voice .other}
+[Her mother]{.voice-who}
+"Then do it. Please! She isn't thinking clearly. She would never want to die like this."
+:::
+:::
+:::
 ::::
-:::: {.bubbles}
-::: {.bubble .left}
-She has lost almost half her blood. I need to operate now, with donated blood.
-:::
-::: {.bubble .right}
-Then do it. Please!
-:::
-::: {.bubble .left}
-There's a card in her wallet, signed and dated. She is a Jehovah's Witness. It says **no blood**.
-:::
-::: {.bubble .right}
-She isn't thinking clearly. She would never want to die like this.
-:::
-::::
-:::: {.speaker .flip}
-![](../images/characters/figures/family-05.png){fig-alt="An older woman in a teal and gold salwar kameez and glasses"}
-
-[Her mother]{.who}
-::::
-:::::
 
 ::: {.aside-note}
 In chart shorthand: a grade IV splenic laceration, hemoglobin down from 13 to 7 in an hour. In plain words: a deep tear in the spleen, and a blood count that has fallen by nearly half.
 :::
 
-## You Are the Nurse at Her Bedside {.big .unnumbered}
+## You Are the Nurse at Her Bedside {.ask .unnumbered}
 
-:::: {.columns}
-::: {.column width="74%"}
 ::: {.thought-question}
 The surgeon is waiting. Her mother is crying. The card is in your hand.
 
 1. What is your gut telling you to do?
 2. Have you, or has someone close to you, ever had to speak for a person who could not speak for themselves? What made it hard?
 :::
-:::
-::: {.column width="26%"}
-![](../images/characters/figures/nurse-01.png){fig-alt="A nurse in teal scrubs holding a clipboard"}
-:::
-::::
 
 ::: {.aside-note}
 Write down your first instinct now. We come back to this case near the end of the lecture, and you can check whether it has moved.
@@ -221,37 +209,23 @@ These often point the same way, so it is easy to slide between them.
 
 "Is it legal?" and "Is it right for this patient?" are two questions. Ask both.
 
-## Your Turn: Legal, Ethical, Neither {.big}
+## Your Turn: Legal, Ethical, Neither {.ask}
 
-:::: {.columns}
-::: {.column width="74%"}
 ::: {.thought-question}
 Use your own examples, not ones from these slides.
 
 1. What is something **legal** that you think is wrong? Should it be against the law?
 2. What is something **illegal** that you think is fine? Would you do it?
 :::
-:::
-::: {.column width="26%"}
-![](../images/characters/figures/nurse-03.png){fig-alt="A nursing student with a backpack"}
-:::
-::::
 
-## Can a Nurse Say No? {.big}
+## Can a Nurse Say No? {.ask}
 
-:::: {.columns}
-::: {.column width="74%"}
 ::: {.thought-question}
 A nurse is asked to help with an abortion. The patient's fetus has a fatal condition, and the procedure is legal. The nurse says it goes against their faith and asks for someone else to step in. It is 3 a.m. at a small hospital, and there is no one else.
 
 1. Have you ever refused to do something at work, or wanted to, because it felt wrong? What happened?
 2. Should this nurse be allowed to say no tonight? What does the patient deserve?
 :::
-:::
-::: {.column width="26%"}
-![](../images/characters/figures/nurse-08.png){fig-alt="A senior nurse with a gray braid and a clipboard"}
-:::
-::::
 
 # The Four Principles {.section-divider}
 
@@ -325,32 +299,20 @@ In this conversation the nurse does three things: checks that the patient unders
 [Beneficence]{.pill .pill-beneficence} [Do good. Act for the patient's benefit.]{.tag}
 :::
 
-::::: {.dialogue}
-:::: {.speaker}
-![](../images/characters/figures/family-07.png){fig-alt="A woman in a rain jacket carrying a tote bag and folder"}
+He is 82, and his heart is failing. This is his fifth hospital stay this year. The team thinks it is time to focus on comfort.
 
-[Daughter]{.who}
-::::
-:::: {.bubbles}
-::: {.bubble .left}
-Dad, your heart is failing. This is your fifth hospital stay this year. The team thinks it's time to focus on comfort.
+::: {.voices}
+::: {.voice}
+[His daughter]{.voice-who}
+"I can't watch him go through this again. Can you talk him out of it?"
 :::
-::: {.bubble .right}
-I want everything done.
+::: {.voice .other}
+[The patient]{.voice-who}
+"I want everything done. She's not the one who has to go through it."
 :::
-::: {.bubble .left}
-I can't watch you go through that again.
 :::
-::: {.bubble .right}
-You're not the one who has to go through it.
-:::
-::::
-:::: {.speaker .flip}
-![](../images/characters/figures/patient-07.png){fig-alt="An older man with a white mustache, cardigan, and cane"}
 
-[Patient, 82]{.who}
-::::
-:::::
+Who gets to say what is good for him?
 
 ::: {.aside-note}
 [Beneficence]{.key-term} sounds obvious until you ask *whose* idea of good we are using. The team has a medical judgment. The daughter has her fear of losing him. He has his own wishes, formed over a long life. Doing good for someone means finding out what *they* count as a life worth living.
@@ -364,35 +326,14 @@ There is a second question: *how many* people's good? Read narrowly, beneficence
 [Non-maleficence]{.pill .pill-nonmal} [Do not cause harm without a good enough reason.]{.tag}
 :::
 
-::::: {.dialogue}
-:::: {.speaker}
-![](../images/characters/figures/staff-01.png){fig-alt="A doctor with braids in a white coat holding a tablet"}
+![](../images/chemo_100_patients.svg){width="88%" fig-align="center" fig-alt="Two grids of 100 dots. With the new drug, the cancer goes away for 30 people, stays for 65, and 5 are killed by the drug. With the usual drug, the cancer stays for all 100 and nobody is killed by the drug."}
 
-[Doctor]{.who}
-::::
-:::: {.bubbles}
-::: {.bubble .left}
-This drug sends the cancer away for about 3 in 10 people.
-:::
-::: {.bubble .right}
-And the bad news?
-:::
-::: {.bubble .left}
-About 1 in 20 die from the heart damage it causes. The usual treatment is safer, but it won't send the cancer away.
-:::
-::: {.bubble .right}
-So the thing that might save me might kill me.
-:::
-::::
-:::: {.speaker .flip}
-![](../images/characters/figures/patient-05.png){fig-alt="A man in his forties in a sweater, holding a folder of printouts"}
-
-[Patient]{.who}
-::::
-:::::
+Would you take it? Would you want someone else to choose for you?
 
 ::: {.aside-note}
 [Non-maleficence]{.key-term} is often put as "first, do no harm" (*primum non nocere*), an idea linked to the Hippocratic tradition of ancient Greece. It cannot mean "never do anything risky." Every surgery cuts, and every drug has side effects. It means the harm must be in proportion to the good, and the patient must know about it. It rules out harm that is hidden, pointless, or out of proportion.
+
+The numbers on this slide are made up for the example.
 :::
 
 ## Justice: Who Gets What?
@@ -475,21 +416,14 @@ Most hard cases are not good against evil. They are good against good.
 | [Autonomy]{.pill .pill-autonomy} vs. [Justice]{.pill .pill-justice} | A parent refuses vaccines, and other people's children are exposed. |
 | [Beneficence]{.pill .pill-beneficence} vs. [Justice]{.pill .pill-justice} | One patient needs a week of ICU care. So do three others. |
 
-## Your Turn: Name the Collision {.big}
+## Your Turn: Name the Collision {.ask}
 
-:::: {.columns}
-::: {.column width="74%"}
 ::: {.thought-question}
 Think of a time, at work, at home, or in the news, when two of the four principles pulled against each other.
 
 1. Which two were they, and which one won?
 2. Was that the right call? What would you say to someone who thinks it wasn't?
 :::
-:::
-::: {.column width="26%"}
-![](../images/characters/figures/staff-09.png){fig-alt="A research coordinator in a mustard cardigan"}
-:::
-::::
 
 ## When Can One Principle Win?
 
@@ -559,21 +493,16 @@ The other patient was still owed care. The regret you feel afterward is called [
 :::
 ::::
 
-## Back to the Trauma Bay {.big}
+## Back to the Trauma Bay {.ask}
 
-:::: {.columns}
-::: {.column width="74%"}
+![](../images/blood_refusal_card.svg){.card-again .nostretch fig-alt="The signed card from the patient's wallet, refusing all blood transfusions"}
+
 ::: {.thought-question}
-The card says no blood. She cannot confirm it. Her mother is asking you to save her. You have sixty seconds with her mother before the surgeon needs an answer.
+She cannot confirm what the card says. Her mother is asking you to save her. You have sixty seconds before the surgeon needs an answer.
 
 1. What do you say to her mother?
 2. Would you give the blood? What one fact, if it changed, would change your mind?
 :::
-:::
-::: {.column width="26%"}
-![](../images/characters/figures/family-05.png){fig-alt="The patient's mother, an older woman in a teal and gold salwar kameez"}
-:::
-::::
 
 ::: {.aside-note}
 Notice that "harm" does not have one fixed meaning here. Giving blood saves her body and overrides her. Honoring the card respects her and may lose her life. Both descriptions are accurate. The principles do not pick between them. They give us words for arguing about which one matters most.
@@ -690,21 +619,14 @@ Name the fallacy in each one. Then say what has gone wrong in the reasoning.
 
 ::::
 
-## Someone You Trust, a Claim You Doubt {.big}
+## Someone You Trust, a Claim You Doubt {.ask}
 
-:::: {.columns}
-::: {.column width="74%"}
 ::: {.thought-question}
 Most of us love someone who believes a health claim we doubt.
 
 1. What is the claim, and what is the best reason they could give for it?
 2. How would you talk with them about it without damaging the relationship?
 :::
-:::
-::: {.column width="26%"}
-![](../images/characters/figures/family-02.png){fig-alt="A father in a navy pullover, looking concerned"}
-:::
-::::
 
 ## Wrapping Up Part A
 
@@ -717,7 +639,7 @@ Most of us love someone who believes a health claim we doubt.
 **Next, in Part B:** when principles collide, what tells us which one should win?
 
 ::: {.attribution}
-Character illustrations were generated using Gemini.
+The wallet and the characters are AI-generated illustrations.
 :::
 
 ## Review Questions

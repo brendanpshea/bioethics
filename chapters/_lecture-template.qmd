@@ -55,7 +55,11 @@ Monotony is a defect. **Never run more than two plain bullet-list slides in a ro
 - **Two-Column comparative layout:** Use side-by-side columns (`::: {.columns}`) of equal width (e.g. `width="48%"` with a central spacer `width="4%"`). Perfect for comparing "The Distinction vs. The Application" or two opposing views.
 - **Card and Callout Integrations:** Place a case study or a crucial definition inside a `.callout-note` or `.callout-important` box in one column, while keeping key analytical points as clean bullets in the opposite column. This prevents slides from feeling "sparse" while keeping vertical height tight.
 - **Photo timeline:** `::: {.photo-timeline}` with four `::: {.pt-step}` items (image, `[1947]{.pt-date}`, one sentence). See Lecture 1A.
-- **Room to spare:** add `{.big}` to a heading when the slide holds one card, grid, or table, so the text fills the space. A cast figure in a narrow right-hand column keeps a question slide from looking empty.
+- **Room to spare:** add `{.big}` to a heading when the slide holds one card, grid, or table, so the text fills the space.
+- **Discussion slides:** add `{.ask}` to the heading. The question becomes large type, with no card and no picture.
+- **What people in a case say:** `::: {.voices}` holding two `::: {.voice}` blocks, each opening with `[His daughter]{.voice-who}`. Add `.other` to the opposing voice.
+- **Characters:** use the cartoon cast only when someone is talking and the conversation is the point, one or two slides per lecture. Never use a figure as filler, or for a person in a tragic or real case.
+- **Objects:** each lecture has one object in `images/objects/` (table in `prompts.md`). Use it on the opening slide and, if it helps, once more near the end.
 - **2x2 Grid Layouts:** For list structures like definitions or candidate criteria, use two columns with short bold headers. This creates a clean quadrant grid that is highly legible.
 - **Tables and Cards:** Use comparative tables or `.quote-card` blocks to collapse parallel details into single, high-contrast slides.
 

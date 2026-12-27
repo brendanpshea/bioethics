@@ -641,3 +641,34 @@ $code-block-border-color: $rule;
 
 // Six fallacy cards (three by two) fit on one slide at this size.
 .reveal .fallacy-card { font-size: 0.7em; padding: 0.5rem 0.8rem; }
+
+// ===== Discussion slides in large type: `## Title {.ask}` =====
+// No card and no picture: the question is the slide.
+.reveal section.ask .thought-question {
+  font-size: 1.08em;
+  line-height: 1.4;
+  border: none;
+  border-left: 8px solid $warm;
+  border-radius: 0;
+  box-shadow: none;
+  padding: 0.2em 0 0.2em 1.1em;
+  margin: 1em 0 0;
+
+  &::before { display: none; }
+  ol { font-size: 1.08em; padding-left: 0.2em; margin-left: 1em; }
+  ol li { margin: 0.6em 0 0; font-weight: 600; }
+  ol li::marker { color: $warm; font-weight: 800; }
+}
+.reveal section.ask img.card-again {
+  position: relative;
+  z-index: 1;
+  float: right;
+  width: 330px;
+  margin: 0.4em 0 0.6em 1.2em;
+  transform: rotate(2deg);
+}
+
+.reveal .voices { gap: 1.2rem; margin: 0.8em 0; }
+.reveal .columns .voices { margin-top: 0.3em; }
+.reveal .voice { font-size: 1em; }
+.reveal .card-from-wallet img { max-height: none; }

@@ -99,3 +99,9 @@ grid), then rows 4-5 (a 5 x 2 grid). Save them as `sheet-1a.png` and `sheet-1b.p
 | **Row 3** | 5B | 6A | 6B | 7A | 7B |
 | **Row 4** | 8A | 8B | 9A | 9B | 10A |
 | **Row 5** | 10B | 11A | 11B | 12A | 12B |
+
+## Status
+
+The sheet was made and cut up in December 2026 with `split_objects.py`, which names each
+cut-out for its subject (`wallet-card.png`, `violin-iv.png`, and so on). The sheet itself is
+kept local. Each cut-out is about 300 px wide, so show it at 300-350 px on a slide, not larger.

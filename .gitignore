@@ -32,3 +32,6 @@ make-up-exam-*.docx
 
 # Character sheets (source images, kept local; figures/ holds the cut-outs)
 images/characters/sheets/
+
+# Object sheet (source image, kept local; the cut-outs are committed)
+images/objects/sheet-*.png
