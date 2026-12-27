@@ -694,3 +694,10 @@ $code-block-border-color: $rule;
 
 .reveal section.big .timeline-strip .tl-step { font-size: 1.12em; line-height: 1.38; padding: 0.7em 0.8em; }
 .reveal .timeline-strip .tl-step:nth-child(3):last-child { border-left-color: #475569; }
+
+// ===== Cast row (Lecture 2B): four short answers over four figures =====
+.reveal .cast-row { gap: 0.7rem; margin: 0.4em 0 0; min-height: 510px; }
+.reveal .cr-say { font-size: 0.86em; }
+.reveal .cr-item img { max-height: 235px; }
+// A long reference list: `## References {.small-refs}`
+.reveal section.small-refs #refs { font-size: 0.66em; line-height: 1.25; }

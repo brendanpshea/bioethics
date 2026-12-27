@@ -629,3 +629,23 @@ body:not(.reveal-viewport) main .cell svg {
   max-width: 100% !important;
   height: auto !important;
 }
+
+/* ===== Cast row: four people, one line each =====
+   Use as: ::: {.cast-row} containing ::: {.cr-item} blocks, each with
+   [what they say]{.cr-say}, then the figure. */
+.cast-row { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.8rem; margin: 1em 0; align-items: stretch; }
+.cr-item { display: flex; flex-direction: column; justify-content: space-between; text-align: center; }
+.cr-item p { margin: 0; }
+.cr-item img { max-height: 190px; width: auto; margin: 0.6em auto 0; }
+.cr-say {
+  display: block;
+  text-align: left;
+  border: 2px solid var(--primary);
+  background: var(--primary-tint);
+  border-radius: 14px;
+  padding: 0.6em 0.75em;
+  line-height: 1.35;
+}
+.cr-item:nth-child(even) .cr-say { border-color: var(--warm); background: #fdf3e1; }
+.cr-num { display: block; font-weight: 800; font-size: 0.85em; color: var(--muted); }
+@media (max-width: 700px) { .cast-row { grid-template-columns: 1fr 1fr; } }

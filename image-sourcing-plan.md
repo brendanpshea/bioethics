@@ -41,7 +41,9 @@ Made for the course rather than sourced: `images/objects/*.png` (AI-generated ob
 for Lecture 1A; the chemo numbers are invented for the example).
 Drawn for Lecture 1B: `ventilators_two_rules.svg` (invented numbers) and
 `five_patients_one_visitor.svg`. Drawn for Lecture 2A: `beecher_22_studies.svg` and
-`tuskegee_forty_years.svg` (to scale).
+`tuskegee_forty_years.svg` (to scale). Drawn for Lecture 2B: `patients_who_decides.svg` and
+`telling_cancer_1961_1979.svg`. Drawn for Lecture 3A: `semmelweis_two_clinics.svg`,
+`polio_1954_result.svg`, `cast_deaths.svg`, and `who_is_missing.svg` (an invented example).
 
 ### Corrections to this plan
 

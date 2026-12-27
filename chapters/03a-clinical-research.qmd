@@ -13,433 +13,495 @@ format:
     output-file: 03a-clinical-research-slides.html
 ---
 
-# A Case to Open With {.section-divider}
+## Two Clinics, One Hospital {.unnumbered}
 
-## Two Wards, One Hospital
+**Vienna, 1847.** Mothers are dying of a fever after giving birth. Where they give birth seems to matter.
+
+![](../images/semmelweis_two_clinics.svg){width="96%" fig-align="center" fig-alt="Two grids of 100 dots. In the First Clinic, staffed by doctors and students, about 10 in 100 mothers died. In the Second Clinic, staffed by midwives, about 4 in 100 died."}
+
+Women know. They beg to be sent to the Second Clinic. Some would rather give birth in the street.
+
+## Four Clues {.big .unnumbered}
+
+::: {.timeline-strip}
+::: {.tl-step}
+[The building]{.tl-date}
+It is the same hospital. The mothers are much the same, too.
+:::
+::: {.tl-step}
+[The staff]{.tl-date}
+Doctors and students in one clinic. Midwives in the other.
+:::
+::: {.tl-step}
+[The street]{.tl-date}
+Women who give birth on the way in rarely get the fever.
+:::
+::: {.tl-step}
+[The friend]{.tl-date}
+A doctor cuts his finger during an autopsy. He dies of what looks like the same illness.
+:::
+:::
+
+Nobody knows yet that germs cause disease. That discovery is years away.
+
+## You Run the Hospital {.ask .unnumbered}
+
+::: {.thought-question}
+Mothers are dying this week, and you have to try something.
+
+1. What do you think is going on? What would you change first?
+2. Suppose fewer mothers die next month. How would you know it was because of *you*?
+:::
+
+## "Wash Your Hands" {.unnumbered}
 
 :::: {.columns}
-
 ::: {.column width="64%"}
-::: {.thought-question}
-Vienna, 1847. You run the maternity hospital's First Clinic. Women who deliver there die of "childbed fever" at about one in ten. In the Second Clinic it is under one in twenty-five. Same hospital, same kinds of patients.
+**Ignaz Semmelweis** saw it. Students were coming straight from cutting up dead bodies to delivering babies.
 
-- The First Clinic is staffed by physicians and medical students; the Second by midwives.
-- Women beg to be admitted to the Second. Some give birth in the street rather than enter the First.
-- Women who deliver in the street and are admitted afterward almost never get the fever.
-- A colleague has just died after cutting his finger at an autopsy. His illness looked exactly like childbed fever.
+In May 1847 he made everyone wash in a chlorine solution. Deaths in the First Clinic fell from **18%** in April to **2%** in June [@semmelweis1861].
 
-How would you figure out what is going on? What would you change — and how would you know it worked?
+Most doctors didn't believe him. He died in an asylum in 1865.
+
+He was right. **What would it have taken to convince them?**
 :::
-:::
-
 ::: {.column width="36%"}
-![](../images/semmelweis.jpg){width="90%" fig-alt="Copperplate engraving of Ignaz Semmelweis, 1860"}
+::: {.portrait}
+![](../images/semmelweis.jpg){fig-alt="Engraved portrait of Ignaz Semmelweis"}
 
-::: {.attribution}
-Ignaz Semmelweis, engraving by Jenő Doby, 1860. Public domain (Wikimedia Commons).
+Ignaz Semmelweis
 :::
 :::
-
 ::::
 
-## After You've Discussed
-
-::: {.callout-note}
-**What Semmelweis did, and what he lacked.** In May 1847 **Ignaz Semmelweis** made doctors and students wash in chlorinated lime before examining patients. The First Clinic's death rate fell from 18% in April to 2% by June [@semmelweis1861]. He had a control group he never designed, the Second Clinic, and an intervention he did design. He had no randomization, no blinding, and a before-and-after comparison that time alone could have produced. The profession did not accept his result, and he died in an asylum in 1865.
-
-The tools in the rest of this lecture are what it would have taken to be believed. The 1954 polio trial used every one of them.
+::: {.aside-note}
+His evidence had real gaps. April was an unusually bad month: only a few months earlier, the rate had been much lower. He compared "before" with "after," and other things change over time as well. He was also slow to publish and quick to insult his critics. Portrait: engraving by Jenő Doby, 1860, public domain.
 :::
 
-## Today
+## Today's Question {.unnumbered}
+
+**How do we find out what really works, and what do we owe the people we test it on?**
 
 ::: {.learning-outcomes}
 By the end of Part A, you will be able to:
 
-- Tell clinical care apart from clinical research, and say why the difference changes consent and oversight
-- Explain randomization, control, placebo, and blinding by walking from Semmelweis to the 1954 polio trial
-- Tell a clinical endpoint from a surrogate, and judge whether a result could be chance
-- Summarize what trial phases I–IV are for
-- Explain the therapeutic misconception and why it matters at the bedside
-- Use the opioid-evidence story to say what a given study can and cannot support
+- Tell medical **care** from medical **research**
+- Explain what makes a test fair: a comparison, a coin flip, and keeping people from knowing
+- Spot four ways a study can fool you
+- Explain what someone should know before they join a study
 :::
 
-# Research and Care Are Not the Same {.section-divider}
+# Care or Research? {.section-divider}
 
-## One Crucial Difference
+## Two Different Goals {.big}
 
-- [Clinical care]{.key-term} aims to help the patient in front of you
-- [Clinical research]{.key-term} aims to produce knowledge that applies to many patients [@emanuel2000research]
-- Both can help a patient
-- But direct patient benefit is not what makes an activity research
-- That difference changes consent, oversight, and what risks are acceptable
+::: {.principle-grid}
 
-## The Same Room Can Hide the Difference
+::: {.pg-card .pg-autonomy}
+[Clinical care]{.pg-name}
+[Tries to help **this patient**, right now.]{.pg-gloss}
+[*"What is best for you?"*]{.pg-q}
+:::
+
+::: {.pg-card .pg-beneficence}
+[Clinical research]{.pg-name}
+[Tries to **learn something** that will help many people later.]{.pg-gloss}
+[*"What is true?"*]{.pg-q}
+:::
+
+:::
+
+Being in a study may help you. But that is not what the study is *for* [@emanuel2000research].
+
+Without research, we would still be guessing. With it, some people take risks so that others can benefit.
+
+## They Look the Same {.big}
+
+Same hospital. Same white coats. Often the same doctor. Here is what changes:
+
+| | Care | Research |
+|---|---|---|
+| **Who picks your treatment?** | You and your doctor | The study plan, or a coin flip |
+| **Can it be adjusted for you?** | Yes, any time | Only as the plan allows |
+| **Who has to approve it first?** | You | A review board, **and** you |
+| **It worked if…** | You got better | We got an answer |
+
+::: {.aside-note}
+In the US, research with people falls under federal regulations often called the Common Rule [@commonrule_hhs]. Ordinary care does not go through a review board.
+:::
+
+## One Doctor, Two Hats
+
+::: {.voices}
+::: {.voice}
+[As your doctor]{.voice-who}
+"I want what's best for you."
+:::
+::: {.voice .other}
+[As the researcher]{.voice-who}
+"I need 30 more people in this study by June."
+:::
+:::
+
+A [physician-investigator]{.key-term} is both at once. There is nothing wrong with that, and it is very common.
+
+But when that person says, "There's a study you might like," **which one is talking?**
+
+That is one reason someone outside has to review the study [@helsinki2024].
+
+## A Coin Flip {.ask}
+
+::: {.thought-question}
+You have a serious illness. There is a new drug. Your doctor says, "I honestly don't know if it beats the usual one. We're running a study. A computer will pick which one you get."
+
+1. Do you say yes? Would you rather your doctor just picked?
+2. Does "I honestly don't know" make you trust this doctor more, or less?
+:::
+
+# How to Run a Fair Test {.section-divider}
+
+Polio, 1954
+
+## The Disease Parents Feared Most
 
 :::: {.columns}
+::: {.column width="52%"}
+In 1952 the US had about **58,000** cases of polio. Most were children. Some could never walk again. Some could breathe only inside a machine.
 
-::: {.column width="50%"}
-**Why it feels like care**
+**Jonas Salk** had a vaccine. But earlier vaccines had failed, and some had hurt children.
 
-- Same hospital
-- Same white coats
-- Same lab draws and imaging
-- Same reassuring language of "options"
-- Often the same physician
+So in 1954 about **1.8 million** schoolchildren took part in the biggest medical test ever run. They were called the **Polio Pioneers** [@francis1955].
 :::
+::: {.column width="48%"}
+![](../images/iron_lung_cdc.jpg){width="100%" fig-alt="An opened iron lung, a long metal tube that helped polio patients breathe"}
 
-::: {.column width="50%"}
-**Why it is not the same**
-
-- The protocol fixes what can happen
-- A coin flip may assign the arm
-- The main goal is learning, not tailoring
-- The results are meant to guide future care
-- Independent review must happen before it begins
+::: {.attribution}
+An iron lung, 1950s. CDC, public domain.
 :::
-
+:::
 ::::
 
-## Why Research Exists
+## Tool 1: Compare
 
-- Without research, medicine would freeze in place
-- New drugs, devices, and procedures must be tested before they become standard
-- Even old treatments need comparison, follow-up, and correction
-- Ethical research is not the enemy of patient care
-- Ethical research is one reason patient care can improve at all
+Suppose you vaccinate everyone, and polio goes down. Was it the vaccine, or just a good year? Polio went up and down on its own.
 
-## Research vs. Clinical Care at a Glance
+You need a [control group]{.key-term}: similar people who **don't** get the new treatment.
 
-| Question | Clinical care | Clinical research |
-|---|---|---|
-| **Main goal** | Help this patient now | Produce reliable knowledge |
-| **Who should benefit first?** | This patient | Future patients, and sometimes current ones |
-| **Who sets the plan?** | Clinician and patient | The protocol, eligibility rules, and study design |
-| **What governs it?** | Professional standards, licensure, ordinary consent | IRB review, protocol rules, research consent [@commonrule_hhs] |
-| **What counts as success?** | Good care for this person | Valid evidence that answers the research question |
+::: {.context-box}
+**An old idea.** In 1747 a ship's doctor, **James Lind**, had twelve sailors sick with scurvy. He gave them six different treatments, two men each. The two who ate oranges and lemons got better fast [@lind1753].
+:::
 
-## The Physician-Investigator Tension
+Control doesn't mean ignored. If a good treatment already exists, the control group should usually get it.
 
-- A clinician may also be a [physician-investigator]{.key-term}
-- That can be efficient and helpful
-- It can also blur whether the advice is coming from the doctor or the researcher
-- Modern research ethics treats this tension as real and common, not rare [@helsinki2024]
-- That is one reason independent review matters
-
-# Inside a Randomized Trial {.section-divider}
-
-## Why Randomize?
-
-- If doctors picked the groups, healthier and sicker patients could cluster without anyone meaning to [@nci_trials2024]
-- Randomization assigns people by chance
-- That keeps the comparison scientifically fair
-- It also means the clinician is no longer hand-picking a treatment for this patient
-- So randomization is ethically important, not just useful in statistics
-
-## When Is It OK to Randomize a Sick Person?
-
-- The answer needs a concept: [clinical equipoise]{.key-term}, meaning the expert community is *genuinely unsure* which arm is better
-- If we already knew, randomizing would be wrong: we would be sending some patients to the worse option on purpose
-- Equipoise is the moral license for a trial
-- "I'd just give everyone the new drug" assumes we already know it is better. We do not.
-- The first randomized trial, the **MRC streptomycin trial** of 1948, had a second reason too: the drug was scarce, so a coin flip was the *fair* way to decide who got it [@mrc1948]
-
-## One Map of a Parallel-Group Trial
+## Tool 2: Let Chance Decide
 
 ```{dot}
-//| fig-width: 10.6
-//| fig-height: 3.1
-//| fig-cap: "A plain-language map of a parallel-group randomized trial. The key ethical moment is the middle: once people consent and are randomized, no one chooses the arm just for that patient's benefit."
+//| fig-width: 9.4
+//| fig-height: 2.7
 digraph rct {
-  rankdir=LR;
-  bgcolor="transparent";
-  graph [nodesep=0.45, ranksep=0.7];
-  node [fontname="Inter", fontsize=10, margin="0.14,0.10"];
-  edge [color="#64748b", fontname="Inter", fontsize=9, arrowsize=0.7];
-
-  A [label="People with the\ncondition", shape=box, style="rounded,filled",
-     fillcolor="#dfe6ee", color="#475569"];
-  B [label="Eligibility check\nand consent", shape=box, style="rounded,filled",
-     fillcolor="#e6f1f2", color="#0e7c86"];
-  C [label="Randomize", shape=diamond, style=filled,
-     fillcolor="#f8fafc", color="#94a3b8"];
-  D [label="Arm 1\nnew treatment", shape=box, style="rounded,filled",
-     fillcolor="#cfe9ec", color="#0e7c86", fontcolor="#0e7c86", penwidth=2];
-  E [label="Arm 2\nstandard care or\ncontrol", shape=box, style="rounded,filled",
-     fillcolor="#fce9d6", color="#b07d1a"];
-  F [label="Follow-up\nand outcome data", shape=box, style="rounded,filled",
-     fillcolor="#dfe6ee", color="#475569"];
-  G [label="Compare results", shape=box, style="rounded,filled",
-     fillcolor="#fad7d2", color="#c0392b", fontcolor="#9d2f23"];
-
-  A -> B -> C;
-  C -> D;
-  C -> E;
-  D -> F;
-  E -> F;
-  F -> G;
+  rankdir=LR; bgcolor="transparent"; nodesep=0.35; ranksep=0.65;
+  node [shape=box, style="rounded,filled", fontname="Inter", fontsize=16, penwidth=1.6, color="#94a3b8", fillcolor="#f8fafc", fontcolor="#0f172a", margin="0.24,0.14"];
+  edge [color="#64748b", penwidth=1.6];
+  A [label="Children whose\nparents say yes"];
+  B [label="Chance\ndecides", shape=diamond, fillcolor="#fff8ea", color="#b07d1a", margin="0.05,0.05"];
+  C [label="Vaccine", fillcolor="#e6f1f2", color="#0e7c86", fontcolor="#095058"];
+  D [label="Salt-water shot", fillcolor="#fff8ea", color="#b07d1a", fontcolor="#6b4a0c"];
+  E [label="Count the\npolio cases"];
+  A -> B; B -> C; B -> D; C -> E; D -> E;
 }
 ```
 
-## A Real Trial: Polio, 1954
+[Randomization]{.key-term} means that chance picks who gets what. Then the two groups start out alike.
+
+What if parents or doctors chose? Families who sign up may be richer or healthier. Then you'd be comparing **families**, not vaccines.
+
+::: {.aside-note}
+Part of the 1954 study did it the weaker way. In some areas, second graders whose parents agreed got the vaccine, and first and third graders were just watched. The children whose parents said yes were different from the start. The half that used chance is the half scientists trusted most.
+:::
+
+## Tool 3: Keep People From Knowing
 
 :::: {.columns}
+::: {.column width="72%"}
+A child has a slightly weak leg. Mild polio, or nothing? The doctor has to judge.
 
-::: {.column width="62%"}
-- In 1952 the United States recorded about 58,000 polio cases, most of them children.
-- **Jonas Salk**'s killed-virus vaccine looked promising. Promising vaccines had failed before, and some had harmed children.
-- So the country ran the largest medical experiment in history: 1.8 million schoolchildren, the "Polio Pioneers," run by the **March of Dimes** under **Thomas Francis Jr.**
-- Its job was not to *deliver* a cure but to *prove* one. Randomize, control, blind, compare: the design decided whether anyone could believe the result [@francis1955].
+If the doctor **knows** the child was vaccinated, and hopes the vaccine works, it is easy to say "nothing." Nobody has to lie.
+:::
+::: {.column width="28%"}
+![](../images/objects/pill-bottles.png){.nostretch width="165px" fig-alt="Two identical pill bottles with blank labels"}
+:::
+::::
+
+[Blinding]{.key-term} fixes this. The other group gets a [placebo]{.key-term}, a fake treatment that looks the same.
+
+- **Single-blind:** the patient doesn't know which one they got.
+- **Double-blind:** the people judging the results don't know either.
+
+## What They Found
+
+![](../images/polio_1954_result.svg){width="96%" fig-align="center" fig-alt="Two groups of about 200,000 children. In the vaccine group 33 were paralyzed. In the salt-water group 115 were."}
+
+Each dot is one child. Same number of children, same summer. **The only difference was the shot.**
+
+In April 1955 the news broke: the vaccine works. This time, people believed it [@francis1955].
+
+::: {.aside-note}
+The counts are paralytic polio cases among children in the randomized part of the study who had all three shots: 33 of 200,745 with vaccine, and 115 of 201,229 with placebo.
 :::
 
-::: {.column width="38%"}
-![](../images/iron_lung_cdc.jpg){width="100%" fig-alt="An opened iron lung of the type polio patients depended on in the 1950s"}
+## Would You Have Signed? {.ask}
 
-::: {.attribution}
-Iron lung, 1950s. CDC Public Health Image Library, #6536. Public domain.
+::: {.thought-question}
+It is 1954. A form comes home from your child's school. Your child may get the real shot, or salt water, and nobody will tell you which.
+
+1. Do you sign?
+2. More than a hundred children in the salt-water group were paralyzed. Was it wrong to give them salt water?
+:::
+
+## When Is a Coin Flip OK?
+
+Only when the experts **honestly don't know** which treatment is better. That is called [clinical equipoise]{.key-term}.
+
+- If we already knew, flipping a coin would mean giving some people the worse treatment on purpose.
+- "Just give everyone the new drug" assumes that new means better. Often it doesn't.
+
+::: {.context-box}
+**A coin flip can also be fair.** In 1948, Britain had only a little **streptomycin**, a new drug for tuberculosis. Most patients couldn't have it anyway. Letting chance decide was fair, and it gave a clear answer: the drug worked [@mrc1948].
+:::
+
+## Who Can Stop a Study? {.big}
+
+Doctors and patients are blinded. So who notices if something goes wrong? A separate group called a [data safety monitoring board]{.key-term} (DSMB) looks at the results along the way.
+
+::: {.timeline-strip}
+::: {.tl-step}
+[Harm]{.tl-date}
+The new treatment is hurting people. Stop.
+:::
+::: {.tl-step}
+[Benefit]{.tl-date}
+It is clearly better. Stop, and offer it to everyone.
+:::
+::: {.tl-step}
+[Futility]{.tl-date}
+It will never give a clear answer. Stop wasting people's time.
 :::
 :::
+
+Once we know, the coin flip is no longer fair.
+
+# Four Ways a Study Can Fool You {.section-divider}
+
+Even when nobody is lying
+
+## It Measured the Wrong Thing
+
+After a heart attack, an uneven heartbeat is a bad sign. Two drugs smoothed it out, and doctors gave them to many patients. Then someone ran a fair test, called **CAST**.
+
+![](../images/cast_deaths.svg){width="92%" fig-align="center" fig-alt="With a fake pill, 35 in 1,000 died. With the real drug, 83 in 1,000 died."}
+
+The heartbeat looked better. **The patients were dying.** The study was stopped early, in 1989 [@cast1989; @echt1991].
+
+## Numbers or People? {.big}
+
+::: {.principle-grid}
+
+::: {.pg-card .pg-autonomy}
+[Clinical endpoint]{.pg-name}
+[Something a patient feels or cares about: living longer, no stroke, walking without pain.]{.pg-gloss}
+:::
+
+::: {.pg-card .pg-beneficence}
+[Surrogate endpoint]{.pg-name}
+[A stand-in that is faster to measure: cholesterol, the size of a tumor, a dot on a scan.]{.pg-gloss}
+:::
+
+:::
+
+Stand-ins save time, and sometimes they are right. But always ask: **did people do better, or did a number move?**
+
+## It Was Luck
+
+A huge study in 1988, **ISIS-2**, showed that aspirin saves lives after a heart attack. The journal asked for results by subgroup. So the researchers added one [@isis1988]:
+
+::: {.quote-card}
+Aspirin works, **unless you are a Gemini or a Libra**.
+:::
+
+It was a joke with a point. Cut any study into enough slices, and some slice will look strange by chance.
+
+"**Statistically significant**" means "probably not just luck." It doesn't mean big, important, or certain. That is why studies get repeated.
+
+::: {.aside-note}
+The sentence in the box is our summary, not a quotation from the paper.
+:::
+
+## People Went Missing
+
+An ad says: "**95% of people who finished our program lost weight!**" Here are all 100 people who started.
+
+![](../images/who_is_missing.svg){width="96%" fig-align="center" fig-alt="100 dots. 38 finished and lost weight, 2 finished and did not, 60 quit."}
+
+It worked for 38 out of 100. The ad isn't lying. It left out the people who quit, and people often quit *because* it isn't working.
+
+A fair study counts **everyone who started** ([intention-to-treat]{.key-term}). *(This example is made up.)*
+
+::: {.aside-note}
+Some people never get in at all. Many studies leave out patients who are old, pregnant, or have more than one illness. Those may be the patients you will be treating.
+:::
+
+## It Wasn't Really a Study {.big}
+
+::: {.timeline-strip}
+::: {.tl-step}
+[1980]{.tl-date}
+Two researchers send a journal a **five-sentence letter**. Hospital patients given opioids rarely got addicted.
+:::
+::: {.tl-step}
+[What it was]{.tl-date}
+Hospital patients only. No comparison group. No follow-up at home.
+:::
+::: {.tl-step}
+[What it became]{.tl-date}
+Cited **608 times**. About 7 in 10 used it as proof that addiction is rare.
+:::
+:::
+
+Doctors heard that opioids were safe to take at home for months. They weren't [@porter1980; @leung2017].
+
+**Always ask: what kind of study was it, and who was in it?**
+
+::: {.aside-note}
+In 2017 the journal added a warning to the letter, saying it had been "heavily and uncritically cited." One of its authors, Hershel Jick, has said it was only about people given opioids in the hospital for a short time.
+:::
+
+## "Studies Show…" {.ask}
+
+::: {.thought-question}
+Think of a health claim you've seen lately: an ad, a TikTok, a supplement, something a relative swears by.
+
+1. What was the claim? Pick one question from today that you'd want to ask about it.
+2. Have you ever changed what you eat or take because of something like that? What convinced you?
+:::
+
+:::: {.content-hidden when-format="revealjs"}
+
+### When a treatment already works
+
+If a good treatment exists, a placebo usually goes *on top of* it, so nobody goes without. The question to ask about any placebo is what people are missing by getting it [@nci_trials2024; @helsinki2024]. Part B comes back to this.
+
+### Faster approval on weaker evidence
+
+Regulators sometimes approve a drug because it improves a surrogate, and ask for a second study later to show that it helps patients. This is called **accelerated approval**. Patients get the drug years sooner. Some of the follow-up studies are slow, and some are never finished. "Approved" means that regulators judged the evidence good enough. It doesn't mean certain.
 
 ::::
 
-## Two Designs, One Trial
+# If You Join a Study {.section-divider}
 
-The 1954 trial ran **two designs at once**:
+## Four Phases, Four Questions {.big}
 
-| | Placebo-controlled areas | Observed-control areas |
+| Phase | The question | COVID-19 vaccines |
 |---|---|---|
-| **Who got vaccine** | Grades 1–3 **randomized** to vaccine or saline | Only 2nd-grade **volunteers** vaccinated |
-| **The controls** | Randomized peers given a saline shot | Grades 1 and 3, simply observed |
-| **Blinding** | **Double-blind** — no one knew who got what | Not blinded |
-| **How trustworthy** | High — groups comparable, judgment unbiased | Weaker — volunteers differ; diagnosis can be swayed |
+| **I** | Is it safe? What dose? | 45 people |
+| **II** | Does it seem to work? | Hundreds |
+| **III** | Does it beat what we have now? | 30,000 and 44,000 people |
+| **IV** | What shows up after it's approved? | Tens of millions |
 
-Same disease, same year, same vaccine. The **design**, not the vaccine, is what made one half of the trial believable.
+Phase IV found a rare heart problem, **myocarditis**, mostly in young men. It was too rare for even a 30,000-person study to catch.
 
-## What the Control Group Gets
+::: {.aside-note}
+The figures are for the Moderna vaccine (Phase I began in March 2020) and, in Phase III, Moderna and Pfizer. Both large trials were randomized, blinded, and compared with a placebo, just as in 1954. They measured who got sick, a clinical endpoint, and found the vaccines about 95% effective. Emergency authorization came in December 2020.
 
-- Sometimes the control group gets current standard care, sometimes standard care plus a placebo
-- If no proven treatment exists, it may get placebo or no active treatment [@nci_trials2024; @helsinki2024]
-- Control does not mean "ignored": everyone in the study is still watched under a protocol
-- The idea is old. In 1747 **James Lind** gave twelve scurvy-stricken sailors six different treatments, two each; only the pair given citrus recovered [@lind1753]
-
-## Placebo Does Not Always Mean "Nothing"
-
-::: {.context-box}
-**A placebo can do different jobs.**
-
-- If no proven treatment exists, placebo may stand in for no active treatment.
-- If a proven treatment already exists, placebo is often added *on top of* standard care so no one is denied basic treatment.
-- The ethical question is not just "placebo or no placebo?" It is **what participants are missing by being in that arm** [@nci_trials2024; @helsinki2024].
+Phase I matters most for the ethics. It mainly tests dose and safety, often in 15 to 30 people [@nci_trials2024]. Many of the people who join will get no benefit from it. In cancer studies they are often very sick, and hoping.
 :::
 
-## What Blinding Actually Does
+## "It Must Be My Best Chance"
 
-- [Blinding]{.key-term} means some people in the trial do not know which arm a participant is in
-- Single-blind usually means the participant does not know
-- Double-blind usually means the participant *and* the treating team do not know
-- Its job is to reduce expectation effects and biased judgment
-- "Double-blind" is about cleaner evidence, not secrecy for its own sake
-
-## Why Blinding Mattered in 1954
-
-::: {.context-box}
-Diagnosing mild polio is partly a judgment call. A borderline weak limb can be read either way. In the 1954 trial's observed-control areas, the examining doctors knew which children had been vaccinated. A doctor who *hoped* the vaccine worked could, without any dishonesty, lean toward "not polio" in a vaccinated child.
-
-So the placebo-controlled areas were **double-blind**. No one at the bedside knew, and hope could not tip the count.
+::: {.voice .other}
+[A patient with cancer]{.voice-who}
+"If my doctor is offering me this study, it must be the best thing for me."
 :::
 
-## Who Watches the Trial While It Runs?
+That mix-up has a name: the [therapeutic misconception]{.key-term} [@appelbaum1982tm]. It means thinking a study was picked **for you**, when it was set up to **answer a question**.
 
-- A trial is not left alone until it ends
-- An independent [data safety monitoring board]{.key-term} (DSMB) reads the data as it comes in
-- It can **stop a trial early for harm**. The **CAST** trial's board did exactly that in April 1989, when the drugs under test were killing patients [@cast1989]
-- It can also **stop early for benefit** — one arm is so clearly better that continuing the other is no longer fair
-- Equipoise has a deadline. Once the evidence is in, the trial must end
+It is very common. In one group of 225 people already in studies, about **6 in 10** had it [@appelbaum2004tm].
 
-## The Same Machinery, Today
+The people who had it weren't foolish. The study looks like care, and it comes from someone they trust.
 
-- The 2020 COVID-19 vaccine trials used the 1954 logic at modern scale: tens of thousands of volunteers, randomized, double-blind, placebo-controlled.
-- The primary endpoint was **clinical**, lab-confirmed symptomatic COVID-19, not an antibody level in the blood.
-- An independent monitoring board read the data at planned checkpoints.
-- Seventy years apart, the polio and COVID trials are the same instrument. Both used it carefully because the stakes were enormous.
+## What You Must Be Told {.big}
 
-# Reading a Trial's Result {.section-divider}
+Joining a study takes everything ordinary consent takes, plus four things:
 
-## What Are We Even Measuring? Endpoints
+::: {.principle-grid}
 
-- A **clinical endpoint** is something a patient can feel or would obviously care about: living longer, avoiding a stroke, walking without pain.
-- A **surrogate endpoint** is a stand-in. It is measured because it is faster or cheaper — a lab number, a scan finding, a blood pressure reading.
-- Surrogates speed research up. But a treatment can move the surrogate and still not help patients. It can even harm them.
-- The classic warning is **CAST**. Drugs that "fixed" an abnormal heart rhythm on the monitor *increased* deaths [@cast1989].
-- So the first question to ask of any trial is: did patients actually do better, or did a number just move?
+::: {.pg-card .pg-autonomy}
+["This is research."]{.pg-name}
+[It is not treatment picked for you.]{.pg-gloss}
+:::
 
-## Could It Just Be Chance?
+::: {.pg-card .pg-beneficence}
+["Chance may decide."]{.pg-name}
+[You may get the placebo or the usual care.]{.pg-gloss}
+:::
 
-- Any two groups differ a little by luck. Statistics ask how likely a difference *this big* is if the treatment did nothing.
-- "Statistically significant" roughly means "probably not just luck." It does **not** mean large, important, or certain.
-- Small trials are easily fooled by chance, which is why large samples and **independent replication** matter.
-- Slice a trial into enough subgroups and some "fail" by luck. **ISIS-2** proved aspirin saves lives, then reported it "failed" for Geminis and Libras, on purpose [@isis1988].
-- A single significant result is a lead worth following, not a verdict to act on alone.
+::: {.pg-card .pg-nonmal}
+["It may not help you."]{.pg-name}
+[The goal is to learn.]{.pg-gloss}
+:::
 
-## Honest Trials Can Still Mislead
+::: {.pg-card .pg-justice}
+["You can quit."]{.pg-name}
+[Any time, for any reason, and still get good care.]{.pg-gloss}
+:::
 
-- A result can mislead even when no one lied or faked anything.
-- **Who got into the trial** limits who the answer applies to. Narrow eligibility rules can leave out the very patients you treat.
-- People who **drop out** are usually different from those who finish. So looking only at the "completers" quietly flatters the treatment.
-- **Intention-to-treat** analysis is the standard guard against that. It counts everyone in the group they were randomized to, even if they quit.
-- Always ask who is missing from this result, and which way that would bias it.
+:::
 
-## When a Letter Becomes "Evidence"
+Often a nurse is the first to notice that someone signed without understanding.
 
-- In 1980, a five-sentence *letter to the editor* by **Porter and Jick** reported that, among **hospitalized** patients given opioids, addiction was rare [@porter1980].
-- It was not a trial. No randomization. No control. No long-term or outpatient follow-up.
-- Over the next two decades it was cited hundreds of times — as if it had proven that long-term outpatient opioids rarely cause addiction.
-- The *type* of study and *who was in it* cap what any result can support. A letter is not an RCT.
-- How that misreading was promoted is a research-integrity story we return to in Part B.
-
-## Thought Question
+## What Do You Tell Him? {.ask}
 
 ::: {.thought-question}
-A new drug's Phase III trial is reported as "positive."
+You are a research nurse. The study is Phase I. A man with advanced cancer says, "This is my best shot, right?" His doctor, who runs the study, is standing next to you.
 
-- It significantly improved a **surrogate** marker on a scan.
-- The trial was **small**. About **25%** of participants dropped out.
-- The analysis included only those who completed.
-
-1. Name the three weaknesses you can already see.
-2. What would you want to know before telling a patient this drug "works"?
-3. Is "the FDA might approve it" the same as "it helps patients"?
-4. Regulators sometimes grant **accelerated approval** on a surrogate endpoint, with a confirming trial promised later. Some confirming trials never finish. Is faster access worth weaker evidence?
+1. What do you say, out loud, right now?
+2. He answers, "I know it probably won't work. I want to try anyway." Is that okay?
 :::
 
-## After You've Discussed
-
-::: {.callout-note}
-- **Statistically significant ≠ clinically meaningful.** A real but tiny effect on a surrogate can be true and still not worth having.
-- **Regulatory approval ≠ proven patient benefit.** Approval is a decision under uncertainty, not a guarantee.
-- **The standing questions are always the same:** what was measured, in whom, and who is missing from the result?
-:::
-
-# Trial Phases {.section-divider}
-
-## Four Phases, Four Questions
-
-| Phase | The main question | Typical scale |
-|---|---|---|
-| **I** | Is it safe? What dose can people tolerate? | Small |
-| **II** | Does it seem to work? | Larger |
-| **III** | Is it better than the current standard? | Large, often randomized |
-| **IV** | What happens after approval in the real world? | Very large, longer-term |
-
-## The Same Four Phases: COVID-19 Vaccines
-
-| Phase | When | Scale | What it answered |
-|---|---|---|---|
-| **I** | March 2020; first dose March 16 | About 45 people | Dose and safety |
-| **II** | Spring to summer 2020 | Hundreds | Immune response; which dose to carry forward |
-| **III** | July to November 2020 | About 30,000 (Moderna); about 44,000 (Pfizer) | Roughly 95% efficacy against placebo. Emergency authorization, December 2020 |
-| **IV** | 2021 onward | Tens of millions | **Myocarditis** in young men, detected through safety reporting in spring 2021. Full approval August 2021 (Pfizer) and January 2022 (Moderna) |
-
-The Phase IV row is the point of Phase IV: a rare harm too uncommon for a 30,000-person trial to see, caught once the vaccine reached tens of millions.
-
-## What Each Phase Is Really Asking
-
-- **Phase I** is small, often 15–30 people in cancer. It asks what dose is tolerable and what harms appear. Direct benefit is not the point, which is what makes it ethically hard [@nci_trials2024].
-- **Phase II** enrolls more people and asks whether the treatment *seems* to work. Many promising drugs fail here.
-- **Phase III** is the large, usually randomized comparison against the best existing option. Its result becomes the new standard.
-- **Phase IV** runs after approval and catches rare harms that controlled trials miss.
-- "Clinical trial" is not one thing. Consent should match the phase, not follow a generic script.
-
-# The Participant's Problem {.section-divider}
-
-## The Therapeutic Misconception
-
-- [Therapeutic misconception]{.key-term} happens when participants think the study is being chosen mainly for their personal medical benefit [@appelbaum1982tm]
-- The mistake is not just "I hope this helps"
-- It is more like "my doctor is picking this because it is best for me"
-- That is often false once protocol rules and randomization control the options
-- A person can sign a form and still misunderstand the basic situation
-
-## Why It Happens So Easily
-
-- Recruitment often comes from a trusted clinician
-- Serious illness makes hope urgent
-- Research visits look like treatment visits
-- Words like "option" and "opportunity" blur the categories
-- Many people hear "new" and assume "better"
-
-## A Research Consent Is Not a Treatment Consent
-
-- Valid consent has four elements. Research adds requirements on top of them.
-- It must say, in plain words, **"this is research"** — not treatment chosen for you
-- It must disclose **randomization**. A chance process, not your clinician, may pick your arm
-- It must state the goal is **knowledge**. Direct benefit is uncertain or unlikely
-- It must make **withdrawal at any time, without penalty,** explicit
-- The nurse is often the one who notices a form was signed but not understood
-
-## The Dangerous Sentence
-
-::: {.quote-card}
-> "This study may help you" can be true.
-> "This study is being chosen because it is the best treatment for you" is often false.
-
-::: {.attribution}
-The distinction is what the therapeutic misconception tries to protect [@appelbaum1982tm; @emanuel2000research].
-:::
-:::
-
-## Early-Phase Trials and Thin Personal Benefit
-
-- Healthy volunteers and desperate patients join studies for very different reasons
-- In Phase I, researchers mainly ask what dose is tolerable and what harms appear
-- Some participants may benefit. Many will not.
-- Payment, hope, and lack of alternatives can all cloud judgment
-- Ethical recruitment has to say this plainly
-
-## Thought Question
+## Two Months' Rent {.ask}
 
 ::: {.thought-question}
-You are a research nurse enrolling patients in a first-in-human cancer trial.
+A healthy 22-year-old joins a Phase I drug study because it pays enough to cover two months' rent.
 
-- A patient says, "If you are offering this, you must think it gives me the best chance."
-- The oncologist who is also the principal investigator is standing beside you.
-
-1. What is the most important misunderstanding to correct?
-2. How blunt should you be about the low chance of direct benefit?
-3. If the patient says, "I know the odds are low, but I want to try anyway," has the misconception been fixed?
-4. Down the hall, a healthy adult joins a Phase I trial mainly because the payment covers two months of rent. Voluntary, yes. Equally informed, and equally free?
+1. Is that a free choice? Is it any different from taking a dangerous job for the money?
+2. Should studies pay more, pay less, or not pay at all?
 :::
 
-## After You've Discussed
+## The Toolbox {.big}
 
-::: {.callout-note}
-- **Hope is allowed.** The goal is not to turn participants cynical. It is to keep hope from masquerading as evidence.
-- **Misunderstanding is not the same as irrationality.** A person may fully understand that a study is not personal care and still choose it.
-- **The hardest part is relational.** When a trusted clinician recruits for a study, the burden to separate care from research falls more heavily on the professional, not less [@helsinki2024].
-:::
+| Year | Who | What it taught us |
+|:-----|:-----------------|:-------------------------------------------------|
+| **1747** | Lind and the sailors | Compare |
+| **1847** | Semmelweis | Being right isn't enough. You have to prove it. |
+| **1948** | Streptomycin | Let chance decide |
+| **1954** | Polio Pioneers | Keep people from knowing |
+| **1988** | ISIS-2 | Watch out for luck |
+| **1989** | CAST | Measure what matters to patients |
 
-# Wrapping Up Part A {.section-divider}
-
-## Six Trials, Six Tools
-
-| Year | Trial | The tool it gave us |
-|---|---|---|
-| 1747 | **Lind**, scurvy | A controlled comparison: twelve sailors, six treatments |
-| 1847 | **Semmelweis**, handwashing | An intervention with a natural control, but no randomization, and no one believed it |
-| 1948 | **MRC streptomycin** | Randomization. The drug was scarce, so chance was the fair way to allocate it |
-| 1954 | **Salk polio field trial** | Placebo and blinding at scale: 1.8 million children |
-| 1988 | **ISIS-2** | A warning about subgroups: aspirin "failed" for Geminis and Libras |
-| 1989 | **CAST** | A warning about surrogates: fixing the rhythm raised deaths |
-
-Everything after 1847 is a tool Semmelweis did not have.
+Everything below the second row is something Semmelweis didn't have.
 
 ## Wrapping Up Part A
 
 ::: {.recap}
-Clinical research is not ordinary care with extra paperwork. Its purpose is to produce reliable knowledge. That is why it uses randomization, control groups, blinding, and staged phases. You can see all of these in one real instrument: the 1954 polio trial. The same tools showed up again in the COVID-19 vaccine trials.
+- **Care** is for you. **Research** is for the answer. They can look the same.
+- A fair test compares groups, lets chance decide, and keeps people from knowing.
+- Before you trust a result, ask: What did they measure? Could it be luck? Who is missing? What kind of study was it?
+- Hope is fine. People who join should know it is a **study**, not a treatment picked for them.
+:::
 
-Those tools also teach you to *read* a study. What did it measure — a clinical endpoint or a surrogate? Could the result be chance? Who dropped out or was left out?
+**Next, in Part B:** some people find it very hard to say no to a study. Who protects them?
 
-The key task in Part A is learning to say, clearly and without panic: this is research, not just treatment by another name — and here is how good its evidence actually is.
+::: {.attribution}
+The pill bottles are an AI-generated illustration.
 :::
 
 ## Review Questions
@@ -468,6 +530,8 @@ Halfway through a trial, the new drug looks like it is saving lives. Should the 
 
 :::
 
+:::: {.content-hidden when-format="revealjs"}
+
 ## Key Terms
 
 - **Clinical care** — what a clinician does to benefit *this* patient.
@@ -481,7 +545,9 @@ Halfway through a trial, the new drug looks like it is saving lives. Should the 
 - **Data safety monitoring board (DSMB)** — an independent panel that reads unblinded interim data and may stop a trial for harm, benefit, or futility.
 - **Therapeutic misconception** — the patient's mistaken belief that decisions in a trial are being made for *their* personal benefit rather than to answer a research question.
 
-## References
+::::
+
+## References {.small-refs}
 
 ::: {#refs}
 :::
