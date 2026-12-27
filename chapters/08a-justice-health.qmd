@@ -13,452 +13,442 @@ format:
     output-file: 08a-justice-health-slides.html
 ---
 
-# Who Lives, Who Dies? {.section-divider}
+## One Machine {.unnumbered}
 
-## A Case to Sit With
+:::: {.columns}
+::: {.column width="34%"}
+![](../images/objects/dialysis-machine.png){.nostretch width="250px" fig-alt="An early dialysis machine: a steel tank on wheels with a pressure gauge and tubing"}
+:::
+::: {.column width="66%"}
+**Seattle, 1962.** Until now, if your kidneys failed for good, you died within weeks.
+
+Then a doctor finds a way to clean a patient's blood with a machine, again and again, for years. It's called **dialysis**. It works.
+
+A small center opens. It has only a few beds. Far more people need one than can ever get in.
+
+So the doctors ask **seven ordinary people** to choose.
+
+You're one of the seven.
+:::
+::::
+
+## One Bed Opens Up {.big .unnumbered}
+
+All four are healthy enough for treatment. Three will die.
+
+::: {.principle-grid}
+::: {.pg-card .pg-autonomy}
+[Carl, 41]{.pg-name}
+
+[Builds airplanes. Married, with six children.]{.pg-gloss}
+:::
+::: {.pg-card .pg-beneficence}
+[Ruth, 34]{.pg-name}
+
+[Single and out of work. Takes care of her mother.]{.pg-gloss}
+:::
+::: {.pg-card .pg-nonmal}
+[James, 23]{.pg-name}
+
+[A chemistry student. Has been to jail once.]{.pg-gloss}
+:::
+::: {.pg-card .pg-justice}
+[Helen, 38]{.pg-name}
+
+[Runs a food pantry at her church. No children.]{.pg-gloss}
+:::
+:::
+
+::: {.attribution}
+These four are made up, but the real committee chose among people like them.
+:::
+
+## Who Gets the Bed? {.ask .unnumbered}
 
 ::: {.thought-question}
-It is 1962. A Seattle hospital has just built the world's first machine that can keep people with failing kidneys alive — but it has only **three** treatment slots. About **sixty** patients in the area will die without it. Every one of them is medically eligible. The machine cannot be shared.
+The seven of you have to agree tonight.
 
-You are on the committee that must decide who gets the three slots.
-
-**Write or discuss:**
-
-1. What criteria would you use to choose? Be specific.
-2. Would you consider a patient's job, family, or character? Should you?
-3. Whatever rule you pick — could you defend it to the families of the people who die?
+1. Who do you pick? What was the **first** thing you looked at?
+2. Is there anything in those files that you wish you hadn't been told?
 :::
 
-## What the Committee Actually Did
+## What the Seven Did {.unnumbered}
 
-The committee was real. At Seattle's Swedish Hospital, **seven anonymous citizens** — a lawyer, a minister, a homemaker, a banker, a labor leader, a state official, and a surgeon — were handed exactly this choice.
+They were a lawyer, a minister, a banker, a homemaker, a labor leader, a state official, and a surgeon. Their names were kept secret.
 
-- They chose largely by **social worth**: whether a patient had a steady job, went to church, was married, supported children, seemed likely to "contribute."
-- The journalist **Shana Alexander** watched them for six months and published what she saw in *LIFE* magazine in 1962, under the title "They Decide Who Lives, Who Dies" [@alexander1962].
-- The public was horrified — not because the committee was cruel, but because it had no principle beyond its own values.
+They looked at jobs, marriages, children, and church. They were weighing what people now call [social worth]{.key-term}.
 
-## After You've Discussed
+In November 1962, a reporter named **Shana Alexander** told the story in *Life* magazine. The headline was "**They Decide Who Lives, Who Dies**" [@alexander1962].
 
-::: {.callout-note}
-The committee's mistake was not bad intentions. It was deciding life and death with **no theory of justice** — just an instinct about who "deserved" to live.
+People were shocked. The group got a nickname: the **God Committee**.
 
-The reaction to the Seattle committee helped launch the field of **bioethics**, and within a decade Congress simply paid for dialysis for everyone who needed it (1972). But the deeper question never went away: when a life-saving resource is scarce, **by what principle should it be shared?**
+## Today's Question {.unnumbered}
 
-Today we meet four serious answers — and test each one against a single donated organ.
-:::
-
-## Today
+**When there isn't enough to go around, what's a fair way to share it?**
 
 ::: {.learning-outcomes}
 By the end of Part A, you will be able to:
 
-- Explain what **distributive justice** is and why a "treat like cases alike" rule is not enough.
-- State the **utilitarian**, **Rawlsian**, **libertarian**, and **capabilities** theories of justice in plain language.
-- Apply all four to a concrete allocation problem — who should receive a scarce organ.
-- Describe how the US actually allocates organs (**UNOS**), and the ethics of **presumed consent** and **organ markets**.
-- Reconstruct **Daniels'** argument that there is a moral **right to health care**, and the main objections to it.
+- Say what's wrong with choosing by "social worth"
+- Use four ideas about fairness on one hard case
+- Explain how the US decides who gets a donated organ
+- Argue for or against paying people for a kidney
+- Give a reason to think that health care is a right, and a reason to doubt it
 :::
 
-# What Is Justice in Health Care? {.section-divider}
-
-## Distributive Justice
-
-[Distributive justice]{.key-term} is the part of ethics that asks how a society should divide up benefits and burdens — here, scarce medical care — fairly.
-
-- Almost everyone accepts a starting rule, the **formal principle of justice**: treat like cases alike, and different cases differently.
-- The trouble is that the formal principle is empty until you say **which differences matter**. Need? Merit? Ability to pay? Likelihood of benefit?
-- The Seattle committee thought "social worth" was a relevant difference. The four theories ahead each name a *different* feature as the one that counts.
-
-## The Problem We Will Keep Returning To
-
-Every theory will be tested on the same hard case, so the differences between them stay visible.
-
-::: {.context-box}
-**One organ, many candidates.**
-
-As of late 2025, more than **108,000** people in the US were waiting for an organ transplant. About **94,000** of them — roughly **87%** — need a kidney [@optn_data]. Most will wait years; some will die waiting.
-
-When one donated kidney becomes available and several patients match it, **someone decides who gets it.** That decision is distributive justice in its rawest form — and each theory answers it differently.
+::: {.callout-note appearance="simple"}
+Some of us have a relative on dialysis or on a waiting list. Some of us are donors. Keep that in mind when we argue.
 :::
 
-## Four Lenses
+# What's Fair? {.section-divider}
 
-Each lens fixes on a **different question** — and that question, not a tidy formula, is what it brings to the bedside.
+## Treat Like Cases Alike
 
-- **Utilitarian:** what produces the most total good?
-- **Rawlsian:** what rules would we accept before knowing who we'd be?
-- **Libertarian:** were the holdings and transfers fair?
-- **Capabilities:** what does a person need to function as a human being?
+[Distributive justice]{.key-term} is about how to share good things, and hard things, fairly.
 
-Notice these are not four answers to one question. They are four *different questions* — which is why, as we'll see, they rarely hand down a single verdict on their own.
+Nearly everyone agrees on one rule: **treat like cases alike**. If two people are the same in the ways that matter, treat them the same. This is called the *formal principle of justice*.
 
-# The Utilitarian Lens {.section-divider}
+But which ways **matter**? Need? Age? Waiting your turn? Being a good person?
 
-## The Principle
+The rule doesn't say. The God Committee thought that going to church was a difference that matters. That's what we have to argue about.
 
-[Utilitarianism]{.key-term} says the just distribution is the one that produces the **greatest total well-being**. Count everyone equally, add up the benefits, and choose the option with the largest sum.
+## The Line for a Kidney
 
-- It is **outcome-focused**: what matters is results, not who gets what or why.
-- Applied to scarce care, it becomes a simple instruction: do the most **good per unit** of a scarce resource.
-- This is the logic behind cost-effectiveness analysis throughout modern medicine.
+We have plenty of dialysis machines now. We don't have plenty of **organs**. About **110,000** people in the US are waiting for one [@organdonor2026].
 
-## Applied to the Organ {.shrink-more}
+![](../images/waiting_list_kidneys.svg){width="80%" fig-align="center" fig-alt="One hundred dots, 87 of them teal. About 87 of every 100 people waiting for an organ need a kidney."}
 
-A first pass says: give the kidney to whoever gains the **most good** — usually the most years of healthy life. But "total well-being" is bigger than one patient.
+About **12 people** on the list die each day.
 
-- A utilitarian also weighs **system-wide** effects: rules that keep public trust high, that encourage more people to donate, that don't frighten families away.
-- So the lens doesn't simply crown a recipient. It might favor opt-out, or even a market (more organs, more lives) — *or* oppose a market if payment **crowds out** altruistic donation and shrinks the supply.
-
-::: {.context-box}
-**The QALY.** Health economists measure benefit in [quality-adjusted life years]{.key-term} (QALYs). One year in perfect health = 1 QALY; a year in poor health counts as less.
-
-Britain's **NICE** uses roughly this math to decide what the NHS funds — often around £20,000–£30,000 per QALY. It is the utilitarian instinct turned into a spreadsheet. But notice it answers "is this worth it overall?", not "which patient deserves it?"
+::: {.aside-note}
+These numbers are from July 30, 2026. Exactly 109,817 people were on the list, and 95,492 of them needed a kidney. The count changes every day.
 :::
 
-## Where It Bites
+## Two Patients, One Kidney {.ask}
 
-The strength of the utilitarian lens — maximize benefit — is also its danger.
-
-- It can **sacrifice the few for the many**: a patient who would gain only a few good years loses to one who would gain decades, every time.
-- QALY math can systematically **disadvantage the elderly and the disabled**, because they are counted as having fewer or "lower-quality" years to gain.
-- It treats the individual as a site where good is produced, not as someone with a *claim*. That is what the next lens insists on.
-
-# The Rawlsian Lens {.section-divider}
-
-## Justice as Fairness
-
-John Rawls asked a different question: not "what maximizes good?" but "**what rules would we choose if we were fair?**" [@rawls1971]
-
-::: {.context-box}
-**The original position.** Imagine designing a society's rules from behind a [veil of ignorance]{.key-term}: you know nothing about who *you* will be — your wealth, talents, health, or whether you'll be the patient who needs the kidney.
-
-Rawls argues that rational people choosing under that veil would not gamble on landing at the bottom. They would choose rules that protect **everyone**, especially the worst-off — because that worst-off person might be them.
-:::
-
-## Two Principles, In Order
-
-Behind the veil, Rawls argues, we would choose **two** principles — and the order matters as much as the content.
-
-1. **Equal basic liberties** — the same rights and freedoms for all (speech, conscience, bodily integrity).
-2. **(a)** Fair **equality of opportunity**, and **(b)** the [difference principle]{.key-term}: inequalities are just only if they help the **least advantaged**.
-
-Crucially, the first principle is **lexically prior**: you may *not* trade away basic liberties for greater welfare, however large the gain. That priority is exactly what divides Rawls from the utilitarian — no one's liberty is a line item in someone else's sum.
-
-## Applied to the Organ — with a Caveat
-
-::: {.context-box}
-**A caution Rawls himself would press.** Rawls's principles govern the **basic structure** of society — its constitution and institutions — not who gets the next kidney. Using the difference principle to micro-allocate one organ is an *extension* of his view, not a verdict it strictly delivers.
-:::
-
-Read in a Rawlsian spirit (or its **prioritarian** cousin — give extra weight to the worse-off), the lens does two things:
-
-- It rejects the Seattle committee's "social worth": behind the veil, no one would agree to be judged on their job or churchgoing.
-- It tilts toward the **worst-off** — the sickest, or those with the least access — even when that isn't the choice that maximizes total life-years. Whether it picks a *specific* recipient still depends on how you build the institution.
-
-## Thought Question
+![](../images/two_patients_one_kidney.svg){width="76%" fig-align="center" fig-alt="Patient A is 30 and would gain about 40 good years. Patient B is 55, has waited three years, and would gain about 12."}
 
 ::: {.thought-question}
-Two patients match the one available kidney.
-
-- **Patient A** is 30, otherwise healthy, and would likely gain ~40 good years.
-- **Patient B** is 55, sicker, and would likely gain ~12 good years — and has already been waiting three years on dialysis.
-
-1. Who does the **utilitarian** choose? Who does the **Rawlsian** lean toward?
-2. Behind the veil of ignorance — not knowing if you're A or B — which rule would you pick?
-3. Does "years gained" feel like the right measure of a fair claim? What's missing?
+1. Who gets it, A or B?
+2. B says, "I was here first." How good a reason is that?
 :::
 
-# The Libertarian Lens {.section-divider}
+# Four Ways to Think About It {.section-divider}
 
-## Entitlement, Not Distribution
+## Do the Most Good
 
-Robert Nozick rejects the whole question. There is no "just distribution" to engineer — only **just transactions** [@nozick1974].
+[Utilitarians]{.key-term} say to add up all the good that each choice would do, and pick the biggest total.
 
-- A distribution is just if people acquired what they have **fairly** (without theft or fraud) and **transferred** it freely.
-- On this view, **no one is owed health care**. Care is a service, produced by others, that you obtain by buying it or being given it.
-- Forcing some to pay for others' care is, for Nozick, a kind of **coercion** — taking what people justly earned.
+For our kidney, that's easy: **A gets it**. Forty years beats twelve.
 
-## Applied to the Organ
+But they'd also look at the whole system. A rule that scares people away from donating could cost more lives than it saves.
 
-The libertarian focuses on one fact the other theories skip: the kidney **belonged to someone**.
+They wouldn't care that you go to church. They **would** ask if six children depend on you. Is that so different from the God Committee?
 
-- An organ is the **donor's to give** — so donor wishes, including **directed donation** ("give it to this person, or people like me"), carry real moral weight.
-- From **self-ownership**, the logic runs that what you may *give*, you may also *sell* — pointing toward a market.
-- But libertarians don't all land there. Nozick's **Lockean proviso** ("enough, and as good, left for others") and the requirement that acquisitions be *just* can constrain markets that prey on the desperate — and **left-libertarians** read self-ownership very differently. The lens leans toward markets; it doesn't compel them.
+## How Do You Count "Good"?
 
-## The Market Made Real: Iran
+![](../images/qaly_two_boxes.svg){width="80%" fig-align="center" fig-alt="Two boxes. Ten years in full health is 10 QALYs. Ten years in poor health, counted at one half, is 5 QALYs."}
 
-::: {.columns}
-::: {.column width="56%"}
-Since **1988**, Iran has run the world's only **legal, regulated kidney market**. Living donors are paid — officially about $1,400, plus negotiated payments from recipients.
+This is a [QALY]{.key-term}: a year of life, adjusted for how healthy it is. Britain uses it to decide which drugs to pay for. The usual limit is about **£25,000 to £35,000** for each one [@nice2026_thresholds].
 
-The result libertarians predict actually happened: Iran **eliminated its kidney waiting list by around 1999** [@ghods2006]. People who would have died on dialysis received transplants.
+::: {.aside-note}
+QALY stands for *quality-adjusted life year*. The agency that uses it is called NICE. The limit was £20,000 to £30,000 until April 2026. Some drugs, such as those for very rare diseases, get a higher one.
 :::
-::: {.column width="44%"}
-::: {.callout-important}
-**The catch**
 
-In surveys, about **43%** of Iranian donors said their motive was **purely financial**, and roughly **three-quarters** said selling kidneys should be **banned**. The sellers are overwhelmingly poor.
+## Who Loses When We Count This Way?
 
-A market clears the list — by routing the burden onto people who feel they have no choice.
+Think about who can't score many points.
+
+- **Older people.** They have fewer years left to gain.
+- **People with disabilities.** Their years may be counted as worth **less**, before anyone has met them.
+- **People who were already sick.** They'll do worse with almost any treatment.
+
+Each of them could ask: "Why does my life count for less because I've already had **bad luck**?"
+
+## John Rawls: Pick the Rules First
+
+**John Rawls** had an idea for being fair [@rawls1971]. Choose the rules **before** you know who you'll be.
+
+You might be rich or poor. You might be A or B. You could be born with bad kidneys. You don't know. He called this the [veil of ignorance]{.key-term}.
+
+You do something like it when one kid cuts the cake and the other picks first.
+
+What rules would you choose? Rawls thinks that you'd make sure the **worst** spot isn't too bad. It might be yours.
+
+## What Rawls Thinks We'd Pick {.big}
+
+1. **Equal basic freedoms for all.** These come first. You can't trade them away, even to make everyone richer.
+2. **A fair chance for everyone**, whatever family you're born into.
+3. **The [difference principle]{.key-term}.** Some people can have more, but only if that also helps those who have the **least**.
+
+For our kidney, he might lean toward **B**, who's worse off. He'd certainly throw out the God Committee. Who'd agree to be judged on their church?
+
+::: {.aside-note}
+Rawls was writing about a country's basic rules, not about one kidney. Using his ideas at the hospital bed stretches them. He puts the second and third ideas together as two halves of one principle.
+:::
+
+## Robert Nozick: Whose Kidney Is It?
+
+**Robert Nozick** thinks that everyone has skipped a question. We talk as if kidneys fell from the sky. But this one came from **somebody** [@nozick1974].
+
+- You own yourself. So **you** say who gets your kidney.
+- If things were earned and given fairly, the result is fair, even if it's not equal.
+- No one owes you health care. Taxing people to pay for it is making them work for **your** goals.
+
+This view is called [libertarian]{.key-term}. If you can **give** a kidney away, why can't you **sell** one? We'll come back to that.
+
+## Sen and Nussbaum: What Can You Do?
+
+**Amartya Sen** and **Martha Nussbaum** ask what people are really able to **do** and **be** [@sen1999; @nussbaum2011]. Can you work? See your friends? Leave the house?
+
+They call these [capabilities]{.key-term}. A fair society gets everyone up to a decent level.
+
+Dialysis can take three days a week, for hours at a time. So the question isn't only how many years a kidney adds. It's what it lets you **do** with them.
+
+A person in a wheelchair doesn't score lower here. The question is what **she** needs.
+
+## Four Questions, One Kidney {.big}
+
+::: {.principle-grid}
+::: {.pg-card .pg-beneficence}
+[Utilitarian]{.pg-name}
+
+[What does the most good overall?]{.pg-gloss}
+:::
+::: {.pg-card .pg-justice}
+[Rawls]{.pg-name}
+
+[What rule would you pick if you could be anyone?]{.pg-gloss}
+:::
+::: {.pg-card .pg-nonmal}
+[Libertarian]{.pg-name}
+
+[Whose is it, and what do they want?]{.pg-gloss}
+:::
+::: {.pg-card .pg-autonomy}
+[Capabilities]{.pg-name}
+
+[What does this person need to live a full life?]{.pg-gloss}
 :::
 :::
-::::
 
-# The Capabilities Lens {.section-divider}
+None of these hands you the answer. Each one tells you **what to look at**. You still need the facts, and you still have to decide.
 
-## What People Are Actually Able to Do
+# How We Really Do It {.section-divider}
 
-Amartya Sen and Martha Nussbaum offer a fourth lens: justice is about securing the real **freedoms and functionings** people need to live a fully human life [@sen1999; @nussbaum2011].
+## A Computer, Not a Committee
 
-- A [capability]{.key-term} is a genuine opportunity to do or be something a person has reason to value — to be healthy, to move about, to take part in their community.
-- Money and even "welfare" are only means. What matters is whether a person can **actually function**.
-- On Nussbaum's list, **bodily health** is a central capability that a just society must secure for everyone above a real threshold.
+When a kidney is donated in the US, a computer ranks everyone who could use it. The rules are public. They look at things like:
 
-## Applied to the Organ
+- **Does it match?** Blood type, tissue type, and size
+- **How far away are you?** A kidney lasts about a day on ice
+- **How long have you waited?**
+- **How long will it probably last** in you?
+- **Are you a child**, or very hard to match?
 
-The capabilities lens asks not "who gains the most life-years?" but "**what does this person need to function as a human being?**"
+Your job and your church don't count. But a hospital has to put you **on** the list first, and there, your insurance and your help at home can matter.
 
-- Against the utilitarian, it refuses to reduce a person to a QALY score. A disabled candidate is not "worth less"; the question is what they need to flourish.
-- Against the libertarian, it treats health as something a just society **owes** people, not merely a good they may buy.
-- But it, too, **under-determines** the rule: proponents disagree about what it requires, Sen resists a fixed list, and "secure a threshold for all" doesn't say who gets *this* organ when there isn't enough to go around.
+::: {.aside-note}
+The national system is called the OPTN. A nonprofit called UNOS ran all of it for decades. The government is now splitting the work among several groups, though UNOS was still running the matching system in 2026 [@optn_data]. For livers and hearts, how **sick** you are counts for much more, because there's no machine like dialysis to wait on.
+:::
 
-## Same Patient, Two Verdicts
+## Three Rules, Three Winners
 
-::: {.columns}
+![](../images/three_rules_three_winners.svg){width="88%" fig-align="center" fig-alt="One kidney and three rules. Sickest first picks Rosa. Best result picks Sam. Longest wait picks Lee."}
+
+Each rule sounds fair, and each picks a **different person**. Real systems mix all three. Someone still has to decide how much each one counts.
+
+## The Rule That Wasn't Fair
+
+To join the kidney list, you need a blood test score that shows how badly your kidneys are failing.
+
+For about 20 years, that score was **adjusted for race**. If you were Black, the same blood test said that your kidneys were **healthier**. So you got on the list **later**.
+
+In 2023 the national transplant system told hospitals to give that time back. In six months, more than **6,100** Black patients got credit. The typical amount was **1.7 years** [@optn2023_egfr].
+
+A computer only follows the rules that people wrote.
+
+## Can Money Move You Up?
+
+You can't buy an organ here. But you **can** sign up at hospitals in more than one part of the country, if you can get to them fast.
+
+In 2009 **Steve Jobs** lived in California and got a new liver in **Tennessee**, where the wait was much shorter. It was legal.
+
+One study found that patients on two or more lists lived in **richer zip codes** and got transplants more often [@givens2015_multiple].
+
+Is that cheating? Or is it what you'd do, too?
+
+## Spain Has More Donors
+
+![](../images/donors_spain_us.svg){width="78%" fig-align="center" fig-alt="Bar chart of deceased donors per million people in 2025. Spain, 53.2. The United States, 47.7."}
+
+In the US, you have to **sign up** to be a donor. In Spain, everyone is one unless they say no. This is called [presumed consent]{.key-term}.
+
+But the law may not be the main reason. Spain puts a trained **donation team** in every hospital, and they talk with each family. In practice, the family still gets asked [@matesanz2017; @lamoncloa2026_donors].
+
+## The Box on Your License {.ask}
+
+::: {.thought-question}
+Think about the day that you got your driver's license or state ID.
+
+1. Did you check the donor box? How long did you think about it? What went through your mind?
+2. What if the box were already checked, and you had to **un**check it? Would that feel helpful, sneaky, or both?
+3. Should people who say no to donating go to the back of the line if they need an organ?
+:::
+
+# Should You Be Able to Sell One? {.section-divider}
+
+## Thirty Thousand Dollars {.ask}
+
+::: {.thought-question}
+You're healthy and deep in debt. Someone on dialysis offers you **$30,000** for a kidney. You can live a normal life with one.
+
+1. Would you think about it? What amount would make you?
+2. You can already get paid for blood plasma, and for eggs. What makes a kidney different, if anything?
+3. Suppose your little brother wanted to do this to pay for school. What would you tell him?
+:::
+
+## Iran Says Yes
+
+In 1984 the US made it a **crime** to buy or sell an organ [@nota1984].
+
+**Iran** went the other way. Since 1988, people there can legally be paid for a kidney. It's the only country with a system like this.
+
+Officials said that by 1999, the line for a kidney was **gone** [@ghods2006]. Some doctors in Iran say that was never quite true.
+
+The buyers live. The sellers are mostly **poor**.
+
+## Ask the Sellers
+
+![](../images/iran_two_surveys.svg){width="90%" fig-align="center" fig-alt="Two surveys from Iran. In 2001, 85 percent of 300 sellers would never do it again. In 2009, 86.5 percent of donors asked by transplant centers were satisfied."}
+
+These two studies seem to describe **two different worlds** [@zargooshi2001; @rouchi2009].
+
+- In the second one, the staff at the transplant centers did the asking. Would you tell them if you were unhappy?
+- In the first one, could the sellers who were doing badly have been easier to find?
+
+Before you trust a number, ask **who asked**.
+
+## Philosophers Disagree, Too
+
+:::: {.columns}
 ::: {.column width="48%"}
-**The utilitarian** counts a candidate with a permanent disability as gaining fewer "quality-adjusted" years — and so ranks them lower for the organ.
+**Let people sell**
+
+Janet **Radcliffe Richards**: we let poor people take dangerous jobs. If we ban this, we take away their best option and leave them just as poor [@radcliffe_richards1998].
+
+Mark **Cherry**: it's your body, and it would save lives [@cherry2005].
 :::
 ::: {.column width="4%"}
 :::
 ::: {.column width="48%"}
-**The capabilities theorist** asks what *this* person needs to live a full human life, and rejects the idea that a disabled life is worth less. The disability lowers their score in one lens and is irrelevant to their claim in the other.
+**Don't**
+
+Debra **Satz**: desperate people make bad deals. The poor would become spare parts for the rich [@satz2010].
+
+Michael **Sandel**: some things are ruined by a price tag. A body is one of them [@sandel2012].
 :::
 ::::
 
-On the same disabled candidate, the two lenses weigh identical facts in opposite directions — and send the kidney to different people. Which considerations you treat as decisive has real stakes.
+# Is Health Care a Right? {.section-divider}
 
-# Four Lenses, One Organ {.section-divider}
+## Two Kinds of Rights
 
-## The Theories Head to Head
-
-Each lens **foregrounds a different consideration** — and that, not a final verdict, is what it contributes.
-
-| Lens | What it makes salient | Why it doesn't settle policy alone |
-|---|---|---|
-| **Utilitarian** | total benefit, system-wide effects | depends on the empirical facts; can back many rules |
-| **Rawlsian** | basic liberties, then the worst-off | governs institutions, not one organ |
-| **Libertarian** | whose it was; consent; fair transfer | the proviso and "just acquisition" cut both ways |
-| **Capabilities** | what a person needs to function | proponents disagree on what it requires |
-
-## Theories Don't Hand Down Policies
-
-::: {.callout-important}
-The single most common mistake in these debates is to say "utilitarianism *requires* a market" or "Rawls *forbids* it." None of these theories delivers a policy by itself.
-
-- Each one tells you **what to weigh** — total welfare, the worst-off, consent, capabilities.
-- Turning that into a rule needs **empirical facts** (does a market grow or shrink supply?) and **interpretive choices** (what does "fair acquisition," or "the threshold," actually demand?).
-
-So the lenses don't end the argument. They tell you what the argument is *about* — and that is exactly what the Seattle committee never worked out.
-:::
-
-## Discussion
-
-::: {.thought-question}
-Look back at the Seattle "God Committee."
-
-1. Which of the four lenses, if any, was the committee using when it judged "social worth"?
-2. Which lens would have most changed its decisions — and how?
-3. If you had to build a real allocation system, which lens would you make the *backbone*, and which would you keep only as a check?
-:::
-
-# How We Actually Allocate Organs {.section-divider}
-
-## The UNOS System
-
-In the US, the **Organ Procurement and Transplantation Network**, run through **UNOS**, matches donated organs to waiting patients by a published algorithm — not a committee's gut feeling [@optn_data].
-
-The algorithm blends factors that, in fact, come straight from our four lenses:
-
-- **Medical urgency** — how sick the patient is (a nod to Rawls' worst-off).
-- **Expected benefit** — how well and how long the graft will work (utilitarian).
-- **Time on the waiting list** — first-come fairness.
-- **Matching and proximity** — blood type, tissue, distance.
-
-## Three Principles in Tension
-
-```{dot}
-//| fig-width: 8
-digraph G {
-  rankdir=LR;
-  node [shape=box, style="rounded,filled", fontname="Helvetica", fillcolor="#eef3f8"];
-  edge [color="#888888"];
-  organ [label="One donated\norgan", fillcolor="#e8e8e8"];
-  sick [label="Sickest first\n(urgency / worst-off)"];
-  best [label="Best outcome\n(most life-years)"];
-  fcfs [label="First-come\n(time waiting)"];
-  organ -> sick; organ -> best; organ -> fcfs;
-  sick -> conflict [label="who wins?"];
-  best -> conflict;
-  fcfs -> conflict;
-  conflict [label="Every allocation rule\npicks a trade-off", shape=note, fillcolor="#fff7e6"];
-}
-```
-
-"Sickest first" and "best outcome" often point at **different patients** — the sickest patient may do worst with the organ. No rule escapes the trade-off.
-
-## Where Do Organs Come From? Opt-In vs. Opt-Out
-
-::: {.columns}
-::: {.column width="52%"}
-The US uses **opt-in**: you are a donor only if you register. About **48 donors per million** people.
-
-**Spain** uses **presumed consent** (soft opt-out): everyone is a donor unless they say no. Spain leads the world at **52.6 per million** (2024) [@matesanz2017].
-:::
+:::: {.columns}
 ::: {.column width="48%"}
-::: {.context-box}
-**Why Spain really wins**
+**A right to be left alone**
 
-The law is not the whole story. Spain pairs opt-out with the **ONT** — full-time donation coordinators in every hospital and skilled family support. Spanish families consent about **8 times in 10**; the UK, also opt-out, gets about 6 in 10.
+Free speech. Saying no to surgery. Other people only have to **not stop you**.
 
-**Infrastructure, not just the default rule, drives the result.**
-:::
-:::
-::::
-
-## When Money and Choice Bend the System
-
-Even a need-based system has seams that wealth and preference can widen.
-
-- **Directed and conditional donation** lets donors steer organs toward specific people or groups — honoring the donor's liberty, but pulling against equal access.
-- **Multi-listing:** a patient can register at several transplant centers in different regions at once. The famous example is Steve Jobs, who registered in Tennessee while living in California and received a liver there.
-- It is legal. It is also a reminder that the ability to travel and pay can quietly improve your odds in a system meant to run on need.
-
-## Philosophers Take Sides
-
-This is a live debate among serious philosophers — and it does **not** split neatly along left and right.
-
-::: {.columns}
-::: {.column width="48%"}
-**Allow regulated sales**
-
-- **Radcliffe-Richards** and colleagues: if we let people take risks for money in far more dangerous jobs, banning kidney sales is inconsistent paternalism [@radcliffe_richards1998].
-- **Cherry**: self-ownership and consent make a regulated market legitimate — and it saves lives [@cherry2005].
+This is a [negative right]{.key-term}.
 :::
 ::: {.column width="4%"}
 :::
 ::: {.column width="48%"}
-**Forbid them**
+**A right to be given something**
 
-- **Satz**: kidney markets are **noxious** — built on desperation and weak agency, with harmful, unequal outcomes [@satz2010].
-- **Sandel**: pricing organs **corrupts** how we value the body and one another, regardless of consent [@sandel2012].
+A free public school. A lawyer, if you're arrested. Someone has to **show up and pay**.
+
+This is a [positive right]{.key-term}.
 :::
 ::::
 
-Note both sides include egalitarians *and* libertarians — the disagreement is about consent, exploitation, and what money does to a thing, not simply about markets.
+A right to health care would be the **second** kind. That's why people fight about it.
 
-## Thought Question
+In one 2024 poll, **62%** of Americans said that the government should make sure everyone has coverage [@gallup2024_coverage].
 
-::: {.thought-question}
-You are a healthy college student, deep in debt. A patient on dialysis offers you **$30,000** for one of your kidneys. You can live a normal life with one. The exchange is voluntary, and it would save the patient's life and clear your debt.
+## Norman Daniels: It's About a Fair Chance {.big}
 
-1. Is there anything *wrong* with this trade? If so, what exactly?
-2. Does your answer change if the seller is desperate rather than merely willing?
-3. Would you feel differently about selling **blood plasma**, or an egg, or a lung? Why?
+::: {.argument}
+::: {.arg-source}
+Norman Daniels, building on Rawls
 :::
 
-## Make It Contemporary
-
-::: {.thought-question}
-The US bans organ sales outright — the **National Organ Transplant Act of 1984** makes it a federal crime [@nota1984]. Iran allows them, and has no kidney waiting list.
-
-So the trade-off is stark and real: the US protects the poor from being pressured to sell, and tens of thousands wait — some die. Iran clears the list, and its sellers are overwhelmingly poor and largely regretful.
-
-**Discuss:** If a regulated market would save thousands of lives a year, is banning it a moral stand — or a comfortable way of letting people die so we don't have to watch the poor sell their organs?
+1. A fair society gives everyone a fair chance in life.
+2. Getting sick can take that chance away, just as a bad school can.
+3. Health care helps give it back.
+4. So a fair society makes sure that everyone can get health care.
 :::
 
-## After You've Discussed
+It isn't charity, he says. We **owe** it to each other [@daniels2008].
 
-::: {.callout-note}
-The same three ideas from research ethics return here — **coercion**, **undue inducement**, and **exploitation** — and they still come apart the same way: a kidney sale may involve no coercion at all and remain exploitative.
+## Two People Who Aren't Sold
 
-What the market case adds is a fourth idea the first three miss: **commodification** — the worry that some things (organs, votes, people) are degraded the moment they carry a price. That, not coercion, is what splits the debate.
-:::
-
-# Is There a Right to Health Care? {.section-divider}
-
-## From One Organ to the Whole System
-
-The organ case was a stand-in. The same theories now face the largest distributive question of all: **does a person have a *right* to health care at all?**
-
-::: {.context-box}
-**Two kinds of rights.**
-
-- A [negative right]{.key-term} is a right to be **left alone** — free speech, the right to refuse treatment. It only requires others *not* to interfere.
-- A [positive right]{.key-term} is a right to be **provided** something — and it requires others to act, and usually to pay.
-
-"A right to health care" is a **positive** right. That is exactly why it is contested: it places a claim on other people's resources.
-:::
-
-## Daniels: Health and Fair Opportunity
-
-Norman Daniels builds the strongest case for a right to care by extending Rawls [@daniels2008].
-
-- Rawls says justice requires **fair equality of opportunity**: your life chances shouldn't be set by the lottery of birth.
-- Disease and disability, Daniels argues, **shrink your range of opportunity** just as surely as poor schooling does — they shut doors a healthy person can walk through.
-- So a society already committed to fair opportunity is committed, by its own logic, to the health care that **restores normal functioning**.
-
-::: {.fragment}
-On this view, health care isn't charity. It's what fair opportunity *requires*.
-:::
-
-## The Counterarguments
-
-::: {.columns}
+:::: {.columns}
 ::: {.column width="48%"}
-**The libertarian (Nozick)**
+**The libertarian**
 
-There is no positive right to care, because it forces some to fund others. Compassion may be a virtue, but it cannot be **coerced** through taxation without violating people's just holdings.
+Helping sick people is good. **Making** me help is not. A right to care means a right to someone else's work and money. No one has that.
 :::
 ::: {.column width="4%"}
 :::
 ::: {.column width="48%"}
 **The utilitarian**
 
-Whether to guarantee care is not a matter of *right* at all — it's an empirical question. Guarantee it **if and only if** doing so maximizes overall welfare. The answer could change with the budget.
+Why talk about rights at all? If covering everyone does the most good, do it. If that money would do more good on clean air or schools, spend it there.
 :::
 ::::
 
-Daniels says opportunity grounds a right; Nozick says rights run the other way; the utilitarian says "right" is the wrong word. Three lenses, three verdicts.
+Even Daniels has a hard question to answer. **How much** care? No country can pay for everything.
 
-## Where the US Stands
-
-The US is the rich-world outlier, and its pattern is revealing.
-
-- It treats **education** as a right (free K–12), **food** and **housing** as partial rights (SNAP, vouchers) — floors below which it tries not to let people fall.
-- But it treats most **health care** as a **market good**: something you get mainly through a job, a purchase, or by qualifying for a program.
-- The result is a patchwork with real gaps — which is the subject of Part B.
-
-## The Cancer Drug Test
+## Half a Million Dollars {.ask}
 
 ::: {.thought-question}
-A new cancer therapy (**CAR-T**, a real treatment) can cost around **$475,000** for a single course. A public insurer must decide whether to cover it.
+**CAR-T** turns a patient's own immune cells against cancer. Some people who were out of options have been cancer-free for years. One brand lists for about **$590,000** [@cart2026_costs].
 
-How does each lens rule?
+You run your state's health plan. A 60-year-old needs it.
 
-1. **Utilitarian:** is the QALY gain worth $475,000 versus spending it elsewhere?
-2. **Rawlsian / Daniels:** does fair opportunity require funding it for the worst-off who can't pay?
-3. **Libertarian:** is anyone *owed* this at all — or should those who want it buy it?
-
-Which answer can you live with — and who pays for it?
+1. Do you pay? Does it matter if the odds are 80% or 30%?
+2. The same money could buy a year of checkups for hundreds of kids. Do you tell the patient that?
 :::
 
-## Mini-Recap
+## What Happened in Seattle
+
+In 1971 a man named **Shep Glazer** went to Congress. He sat in front of the lawmakers while hooked up to a **dialysis machine**, and he asked them to pay for it.
+
+The next year, they did. **Medicare** began to cover almost everyone with kidney failure, at any age. Committees like Seattle's weren't needed anymore.
+
+Hardly any other disease has gotten a deal like that.
+
+So one fix for a terrible choice is to **spend more**, until you don't have to choose. With dialysis, we could. With kidneys, so far, we can't.
+
+::: {.aside-note}
+Congress thought that the program might serve about 10,000 people. It grew far past that, and it now costs tens of billions of dollars a year [@iom1991_kidney].
+:::
+
+## Wrapping Up Part A
 
 ::: {.recap}
-We started with seven citizens in Seattle deciding who lived, and asked what principle could replace their guesswork. Four answered: the **utilitarian** (maximize good), **Rawls** (protect the worst-off), the **libertarian** (free transactions, even markets), and the **capabilities** view (secure what people need to function). We watched them split over a single kidney, over selling organs, and over whether health care is a **right** at all — with Daniels arguing it follows from fair opportunity.
+- "Treat like cases alike" is a start. The fight is over **which differences matter**.
+- Four questions to ask: What does the **most good**? What if you could be **anyone**? **Whose** is it? What does this person **need**?
+- Sickest, best result, and longest wait can each pick a different person.
+- **Daniels** says we owe each other health care, because it protects a fair chance. Not everyone agrees.
+:::
 
-We now have the **values**. Part B brings the **facts**: how the actual US health care system spends the most in the world and yet leaves Americans sicker and shorter-lived than their peers — and what, by these four lenses, we might owe each other.
+**The seven had to pick, and so did you.** But now you can say **why**. In Part B: the US spends more on health care than anyone. What are we getting for it?
+
+::: {.attribution}
+The dialysis machine is an AI-generated illustration.
 :::
 
 ## Review Questions
@@ -485,6 +475,84 @@ Is there a moral right to health care? Defend your answer using Daniels and at l
 
 :::
 
+::::: {.content-hidden when-format="revealjs"}
+
+## Going Further
+
+These sections go beyond the slides.
+
+### Something in Between?
+
+A bill in Congress would give people who donate a kidney **to a stranger** a tax credit of **$10,000 a year for five years** [@ekda2025].
+
+The donor wouldn't pick who gets it. The computer would, as it does now. Rich and poor patients would wait in the same line.
+
+It hasn't passed.
+
+So the **buyer** can't cut the line. Does that fix what was wrong with selling? Or was the problem always about the **seller**?
+
+### Two Principles, In Order
+
+Behind the veil, Rawls argues, we would choose **two** principles — and the order matters as much as the content.
+
+1. **Equal basic liberties** — the same rights and freedoms for all (speech, conscience, bodily integrity).
+2. **(a)** Fair **equality of opportunity**, and **(b)** the [difference principle]{.key-term}: inequalities are just only if they help the **least advantaged**.
+
+Crucially, the first principle is **lexically prior**: you may *not* trade away basic liberties for greater welfare, however large the gain. That priority is exactly what divides Rawls from the utilitarian — no one's liberty is a line item in someone else's sum.
+
+### Entitlement, Not Distribution
+
+Robert Nozick rejects the whole question. There is no "just distribution" to engineer — only **just transactions** [@nozick1974].
+
+- A distribution is just if people acquired what they have **fairly** (without theft or fraud) and **transferred** it freely.
+- On this view, **no one is owed health care**. Care is a service, produced by others, that you obtain by buying it or being given it.
+- Forcing some to pay for others' care is, for Nozick, a kind of **coercion** — taking what people justly earned.
+
+### Same Patient, Two Verdicts
+
+::: {.columns}
+::: {.column width="48%"}
+**The utilitarian** counts a candidate with a permanent disability as gaining fewer "quality-adjusted" years — and so ranks them lower for the organ.
+:::
+::: {.column width="4%"}
+:::
+::: {.column width="48%"}
+**The capabilities theorist** asks what *this* person needs to live a full human life, and rejects the idea that a disabled life is worth less. The disability lowers their score in one lens and is irrelevant to their claim in the other.
+:::
+::::
+
+On the same disabled candidate, the two lenses weigh identical facts in opposite directions — and send the kidney to different people. Which considerations you treat as decisive has real stakes.
+
+### The Theories Head to Head
+
+Each lens **foregrounds a different consideration** — and that, not a final verdict, is what it contributes.
+
+| Lens | What it makes salient | Why it doesn't settle policy alone |
+|---|---|---|
+| **Utilitarian** | total benefit, system-wide effects | depends on the empirical facts; can back many rules |
+| **Rawlsian** | basic liberties, then the worst-off | governs institutions, not one organ |
+| **Libertarian** | whose it was; consent; fair transfer | the proviso and "just acquisition" cut both ways |
+| **Capabilities** | what a person needs to function | proponents disagree on what it requires |
+
+### Theories Don't Hand Down Policies
+
+::: {.callout-important}
+The single most common mistake in these debates is to say "utilitarianism *requires* a market" or "Rawls *forbids* it." None of these theories delivers a policy by itself.
+
+- Each one tells you **what to weigh** — total welfare, the worst-off, consent, capabilities.
+- Turning that into a rule needs **empirical facts** (does a market grow or shrink supply?) and **interpretive choices** (what does "fair acquisition," or "the threshold," actually demand?).
+
+So the lenses don't end the argument. They tell you what the argument is *about* — and that is exactly what the Seattle committee never worked out.
+:::
+
+### Where the US Stands
+
+The US is the rich-world outlier, and its pattern is revealing.
+
+- It treats **education** as a right (free K–12), **food** and **housing** as partial rights (SNAP, vouchers) — floors below which it tries not to let people fall.
+- But it treats most **health care** as a **market good**: something you get mainly through a job, a purchase, or by qualifying for a program.
+- The result is a patchwork with real gaps — which is the subject of Part B.
+
 ## Key Terms
 
 - **Distributive justice** — how a society fairly divides scarce benefits and burdens.
@@ -504,7 +572,9 @@ Is there a moral right to health care? Defend your answer using Daniels and at l
 - Daniels, Norman. *Just Health: Meeting Health Needs Fairly.* Cambridge University Press, 2008.
 - Nussbaum, Martha. *Creating Capabilities.* Harvard University Press, 2011.
 
-## References
+:::::
+
+## References {.small-refs .tiny-refs}
 
 ::: {#refs}
 :::

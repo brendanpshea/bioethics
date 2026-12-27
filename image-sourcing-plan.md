@@ -54,6 +54,11 @@ Drawn for Lecture 6B: `two_short_boys.svg`, `casgevy_one_in_500.svg` (one dot pe
 `somatic_germline_tree.svg`, and `embryo_iq_gain.svg` (curve and gap to scale). Drawn for Lecture 7A:
 `awake_aware_map.svg`, `hidden_awareness_241.svg` (one dot per patient), `surrogate_guesses_68.svg`, and
 `directive_one_in_three.svg`. Object art: `dna-tweezers.png` (6B) and `ventilator.png` (7A).
+Drawn for Lecture 7B: `who_does_last_step.svg`, `oregon_reasons_2025.svg`, `aid_in_dying_us_growth.svg` (add a
+step when a new law takes effect), and `canada_one_in_18.svg`. Drawn for Lecture 8A: `waiting_list_kidneys.svg`,
+`two_patients_one_kidney.svg` and `three_rules_three_winners.svg` (both invented patients), `qaly_two_boxes.svg`,
+`donors_spain_us.svg`, and `iran_two_surveys.svg`. The bar charts are to scale. Object art: `empty-chair.png`
+(7B) and `dialysis-machine.png` (8A).
 Drawn for Lecture 5B: `one_child_five_people.svg` and `one_donor_197.svg` (one dot per child). Drawn for
 Lecture 6A: `pku_two_diets.svg`, `reference_one_man.svg`, `risk_score_accuracy.svg` (Martin and others, 2019;
 to scale), and `cousin_tree.svg`.
