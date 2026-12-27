@@ -13,483 +13,432 @@ format:
     output-file: 08b-us-healthcare-slides.html
 ---
 
-# The Most Expensive Care in the World {.section-divider}
+## Three Prices for One Appendix {.unnumbered}
 
-## Where We Left Off
+:::: {.columns}
+::: {.column width="34%"}
+![](../images/objects/long-bill.png){.nostretch width="290px" fig-alt="A very long paper bill unrolling across a table"}
+:::
+::: {.column width="66%"}
+You're 24. Your stomach hurts so much that you can't stand up. It's your **appendix**. You have surgery that night, and you go home the next day.
 
-In Part A we built four lenses for asking what a just society owes people: maximize good (utilitarian), protect the worst-off (Rawls), respect free choices (libertarian), secure what people need to function (capabilities). We argued, with Daniels, about whether health care is a **right** at all.
+You did everything right. You have a job, and the job comes with insurance.
 
-That was the theory. Part B is the machine those values have to deal with — the real US health care system. Before we can argue about how to *fix* it, we have to see clearly how it actually works, what it costs, and what it delivers.
+Three weeks later, the bill comes.
+:::
+::::
 
-## Guess First
+::: {.attribution}
+This patient and these numbers are made up. Bills like this one are common.
+:::
+
+## What Now? {.ask .unnumbered}
+
+![](../images/one_operation_three_prices.svg){width="74%" fig-align="center" fig-alt="The hospital charged 31,000 dollars, the insurance agreed to 14,000, and you owe 6,200."}
 
 ::: {.thought-question}
-Before the numbers appear, write down your best guess.
+You have **$900** in the bank.
 
-1. How much does the US spend on health care **per person, per year** — counting everything (insurance, taxes, out-of-pocket)?
-2. Among wealthy countries, where do you think the US **ranks on life expectancy** — near the top, middle, or bottom?
-3. Do you expect Americans to **use more** doctor visits and hospital days than people in other rich countries, or fewer?
+1. What do you do first? Who do you call?
+2. The pain started on Tuesday. You waited until Thursday, because you were worried about the cost. Have you, or has someone you know, ever done that?
 :::
 
-## The Paradox
+## Take a Guess {.ask .unnumbered}
 
-The United States spends far more on health care than any nation on Earth — and its people are not healthier for it.
+::: {.thought-question}
+Write your numbers down before we look.
 
-| | United States | OECD average |
-|---|---|---|
-| **Spending per person (2024)** | **~$14,900** | ~$6,000–7,000 |
-| **Share of the whole economy** | **17.6% of GDP** | ~9–11% |
-| **Life expectancy (2024)** | **79.0 years** | **~81.5 years** |
-| **Maternal deaths / 100,000 (2023)** | **~18.6** | ~10 |
-
-We spend roughly **double** — and live about **two and a half years less** [@cms_nhe2023; @oecd_hag2025].
-
-::: {.context-box}
-**One number moved the right way.** US life expectancy rose to **79.0 years in 2024** — an all-time high, up from 78.4 in 2023 — and COVID-19 dropped out of the ten leading causes of death for the first time since 2019 [@nchs2026_mortality2024]. The single largest contributor was the steep fall in **drug overdose deaths** (see Chapter 5A). The gap with peer nations narrowed, but did not close: the US still spends about twice as much to end up two-plus years behind.
+1. How much does the US spend on health care each year, for **each person**?
+2. Do we live **longer** than people in other rich countries, **shorter**, or about the same? By how much?
 :::
 
-This gap is not a small inefficiency — it is the central puzzle of American health policy, and where Part A stops being abstract: a country that treats care as **mostly a market good** has built a system with extraordinary capabilities and extraordinary gaps. Everything in this lecture answers one question: **why?**
+## We Pay More and Live Less {.unnumbered}
 
-## Today
+![](../images/us_pay_vs_get.svg){width="88%" fig-align="center" fig-alt="The United States spent 14,775 dollars per person in 2024 and similar countries spent 7,860. People in the United States live 79.0 years and people in similar countries live 82.7."}
+
+We spend almost **twice as much** as similar rich countries, and we die almost **four years sooner** [@kff2026_spending; @kff2026_lifeexp].
+
+::: {.aside-note}
+"Similar countries" are other large, wealthy ones, such as Canada, France, Germany, Japan, and the UK. The US government counts a little differently and gets $15,474 per person, or 18% of the whole economy [@cms_nhe2024]. The gap is there either way.
+:::
+
+## Today's Question {.unnumbered}
+
+**We pay the most. Why don't we get the most?**
 
 ::: {.learning-outcomes}
 By the end of Part B, you will be able to:
 
-- Explain the **paradox**: highest spending, middling outcomes.
-- Describe the **four models** of a health system (Beveridge, National Health Insurance, Bismarck, out-of-pocket) and name countries that use each.
-- Show why the US is **"fragmented"** — it runs **all four models at once** — and map its programs onto them.
-- Trace how the system **got this way** since 1945, and explain why US care is so expensive (**"it's the prices, not the utilization"**) and why outcomes lag.
-- Name what the US does **best** and where it **struggles**, including the nursing workforce crisis.
-- Argue, using a Part A value, **which model the US should move toward.**
+- Describe four ways that countries pay for health care
+- Explain why so many Americans get insurance from a job
+- Say what "it's the prices" means, and give two examples
+- Name reasons for our shorter lives, inside and outside the clinic
+- Argue for a change you'd make, and say what it would cost
 :::
 
-# Four Ways to Build a Health System {.section-divider}
-
-## Two Questions Define Every System
-
-Before we look at the US, we need a map. Every health system on earth is built from the answers to just **two questions**:
-
-- **Who delivers the care?** — does the government own the hospitals and employ the staff, or are they private?
-- **Who pays for it?** — the government from taxes, regulated insurance funds, or you, out of pocket?
-
-The journalist **T. R. Reid** sorted the world's systems into **four models** by those two answers [@reid2009]. Almost every country picks **one**. Keep that word — *one* — in mind.
-
-## The Four Models
-
-| Model | Who delivers | Who pays | Where you'll find it |
-|---|---|---|---|
-| **Beveridge** | government owns it | government (taxes) | UK (NHS), Spain, Cuba |
-| **National Health Insurance** | private providers | one government insurer | Canada, Taiwan |
-| **Bismarck** | private providers | regulated nonprofit **funds** (payroll) | Germany, France, Japan |
-| **Out-of-pocket** | whoever you can find | **you**, if you can pay | most low-income countries |
-
-The deepest split is **who pays**, running from "the public, for everyone" (Beveridge, NHI) to "private but tightly regulated" (Bismarck) to "you're on your own" (out-of-pocket). These are **idealizations** — real countries blend at the edges — but each builds its system around **one** model and makes it coherent. Hold that thought: the United States did something no one else did.
-
-## Beveridge vs. National Health Insurance
-
-::: {.columns}
-::: {.column width="48%"}
-**Beveridge** (UK's NHS, since 1948)
-
-The government **owns the hospitals and employs the doctors**, and funds it all through taxes. Care is free at the point of use. This is what "socialized medicine" actually means — the state runs the whole thing.
-:::
-::: {.column width="4%"}
-:::
-::: {.column width="48%"}
-**National Health Insurance** (Canada, Taiwan)
-
-Doctors and hospitals stay **private**, but a **single government insurer** pays them, funded by taxes. One payer, private delivery. No marketing, no denials for profit, strong bargaining power on prices.
-:::
-::::
-
-## Bismarck vs. Out-of-Pocket
-
-::: {.columns}
-::: {.column width="48%"}
-**Bismarck** (Germany since 1883, France, Japan)
-
-Care *and* insurance are **private** — but insurers are **nonprofit "sickness funds,"** everyone must be covered, and prices are tightly regulated. Switzerland's mandate, and the US **ACA**, are cousins of this model.
-:::
-::: {.column width="4%"}
-:::
-::: {.column width="48%"}
-**Out-of-pocket**
-
-No system at all: you get the care you can pay for, and go without the rest. This is the reality for most people in poor countries — and, as we'll see, for the **uninsured** in the US.
-:::
-::::
-
-# A System That Isn't One System {.section-divider}
-
-## One Life, Every Program
-
-The US has no single health system. It has a **patchwork** — and the easiest way to see it is to follow one person through a lifetime.
-
-::: {.context-box}
-**Meet Maria.**
-
-- **Born:** her family is low-income, so she's covered by **Medicaid/CHIP**.
-- **Age 26:** good job with benefits — **employer-sponsored insurance**.
-- **Age 34:** laid off. Briefly **uninsured**, then buys a plan on the **ACA exchange** with a subsidy.
-- **Age 60:** chronic illness, can't keep working full-time — a coverage **gap**.
-- **Age 65:** ages into **Medicare**.
-- **Age 81:** needs a nursing home; Medicare won't cover long-term care, so she spends down her savings until **Medicaid** does.
-
-One person. **Six** different programs — and, as we're about to see, **three different countries' models** of health care, all without leaving the US.
+::: {.callout-note appearance="simple"}
+Plenty of us have been uninsured, or in debt to a hospital. You never have to share your own story here.
 :::
 
-## Who Covers Whom
+# Four Ways to Pay {.section-divider}
 
-US health coverage in 2023 [@census_coverage2023]:
+## The Four Plans {.big}
 
-| Source of coverage | Share of population |
-|---|---|
-| **Employer-sponsored** | ~54% |
-| **Medicare** (65+ and disabled) | ~19% |
-| **Medicaid** (low-income) | ~19% |
-| **Direct purchase / ACA exchanges** | ~10% |
-| **VA / military** | a few % |
-| **Uninsured** | **~8% (≈26 million)** |
+To understand a country, ask **who pays** for care, and **who runs** the hospital. Most countries use one of four plans [@reid2009].
 
-Shares add to more than 100% because many people hold more than one type in a year. About **92.5%** of Americans had some coverage — a near-record high, and still leaving 26 million with none.
+::: {.principle-grid}
+::: {.pg-card .pg-autonomy}
+[Beveridge]{.pg-name}
 
-::: {.context-box}
-**That high-water mark has just receded.** The **enhanced ACA premium tax credits** — the pandemic-era subsidies that drove coverage to its record level — **expired on December 31, 2025**. Congress did not renew them.
+[The government pays, and it runs the hospitals. **Britain.**]{.pg-gloss}
+:::
+::: {.pg-card .pg-beneficence}
+[National Health Insurance]{.pg-name}
 
-What analysts projected for 2026:
+[The government pays. The doctors and hospitals are mostly private. **Canada.**]{.pg-gloss}
+:::
+::: {.pg-card .pg-nonmal}
+[Bismarck]{.pg-name}
 
-- For the average subsidized enrollee, KFF estimated that yearly premium payments would **more than double**, from about **$888** to about **$1,904** a year.
-- The Urban Institute projected that **4.8 million** more Americans would be uninsured in 2026, a **21% jump** [@crs2026_enhanced_ptc].
-- In survey reports, roughly **9%** of prior marketplace enrollees dropped coverage outright, with another 17% saying they may not be able to keep paying.
+[Everyone has to be in a nonprofit plan, paid for out of paychecks. **Germany.**]{.pg-gloss}
+:::
+::: {.pg-card .pg-justice}
+[Out-of-Pocket]{.pg-name}
 
-So the "near record high" above probably describes a peak. Treat the coverage numbers in this chapter as the **2024–25 high-water mark**, and check for the measured 2026 figures as they are released.
-
-**Write or discuss:** Part A argued about whether health care is a **right** or a **market good**. Notice that nothing about American law or medicine changed here — a *subsidy* lapsed, and millions were expected to lose coverage. What does it say about a system that the practical answer to "do you have a right to care?" turns on whether a tax credit is renewed?
+[You pay, or you go without. **Many poor countries.**]{.pg-gloss}
+:::
 :::
 
-## The US Runs All Four Models at Once
-
-This is the heart of "fragmentation." Other countries pick one model. The US runs **all four simultaneously** — and which one you live under depends on your age, job, income, and luck [@reid2009].
-
-| If you are… | Your coverage | …is really this model | …like which country |
-|---|---|---|---|
-| A veteran (VA) | government hospitals | **Beveridge** | the UK |
-| 65 or older | Medicare | **National Health Insurance** | Canada |
-| Working with benefits | employer insurance | **Bismarck** | Germany |
-| Uninsured | pay or go without | **Out-of-pocket** | the developing world |
-
-A single country containing Britain, Canada, Germany, *and* the developing world — sorted by who you happen to be. And running four systems at once isn't only untidy — it is expensive: every provider bills all of them at once (the **paperwork tax** we'll see shortly), people fall *between* models into the **gaps at the seams** where the 26 million uninsured live, and no single payer dominates enough to **negotiate prices** the way Canada or the UK can.
-
-## Employer-Sponsored Insurance — the Core
-
-About **half** of Americans get coverage through a job — the single largest piece of the system, and the one most people never chose.
-
-- Your employer buys a group plan and pays much of the premium; you pay the rest from your paycheck.
-- In 2025, the average family plan cost **$26,993 a year** in total premiums — up 6% in a single year — with workers contributing about **$6,850** from their paychecks and the employer "paying" the rest (out of wages they'd otherwise get) [@kff2025_ehbs].
-- Lose or change the job, and you can lose the coverage. **Maria's layoff** is the system's built-in fragility.
-
-## Medicare and Medicaid — the 1965 Pillars
-
-::: {.columns}
-::: {.column width="48%"}
-**Medicare** — federal, for people **65+** and the long-term disabled.
-
-- **Part A:** hospital
-- **Part B:** outpatient/doctors
-- **Part C:** private "Advantage" plans
-- **Part D:** drugs
-
-Nearly universal for the old — the closest thing the US has to a right to care.
-:::
-::: {.column width="4%"}
-:::
-::: {.column width="48%"}
-**Medicaid** — joint **federal–state**, for **low-income** people.
-
-- Rules and generosity **vary by state**.
-- The **ACA** let states expand it to more low-income adults; not all did.
-- Quietly enormous: it pays for about **4 in 10 US births** and most **nursing-home** care.
-:::
-::::
-
-## The VA — Actual Government Medicine
-
-One corner of the US system looks like the rest of the wealthy world.
-
-- The **Veterans Health Administration** doesn't just *insure* veterans — it **owns the hospitals and employs the doctors**. The government delivers the care directly.
-- This is pure **Beveridge** — the UK's model, running inside the United States. It's what people usually mean by "socialized medicine," and it's already the largest integrated system in the country.
-- So the same nation that leaves 26 million uninsured also runs a full British-style health service for its veterans. That is the patchwork in one breath.
-
-## The Exchanges and the Uninsured
-
-For people without a job-based plan, Medicare, or Medicaid, the **ACA marketplaces** (since 2014) sell individual plans, with income-based subsidies.
-
-- About **10%** of Americans buy coverage this way or on the individual market.
-- Even so, **~26 million remain uninsured** — too well-off for Medicaid, no job-based plan, or unwilling/unable to buy in.
-- The uninsured don't simply go without: by law, emergency rooms must still treat them — a fact with its own history, coming up next.
-
-# How We Got Here {.section-divider}
-
-## The Accident That Built the System
-
-America's job-based system was not designed. It was an accident of **World War II**.
-
-- Wartime **wage controls (1942–43)** froze what employers could pay. To compete for scarce workers, they offered **health benefits** instead of raises.
-- Then the government ruled those benefits **tax-free** — confirmed in the **1954** tax code. A dollar of health insurance wasn't taxed; a dollar of wages was.
-- That tax break made job-based coverage explode. The US tied health care to employment not by choice, but by a loophole no one ever closed.
-
-## The Hidden Subsidy
-
-That 1954 tax break is still here — and it is enormous.
-
-- Excluding employer health benefits from taxes cost the federal government about **$299 billion in 2022** — the **single largest tax expenditure** in the entire federal budget [@tpc_esi_exclusion].
-- It is invisible: most workers have no idea they receive it.
-- It is **regressive** — worth more to higher earners in higher tax brackets. The US already heavily subsidizes health care; it just does it quietly, and tilts it toward the well-off.
-
-## A Short History, 1945–Today
-
-```{dot}
-//| fig-width: 9
-digraph G {
-  rankdir=LR;
-  node [shape=box, style="rounded,filled", fontname="Helvetica", fillcolor="#eef3f8", fontsize=11];
-  edge [color="#aaaaaa"];
-  a [label="1948\nTruman's national\nplan fails"];
-  b [label="1965\nMedicare &\nMedicaid"];
-  c [label="1986\nEMTALA:\nERs must treat"];
-  d [label="1994\nClinton plan\nfails"];
-  e [label="2003\nMedicare\nPart D (drugs)"];
-  f [label="2010\nACA: exchanges,\nMedicaid expansion", fillcolor="#eef8ee"];
-  a -> b -> c -> d -> e -> f;
-}
-```
-
-Two big expansions (1965, 2010), two big failures (1948, 1994), and one unfunded promise — **EMTALA**, which since 1986 has required hospitals to screen and stabilize anyone in an emergency, regardless of ability to pay [@emtala1986]. Eighty years of fights, and the core never moved: coverage is still built around the **employer**, and the US still has **no universal guarantee** [@aca2010]. Every reform added a patch rather than replacing the quilt — leaving the fragmented system we just mapped, and the costs we turn to now.
-
-# Why So Expensive? {.section-divider}
-
-## It's the Prices, Not the Utilization
-
-The intuitive guess is that Americans must overuse care — too many tests, too many visits. The evidence says the opposite.
-
-- Americans actually have **fewer** doctor visits and **fewer** hospital stays than the OECD average.
-- What's different is that **each unit costs far more**: the same drug, scan, or procedure simply has a higher price tag in the US.
-- Health economists summed it up in a famous title: **"It's still the prices, stupid"** [@anderson2019]. The volume isn't the problem. The prices are.
-
-## What Drives the Prices
-
-If prices are the engine, what feeds them?
-
-- **Drug prices** — the US pays far more for the same medications than other countries, which negotiate or cap prices.
-- **Higher salaries** — for physicians and many staff, well above peer-country norms.
-- **Hospital market power** — mergers leave many regions with one dominant system that can name its price.
-- **Opacity** — patients almost never see a price before care, so normal market discipline never kicks in.
-
-## The Paperwork Tax
-
-Some of the money never buys care at all — it buys **billing**.
-
-::: {.context-box}
-**Administrative complexity.** With hundreds of insurers, each with its own rules, codes, and denials, the US spends enormously just **managing the money**.
-
-- Administration is about **8% of US health spending**, versus **1–3%** in peer countries.
-- Hospital administration alone runs about **25% of costs** — the highest of eight nations studied.
-- Billing and insurance paperwork costs roughly **$2,497 per person** in the US, against **$551** in Canada [@himmelstein2020].
-
-Part of this is the price of running **four models at once**: every provider must bill Medicare, Medicaid, dozens of private insurers, and self-pay patients, each with its own rules. Canada has one payer to bill. We have thousands.
+::: {.aside-note}
+The first and third are named after people. William Beveridge planned Britain's system in the 1940s. Otto von Bismarck was the German leader who started health insurance for workers in 1883.
 :::
 
-## Fee-for-Service: Paying for Volume
+## So Which One Is Ours? {.big}
 
-Underneath the prices is an incentive problem in how we pay.
+All of them. It depends on **who you are**.
 
-::: {.columns}
-::: {.column width="48%"}
-**Fee-for-service**
+| If you are … | You get … | So it's like … |
+|:-----------------------------|:-----------------------|:---------------|
+| a veteran | the VA | Britain |
+| over 65 | Medicare | Canada |
+| working at a big company | a plan from your job | Germany |
+| without insurance | a bill | a poor country |
 
-Providers are paid **per thing done** — per test, scan, procedure. The built-in incentive is to do **more**, whether or not it helps. Volume is rewarded; restraint is not.
+This is called [fragmentation]{.key-term}. Most rich countries picked one plan. We have pieces of four.
+
+## Maria's Card Keeps Changing
+
+![](../images/maria_coverage_life.svg){width="94%" fig-align="center" fig-alt="A life in strips. Medicaid until 19, her mother's plan until 26, nothing for two years, a job plan, laid off with nothing for two years, another job plan until 65, then Medicare."}
+
+Maria is made up, but her path is ordinary. She has had **five** insurance cards, and two stretches with none.
+
+What changed each time wasn't her health. It was a **birthday** or a **job**. Each change can mean a new doctor, new rules, and new forms.
+
+## Where Americans Get It
+
+![](../images/who_covers_whom_2025.svg){width="78%" fig-align="center" fig-alt="In 2025, 53.5 percent of people had a plan through a job, 20.1 percent Medicare, 17.1 percent Medicaid, 10.5 percent a plan they bought, about 4 percent military or VA, and 7.9 percent nothing."}
+
+[Medicare]{.key-term} is mainly for people over 65. [Medicaid]{.key-term} is for people with low incomes. About **26.7 million** people had nothing all year [@census_coverage2025].
+
+::: {.aside-note}
+The numbers add up to more than 100% because some people have two kinds. Medicaid and Medicare also cover many people with disabilities, and Medicaid pays for about 4 in 10 births.
 :::
-::: {.column width="4%"}
-:::
-::: {.column width="48%"}
-**Value-based care**
 
-The alternative pays for **keeping people healthy** — a fixed amount per patient, or bonuses for good outcomes. It's spreading slowly, but fee-for-service still dominates US medicine.
-:::
-::::
-
-## A Lens Check
-
-::: {.callout-note}
-"Let the market set prices" is a **libertarian** instinct from Part A — free transactions, minimal interference. It does drive innovation and rewards investment.
-
-But health care breaks the assumptions a market needs: patients can't shop while having a heart attack, can't see prices, and can't walk away. The **utilitarian** asks whether all this spending actually maximizes health (it doesn't), and **Daniels** asks whether prices this high are compatible with fair access (they aren't). Same facts, three verdicts.
-:::
-
-# When Insured Isn't Covered {.section-divider}
-
-## Thought Question
+## Born Tomorrow {.ask}
 
 ::: {.thought-question}
-You have a job and a health insurance plan. Your appendix bursts; you get emergency surgery and go home in two days, cured. Weeks later, a bill arrives: after everything your insurance paid, **you owe $15,000** — a deductible, "out-of-network" charges from a surgeon you never chose, and coinsurance.
+You'll be born tomorrow. You don't know to whom, or where, or how healthy you'll be.
 
-1. You did everything right and were insured. How did you still end up owing $15,000?
-2. Did you have any real chance to "shop" or consent to these prices?
-3. Should being insured mean you're protected from this — and if so, who pays the difference?
+1. Which of the four plans do you hope your country has?
+2. How many kinds of insurance have **you** had so far? What made it change?
 :::
 
-## Make It Contemporary
+# How Did We Get Here? {.section-divider}
+
+## An Accident
+
+It's **1943**. The country is at war, and there aren't enough workers. Factories want to offer higher pay, but to keep prices down, the government has **frozen wages**.
+
+So companies offer something else: **health insurance**. The government says that's allowed. It also says you don't have to pay **tax** on it, and in 1954 that became law.
+
+No one sat down and decided that your health care should come from your boss. It was a way around a wartime rule. The war ended, and the plan stayed.
+
+::: {.aside-note}
+The tax break is still here. It cost the government about $299 billion in 2022, and it helps people with higher pay the most, because they'd owe more tax [@tpc_esi_exclusion].
+:::
+
+## What a Job Plan Really Costs
+
+![](../images/family_premium_2026.svg){width="90%" fig-align="center" fig-alt="A family plan through a job cost 28,303 dollars in 2026. Workers paid 7,471 and employers paid 20,832."}
+
+That's before anyone sees a doctor [@kff2026_ehbs].
+
+The teal part feels free. Most economists say it isn't. It's money that your boss could have put in your **paycheck**.
+
+## Eighty Years of Patches {.big}
+
+::: {.timeline-strip}
+::: {.tl-step}
+[1948]{.tl-date}
+President Truman wants a plan for everyone. He loses.
+:::
+::: {.tl-step}
+[1965]{.tl-date}
+**Medicare** and **Medicaid**, for people who are old or poor.
+:::
+::: {.tl-step}
+[1986]{.tl-date}
+Emergency rooms can't turn you away.
+:::
+::: {.tl-step}
+[2010]{.tl-date}
+The **Affordable Care Act** helps millions buy a plan.
+:::
+:::
+
+Each one helped someone who had been left out. None of them started over.
+
+## The ER Can't Turn You Away
+
+Since **1986**, a law called [EMTALA]{.key-term} says that nearly any emergency room must check you, and must get you stable, even if you can't pay [@emtala1986].
+
+It's the closest thing we have to a **right** to health care. But look at what it leaves out:
+
+- They can still **bill** you.
+- They have to treat the diabetic **emergency**. No one has to give you the insulin that would have prevented it.
+
+We promise to catch you when you're falling. We don't promise to fix the stairs.
+
+## Stuck in a Job {.ask}
 
 ::: {.thought-question}
-This is ordinary, not rare.
+Dana can't stand the job. Dana's kid has asthma, and the job has good insurance. So Dana stays.
 
-- Medical bills are a leading cause of personal **bankruptcy** in the US, and a large share of online fundraisers are for medical costs.
-- The bill in the scenario — surprise charges from out-of-network providers at an in-network hospital — was so common that Congress passed the **No Surprises Act**, effective 2022, to ban much of it [@nosurprises2022].
-
-**Discuss:** A law was needed to stop hospitals from billing insured patients for doctors those patients never chose. What does *needing that law* tell you about the system?
+1. Do you know a Dana? What would they do if insurance didn't matter?
+2. If we started from scratch, would you tie health care to a **job**? What's good about it?
 :::
 
-## After You've Discussed
+## The Rules Just Moved Again {.big}
 
-::: {.callout-note}
-A distinction the coverage numbers hide:
-
-- **Uninsured** means no plan at all (~8%).
-- **Underinsured** means you *have* a plan, but its deductibles and cost-sharing are so high that you still can't afford care or get wiped out by a bill.
-
-Tens of millions are underinsured. "92.5% covered" can hide people who skip prescriptions, avoid the ER, or go bankrupt anyway. Health economists call the bankrupting effect **financial toxicity** — when the *treatment for the bill* becomes its own illness.
+::: {.timeline-strip}
+::: {.tl-step}
+[Jan 2026]{.tl-date}
+Extra help with ACA plans ran out. By February, about **2.9 million** fewer people had paid-up plans.
+:::
+::: {.tl-step}
+[Jan 2026]{.tl-date}
+Minnesota stopped covering **undocumented adults**. It still covers children.
+:::
+::: {.tl-step}
+[Jan 2027]{.tl-date}
+Many adults on **Medicaid** must show 80 hours a month of work, school, or service.
+:::
 :::
 
-# Why Poorer Outcomes? {.section-divider}
-
-## Access Gaps
-
-Part of the outcomes gap is straightforward: people who can't afford care get less of it, later.
-
-- The uninsured and underinsured **delay** care, **skip** medications, and **avoid** preventive visits until problems become emergencies.
-- Emergency, late-stage care is both worse for patients and more expensive for everyone.
-- Peer countries with universal coverage remove this barrier — one clear reason their populations do better on basic measures.
-
-## But It's Not Only the System
-
-Here honesty matters: a large share of the US disadvantage is **not** something hospitals can fix.
-
-- Americans face higher rates of **obesity**, **firearm deaths**, **vehicle deaths**, and **drug overdoses** than peers — though overdoses have fallen sharply, from about **110,000** in 2023 to roughly **70,000** in 2025.
-- Deep **income inequality and poverty** shape health long before anyone reaches a clinic.
-- These are **social and behavioral** drivers. Even a perfect health system would leave much of the gap untouched — which is exactly why the gap is so stubborn.
-
-## Shorter Lives, Even for the Advantaged
-
-::: {.context-box}
-**The finding that surprised everyone.**
-
-A landmark 2013 National Academies report, *U.S. Health in International Perspective: Shorter Lives, Poorer Health*, found the US disadvantage runs across the **whole life course** — and is **not** explained only by the poor or by minorities [@nrc2013].
-
-Even **white, college-educated, insured, high-income** Americans were found to be in worse health than similar people in peer nations. The disadvantage is national, not just a problem of the margins.
+::: {.attribution}
+Sources: KFF [@kff2026_aca]; Immigrant Law Center of Minnesota [@ilcm2026_mncare]; Public Law 119-21 [@obbba2025].
 :::
 
-## Disparities Within
+::: {.aside-note}
+The work rule has exceptions, such as for people who are pregnant, caring for a young child, or too sick to work. States could begin it early, and some may get extra time. Check for news before you rely on these dates.
+:::
 
-The national average also hides sharp gaps inside the US.
+## Eighty Hours a Month {.ask}
 
-- **Life expectancy** differs by years across racial and economic lines.
-- **Maternal mortality** for Black women is roughly **three times** that of white women.
-- **Infant mortality** for Black infants (~10.9 per 1,000) is about three times that of Asian infants (~3.5) [@cdc_infant2023].
+::: {.thought-question}
+A friend cleans houses, and the hours change every week. This month they add up to 71.
 
-These are the population-level injustices Part A's theories were built to name. They are not random — they track access, history, and bias.
+1. Is it **fair** to ask people to work, study, or volunteer to keep Medicaid? Give the best reason on each side.
+2. Another friend worked 100 hours, but missed the form. Should that friend lose coverage?
+:::
 
-# What We're Good At, and Where We Struggle {.section-divider}
+# Why Does It Cost So Much? {.section-divider}
 
-## Best in the World — and Failing the Basics
+## It Isn't That We Use More {.big}
 
-::: {.columns}
+![](../images/us_uses_less_care.svg){width="88%" fig-align="center" fig-alt="People in the United States go to the doctor about half as often as people in similar countries. A hospital stay is 6.5 days in the United States and 9.7 days in similar countries."}
+
+We go to the doctor **less**, and we leave the hospital **sooner** [@kff_utilization].
+
+So why is the total so high? In 2019 a team of experts looked again and put the answer in their title: "**It's Still the Prices, Stupid**" [@anderson2019].
+
+## Same Pen, Different Price
+
+A month of the diabetes drug **Ozempic**, list price in 2023:
+
+![](../images/ozempic_five_countries.svg){width="76%" fig-align="center" fig-alt="United States 936 dollars, Japan 169, Germany 103, Sweden 96, France 83."}
+
+Few people pay the full list price, and US prices for this drug have come down since [@kff2023_ozempic]. But for brand-name drugs, we usually pay several times what others pay. For **generics**, we pay less [@rand2024_prices].
+
+## Who's Doing the Bargaining? {.big}
+
+:::: {.columns}
 ::: {.column width="48%"}
-**Genuine strengths**
+**In most rich countries**
 
-- For complex, specialized care, **Mayo Clinic**, **Cleveland Clinic**, and **MD Anderson** are among the best on Earth.
-- US **cancer survival** is at or near the top internationally — highest for prostate, top-tier for breast and colon (CONCORD) [@concord].
-- The US leads in **biomedical innovation**, and the well-insured face **little or no waiting** for specialty care.
+One big buyer, or a government rule, sets a price for the **whole country**. A company can take it or lose everyone.
 :::
 ::: {.column width="4%"}
 :::
 ::: {.column width="48%"}
-**Where it fails**
+**In the US**
 
-- **Prices** no one can see or predict; **access** gaps for tens of millions.
-- A crushing **administrative** burden.
-- **Rural hospital closures** leaving whole regions without nearby care.
-- A **life-expectancy stall** that, even after the COVID rebound, leaves the US years behind its peers.
+Hundreds of insurance plans each make their **own** deals, in private. One hospital can charge many prices for the same scan.
 :::
 ::::
 
-## The Workforce Crisis
+That's how your appendix got three prices.
 
-The strain shows up most sharply in the people who deliver the care — especially nurses.
+It's starting to shift. Since January 2026, **Medicare** pays bargained prices for ten costly drugs. Fifteen more, with Ozempic among them, come in 2027 [@cms2027_prices].
 
-- HRSA projects roughly a **10% shortage of registered nurses by 2027**, and a shortfall of **over 500,000 by 2030** [@hrsa_nursing2024].
-- The NCSBN found about **138,000 nurses left** since 2022, and nearly **40% intend to leave** the workforce by 2029.
-- In 2024, over **80,000 qualified nursing-school applicants were turned away** — not for lack of demand, but for lack of faculty and clinical placements.
+## The Paperwork
 
-## Why Staffing Is an Ethics Problem
+What it costs to run the system, for each person, each year:
 
-::: {.callout-note}
-A shortage of nurses is not just an HR headache — it is a justice and safety issue.
+![](../images/paperwork_us_canada.svg){width="84%" fig-align="center" fig-alt="2,497 dollars in the United States and 551 dollars in Canada."}
 
-- Thinner staffing means **higher patient-to-nurse ratios**, which research links to worse patient outcomes.
-- Worse conditions drive **burnout**, which drives more nurses out — a self-feeding cycle.
-- Shortages hit **rural and safety-net** settings hardest, widening the very disparities we just described.
+Think about everyone who handled your appendix bill: someone to write the codes, someone to send it, someone to say no, and someone to argue back [@himmelstein2020].
 
-The system's failures land on patients *through* the workforce. Who staffs the bedside is a distributive-justice question too.
+::: {.aside-note}
+These figures are for 2017. The authors support a single public plan for the US. Other researchers count differently, but they also find that the US spends the most on paperwork.
 :::
 
-# Which Model Should the US Choose? {.section-divider}
-
-## Choosing on Purpose: Taiwan
-
-::: {.columns}
-::: {.column width="56%"}
-The US drifted into its patchwork by **accident**. It doesn't have to stay there — and one country proves it.
-
-In the early 1990s **Taiwan** had no universal system. Rather than guess, its government **studied health systems around the world**, then in **1995** deliberately built a **National Health Insurance** model — single public insurer, private delivery. It reached near-universal coverage in a few years, at a fraction of US cost.
-:::
-::: {.column width="44%"}
-::: {.context-box}
-**The lesson**
-
-A country *can* look at the menu and choose. The US question is not "is reform possible?" — Taiwan, Canada, Germany, and Britain all answer yes. It is **which model**, and **which value** that choice serves.
-:::
-:::
-::::
-
-## Three Directions, Three Values
-
-Each reform path advances a **different Part A value** — and sacrifices another.
-
-| Reform | Model | Serves… | Strains… |
-|---|---|---|---|
-| **Medicare for All** | NHI | equal access (Rawls, Daniels) | liberty; existing plans |
-| **Public option** | NHI + Bismarck | a middle path | satisfies neither side fully |
-| **Build out the ACA** | Bismarck | coverage *and* choice | complexity; cost control |
-| **Market reforms** | toward out-of-pocket | liberty (libertarian) | the worst-off |
-
-There is no value-free choice. To pick a model is to pick which of Part A's principles you put first.
-
-## Make It Contemporary
+## Who Should Pay for the Next Cure? {.ask}
 
 ::: {.thought-question}
-"Medicare for All" would cover every American through a single public insurer, ending most private plans and the link between jobs and coverage.
+A drug company says: "High US prices pay for the research. Cut them, and some future cures won't be found."
 
-1. Which Part A value does it serve best — and which does it sacrifice?
-2. It would likely **lower total spending** (less administration, real price negotiation) but **raise taxes** while ending premiums. Is that a good trade?
-3. Tens of millions are happy with employer plans. Should a reform that helps the worst-off be allowed to change what *they* have?
+1. Say that's partly true. Should **Americans** be the ones who pay for it?
+2. You could cut US drug prices in half today, but a few new drugs would never come. Would you do it?
 :::
 
-## Wrap-Up
+# Covered, but Not OK {.section-divider}
+
+## A Card Isn't Enough
+
+You had insurance, and you still owed $6,200. There's a word for that: [underinsured]{.key-term}. You have a plan, but you can't afford to **use** it.
+
+- In 2024, about **23%** of working-age adults were underinsured [@cwf2024_biennial].
+- In 2025, **36%** of adults said they had skipped or put off care in the past year because of cost [@kff2025_costs].
+
+Cancer doctors have a name for what bills do to patients: [financial toxicity]{.key-term}. They talk about it as a side effect of treatment, like nausea.
+
+## "I'm Fine, Really" {.ask}
+
+::: {.thought-question}
+You're the nurse. A patient with bad headaches says no to a scan. "I'm fine, really." You saw them look at the price list on the wall.
+
+1. Do you bring up money? What words would you use?
+2. If you were the patient, would you **want** to be asked?
+:::
+
+## It Isn't All the Doctors' Fault {.big}
+
+We'd die sooner than people in Britain even if our clinics were just as good. Four reasons why:
+
+::: {.principle-grid}
+::: {.pg-card .pg-nonmal}
+[Heart disease]{.pg-name}
+
+[Tied to food, weight, stress, and care that comes late.]{.pg-gloss}
+:::
+::: {.pg-card .pg-beneficence}
+[Overdoses]{.pg-name}
+
+[Falling since 2023, but still very high.]{.pg-gloss}
+:::
+::: {.pg-card .pg-justice}
+[Guns]{.pg-name}
+
+[Used in both murders and suicides.]{.pg-gloss}
+:::
+::: {.pg-card .pg-autonomy}
+[Cars]{.pg-name}
+
+[We drive more, and we crash more.]{.pg-gloss}
+:::
+:::
+
+These explain most of the gap with the UK [@jhu2024_uk]. A doctor can't fix them alone.
+
+::: {.aside-note}
+A big 2013 report found that even Americans who are well off, insured, and don't smoke are often in worse health than people like them in other rich countries [@nrc2013].
+:::
+
+## Who Pays With Their Life
+
+Deaths from pregnancy and birth, for every 100,000 births, in 2024:
+
+![](../images/maternal_deaths_2024.svg){width="78%" fig-align="center" fig-alt="Black women 44.8, Asian women 18.1, white women 14.2, Hispanic women 12.1."}
+
+A Black woman in the US is about **three times** as likely to die as a white woman [@nchs2024_maternal]. Most of these deaths could be prevented. Part A asked what we'd choose if we could be **anyone**. Would we choose this?
+
+## What We Do Very Well
+
+People fly across the world to be treated in **Rochester, Minnesota**. That's not a mistake.
+
+- If you get certain **cancers**, such as breast or prostate cancer, the US is one of the best places to be [@concord].
+- We run a huge share of the world's drug trials, and we often get **new treatments** first.
+- If you have good insurance, you can often see a **specialist** quickly.
+
+So the best care here is excellent. The trouble is who can get to it, and at what price.
+
+# Could We Do It Differently? {.section-divider}
+
+## Taiwan Went Shopping
+
+In the 1980s, about **four in ten** people in Taiwan had no insurance. So its leaders did something unusual. They **studied other countries** and asked what worked.
+
+They chose one public plan, with private doctors. It opened in March **1995**. By the end of that year, **92%** of people were in it. Now nearly everyone is [@cheng2026_taiwan].
+
+It isn't perfect. Visits are short, doctors are busy, and money is always tight.
+
+But notice what they did. They **chose**. We never have.
+
+## Three Roads {.big}
+
+| Road | What it is | What it puts first | What you'd worry about |
+|:-------------------|:--------------------------------|:------------------|:----------------------------|
+| **One plan for all** | The government covers everyone. Also called *single-payer*. | equality | higher taxes, losing a plan you like |
+| **A public option** | Keep what we have, and add a government plan that anyone can buy. | choice, with a floor | still complicated |
+| **More market** | Fewer rules, clear prices, and savings accounts, so people can shop. | freedom | sick and poor people falling through |
+
+## Your Appendix, in Four Countries {.big}
+
+| Country | You'd owe the hospital | You'd also pay |
+|:----------------|:----------------------|:-------------------------------------|
+| Britain | nothing | taxes, and longer waits |
+| Canada | nothing | taxes, and longer waits |
+| Germany | about €10 a day | a cut of each paycheck |
+| US | **$6,200** | a cut of each paycheck |
+
+No care is **free**. The question is who pays, and whether you find out **before** or **after** you're sick.
+
+> **Read more:** [What can we learn from Singapore?](../cases/08-singapore-healthcare.qmd)
+
+## Pick a Road {.ask}
+
+::: {.thought-question}
+You're in charge for one day.
+
+1. Which road do you take, or would you leave things alone? What's your **main reason**?
+2. Say what you'd **give up** for it: higher taxes, longer waits, fewer choices, fewer new drugs?
+:::
+
+## Wrapping Up Part B
 
 ::: {.recap}
-We started with a paradox: the US spends about **double** any peer nation, about **$14,900 per person**, and gets **shorter lives** in return. We saw why — a **patchwork** that runs all **four models** of health care at once (Beveridge for veterans, NHI for the old, Bismarck for workers, out-of-pocket for the uninsured), built by a wartime accident, with prices no one can see and an outcomes gap driven as much by guns, cars, food, and poverty as by the clinic. We named what the US does best (the world's finest specialty and cancer care) and where it fails (access, cost, and a nursing workforce in crisis).
+- We spend about **twice** what similar countries do, and we live almost **four years** less.
+- We never picked one plan. What you get depends on your **age**, your **job**, and your **income**.
+- We don't use more care. It's the **prices**, and the paperwork.
+- Having insurance doesn't mean you can afford to use it.
+- Some of the gap comes from **outside** the clinic.
+:::
 
-None of this settles the argument — it *equips* it. Other countries chose **one** model on purpose; the US can too. Which one depends on which of Part A's values we put first: the most total health, the protection of the worst-off, the freedom to choose, or the capabilities every person needs. The model is yours to argue for.
+**You still owe $6,200.** That isn't a law of nature. People made these rules, and people can change them. In Lecture 9: when can the government make you do something for **everyone's** health?
+
+::: {.attribution}
+The long bill is an AI-generated illustration.
 :::
 
 ## Review Questions
@@ -516,6 +465,172 @@ Should the US adopt a single-payer system, a public option, or market reforms? D
 
 :::
 
+::::: {.content-hidden when-format="revealjs"}
+
+## Going Further
+
+These sections go beyond the slides.
+
+### Beveridge vs. National Health Insurance
+
+::: {.columns}
+::: {.column width="48%"}
+**Beveridge** (UK's NHS, since 1948)
+
+The government **owns the hospitals and employs the doctors**, and funds it all through taxes. Care is free at the point of use. This is what "socialized medicine" actually means — the state runs the whole thing.
+:::
+::: {.column width="4%"}
+:::
+::: {.column width="48%"}
+**National Health Insurance** (Canada, Taiwan)
+
+Doctors and hospitals stay **private**, but a **single government insurer** pays them, funded by taxes. One payer, private delivery. No marketing, no denials for profit, strong bargaining power on prices.
+:::
+::::
+
+### Bismarck vs. Out-of-Pocket
+
+::: {.columns}
+::: {.column width="48%"}
+**Bismarck** (Germany since 1883, France, Japan)
+
+Care *and* insurance are **private** — but insurers are **nonprofit "sickness funds,"** everyone must be covered, and prices are tightly regulated. Switzerland's mandate, and the US **ACA**, are cousins of this model.
+:::
+::: {.column width="4%"}
+:::
+::: {.column width="48%"}
+**Out-of-pocket**
+
+No system at all: you get the care you can pay for, and go without the rest. This is the reality for many people in poor countries, and for the **uninsured** in the US.
+:::
+::::
+
+### Employer-Sponsored Insurance — the Core
+
+About **half** of Americans get coverage through a job — the single largest piece of the system, and the one most people never chose.
+
+- Your employer buys a group plan and pays much of the premium; you pay the rest from your paycheck.
+- In 2025, the average family plan cost **$26,993 a year** in total premiums — up 6% in a single year — with workers contributing about **$6,850** from their paychecks and the employer "paying" the rest (out of wages they'd otherwise get) [@kff2025_ehbs].
+- Lose or change the job, and you can lose the coverage. That's what happened to Maria.
+
+### Medicare and Medicaid — the 1965 Pillars
+
+::: {.columns}
+::: {.column width="48%"}
+**Medicare** — federal, for people **65+** and the long-term disabled.
+
+- **Part A:** hospital
+- **Part B:** outpatient/doctors
+- **Part C:** private "Advantage" plans
+- **Part D:** drugs
+
+Nearly universal for the old — the closest thing the US has to a right to care.
+:::
+::: {.column width="4%"}
+:::
+::: {.column width="48%"}
+**Medicaid** — joint **federal–state**, for **low-income** people.
+
+- Rules and generosity **vary by state**.
+- The **ACA** let states expand it to more low-income adults; not all did.
+- Quietly enormous: it pays for about **4 in 10 US births** and most **nursing-home** care.
+:::
+::::
+
+### The VA — Actual Government Medicine
+
+One corner of the US system looks like the rest of the wealthy world.
+
+- The **Veterans Health Administration** doesn't just *insure* veterans — it **owns the hospitals and employs the doctors**. The government delivers the care directly.
+- This is pure **Beveridge** — the UK's model, running inside the United States. It's what people usually mean by "socialized medicine," and it's already the largest integrated system in the country.
+- So the same nation that leaves 26 million uninsured also runs a full British-style health service for its veterans. That is the patchwork in one breath.
+
+### A Short History, 1945–Today
+
+```{dot}
+//| fig-width: 9
+digraph G {
+  rankdir=LR;
+  node [shape=box, style="rounded,filled", fontname="Helvetica", fillcolor="#eef3f8", fontsize=11];
+  edge [color="#aaaaaa"];
+  a [label="1948\nTruman's national\nplan fails"];
+  b [label="1965\nMedicare &\nMedicaid"];
+  c [label="1986\nEMTALA:\nERs must treat"];
+  d [label="1994\nClinton plan\nfails"];
+  e [label="2003\nMedicare\nPart D (drugs)"];
+  f [label="2010\nACA: exchanges,\nMedicaid expansion", fillcolor="#eef8ee"];
+  a -> b -> c -> d -> e -> f;
+}
+```
+
+Two big expansions (1965, 2010), two big failures (1948, 1994), and one unfunded promise — **EMTALA**, which since 1986 has required hospitals to screen and stabilize anyone in an emergency, regardless of ability to pay [@emtala1986]. Eighty years of fights, and the core never moved: coverage is still built around the **employer**, and the US still has **no universal guarantee** [@aca2010]. Every reform added a patch rather than replacing the quilt.
+
+### What Drives the Prices
+
+Several things push US prices up:
+
+- **Drug prices** — the US pays far more for the same medications than other countries, which negotiate or cap prices.
+- **Higher salaries** — for physicians and many staff, well above peer-country norms.
+- **Hospital market power** — mergers leave many regions with one dominant system that can name its price.
+- **Opacity** — patients almost never see a price before care, so normal market discipline never kicks in.
+
+### Fee-for-Service: Paying for Volume
+
+Underneath the prices is an incentive problem in how we pay.
+
+::: {.columns}
+::: {.column width="48%"}
+**Fee-for-service**
+
+Providers are paid **per thing done** — per test, scan, procedure. The built-in incentive is to do **more**, whether or not it helps. Volume is rewarded; restraint is not.
+:::
+::: {.column width="4%"}
+:::
+::: {.column width="48%"}
+**Value-based care**
+
+The alternative pays for **keeping people healthy** — a fixed amount per patient, or bonuses for good outcomes. It's spreading slowly, but fee-for-service still dominates US medicine.
+:::
+::::
+
+### Access Gaps
+
+Part of the outcomes gap is straightforward: people who can't afford care get less of it, later.
+
+- The uninsured and underinsured **delay** care, **skip** medications, and **avoid** preventive visits until problems become emergencies.
+- Emergency, late-stage care is both worse for patients and more expensive for everyone.
+- Peer countries with universal coverage remove this barrier — one clear reason their populations do better on basic measures.
+
+### Shorter Lives, Even for the Advantaged
+
+::: {.context-box}
+**The finding that surprised everyone.**
+
+A landmark 2013 National Academies report, *U.S. Health in International Perspective: Shorter Lives, Poorer Health*, found the US disadvantage runs across the **whole life course** — and is **not** explained only by the poor or by minorities [@nrc2013].
+
+Even **white, college-educated, insured, high-income** Americans were found to be in worse health than similar people in peer nations. The disadvantage is national, not just a problem of the margins.
+:::
+
+### The Workforce Crisis
+
+The strain shows up most sharply in the people who deliver the care — especially nurses.
+
+- HRSA projects roughly a **10% shortage of registered nurses by 2027** [@hrsa_nursing2024].
+- The NCSBN found about **138,000 nurses left** since 2022, and nearly **40% intend to leave** the workforce by 2029.
+- In 2024, over **80,000 qualified nursing-school applicants were turned away** — not for lack of demand, but for lack of faculty and clinical placements.
+
+### Why Staffing Is an Ethics Problem
+
+::: {.callout-note}
+A shortage of nurses is not just an HR headache — it is a justice and safety issue.
+
+- Thinner staffing means **higher patient-to-nurse ratios**, which research links to worse patient outcomes.
+- Worse conditions drive **burnout**, which drives more nurses out — a self-feeding cycle.
+- Shortages hit **rural and safety-net** settings hardest, widening the gaps in who gets care.
+
+The system's failures land on patients *through* the workforce. Who staffs the bedside is a distributive-justice question too.
+:::
+
 ## Key Terms
 
 - **The four models** — Beveridge (gov owns & pays), National Health Insurance (single gov payer, private care), Bismarck (regulated private funds), out-of-pocket (pay or go without).
@@ -528,10 +643,6 @@ Should the US adopt a single-payer system, a public option, or market reforms? D
 - **Underinsurance / financial toxicity** — having coverage but still unable to afford care, or bankrupted by it.
 - **Single-payer / public option** — one public insurer for all / a public plan competing with private ones.
 
-## Paired Case
-
-Work through the paired case study on **Singapore's health care system** — a country that covers everyone, has one of the world's highest life expectancies, and spends a fraction of what the US spends. It asks what the US can, and can't, learn from a "fifth model," and why Singapore's success is harder to copy than it looks.
-
 ## Further Reading
 
 - Reid, T. R. *The Healing of America: A Global Quest for Better, Cheaper, and Fairer Health Care.* Penguin, 2009. [@reid2009]
@@ -539,7 +650,9 @@ Work through the paired case study on **Singapore's health care system** — a c
 - Anderson, Hussey & Petrosyan. "It's Still the Prices, Stupid." *Health Affairs* (2019). [@anderson2019]
 - National Academies. *U.S. Health in International Perspective: Shorter Lives, Poorer Health* (2013). [@nrc2013]
 
-## References
+:::::
+
+## References {.small-refs .tiny-refs}
 
 ::: {#refs}
 :::

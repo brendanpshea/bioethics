@@ -13,506 +13,447 @@ format:
     output-file: 09a-public-health-slides.html
 ---
 
-# A Healthy Woman in Quarantine {.section-divider}
+## One Pump {.unnumbered}
 
-## A Case to Sit With
+:::: {.columns}
+::: {.column width="34%"}
+![](../images/objects/water-pump.png){.nostretch width="270px" fig-alt="An old iron water pump with a curved handle"}
+:::
+::: {.column width="66%"}
+**London, 1854.** Your neighbors on Broad Street are dying of **cholera**. In ten days, more than 500 people are dead.
+
+Everyone knows the cause: **bad air**. The street stinks.
+
+A doctor named **John Snow** doesn't believe it. He goes from door to door, and he asks one question.
+
+*Where do you get your water?*
+:::
+::::
+
+## He Drew a Map {.unnumbered}
+
+:::: {.columns}
+::: {.column width="58%"}
+![](../images/john_snow_map_center.jpg){.nostretch width="560px" style="max-height:none;" fig-alt="Part of John Snow's 1854 map. Black bars for each death crowd around the pump on Broad Street."}
+:::
+::: {.column width="42%"}
+Each black bar is **one death**. They crowd around the pump on Broad Street.
+
+Next door is a **brewery** with more than 70 workers. Not one of them died of cholera. They drank the beer.
+
+On **September 8**, the city took the handle off the pump [@snow1855].
+:::
+::::
+
+::: {.attribution}
+John Snow, 1854, detail. Public domain.
+:::
+
+::: {.aside-note}
+The handle coming off makes a good story, but Snow himself said that the outbreak was already fading by then. Many people had fled. What lasted was his idea: study where a disease goes, and you can find where it comes from.
+:::
+
+## This Time, the Pump Is a Person {.unnumbered}
+
+**New York, 1907.** Rich families keep coming down with **typhoid**. At least 22 people get sick, and one girl dies.
+
+An investigator finds what the homes share. They all hired the same cook: **Mary Mallon**, an Irish immigrant, about 37 years old.
+
+She feels fine. She says that she's never had typhoid in her life. But tests show that her body is full of the germs. She's a [healthy carrier]{.key-term}. She spreads it, and she never feels sick [@leavitt1996].
+
+She hasn't broken any law. She doesn't believe you. And she's a good cook.
+
+## You Run the Health Department {.ask .unnumbered}
 
 ::: {.thought-question}
-It is 1907. **Mary Mallon** is a cook in New York City. She is healthy — she has never been sick a day in her life. But typhoid fever keeps breaking out in the families she cooks for: 22 cases so far, at least one of them fatal. Investigators believe her body carries the bacteria without harming her, and that she spreads it through the food she prepares.
+You could take the handle off a pump. You can't take the handle off a person.
 
-She feels fine, has broken no law, and refuses to believe she is dangerous.
-
-You are the health officer who must decide.
-
-1. May the city detain a healthy person who has committed no crime?
-2. If yes, for how long — and what would have to be true to justify it?
-3. What do you owe Mary in return for taking her freedom?
+1. What do you do about Mary?
+2. Now you're **Mary**. You feel fine, and strangers say you're killing people. What would it take for you to believe them?
 :::
 
-## What the City Actually Did
+## What the City Did {.unnumbered}
 
-Mary Mallon was the first known **healthy carrier** of typhoid in the US — and her story has two very different halves.
+They sent police to get her. They put her in a small house on an **island** in the East River. It took her two years to get to court, and she lost. She stayed for almost **three years**.
 
-- **First (1907–1910):** officials seized her with no warning, no trial, and no precedent, and held her on **North Brother Island** for three years. No law yet said a well person could be locked up. She was released in 1910 after promising never to cook again.
-- **Second (1915–1938):** she broke that promise. Under the alias "**Mrs. Brown**," she took a kitchen job at **Sloane Maternity Hospital** and infected some 25 people, killing two — new mothers and staff. She was returned to the island until her death, about **26 years** of confinement in all [@leavitt1996].
+::: {.quote-card}
+"I never had typhoid in my life, and have always been healthy. Why should I be banished like a leper and compelled to live in solitary confinement with only a dog for a companion?"
 
-These are **not the same case** — and by the end we will score them very differently.
-
-## After You've Discussed
-
-::: {.callout-note}
-Mary's case is hard precisely because both sides have a real claim. She was harming people who never chose the risk. *And* she was a poor Irish immigrant woman, locked away for decades while other carriers were merely warned.
-
-The clinical ethics you have learned so far asks: *what does this patient want, and what is good for her?* That framing cannot even state Mary's problem — because the people who matter most here are **the strangers she might infect**.
-
-Today we build the tools for that second kind of ethics — and we will come back to Mary at the end, where the two halves of her story pull in opposite directions.
+::: {.attribution}
+Mary Mallon, 1909 [@pbs_mallon]
+:::
 :::
 
-## Today
+We'll come back to her.
+
+## Today's Question {.unnumbered}
+
+**When is it OK to limit one person's freedom to protect everyone else?**
 
 ::: {.learning-outcomes}
 By the end of Part A, you will be able to:
 
-- Explain how **public health ethics** differs from clinical ethics, and why the unit of concern shifts from the patient to the **population**.
-- State **Mill's harm principle** and explain why contagion is the case where it bites hardest.
-- Apply **Childress and colleagues' five justificatory benchmarks** to a real public health intervention.
-- Trace a short history of public health — sanitation, vaccination, fluoridation, tobacco — and what made each one fought over.
-- Reconstruct what **Jacobson v. Massachusetts** (1905) decided, and how the same logic was abused in **Buck v. Bell**.
+- Say how public health is different from caring for one patient
+- Explain the **harm principle**, and why germs make it tricky
+- Use **five questions** to judge a public health rule
+- Say what the Supreme Court did, and didn't, allow in 1905
+- Decide whether New York treated Mary fairly, both times
 :::
 
-# From Patient to Population {.section-divider}
-
-## Two Different Jobs
-
-Clinical ethics and public health ethics answer to **different patients**.
-
-| | Clinical ethics | Public health ethics |
-|---|---|---|
-| **Unit of concern** | the individual patient | the population |
-| **Primary value** | autonomy — the patient's own choice | collective welfare and fairness |
-| **Key relationship** | doctor and patient, by consent | the state and a community, often without consent |
-| **Hard question** | what does *this* person want? | who may be burdened for the good of all? |
-
-This is not a *different* ethics. It is the same **four principles** — autonomy, beneficence, non-maleficence, justice — with the weight shifted from the individual to the population.
-
-## The Patient in Front of You Isn't the Only Patient
-
-In the clinic, the person who bears the risk and the person who makes the choice are usually **the same**. Public health pulls them apart.
-
-- When Mary cooks, *she* runs no risk — the risk falls on the families at her table.
-- When a parent declines a vaccine, the exposed include the newborn and the cancer patient who cannot be vaccinated at all.
-- The decision and the danger sit with **different people**, which is exactly why consent alone cannot settle it.
-
-::: {.context-box}
-**What "population health" measures**
-
-Public health works in rates, not individuals. **Incidence** is how many *new* cases appear in a population over a period (say, measles cases per 100,000 per year). A measure that barely helps any single patient can still prevent thousands of cases once it is spread across a whole population.
+::: {.callout-note appearance="simple"}
+We'll talk about vaccines, COVID, and rules that people in this room disagree about. Go after the argument, not the person.
 :::
 
-# Liberty vs. Collective Welfare {.section-divider}
+# One Patient, or a Whole City {.section-divider}
 
-## Mill's Harm Principle
+## Two Different Jobs {.big}
 
-The starting presumption in a free society is **liberty**: adults may run their own lives, even badly. John Stuart Mill gave the classic limit.
+| | Your doctor | Public health |
+|:--------------|:---------------------|:------------------------------|
+| **Takes care of** | you | everyone in town |
+| **Mostly asks** | "What do you want?" | "What will keep people well?" |
+| **Has to have** | your permission | the law |
+| **When it works** | you get better | nothing happens |
 
-> "The only purpose for which power can be rightfully exercised over any member of a civilized community, against his will, is to **prevent harm to others**." [@mill1859]
+The last line is a problem. When public health works, no one sees it. No one sends a thank-you card for the cholera they didn't get.
 
-Harm to *yourself* is not enough. The state needs **harm to others** to justify coercion — and that is the door public health walks through.
+## A Rule About Freedom {.big}
 
-## Why Contagion Is the Hardest Case
-
-You met the harm principle when we asked whether the state may protect people from *themselves*. Infectious disease changes the problem, because the harm is no longer self-regarding.
-
-- A drinker mostly endangers himself; a contagious person endangers **strangers who never consented** to the risk.
-- One unvaccinated child raises the danger for everyone too young or too sick to be vaccinated — a cost imposed on others.
-- So contagion is the cleanest case Mill allows: the choice genuinely **reaches other people's bodies**.
-
-::: {.context-box}
-**Externalities and herd immunity**
-
-An **externality** is a cost your choice imposes on someone who had no say in it — like secondhand smoke. Vaccination creates the opposite, a benefit to others: once enough of a community is immune, the disease cannot spread easily, which protects the **few who cannot be vaccinated**. That shared shield is called **herd immunity**.
-:::
-
-## The Exception That Must Justify Itself
-
-So public health is not a standing license to coerce. It is a **standing exception** to the presumption of liberty — and an exception has to earn its keep, every time.
-
-That raises the question this whole lecture turns on:
-
-> When may a society override individual liberty for the sake of collective health — and how would we know when it has gone **too far**?
-
-A slogan like "public safety" is not an answer. We need a **test**.
-
-# How Do We Know It's Justified? {.section-divider}
-
-## Five Benchmarks
-
-**James Childress** — yes, the same Childress behind the four principles of biomedical ethics — and colleagues proposed five conditions a coercive public health measure should meet before we accept it [@childress2002]. Think of them as a checklist that a mere appeal to "safety" must pass.
-
-| Benchmark | The question it forces |
-|---|---|
-| **Effectiveness** | Will this actually work — is there real evidence it protects health? |
-| **Proportionality** | Do the public benefits outweigh the burdens on liberty and privacy? |
-| **Necessity** | Is coercion truly needed, or would a softer measure do? |
-| **Least infringement** | Among options that work, is this the *least* restrictive? |
-| **Public justification** | Can officials explain it openly to those who bear the burden? |
-
-## The Four Principles, Re-Tooled
-
-That shared authorship is not a coincidence. These are not five new rules to memorize — they are the **four principles** you already know, retooled for populations.
-
-| Benchmark | The principle it carries |
-|---|---|
-| Effectiveness + proportionality | **beneficence** weighed against **non-maleficence** |
-| Necessity | **non-maleficence** — impose no more harm than required |
-| Least infringement | respect for **autonomy** — minimize the liberty intrusion |
-| Public justification | **justice** + accountability — answerable to those burdened |
-
-The move from clinic to population doesn't replace the principles. It **re-weights** them.
-
-## How to Use Them
-
-The benchmarks do not give a yes-or-no verdict by themselves. They tell you **what the argument is about** — and where a policy is weakest.
-
-- A measure can be **effective** yet fail **proportionality** (it works, but the cost to liberty is too high).
-- It can be **necessary** yet fail **least infringement** (something *had* to be done, but not *this*).
-- Most real disputes are not "liberty vs. safety" in the abstract; they are fights over **one specific benchmark**.
-
-## How to Read the Scoreboard
-
-We score every major case against the same five benchmarks. **The marks are not a tally** — each reports the status of *one* dimension:
-
-- ✅ **clearly met** — settled, not in dispute.
-- ⚖️ **the legitimate battleground** — defensible either way; where honest people argue, *not* a weakness.
-- ❌ **fails** — a genuine defect.
-
-A measure can be **fully justified while carrying several ⚖️s**. Always read the **bottom line**, not the column of marks.
-
-## The Scoreboard: Mary's First Detention (1907)
-
-Applied first to her **first** detention — three years, on no precedent at all:
-
-| Benchmark | Verdict | Why |
-|---|---|---|
-| Effectiveness | ✅ | She truly was an active carrier; isolation stopped the spread. |
-| Proportionality | ⚖️ | Three years of liberty against a real but rare risk — arguable. |
-| Necessity | ⚖️ | Was detention needed, or untried supervision? They never found out. |
-| Least infringement | ❌ | No trial, no warning, indefinite — straight to the harshest option. |
-| Public justification | ❌ | No law authorized it, and other carriers were spared her fate. |
-
-::: {.aside-note}
-This is the hard case for the state, and the genuinely troubling one: novel, no due process, indefinite, and she was singled out — a poor Irish immigrant woman. Effectiveness is solid; *least infringement* and *justification* are where it bites. Watch what happens to these marks at the second detention.
-:::
-
-# The Wins and the Resistance {.section-divider}
-
-## Sanitation: The Broad Street Pump
-
-::: {.columns}
-::: {.column width="56%"}
-In 1854, cholera was killing people in London's Soho, and most experts blamed "bad air." The physician **John Snow** mapped where the dead lived and saw the deaths cluster around **one water pump** on Broad Street [@snow1855].
-
-He persuaded officials to remove the pump handle. The outbreak, already fading, ended — and Snow had founded modern **epidemiology**: find the cause by studying the *pattern* in a population.
-:::
-::: {.column width="44%"}
-![](../images/john_snow_map.jpg){width="100%" fig-alt="John Snow's 1854 map of cholera deaths clustered around the Broad Street pump"}
+::: {.quote-card}
+"The only purpose for which power can be rightfully exercised over any member of a civilized community, against his will, is to prevent harm to others."
 
 ::: {.attribution}
-John Snow, cholera map of Soho, 1854. Public domain.
+John Stuart Mill, *On Liberty*, 1859 [@mill1859]
 :::
+:::
+
+This is the [harm principle]{.key-term}. If it only hurts **you**, it's your business. We can warn you or beg you, but we can't make you.
+
+If it hurts **someone else**, the rest of us get a say.
+
+## Whose Business Is It? {.ask}
+
+::: {.thought-question}
+Riding a motorcycle with **no helmet**. **Smoking** in a car with a kid in it. Going to work with the **flu**. Skipping a **measles** shot.
+
+1. Which of these are only your own business? Put them in order.
+2. In Minnesota, adults can ride without a helmet. Who pays if they crash? Does that make it **our** business?
+:::
+
+## Germs Don't Stay Home {.big}
+
+Mill's rule works when you can tell who gets hurt.
+
+::: {.principle-grid}
+::: {.pg-card .pg-nonmal}
+[You may not know]{.pg-name}
+
+[Mary didn't. You can spread flu before you feel sick.]{.pg-gloss}
+:::
+::: {.pg-card .pg-beneficence}
+[They don't know, either]{.pg-name}
+
+[The person you infect never agreed to the risk.]{.pg-gloss}
+:::
+::: {.pg-card .pg-justice}
+[It keeps going]{.pg-name}
+
+[You infect two, they infect four, and so on.]{.pg-gloss}
+:::
+::: {.pg-card .pg-autonomy}
+[It finds the weak]{.pg-name}
+
+[Newborns, and people on chemo.]{.pg-gloss}
+:::
+:::
+
+A cost that lands on people who had no say is an [externality]{.key-term}.
+
+## How a Crowd Protects a Baby
+
+![](../images/herd_immunity_dots.svg){width="64%" fig-align="center" fig-alt="Two crowds of 100. With 95 vaccinated, one sick person infects no one. With 75 vaccinated, 18 people get sick."}
+
+When enough people are immune, a disease runs out of places to go. That's [herd immunity]{.key-term}. For measles it takes about **95 out of 100**.
+
+If you skip the shot but count on everyone else's, you're a [free rider]{.key-term}.
+
+::: {.aside-note}
+This picture is a simple model, not real data. Germs jump to nearby people who haven't had the shot, and the shot always works. In real life, two doses of the measles vaccine protect about 97% of people.
+:::
+
+## It's Back
+
+Measles cases in the US:
+
+![](../images/measles_us_2024_2026.svg){width="84%" fig-align="center" fig-alt="285 cases in 2024, 2,285 in 2025, and 9,210 by December 17, 2026."}
+
+By 2000, measles had **stopped spreading** here year-round. In November 2026, the US officially lost that status [@cdc2026_measles; @kff2026_measles].
+
+Minnesota has had more than **400** cases this year, the most since 1990. Most were in one county [@mdh2026_measles].
+
+# Five Questions to Ask {.section-divider}
+
+## Before You Take Away a Freedom {.big}
+
+In 2002, **James Childress** and other ethics experts wrote a checklist for public health rules [@childress2002].
+
+| Ask … | They call it … |
+|:------------------------------------------|:-------------------------|
+| Does it **work**? | effectiveness |
+| Is it **worth it**? | proportionality |
+| Do we **have to** limit freedom at all? | necessity |
+| If so, is this the **smallest** limit? | least infringement |
+| Have we told people **why**? | public justification |
+
+A good rule should pass **all five**. A rule can work very well and still be wrong.
+
+## The Ladder
+
+![](../images/freedom_ladder.svg){width="80%" fig-align="center" fig-alt="A ladder. From the bottom: tell you the facts, make the healthy thing easy, tax it or make it harder to get, fine you or keep you out, lock you up."}
+
+**Necessity** asks: do we have to climb at all? **Least infringement** asks: if we do, what's the **lowest** step that works?
+
+New York took Mary straight to the top.
+
+## Mary, 1907 {.big}
+
+| Question | Answer | Why |
+|:----------------------|:------------|:-----------------------------------------------|
+| Did it work? | **Yes** | She couldn't cook for anyone. |
+| Was it worth it? | **Maybe** | Typhoid kills. So does losing years of a life. |
+| Did they have to? | **Maybe** | She'd refused tests, and she had run from them. |
+| Was it the smallest limit? | **No** | They could have paid her to do other work. |
+| Did they explain? | **No** | It took two years to get a day in court. |
+
+It passed the first question, and it failed the last two.
+
+## Make Mary an Offer {.ask}
+
+::: {.thought-question}
+1. Design a deal that Mary might say **yes** to. What do you offer? What does she promise?
+2. By 1938, the city knew of more than **400** healthy carriers. Mary was the only one it locked up for life. She was a woman, an immigrant, and a servant. What do you make of that?
+:::
+
+# When It Worked, and When It Hurt {.section-divider}
+
+## The Disease That's Gone
+
+**Smallpox** killed about **three in ten** people who caught it. It scarred most of the rest.
+
+Then came the first vaccine, in 1796. In the 1960s and 70s, health workers went after the last cases, village by village.
+
+In **1980**, the world was declared free of smallpox. No one has caught it in the wild since. It's the only human disease that we've ever wiped out.
+
+But it wasn't always gentle. In some places people were vaccinated **by force**. Does the ending make that all right?
+
+## Smoking: Stay Low on the Ladder
+
+![](../images/smoking_1965_2025.svg){width="80%" fig-align="center" fig-alt="A line falls from 42 percent of adults in 1965 to 9 percent in 2025."}
+
+First came **warnings**. Then ads came off TV, **taxes** went up, and smoking moved **outside** [@nhis2025_smoking].
+
+No one was arrested for smoking at home. Cigarettes are still legal. It was slow, but millions of people are alive because of it.
+
+## Two Cities, One Flu {.big}
+
+**September 1918.** A deadly flu is spreading. Both cities have a big parade planned.
+
+![](../images/two_cities_1918.svg){width="84%" fig-align="center" fig-alt="In its worst week, the death rate in St. Louis was about one-eighth of the rate in Philadelphia."}
+
+Philadelphia marched, with about 200,000 people in the streets. Within days, its hospitals were full. St. Louis closed schools, theaters, and churches early [@hatchett2007].
+
+::: {.aside-note}
+The gap over the whole fall was smaller than the gap in the worst week. When St. Louis opened up again, deaths rose. Closing early buys time. It doesn't make the flu go away.
+:::
+
+## Spring 2020 {.ask}
+
+::: {.thought-question}
+Schools closed. So did churches, gyms, and nursing home doors. Some families said goodbye over a phone.
+
+1. What did **you** lose that spring? Looking back, was it worth it?
+2. Pick **one** rule you remember. Which of the five questions does it pass, and which does it fail?
+:::
+
+## Something in the Water
+
+Many cities add **fluoride** to tap water to help prevent cavities. Minnesota requires it. In 2025, **Utah** and **Florida** banned it [@carequest2026_fluoride].
+
+:::: {.columns}
+::: {.column width="48%"}
+**For it**
+
+It can help every kid, even the ones who never see a dentist. You don't have to do a thing.
+:::
+::: {.column width="4%"}
+:::
+::: {.column width="48%"}
+**Against it**
+
+No one asked you. Now that most toothpaste has fluoride, the benefit looks **smaller** than it used to [@cochrane2024_fluoride].
 :::
 ::::
 
-## Sanitation — Scored
+Some people also worry about children's brains. Those studies are mostly about **higher** amounts than US cities use. The federal government is reviewing the evidence now [@epa2026_fluoride].
 
-Clean water and sewers are among the **largest life-savers in public health history** — by some measures adding more years to life than any single drug.
+# Can the Law Make You? {.section-divider}
 
-| Benchmark | Verdict | Why |
-|---|---|---|
-| Effectiveness | ✅ | Waterborne epidemics collapsed once supplies were separated from sewage. |
-| Proportionality | ✅ | Enormous benefit; the burden was mostly money and regulation, not liberty. |
-| Necessity | ✅ | No individual can build their own clean-water system. |
-| Least infringement | ✅ | It restricts pollution and plumbing, not persons. |
-| Public justification | ✅ | The case is open, measurable, and widely shared. |
+## A Pastor Says No
 
-::: {.aside-note}
-About as close to an easy case as public health gets: strong on every benchmark, with little serious dispute. Treat it as the contrast class — most of the cases that follow are not this clean.
-:::
+**Cambridge, Massachusetts, 1902.** Smallpox is spreading. The city says that every adult must get vaccinated or pay a **$5 fine**, which is more than $150 today.
 
-## Vaccination: From Scourge to Memory
+**Henning Jacobson**, a pastor, says no. He'd had a bad reaction to a vaccine as a child. He says it's his body, and he won't pay, either.
 
-Smallpox killed roughly **30%** of those it infected and disfigured most survivors. After Edward Jenner's 1796 cowpox vaccine, mass vaccination drove it back.
+His case goes all the way to the Supreme Court. In **1905**, he loses, 7 to 2.
 
-- In 1980 the World Health Organization declared smallpox **eradicated** — the only human disease ever deliberately wiped out.
-- Measles cases in the US fell from hundreds of thousands a year to near zero after the 1963 vaccine. In November 2026, after two years of large outbreaks, the US lost its measles **elimination status**.
-- These are among the clearest public health wins on record — which makes the resistance they met worth taking seriously.
+It's still the main case behind vaccine laws in the US [@jacobson1905].
 
-## The Resistance Had Real Roots
-
-Vaccination has drawn organized opposition since the very beginning, and the early fears were not all baseless.
-
-- Early smallpox vaccination used **arm-to-arm** transfer that could pass along other infections; the safety worry had a real basis at the time.
-- Victorian **Anti-Vaccination Leagues** framed compulsory vaccination as the state forcing a foreign substance into a child's body — a liberty claim, not only a medical one.
-- The lesson for the benchmarks: a measure can be highly **effective** and still owe people honest answers on **proportionality** and **consent**.
-
-## Vaccination — Scored
-
-| Benchmark | Verdict | Why |
-|---|---|---|
-| Effectiveness | ✅ | Among the best-evidenced interventions in all of medicine. |
-| Proportionality | ✅ | Serious harms are rare; the disease burden prevented is vast. |
-| Necessity | ⚖️ | Live question: how high must uptake go, and is a mandate the only route? |
-| Least infringement | ⚖️ | Real debate: narrow-exemption school rules may reach uptake with less force. |
-| Public justification | ✅ | The evidence is open — though trust must be earned. |
-
-::: {.aside-note}
-The science is settled; the lasting argument is over *coercion* — how strong a mandate, which exemptions, in which circumstances. "Justified" here does not mean "case closed."
-:::
-
-## Two Kinds of Criticism
-
-Not every objection to a mandate is equal. The benchmarks let you sort the serious ones from the rest.
-
-| Unreasonable objection | Why it fails | Legitimate objection | Why it's serious |
-|---|---|---|---|
-| "Vaccines don't work" | loses on **effectiveness** — the evidence is settled | "A less coercive design might reach similar uptake" | a real **least-infringement** question |
-| "Just let it rip" | loses on **proportionality** — it discounts the deaths | "Make exemptions only as narrow as the threat needs" | turns on contested, checkable facts |
-
-**The pattern:** unreasonable criticism attacks a ✅ benchmark that is actually settled. Legitimate criticism lives at the ⚖️ marks — *is there a route that delivers the same benefit with less coercion?* The honest answer is often "**maybe — but it isn't clear there is.**"
-
-## Fluoridation: Medicine in the Water
-
-Adding tiny amounts of fluoride to public water cuts tooth decay across a whole population, rich and poor alike — the CDC named it one of the great public health achievements of the 20th century.
-
-- It is genuinely effective and cheap, and it reaches children whose families could never afford a dentist.
-- But critics call it **compulsory mass medication**: unlike a vaccine you can refuse, the only way to opt out of the tap is to not drink the water.
-- Here the fight is not about effectiveness at all. It is about **consent** and the right to refuse a benefit chosen for you.
-
-## Fluoridation — Scored
-
-| Benchmark | Verdict | Why |
-|---|---|---|
-| Effectiveness | ✅ | Decades of data show real reductions in tooth decay. |
-| Proportionality | ✅ | Benefit is large; the dose is far below any level of harm. |
-| Necessity | ⚖️ | Live question: can toothpaste and dental programs match its reach for the poor? |
-| Least infringement | ⚖️ | Real objection: there is no easy individual opt-out from the tap. |
-| Public justification | ✅ | Openly debated and voted on in many localities. |
-
-::: {.aside-note}
-Evidence for benefit is strong, but this remains a live political fight — over consent and opt-out, and over optimal dose — that communities still vote on today.
-:::
-
-## Tobacco Control: A Ladder, Not a Ban
-
-Smoking once filled offices, planes, and hospital wards. Public health rolled it back not with a single prohibition but with a **ladder** of escalating, ever-firmer steps.
-
-- **Inform:** warning labels and the 1964 Surgeon General's report.
-- **Tax:** make the harmful choice more expensive without forbidding it.
-- **Protect others:** smoke-free laws in workplaces and restaurants — aimed squarely at **secondhand smoke**, the externality.
-
-Each rung climbs only as far as the harm to others justifies — a worked example of **least infringement**.
-
-## Tobacco — Scored
-
-| Benchmark | Verdict | Why |
-|---|---|---|
-| Effectiveness | ✅ | US adult smoking fell from ~42% (1965) to **9.1% (2025)** — below 10% for the first time. |
-| Proportionality | ✅ | Smoke-free laws impose mild burdens against large health gains. |
-| Necessity | ✅ | Voluntary appeals alone had stalled; secondhand smoke harms bystanders. |
-| Least infringement | ✅ | It taxes and zones the behavior, not bans the product. |
-| Public justification | ✅ | Grounded in openly published, overwhelming evidence. |
-
-::: {.aside-note}
-The core case is strong, yet the hard questions stay open: how high the tax, what age limit, whether to ban menthol or flavored vapes. The ladder is still being climbed.
-:::
-
-## 1918: The Year of Masks and Closures
-
-The influenza pandemic of 1918–19 killed an estimated **50 million** people worldwide and about **675,000** in the US. There was no vaccine and no antibiotic — cities had only **non-pharmaceutical interventions (NPIs)**: closing schools, churches, and theaters, banning gatherings, and requiring masks.
-
-- **Philadelphia** held a wartime parade in late September 1918; within weeks its hospitals were overwhelmed and deaths soared.
-- **St. Louis** closed early and stayed closed; its peak death rate was a fraction of Philadelphia's.
-- Timing and NPIs measurably **saved lives** — the first clear evidence that "flattening the curve" works.
-
-## 1918 — Scored
-
-San Francisco's mask order drew an organized **Anti-Mask League** in early 1919, with thousands protesting compulsory masking as tyranny — and "closure fatigue" eroded compliance as the months wore on.
-
-| Benchmark | Verdict | Why |
-|---|---|---|
-| Effectiveness | ⚖️ | Earlier, longer NPIs tracked lower peaks — but the size, and which measures mattered, is debated. |
-| Proportionality | ⚖️ | Real benefit, but closures hit workers, shops, and churches hardest. |
-| Necessity | ✅ | With no vaccine or cure, NPIs were the only tools available. |
-| Least infringement | ⚖️ | Blanket closures are blunt; targeted measures barely existed in 1918. |
-| Public justification | ❌ | Wartime secrecy and mixed messaging undercut trust. |
-
-::: {.aside-note}
-Non-pharmaceutical interventions clearly helped, but how much, and which ones, is genuinely debated — public health rarely gets a clean experiment. The clearest failures in 1918 were candor and execution, not the decision to act.
-:::
-
-## COVID-19: The Same Playbook, a Different World
-
-A century later, COVID-19 reached for the **same toolkit** — distancing, masking, closures, then vaccines — but at a scale and duration 1918 never saw, in a connected, polarized society.
-
-- The early NPIs again bought time, but **fatigue, economic cost, and politicization** frayed compliance far faster than in any single 1918 city.
-- Public response split along identity and trust lines in ways that the 1918 Anti-Mask League only hinted at.
-- *Why* people came to disbelieve the measures — the problem of false belief and broken trust — is the subject of Part B; here we are only tracking the **measures and the response**.
-
-## Two Pandemics, One Lesson
-
-| | 1918 influenza | COVID-19 |
-|---|---|---|
-| **Main tools** | closures, gathering bans, masks | distancing, masks, closures, then vaccines |
-| **What seems to have helped** | early, sustained NPIs tracked lower peaks (size debated) | early NPIs likely slowed spread (how much debated); vaccines clearly cut deaths |
-| **Why compliance frayed** | closure fatigue, business cost, war secrecy | fatigue, economic cost, politicization, distrust |
-
-The deep lesson repeats: NPIs can **help**, but their power is limited less by biology than by **how long a public will accept them** — which is why trust, not just law, decides a pandemic. And because public health rarely runs a clean experiment, *how much* any one measure helped is itself often argued for years.
-
-## Thought Question
-
-::: {.thought-question}
-Many places require **motorcycle helmets** and **seatbelts**. A rider who skips a helmet seems, at first, to risk only **himself** — which Mill's harm principle would protect.
-
-1. Is helmet-skipping really self-regarding, or does it impose costs on others? Name them.
-2. Does "society pays the medical bills" justify almost any health mandate? Where would that logic stop?
-3. Which of the five benchmarks does a helmet law pass most easily — and which is shakiest?
-:::
-
-## After You've Discussed
-
-::: {.callout-note}
-Both arguments turn on the same point. The helmet debate is really about whether a "self-regarding" choice stays self-regarding once its costs are **socialized** — shared through insurance, emergency rooms, and lost income.
-
-That gives us a useful distinction the benchmarks alone don't name: a **direct externality** (your germs enter my body) versus a **socialized cost** (we all pay for the consequences of your risk). The first is the strong Millian case for coercion; the second is real but far easier to stretch into justifying anything. Keep them apart.
-:::
-
-## What the History Shows
-
-Across four very different interventions, the benchmark that decides the case **keeps changing**.
-
-| Case | The benchmark that does the work |
-|---|---|
-| **Sanitation** | passes all five — the easy case |
-| **Vaccination** | fought over **least infringement** (mandate vs. exemption) |
-| **Fluoridation** | fought over **least infringement / consent** (no opt-out) |
-| **Tobacco** | a model of **least infringement** done well (the ladder) |
-
-The real disputes are rarely "freedom vs. safety." They are arguments about **which benchmark a specific policy flunks**.
-
-# Jacobson and Its Shadow {.section-divider}
-
-## Jacobson v. Massachusetts (1905)
-
-During a smallpox outbreak, Cambridge required adults to be vaccinated or pay a **$5 fine** (about $170 today). Pastor **Henning Jacobson** refused and challenged the law.
-
-- The Supreme Court upheld the requirement, grounding it in the state's **police power** to protect public health.
-- The Court's key idea: individual liberty is not absolute, and a community may protect itself against an epidemic that threatens everyone.
-- This remains the legal foundation for US vaccine requirements more than a century later [@jacobson1905].
-
-## What Jacobson Actually Decided
-
-::: {.callout-important}
-**Read the holding narrowly.** Jacobson is often described as letting the government *force needles into arms*. It did no such thing.
-
-- The penalty was a **fine**, not forced vaccination. Jacobson could refuse and pay.
-- The Court demanded the measure be **reasonable** and tied to a real public necessity — not arbitrary.
-- It even warned that such powers could go "**beyond what was reasonably required**" and harm particular people — a limit, written into the very case that grants the power.
-:::
-
-## The Court's Own Words
+## What the Court Said {.big}
 
 ::: {.quote-card}
-"There are manifold restraints to which every person is necessarily subject for the common good. On any other basis organized society could not exist with safety to its members."
+"There are manifold restraints to which every person is necessarily subject for the common good."
 
-"Real liberty for all could not exist under the operation of a principle which recognizes the right of each individual person to use his own [liberty]… regardless of the injury that may be done to others."
-
-— *Jacobson v. Massachusetts*, 197 U.S. 11 (1905) [@jacobson1905]
+::: {.attribution}
+*Jacobson v. Massachusetts*, 1905 [@jacobson1905]
+:::
 :::
 
-## Buck v. Bell: The Same Logic Abused
+States have [police power]{.key-term}: they can make rules to protect health and safety. But look at what the case did **not** say:
 
-Twenty-two years later, the Court cited **Jacobson** to reach one of its most criticized results.
+- It didn't say anyone could be **held down** and given a shot. The penalty was a fine.
+- It didn't say that **any** rule is fine. The rule has to fit a real danger.
 
-- In **Buck v. Bell** (1927), it upheld the forced **sterilization** of Carrie Buck, a young woman wrongly labeled "feeble-minded," as a public health measure for the "welfare of society."
-- Justice Holmes wrote: "**Three generations of imbeciles are enough**." The science was unfounded and the label was false [@buck1927].
-- The same "necessity for the common good" that justified a $5 vaccine fine was stretched to justify the forced **sterilization** of people judged unfit — part of the American eugenics story you met earlier.
+## Then It Was Used for This
 
-## Why the Benchmarks Exist
+In **1927**, the Court let Virginia sterilize **Carrie Buck**, who was 20 [@buck1927]. You met her in Lecture 2. For support, the Court pointed to *Jacobson*.
 
-Run Buck v. Bell through the scoreboard. It is not a close call — it **fails almost everything**.
+::: {.quote-card}
+"The principle that sustains compulsory vaccination is broad enough to cover cutting the Fallopian tubes."
 
-| Benchmark | Verdict | Why |
-|---|---|---|
-| Effectiveness | ❌ | Based on pseudoscience; sterilizing Carrie Buck protected no one. |
-| Proportionality | ❌ | An irreversible bodily harm against a non-existent threat. |
-| Necessity | ❌ | No public danger required any action at all. |
-| Least infringement | ❌ | Irreversible surgery forced on a healthy body. |
-| Public justification | ❌ | Built on a false label the subject could not contest. |
-
-The benchmarks are not bureaucracy. They are the **guardrails** that separate Jacobson from Buck.
-
-::: {.aside-note}
-Flatly unjustified — the one case on this scoreboard that fails every benchmark. Unlike Mary Mallon, who at least passed effectiveness, *Buck* involved no real threat at all.
+::: {.attribution}
+Justice Oliver Wendell Holmes Jr., *Buck v. Bell*, 1927
+:::
 :::
 
-# When May the State Compel? {.section-divider}
+She had no disease to spread. There was no danger to anyone. It fails **every one** of the five questions.
 
-## Thought Question
+"It's for public health" is a reason to **start** asking questions. It's never a reason to stop.
+
+## School Shots, in Three States {.big}
+
+Every state has rules about vaccines for school. They differ on who can say no.
+
+::: {.timeline-strip}
+::: {.tl-step}
+[Minnesota]{.tl-date}
+Parents can refuse because of their **beliefs**. They sign a form in front of a notary.
+:::
+::: {.tl-step}
+[New York]{.tl-date}
+Only a **medical** reason counts. In June 2026, a court upheld that again.
+:::
+::: {.tl-step}
+[Florida]{.tl-date}
+Officials want to **drop** four of the required shots. Doctors' groups are fighting it.
+:::
+:::
+
+::: {.attribution}
+Sources: Minnesota Department of Health [@mdh_exemption]; *Miller v. McDonald* [@miller2026]; CIDRAP [@cidrap2026_florida].
+:::
+
+## The Flu Shot or the Mask {.ask}
 
 ::: {.thought-question}
-You are a nurse on an oncology unit, where patients have weakened immune systems. Your hospital adopts a policy: **get an annual flu shot, or wear a mask at all times on duty during flu season.** A respected colleague refuses both, calling it a violation of her bodily autonomy.
+You start at a hospital. The rule: get a **flu shot** every year, or wear a **mask** all winter. If you do neither, you can't work there.
 
-1. Is this a "mandate"? She is never held down — she has an alternative (the mask).
-2. Which patients' interests are on the other side of her refusal?
-3. Run the policy through the five benchmarks. Does it pass?
-:::
-
-## Make It Contemporary
-
-::: {.thought-question}
-In 2019, a large **measles outbreak** spread through under-vaccinated communities in New York. In response, New York **repealed its religious exemption** to school vaccine requirements, leaving only medical exemptions. Unvaccinated children could no longer attend school.
-
-1. Is barring a child from school a fine-like penalty (à la Jacobson), or something heavier?
-2. Does ending a long-standing exemption *during* an outbreak strengthen or weaken its public justification?
-3. Would you have kept a narrow exemption? On which benchmark does your answer turn?
-:::
-
-## After You've Discussed
-
-::: {.callout-note}
-"Mandate" hides at least three different tools, and they sit at different rungs of the least-infringement ladder:
-
-- A **pure mandate** removes the choice (forced vaccination — which, note, Jacobson did *not* authorize).
-- A **condition of participation** keeps the choice but attaches a cost: vaccinate *or* don't attend school, *or* wear a mask.
-- A **taxed or incentivized choice** leaves the act fully free but tilts it (a surcharge, a paid day off to get the shot).
-
-Almost every real "vaccine mandate" is the **second** kind. Naming which tool is in play is usually more clarifying than arguing about "mandates" in general.
+1. Is that fair? Where is it on the ladder?
+2. Your coworker says, "My body, my choice." Your patient is getting chemo. What do you say to each of them?
 :::
 
 # Back to Mary {.section-divider}
 
-## The Second Detention Flips the Scoreboard
+## Mrs. Brown
 
-The first detention was the hard case. The **second** is not — and the same benchmarks now point the other way.
+In **1910**, a new health chief let Mary go. She had to promise never to **cook** again.
 
-| Benchmark | 1907 (first) | 1915 (second) |
-|---|---|---|
-| Effectiveness | ✅ | ✅ |
-| Proportionality | ⚖️ | ✅ — she had killed again, by deceit |
-| Necessity | ⚖️ | ✅ — the softer rung was *tried*, and failed |
-| Least infringement | ❌ | ⚖️ — release-on-promise had already failed once |
-| Public justification | ❌ | ✅ — a documented, willful return to the kitchen |
+She tried washing clothes. It was hard work, and it paid much less. No one helped her find anything better. After a while, she stopped checking in.
 
-By 1915 she had used a false name and cooked at a **maternity hospital**, infecting the most vulnerable patients there. The least-infringing option had been offered — and she broke it.
+In **1915**, typhoid broke out at a hospital for women having **babies**. Twenty-five people got sick, and two died.
 
-## So What Did Mary Teach Us?
+The cook went by "Mrs. Brown." The staff had a nickname for her: **Typhoid Mary**. They thought it was a joke.
 
-::: {.callout-important}
-The lesson is **not** "the government got it wrong." It is sharper and more useful than that.
+## Twice on the Island
 
-- The **same coercion** can be unjustified in 1907 and justified in 1915 — because the *facts* changed, not the slogan.
-- In 1907 the state skipped the softer rungs; in 1915 it had climbed them and watched them fail.
-- "Detain the carrier" is never the right answer or the wrong one in the abstract. The benchmarks — and the four principles inside them — decide, case by case.
-:::
+![](../images/mary_two_detentions.svg){width="92%" fig-align="center" fig-alt="A time line. Mary was on the island from 1907 to 1910, free from 1910 to 1915, and on the island again from 1915 until she died in 1938."}
 
-## Make It Contemporary
+The second time, it was for good. In all, she spent about **26 years** there.
+
+She still said that she had never been sick, and that they were wrong.
+
+## Mary, 1915 {.big}
+
+| Question | 1907 | 1915 | What changed |
+|:--------------------------|:--------|:----------|:------------------------------|
+| Did it work? | Yes | **Yes** | |
+| Was it worth it? | Maybe | **Yes** | She was cooking for a hospital. |
+| Did they have to? | Maybe | **Yes** | They tried trust, and it failed. |
+| Was it the smallest limit? | No | **Maybe** | But for **23 years**? |
+| Did they explain? | No | **Maybe** | She'd been told, and she'd promised. |
+
+It's the same woman, with the same germ. What changed is what **she knew** and what the city had already **tried**.
+
+## A Mary Today {.ask}
 
 ::: {.thought-question}
-Mary's dilemma is not history. We still confine — and even prosecute — contagious people who will not change their behavior.
+A man has **tuberculosis**. It spreads through the air, and pills can cure it. He has nowhere to live, and he keeps leaving the hospital. This happened in New Hampshire in 2026 [@globe2026_tb].
 
-- **TB isolation:** US courts can still order a contagious, non-adherent tuberculosis patient into involuntary isolation — the direct legal descendant of Mary's island.
-- **HIV nondisclosure laws:** since the late 1980s, many states criminalize exposing a partner to HIV without disclosure. Reformers say the laws ignore real transmission risk and deter testing; defenders point to deliberate, deceptive exposure — the "Mrs. Brown" case.
-
-1. Which detention does each law resemble — the 1907 case, or the 1915 one?
-2. Does criminal *punishment* meet "least infringement," or fail the way the first detention did?
+1. Would you have him locked up? In a hospital, or in a jail?
+2. What would you **try first**? What has to fail before you use force?
 :::
 
-## Mini-Recap
+## What We Owe the One Who Pays {.big}
+
+Say that you really do have to stop someone. They're giving something up for **the rest of us**. So what do we owe them?
+
+::: {.principle-grid}
+::: {.pg-card .pg-autonomy}
+[A hearing]{.pg-name}
+
+[A chance to say, "You've got this wrong."]{.pg-gloss}
+:::
+::: {.pg-card .pg-beneficence}
+[Real help]{.pg-name}
+
+[Food, rent, lost pay, good care.]{.pg-gloss}
+:::
+::: {.pg-card .pg-nonmal}
+[An end]{.pg-name}
+
+[Check again, and stop as soon as you can.]{.pg-gloss}
+:::
+::: {.pg-card .pg-justice}
+[Respect]{.pg-name}
+
+[No nicknames.]{.pg-gloss}
+:::
+:::
+
+This idea is called [reciprocity]{.key-term}. Mary got almost none of it.
+
+## Wrapping Up Part A
 
 ::: {.recap}
-We moved from the clinic, where ethics turns on one patient's choice, to the **population**, where the danger and the decision fall on different people. Mill's harm principle opens the door to coercion when a choice truly **harms others**, and contagion is its sharpest case. But that license is an **exception that must justify itself**, so we adopted Childress's five benchmarks — the **four principles re-tooled for populations** — and scored sanitation, vaccination, fluoridation, and tobacco against them. Mary showed that the *same* detention can pass or fail as the facts change; **Jacobson** shows the power at its most legitimate; **Buck v. Bell** shows the same logic abused, which is exactly why the benchmarks matter.
+- Public health takes care of **everyone**, so it sometimes limits **someone**.
+- Mill says you can only do that to prevent **harm to others**. Germs blur the line.
+- Ask **five questions**: Does it work? Is it worth it? Do we have to? Is it the smallest limit? Did we explain?
+- The law can make you pay a price for saying no. **"For your health" isn't a blank check.**
+:::
 
-All of this was about what a society may **compel**. Next we turn to the harder modern problem: what public health can do when force is unavailable or unwise — when the obstacle is not defiance, but what people **believe**.
+**A pump doesn't mind losing its handle.** A person does. In Part B: what do you do when someone just doesn't believe you?
+
+::: {.attribution}
+The water pump is an AI-generated illustration.
 :::
 
 ## Review Questions
@@ -539,6 +480,86 @@ Should states allow religious or philosophical exemptions to school vaccine requ
 
 :::
 
+::::: {.content-hidden when-format="revealjs"}
+
+## Going Further
+
+These sections go beyond the slides.
+
+### The Patient in Front of You Isn't the Only Patient
+
+In the clinic, the person who bears the risk and the person who makes the choice are usually **the same**. Public health pulls them apart.
+
+- When Mary cooks, *she* runs no risk — the risk falls on the families at her table.
+- When a parent declines a vaccine, the exposed include the newborn and the cancer patient who cannot be vaccinated at all.
+- The decision and the danger sit with **different people**, which is exactly why consent alone cannot settle it.
+
+::: {.context-box}
+**What "population health" measures**
+
+Public health works in rates, not individuals. **Incidence** is how many *new* cases appear in a population over a period (say, measles cases per 100,000 per year). A measure that barely helps any single patient can still prevent thousands of cases once it is spread across a whole population.
+:::
+
+### The Exception That Must Justify Itself
+
+So public health is not a standing license to coerce. It is a **standing exception** to the presumption of liberty — and an exception has to earn its keep, every time.
+
+That raises the question this whole lecture turns on:
+
+> When may a society override individual liberty for the sake of collective health — and how would we know when it has gone **too far**?
+
+A slogan like "public safety" is not an answer. We need a **test**.
+
+### The Four Principles, Re-Tooled
+
+James Childress also helped write the **four principles** from Lecture 1. The five questions carry those same principles, retooled for a whole population.
+
+| Benchmark | The principle it carries |
+|---|---|
+| Effectiveness + proportionality | **beneficence** weighed against **non-maleficence** |
+| Necessity | **non-maleficence** — impose no more harm than required |
+| Least infringement | respect for **autonomy** — minimize the liberty intrusion |
+| Public justification | **justice** + accountability — answerable to those burdened |
+
+The move from clinic to population doesn't replace the principles. It **re-weights** them.
+
+### The Resistance Had Real Roots
+
+Vaccination has drawn organized opposition since the very beginning, and the early fears were not all baseless.
+
+- Early smallpox vaccination used **arm-to-arm** transfer that could pass along other infections; the safety worry had a real basis at the time.
+- Victorian **Anti-Vaccination Leagues** framed compulsory vaccination as the state forcing a foreign substance into a child's body — a liberty claim, not only a medical one.
+- The lesson for the benchmarks: a measure can be highly **effective** and still owe people honest answers on **proportionality** and **consent**.
+
+### Two Kinds of Criticism
+
+Not every objection to a mandate is equal. The benchmarks let you sort the serious ones from the rest.
+
+| Unreasonable objection | Why it fails | Legitimate objection | Why it's serious |
+|---|---|---|---|
+| "Vaccines don't work" | loses on **effectiveness** — the evidence is settled | "A less coercive design might reach similar uptake" | a real **least-infringement** question |
+| "Just let it rip" | loses on **proportionality** — it discounts the deaths | "Make exemptions only as narrow as the threat needs" | turns on contested, checkable facts |
+
+**The pattern:** unreasonable criticism attacks something that is actually settled. Legitimate criticism lives where the answer is "maybe" — *is there a route that delivers the same benefit with less coercion?* The honest answer is often "**maybe — but it isn't clear there is.**"
+
+### Fluoridation: Medicine in the Water
+
+Adding a small amount of fluoride to public water helped cut tooth decay across a whole population, rich and poor alike. The CDC named it one of the great public health achievements of the 20th century.
+
+- It is cheap, and it reaches children whose families could never afford a dentist.
+- But critics call it **compulsory mass medication**: unlike a vaccine you can refuse, the only way to opt out of the tap is to not drink the water.
+- So part of the fight is about **consent**: the right to refuse a benefit that someone else chose for you. The other part is about how big the benefit still is, now that most toothpaste has fluoride.
+
+### What Jacobson Actually Decided
+
+::: {.callout-important}
+**Read the holding narrowly.** Jacobson is often described as letting the government *force needles into arms*. It did no such thing.
+
+- The penalty was a **fine**, not forced vaccination. Jacobson could refuse and pay.
+- The Court demanded the measure be **reasonable** and tied to a real public necessity — not arbitrary.
+- It even warned that such powers could go "**beyond what was reasonably required**" and harm particular people — a limit, written into the very case that grants the power.
+:::
+
 ## Key Terms
 
 - **Public health ethics** — ethics whose unit of concern is the population, not the individual patient.
@@ -556,7 +577,9 @@ Should states allow religious or philosophical exemptions to school vaccine requ
 - Leavitt, Judith Walzer. *Typhoid Mary: Captive to the Public's Health.* Beacon Press, 1996.
 - Bayer, Ronald, et al., eds. *Public Health Ethics: Theory, Policy, and Practice.* Oxford University Press, 2007.
 
-## References
+:::::
+
+## References {.small-refs .tiny-refs}
 
 ::: {#refs}
 :::
