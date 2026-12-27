@@ -520,3 +520,64 @@ figure figcaption {
 }
 .dialogue .bubble.left::after  { left: -9px;  transform: rotate(45deg); }
 .dialogue .bubble.right::after { right: -9px; transform: rotate(-135deg); }
+
+/* ===== Photo timeline: dated photos in a row =====
+   Use as: ::: {.photo-timeline} containing ::: {.pt-step} items, each an
+   image, a [1947]{.pt-date}, and one short sentence. Four fit on a slide. */
+.photo-timeline {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.7rem;
+  margin: 1em 0;
+}
+.photo-timeline .pt-step {
+  border-top: 5px solid var(--primary);
+  padding-top: 0.5rem;
+  font-size: 0.88em;
+  line-height: 1.35;
+}
+.photo-timeline .pt-step:nth-child(even) { border-top-color: var(--warm); }
+.photo-timeline .pt-step p { margin: 0 0 0.4em; }
+.photo-timeline .pt-step img {
+  display: block;
+  width: 100%;
+  height: 170px;
+  object-fit: cover;
+  object-position: center 25%;
+  border-radius: 4px;
+  margin: 0;
+}
+.photo-timeline .pt-date {
+  display: block;
+  font-family: "Inter", system-ui, sans-serif;
+  font-weight: 800;
+  color: var(--primary-dark, #095058);
+}
+@media (max-width: 700px) {
+  .photo-timeline { grid-template-columns: repeat(2, 1fr); }
+}
+
+/* ===== Timeline / step strip in the HTML notes =====
+   Slide colors and sizing are set separately in slides.scss. */
+body:not(.reveal-viewport) .timeline-strip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin: 1em 0;
+}
+body:not(.reveal-viewport) .timeline-strip .tl-step {
+  flex: 1 1 150px;
+  padding: 0.6rem 0.8rem;
+  background: var(--primary-tint);
+  border-left: 4px solid var(--primary);
+  border-radius: 0 6px 6px 0;
+  font-size: 0.9em;
+  line-height: 1.4;
+}
+body:not(.reveal-viewport) .timeline-strip .tl-step p { margin: 0; }
+body:not(.reveal-viewport) .timeline-strip .tl-date {
+  display: block;
+  font-family: "Inter", system-ui, sans-serif;
+  font-weight: 700;
+  color: var(--primary);
+}

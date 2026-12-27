@@ -124,7 +124,11 @@ $code-block-border-color: $rule;
 
 // ----- Section divider — apply with {.section-divider} or background-color -----
 .reveal section.section-divider {
+  // The section box is only as tall as its text, so padding makes it a banner.
   background: linear-gradient(135deg, $primary 0%, $primary-dark 100%);
+  padding: 3em 1.6em !important;
+  border-radius: 14px;
+  box-sizing: border-box;
   color: white;
   text-align: left;
 
@@ -608,3 +612,32 @@ $code-block-border-color: $rule;
 .reveal .dialogue .who { font-size: 0.55em; }
 .reveal .dialogue .bubbles { padding-bottom: 2.2em; }
 .reveal .dialogue .bubble { font-size: 0.74em; line-height: 1.3; }
+
+// A principle's name and one-line definition can sit above a dialogue.
+.reveal .principle-marker { font-size: 0.84em; margin: 0.1em 0; }
+.reveal .principle-marker .tag { font-size: 1em; font-style: normal; color: $ink; }
+.reveal .principle-marker + .dialogue,
+.reveal p + .dialogue { min-height: 420px; }
+
+// ===== Photo timeline =====
+// Base layout lives in styles/custom.css; this sizes it for a slide.
+.reveal .photo-timeline { margin: 0.4em 0 0.6em; }
+.reveal .photo-timeline .pt-step { font-size: 0.66em; }
+.reveal .photo-timeline .pt-step img { height: 210px; max-height: none; }
+
+// References are for looking up, not projecting: keep them small.
+.reveal #refs { font-size: 0.9em; line-height: 1.3; }
+
+// ===== Room to spare: `## Title {.big}` =====
+// The opposite of .shrink, for slides that hold one card, grid, or table.
+.reveal section.big .thought-question,
+.reveal section.big .context-box { font-size: 1.02em; }
+.reveal section.big table { font-size: 0.88em; width: 100%; }
+.reveal section.big .principle-grid { gap: 0.7rem; }
+.reveal section.big .pg-card { padding: 0.9rem 1.1rem; }
+.reveal section.big .pg-card .pg-name { font-size: 0.95em; }
+.reveal section.big .pg-card .pg-gloss,
+.reveal section.big .pg-card .pg-q { font-size: 0.82em; }
+
+// Six fallacy cards (three by two) fit on one slide at this size.
+.reveal .fallacy-card { font-size: 0.7em; padding: 0.5rem 0.8rem; }

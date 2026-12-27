@@ -13,711 +13,711 @@ format:
     output-file: 01-introduction-slides.html
 ---
 
-# A Case to Open With {.section-divider}
+## A Card in Her Wallet {.unnumbered}
 
-## A Card in Her Wallet
+A 34-year-old woman was in a high-speed crash. She opens her eyes when you say her name, but she cannot follow a question.
 
-::: {.columns}
-::: {.column width="60%"}
+::::: {.dialogue}
+:::: {.speaker}
+![](../images/characters/figures/staff-03.png){fig-alt="A surgeon in blue scrubs and cap"}
+
+[Surgeon]{.who}
+::::
+:::: {.bubbles}
+::: {.bubble .left}
+She has lost almost half her blood. I need to operate now, with donated blood.
+:::
+::: {.bubble .right}
+Then do it. Please!
+:::
+::: {.bubble .left}
+There's a card in her wallet, signed and dated. She is a Jehovah's Witness. It says **no blood**.
+:::
+::: {.bubble .right}
+She isn't thinking clearly. She would never want to die like this.
+:::
+::::
+:::: {.speaker .flip}
+![](../images/characters/figures/family-05.png){fig-alt="An older woman in a teal and gold salwar kameez and glasses"}
+
+[Her mother]{.who}
+::::
+:::::
+
+::: {.aside-note}
+In chart shorthand: a grade IV splenic laceration, hemoglobin down from 13 to 7 in an hour. In plain words: a deep tear in the spleen, and a blood count that has fallen by nearly half.
+:::
+
+## You Are the Nurse at Her Bedside {.big .unnumbered}
+
+:::: {.columns}
+::: {.column width="74%"}
 ::: {.thought-question}
-A 34-year-old woman is brought in after a high-speed crash. She was awake and talking at the scene. Now she is pale and drifting — she opens her eyes when you say her name, but cannot follow a question. A scan shows her spleen is badly torn and bleeding internally; she has lost close to half her blood in the last hour.
+The surgeon is waiting. Her mother is crying. The card is in your hand.
 
-The surgeon wants to operate now, with donated blood on the way in. In her wallet is a card, signed and dated: she is a Jehovah's Witness and refuses all blood products. Her parents say she is not thinking clearly and would never have wanted to die like this. You are the nurse at her bedside.
-
-- What would you want to know before doing anything?
-- Who is asking you to do what?
-- What is the right move here — and why?
+1. What is your gut telling you to do?
+2. Have you, or has someone close to you, ever had to speak for a person who could not speak for themselves? What made it hard?
 :::
 :::
-::: {.column width="40%"}
-![](../assets/images/clinical_dilemma.png){width="100%" fig-alt="Silhouetted nurse standing at a bedside in a dimly lit hospital room"}
+::: {.column width="26%"}
+![](../images/characters/figures/nurse-01.png){fig-alt="A nurse in teal scrubs holding a clipboard"}
 :::
-:::
+::::
 
 ::: {.aside-note}
-In chart shorthand: a grade IV splenic laceration, hemoglobin down from 13 to 7 in an hour. Translated — a deep tear in the spleen, and a blood count that has fallen by nearly half in the time you have been on shift.
+Write down your first instinct now. We come back to this case near the end of the lecture, and you can check whether it has moved.
 :::
 
-## After You've Discussed
+## Two Questions, Not One {.big .unnumbered}
 
-::: {.callout-note}
-**Two questions are tangled together here.** *May* a person refuse a transfusion? That one is close to settled: U.S. courts have almost always upheld a competent adult's refusal, even a fatal one. *Is this her refusal?* That is not settled at all. In an emergency a team may treat without consent, on the presumption that people want to be saved — and a card like hers exists precisely to rebut that presumption in advance.
+::: {.principle-grid}
 
-Capacity is also not something a person simply has or lacks. It is specific to one decision at one moment, and it can drain away with a blood pressure and return after surgery. **Minors** and **pregnancy** are the other two places the law gets hard; we return to all three later in the course.
+::: {.pg-card .pg-autonomy}
+[May a person refuse blood?]{.pg-name}
+[Mostly settled. US courts have almost always said yes for an adult who understands the choice, even if refusing means death.]{.pg-gloss}
 :::
+
+::: {.pg-card .pg-nonmal}
+[Is this *her* refusal?]{.pg-name}
+[Not settled. She cannot confirm it. In an emergency, teams usually assume people want to be saved. Her card was written to say: do not assume that about me.]{.pg-gloss}
+:::
+
+:::
+
+Much of bioethics works this way. One frightening question turns out to be two, and only one of them is hard.
 
 ::: {.aside-note}
-Don't try to settle this yet. The rest of the lecture is, in a sense, equipping you to answer it more carefully than "follow your gut." Write down your first instinct now, and check at the end of the chapter whether it moved.
+The ability to make a decision ([capacity]{.key-term}) is not something a person simply has or lacks. It is about one decision at one moment. It can fade as blood pressure drops and return after surgery. Children and pregnancy are two other places where the law on refusal gets harder. All of these come back later in the course.
 :::
 
-## Today — Foundations
+## Today's Question {.unnumbered}
+
+**When good people disagree about what to do for a patient, how can they reason it out together?**
 
 ::: {.learning-outcomes}
 By the end of Part A, you will be able to:
 
-- Define [bioethics]{.key-term} and explain why it emerged as a distinct field
-- Place bioethics on the map of ethics: **descriptive**, **metaethical**, and **normative** (theoretical vs. practical)
-- Distinguish ethical claims from [legal]{.key-term}, [religious]{.key-term}, and [personal-preference]{.key-term} claims
-:::
-
-## Today — The Toolkit
-
-::: {.learning-outcomes}
-You will also be able to:
-
-- Explain the [four principles]{.key-term} as an *explication of common morality*
-- **Balance** and **specify** principles — and say when one may override another
-- Diagnose the *source* of a moral conflict, and tell a [moral conflict]{.key-term} from a [moral dilemma]{.key-term}
-- Identify premises, conclusions, hidden assumptions, and common fallacies
+- Say what [bioethics]{.key-term} is, and how it differs from law, religion, and personal taste
+- Use the [four principles]{.key-term} to explain why a case is hard
+- Take a moral argument apart, and find what it leaves unsaid
 :::
 
 # What Is Bioethics? {.section-divider}
 
-## A Working Definition
+## Questions of Three Sizes
 
-**Bioethics** is the systematic study of ethical questions arising in:
+[Bioethics]{.key-term} is the careful study of right and wrong in medicine, health research, and health policy.
 
-- The care of patients (clinical ethics)
-- Biomedical research on humans and animals (research ethics)
-- Public health policy and the allocation of scarce resources
-- New biotechnologies — genetics, AI, reproductive technology
+::: {.timeline-strip}
+::: {.tl-step}
+[One patient]{.tl-date}
+Can a 16-year-old refuse chemotherapy that her parents want her to have?
+:::
+::: {.tl-step}
+[One study]{.tl-date}
+May we give half the volunteers a sugar pill when a working drug already exists?
+:::
+::: {.tl-step}
+[A whole society]{.tl-date}
+When ICU beds run out in a pandemic, who gets one?
+:::
+:::
+
+"Careful" is the key word. Everyone has opinions about these questions. Bioethics asks for **reasons** that other people can examine.
+
+## Why the Field Exists
+
+::: {.photo-timeline}
+::: {.pt-step}
+![](../images/nuremberg_trial.jpg){fig-alt="Defendants seated in the dock at the Nuremberg Doctors' Trial"}
+
+[1947]{.pt-date}
+Nazi doctors are convicted for experiments on prisoners.
+:::
+::: {.pt-step}
+![](../images/kolff_artificial_kidney_1955.jpg){fig-alt="An early artificial kidney machine from 1955"}
+
+[1950s–60s]{.pt-date}
+Machines keep people alive. There are not enough for everyone.
+:::
+::: {.pt-step}
+![](../images/tuskegee_blood_draw_1953.jpg){fig-alt="A man in the Tuskegee study having blood drawn in 1953"}
+
+[1972]{.pt-date}
+The public learns that Black men in Tuskegee were left untreated for syphilis for 40 years.
+:::
+::: {.pt-step}
+![](../images/belmont_report_cover.jpg){fig-alt="Cover of the Belmont Report"}
+
+[1979]{.pt-date}
+A national commission publishes ethical principles for research.
+:::
+:::
+
+Trusting doctors to do the right thing was no longer enough.
+
+::: {.attribution}
+Photos: Nuremberg Doctors' Trial; artificial kidney, 1955; Tuskegee study, 1953 (National Archives); *Belmont Report* cover, 1979. Public domain.
+:::
+
+## Three Ways to Study Morality
+
+| Branch | What it asks | Example |
+|---|---|---|
+| [Descriptive ethics]{.key-term} | What do people *actually* believe? | "How many ICU nurses feel distress about hopeless treatment?" |
+| [Metaethics]{.key-term} | What *is* a moral claim? | "When we say 'that's wrong,' are we stating a fact or sharing a feeling?" |
+| [Normative ethics]{.key-term} | What *should* we do, and why? | "Should the team stop this treatment?" |
+
+Bioethics is [applied normative ethics]{.key-term}. It uses facts from the first row, but its main job is the third: what should we do for *this* patient, study, or policy?
 
 ::: {.aside-note}
-"Systematic" is the load-bearing word. Bioethics isn't just having opinions — it's *reasoning* about them in a way others can examine, challenge, and refine.
+Normative ethics has two levels. **Theory** builds general accounts of what makes acts right (utilitarianism, Kantian ethics, and others, which you meet in Part B). **Applied** ethics brings those ideas to a real area of life, such as medicine or business. Bioethics usually sets metaethics to one side, because clinicians have to act before philosophers agree on whether morality is "objective."
 :::
 
-## Why a Distinct Field?
+## Four Different "Shoulds"
 
-A short list of mid-20th-century shocks:
+Someone says, "You shouldn't give her blood." What do they mean?
 
-- The **Nazi medical experiments** exposed at Nuremberg (1945–1947)
-- The **Tuskegee** syphilis study (1932–1972), in which Black men were left untreated for decades
-- New technology that *outran* old norms: ventilators, dialysis, organ transplants, IVF
-- Patients and families demanding a voice the old paternalistic model didn't give them
+| Kind of claim | What backs it up | "Don't give her blood, because…" |
+|---|---|---|
+| **Ethical** | Reasons anyone can weigh | "…it is her body and her choice." |
+| **Legal** | Laws and courts | "…the hospital could be sued." |
+| **Religious** | A faith's texts and traditions | "…Scripture forbids it." |
+| **Preference** | Personal taste | "…I just don't like the idea." |
 
-Bioethics is what grew up to answer the question: **how should we govern this?**
-
-## Three Sample Questions
-
-::: {.incremental}
-- *Clinical:* Can a 16-year-old refuse chemotherapy her parents want her to have?
-- *Research:* Is it ethical to give half the participants a placebo when an effective drug already exists?
-- *Policy:* When ICU beds run out in a pandemic, who gets one?
-:::
+These often point the same way, so it is easy to slide between them.
 
 ::: {.aside-note}
-Notice the scales. Same field, three very different sizes of question — one bedside, one study, one society. Keep asking which scale a problem lives on; it often decides which principle carries the most weight.
+**Religion.** Many patients, and many of you, draw moral guidance from a faith. That matters a great deal in health care, because it tells us what a patient values. But a reason that depends on one faith may not move someone outside it, and hospitals serve people of every faith and none. So bioethics looks for reasons that people across traditions can weigh. Whether religious reasons should also count openly in public policy is a live debate, and you will find it in the review questions.
+
+**Preference.** "I just don't think it's right" is a fine place to start. The next step is the reason: what could you say to someone who does not share the feeling?
 :::
 
-# Three Kinds of Ethical Inquiry {.section-divider}
+## Legal Is Not the Same as Right {.big}
 
-## Where Bioethics Sits
+::: {.principle-grid}
 
-"Ethics" names three different activities, not one:
-
-| Branch | The question it asks | How it works |
-|---|---|---|
-| **Descriptive ethics** | What do people *actually* believe and do? | Surveys, history, sociology, psychology |
-| **Metaethics** | What *are* moral claims — true? objective? just feelings? | Conceptual and logical analysis |
-| **Normative ethics** | What *ought* we to do, and why? | Reasoned argument, principles, theory |
-
-Bioethics draws on all three — but its central job is **normative**.
-
-## Descriptive and Metaethical Questions
-
-[Descriptive ethics]{.key-term} — the *empirical* study of moral belief and behavior. It **reports**; it does not prescribe.
-
-- *Example:* "In one survey, most ICU nurses reported moral distress about treatment they considered futile." A fact about attitudes — not yet a claim about what is right.
-
-[Metaethics]{.key-term} — steps back to ask about morality *itself*.
-
-- *Example:* "When we say 'this is wrong,' are we stating a fact, expressing a feeling, or applying a shared standard?"
-
-::: {.callout-note}
-Bioethics **uses** descriptive facts (you cannot weigh a harm you have not measured) and usually **brackets** metaethics — clinicians must act before philosophy settles whether morality is "objective."
+::: {.pg-card .pg-autonomy}
+[Legal and right]{.pg-name}
+[Asking before you examine someone.]{.pg-gloss}
 :::
 
-## Normative Ethics: Theory and Practice
-
-[Normative ethics]{.key-term} asks which actions, policies, and characters are right — **and what reasons support that**. It works at two levels:
-
-| Level | What it does | Examples |
-|---|---|---|
-| **Theoretical** | Builds general accounts of rightness | Utilitarianism, Kantian ethics *(Part B)* |
-| **Practical / applied** | Brings moral norms into a real domain | **Bioethics**, business ethics, environmental ethics |
-
-- Bioethics is **applied normative ethics**: real cases, real decisions
-- It still leans on descriptive facts beneath it and moral theory behind it
-- Most of this course lives here: *what should we do for this patient, this study, this policy — and why?*
-
-# Ethics, Law, Religion, Preference {.section-divider}
-
-## Why the Distinctions Matter
-
-It is easy to confuse ethical, legal, religious, and preference claims. They often point the same direction, and in ordinary speech we slide between them without noticing. They are importantly different, and telling them apart is one of the first skills bioethics asks for.
-
-| Type of claim | Source of authority | Question it answers |
-|---|---|---|
-| **Ethical** | Reasons we can examine and share | What *ought* we to do? |
-| **Legal** | Statutes, courts, regulators | What *may* or *must* we do under law? |
-| **Religious** | Sacred texts, traditions, communities | What does this faith require? |
-| **Preference** | Personal taste | What do *I* happen to want? |
-
-## Ethics vs. Law
-
-The law is not a reliable guide to what is ethical.
-
-- **Slavery** in the United States was *legal* until 1865 — and was monstrously unethical the entire time.
-- The Tuskegee study was *legal* in 1932. It was wrong in 1932.
-- Conversely, **jaywalking** is illegal in most cities; almost no one thinks it is a moral failing.
-
-::: {.callout-tip}
-A useful test for nurses: "Is it legal?" and "Is it the right thing for this patient?" are two different questions. Sometimes the law lags behind ethics; sometimes it overreaches.
+::: {.pg-card .pg-nonmal}
+[Legal but wrong]{.pg-name}
+[Slavery, in much of the US until 1865. The Tuskegee study, which no law stopped.]{.pg-gloss}
 :::
 
-## Ethics vs. Religion
-
-Many of our patients — and many of you — draw moral guidance from religious tradition. That is appropriate. But:
-
-- A religious tradition can give *its members* reasons to act, but cannot, on its own, give *non-members* reasons to act.
-- Bioethical arguments need to work in a pluralistic society where patients, families, and clinicians come from many traditions and none.
-
-We will treat religious commitments as **important data** about what patients value — not as conversation-stoppers in clinical reasoning.
-
-## Ethics vs. Personal Preference
-
-> "I just don't think it's right."
-
-That is a feeling, not yet an argument. Ethical reasoning asks the next question: **why?** What reason, that another reasonable person could weigh, supports the conclusion?
-
-::: {.aside-note}
-"I feel" and "I believe" are perfectly good *starting points*. Bioethics just asks for the next step: the reason someone who doesn't share your feeling could still weigh.
+::: {.pg-card .pg-beneficence}
+[Illegal but not wrong]{.pg-name}
+[Jaywalking across an empty street.]{.pg-gloss}
 :::
 
-## Your Turn — Legal, Ethical, Neither
+::: {.pg-card .pg-justice}
+[Illegal and wrong]{.pg-name}
+[Selling a patient's records.]{.pg-gloss}
+:::
 
+:::
+
+"Is it legal?" and "Is it right for this patient?" are two questions. Ask both.
+
+## Your Turn: Legal, Ethical, Neither {.big}
+
+:::: {.columns}
+::: {.column width="74%"}
 ::: {.thought-question}
-Come up with your own examples, not ones from these slides.
+Use your own examples, not ones from these slides.
 
-- Name something that is **legal** but you think is wrong.
-- Name something that is **illegal** but not wrong.
-- What is the law tracking in your examples, if not ethics?
+1. What is something **legal** that you think is wrong? Should it be against the law?
+2. What is something **illegal** that you think is fine? Would you do it?
 :::
+:::
+::: {.column width="26%"}
+![](../images/characters/figures/nurse-03.png){fig-alt="A nursing student with a backpack"}
+:::
+::::
 
-## Thought Question
+## Can a Nurse Say No? {.big}
 
+:::: {.columns}
+::: {.column width="74%"}
 ::: {.thought-question}
-A nurse on the L&D floor is asked to assist with a second-trimester abortion for a patient whose fetus has a lethal anomaly. The procedure is legal; her own physician is performing it. The nurse declines on religious grounds and asks to be reassigned. Her hospital has a **conscience clause** — a policy permitting clinicians to opt out of specific procedures — and she has invoked it formally.
+A nurse is asked to help with an abortion. The patient's fetus has a fatal condition, and the procedure is legal. The nurse says it goes against their faith and asks for someone else to step in. It is 3 a.m. at a small hospital, and there is no one else.
 
-- Is what she is doing *legal*? *Ethical*? *Religiously required*? *A personal preference*?
-- Could the answers come apart? In what scenario?
-- Now imagine the same refusal at 3 a.m. at a small rural hospital with no other nurse on shift. Anything change?
+1. Have you ever refused to do something at work, or wanted to, because it felt wrong? What happened?
+2. Should this nurse be allowed to say no tonight? What does the patient deserve?
 :::
-
-## After You've Discussed
-
-::: {.callout-note}
-**Where the duty actually lands.** Most U.S. conscience-clause laws place the duty to *still care for the patient* on the **institution**, not on the individual clinician. That shifts the question from "can she refuse?" to "what does the institution owe the patient when she does?"
 :::
+::: {.column width="26%"}
+![](../images/characters/figures/nurse-08.png){fig-alt="A senior nurse with a gray braid and a clipboard"}
+:::
+::::
 
 # The Four Principles {.section-divider}
 
-Beauchamp & Childress, 1979 — the working framework of clinical ethics for almost fifty years.
+A shared language for hard cases
 
-## A Brief Origin Story
+## Rules You Already Know
 
-In the wake of Tuskegee, a U.S. national commission produced the *Belmont Report* (1979) [@belmont1979]. That same year, philosophers **Tom Beauchamp** and **James Childress** published *Principles of Biomedical Ethics* [@beauchamp2019], proposing four principles meant to be:
+In 1979, philosophers Tom Beauchamp and James Childress argued that medical ethics rests on the [common morality]{.key-term}: basic rules that thoughtful people everywhere share [@beauchamp2019].
 
-- **Shared** across ethical traditions
-- **Specific enough** to guide clinical decisions
-- **General enough** to apply to new technologies
-
-The result is what's often called **principlism** — and it remains the lingua franca of hospital ethics consults [@jonsen1998].
-
-## What the Principles Are Made Of
-
-Beauchamp and Childress did not invent a new morality. They drew the four principles out of the [common morality]{.key-term}.
-
-- **Common morality** — the basic moral norms that essentially *all* morally serious people already accept, across cultures and eras
-- It is **pre-theoretical**: you do not need a philosophy course to know it
-- It is **shared ground**: a Kantian, a utilitarian, and a religious believer mostly agree on it
-
-I call it **"fourth-grade morality"** — the rules a thoughtful ten-year-old already follows.
-
-## "Fourth-Grade Morality," Made Precise
-
-Norms almost no one seriously rejects — and what each becomes in medicine:
-
-| Rule a child already knows | In the clinic it becomes… |
+| A rule most ten-year-olds know | In health care it becomes… |
 |---|---|
-| "Ask first; don't push people around" | **Autonomy** |
-| "Help people who are hurt" | **Beneficence** |
-| "Don't hurt people" | **Non-maleficence** |
-| "Share fairly; no favorites" | **Justice** |
-| "Don't lie; keep your promises" | Truth-telling, consent, fidelity |
+| "Ask first. Don't push people around." | [Autonomy]{.pill .pill-autonomy} |
+| "Help people who are hurt." | [Beneficence]{.pill .pill-beneficence} |
+| "Don't hurt people." | [Non-maleficence]{.pill .pill-nonmal} |
+| "Share fairly. No favorites." | [Justice]{.pill .pill-justice} |
 
-- The principles are an **explication** of this shared morality
-- *Explication* = take a rough concept we already use and make it precise and usable — *without replacing it*
+The principles are a **starting point, not an answer key**. "Don't hurt people" does not tell you whether *this* risky surgery is worth it.
 
-## Why "Common Morality" Matters
+:::: {.content-hidden when-format="revealjs"}
 
-- **Authority** — the principles are not two philosophers' opinions; they restate what we *already* believe
-- **Reach** — people who disagree about religion, politics, or theory can still share them
-- **Limits** — common morality is *general*: "do no harm" does not tell you whether *this* risky surgery is a harm worth taking
+### Where the principles came from
 
-::: {.callout-note}
-This is why the four principles are a **starting point, not an answer key**. The real work — coming next — is turning shared general norms into a decision in one specific case.
-:::
+After the Tuskegee study became public, a national commission wrote the *Belmont Report* (1979), which set out principles for research with human subjects [@belmont1979]. That same year, Beauchamp and Childress published *Principles of Biomedical Ethics*. They wanted principles that people from different moral traditions could share, that were specific enough to help with real decisions, and that were general enough to fit technology nobody had invented yet. Their approach is often called **principlism**, and hospital ethics teams still use it widely [@jonsen1998].
 
-## 1. Autonomy
-
-::: {.columns}
-::: {.column width="60%"}
-[Autonomy]{.key-term} — *self-rule.* Respect the patient's right to make informed decisions about her own body and care.
-
-In practice, autonomy underwrites:
-
-- Informed consent
-- The right to refuse treatment (even life-saving treatment)
-- Truth-telling and honest disclosure
-- Confidentiality
-:::
-::: {.column width="40%"}
-![](../assets/images/autonomy.png){width="90%" fig-alt="3D branching pathway representing choices and autonomy"}
-:::
-:::
-
-::: {.aside-note}
-The transfusion-refusal case that opened this chapter is, at its core, an autonomy case — and a hard one, because the person whose autonomy is at stake cannot speak for herself right now. Hold that thought — you'll meet it again in Chapter 2 and in the Dax Cowart case study.
-:::
-
-## Autonomy in Practice
-
-::: {.principle-marker}
-[Autonomy]{.pill .pill-autonomy}  [self-rule]{.tag}
-:::
-
-::: {.context-box}
-**The case.** A 28-year-old with type-1 diabetes (A1c 11.2) declines an insulin pump for the third time. She is tired of being told what to do.
-
-**What respecting autonomy looks like here:**
-
-- Make sure she understands the risks — *disclosure*
-- Assess decision-making capacity (she has it)
-- Document clearly; continue to offer support without coercion
-
-Autonomy is the *floor.* It does not require us to abandon her — only not to override her.
-:::
-
-## 2. Beneficence
-
-::: {.columns}
-::: {.column width="60%"}
-[Beneficence]{.key-term} — *do good.* Act in the patient's best interest; promote welfare.
-
-This sounds obvious until you ask: **whose** account of the patient's good?
-
-- The clinician's professional judgment?
-- The patient's own values?
-- The family's hopes?
-
-Then ask **how many** people's good. Read narrowly, beneficence covers this patient; read broadly — as utilitarians do — it covers welfare in the aggregate, which is where public health and cost-effectiveness arguments get their force.
-
-Beneficence and autonomy can pull in opposite directions.
-:::
-::: {.column width="40%"}
-![](../assets/images/beneficence.png){width="90%" fig-alt="3D abstract helping hand and a flower representing beneficence"}
-:::
-:::
-
-## Beneficence in Practice
-
-::: {.principle-marker}
-[Beneficence]{.pill .pill-beneficence}  [do good]{.tag}
-:::
-
-::: {.context-box}
-**The case.** An 82-year-old with end-stage heart failure, fifth admission this year. The team recommends comfort-focused care; he wants "everything done." His daughter asks the team to "talk him out of it."
-
-**Whose idea of his good?**
-
-- The team's clinical judgment about prognosis?
-- His own stated wishes, formed over a long life?
-- His daughter's fear of losing him?
-
-Beneficence is not the same as paternalism. It is the discipline of finding out what *this person* counts as a life worth living — and acting in service of *that.*
-:::
-
-## 3. Non-Maleficence
-
-[Non-maleficence]{.key-term} — *first, do no harm* (*primum non nocere*).
-
-::: {.columns}
-
-::: {.column width="60%"}
-The oldest principle in Western medicine, traceable to the Hippocratic tradition (5th c. BCE). It does *not* mean "never do anything risky." It means: weigh the harms, and don't expose patients to harm without proportionate benefit.
-
-Every chemotherapy regimen, every surgery, every medication is a deliberate small harm in service of a larger good.
-:::
-
-::: {.column width="40%"}
-![](../images/hippocrates.jpg){width="80%" fig-alt="Engraved portrait of Hippocrates by Peter Paul Rubens"}
-
-::: {.attribution}
-Hippocrates, engraving by Peter Paul Rubens. Public domain (Wikimedia Commons).
-:::
-:::
+Beauchamp and Childress did not claim to have invented a new morality. They took rough ideas we already use and tried to make them clear enough to work with. That is why a Kantian, a utilitarian, and a religious believer can all use the four principles, even when they disagree about where morality comes from. Other everyday rules, such as "don't lie" and "keep your promises," show up in medicine as truth-telling, consent, and confidentiality.
 
 ::::
 
-## Non-Maleficence in Practice
+## Autonomy: Whose Call Is It?
 
 ::: {.principle-marker}
-[Non-Maleficence]{.pill .pill-nonmal}  [do no harm]{.tag}
+[Autonomy]{.pill .pill-autonomy} [Respect people's right to make informed choices about their own bodies.]{.tag}
 :::
 
-::: {.columns}
-::: {.column width="60%"}
-::: {.context-box}
-**The case.** A new chemotherapy regimen offers a 30% chance of remission and a 5% chance of fatal cardiotoxicity. Standard care offers neither.
+::::: {.dialogue}
+:::: {.speaker}
+![](../images/characters/figures/nurse-01.png){fig-alt="A nurse in teal scrubs holding a clipboard"}
 
-**The principle does not say "never harm." It asks:**
+[Nurse]{.who}
+::::
+:::: {.bubbles}
+::: {.bubble .left}
+Your blood sugar is still very high. Can we talk about an insulin pump again?
+:::
+::: {.bubble .right}
+That's the third time. I'm tired of being told what to do.
+:::
+::: {.bubble .left}
+Fair. Can you tell me what could happen if things stay like this?
+:::
+::: {.bubble .right}
+My eyes. My kidneys. I know. My answer is still no.
+:::
+::::
+:::: {.speaker .flip}
+![](../images/characters/figures/patient-06.png){fig-alt="A young woman with red hair in a hoodie"}
 
-- Is the expected harm **proportionate** to the expected benefit?
-- Does the patient understand both sides clearly enough to choose?
-
-Every IV start is a small puncture wound. Every medication has side effects. The principle's job is to forbid *hidden, gratuitous, or disproportionate* risk — not all risk.
-:::
-:::
-::: {.column width="40%"}
-![](../assets/images/nonmaleficence.png){width="90%" fig-alt="3D protective shield representing non-maleficence"}
-:::
-:::
-
-## 4. Justice
-
-::: {.columns}
-::: {.column width="60%"}
-[Justice]{.key-term} — *fair distribution of benefits and burdens.*
-
-In bioethics, justice shows up in three main forms:
-
-- **Distributive justice** — who gets the kidney, the ICU bed, the new drug?
-- **Procedural justice** — was the *process* fair, even if the outcome is hard?
-- **Social justice** — are we honest about the historical and structural causes of health disparities?
-:::
-::: {.column width="40%"}
-![](../assets/images/justice.png){width="90%" fig-alt="3D balanced scale of justice representing fairness"}
-:::
-:::
+[Patient, 28]{.who}
+::::
+:::::
 
 ::: {.aside-note}
-Justice gets a whole chapter of its own later (Chapter 8). For now just plant the flag: bioethics is not only about the encounter between one clinician and one patient.
+[Autonomy]{.key-term} means *self-rule*. In health care it stands behind informed consent, the right to refuse treatment (even life-saving treatment), honest disclosure, and confidentiality.
+
+In this conversation the nurse does three things: checks that the patient understands the risks, checks that they are able to make the decision, and keeps the door open. Respecting a refusal does not mean walking away from the person.
 :::
 
-## Justice in Practice
+## Beneficence: What Is Good for Him?
 
 ::: {.principle-marker}
-[Justice]{.pill .pill-justice}  [treat fairly]{.tag}
+[Beneficence]{.pill .pill-beneficence} [Do good. Act for the patient's benefit.]{.tag}
 :::
 
-::: {.context-box}
-**The case.** Two 55-year-olds arrive in the ED with chest pain and no obvious red flags. One is on Medicaid; the other has private insurance. Decades of research show that, on average, they will not get the same workup.
+::::: {.dialogue}
+:::: {.speaker}
+![](../images/characters/figures/family-07.png){fig-alt="A woman in a rain jacket carrying a tote bag and folder"}
 
-**Justice at the bedside is rarely a kidney allocation decision. It looks like:**
+[Daughter]{.who}
+::::
+:::: {.bubbles}
+::: {.bubble .left}
+Dad, your heart is failing. This is your fifth hospital stay this year. The team thinks it's time to focus on comfort.
+:::
+::: {.bubble .right}
+I want everything done.
+:::
+::: {.bubble .left}
+I can't watch you go through that again.
+:::
+::: {.bubble .right}
+You're not the one who has to go through it.
+:::
+::::
+:::: {.speaker .flip}
+![](../images/characters/figures/patient-07.png){fig-alt="An older man with a white mustache, cardigan, and cane"}
 
-- Are we ordering tests for clinical reasons — or for who the patient appears to be?
-- Are our floors and ICUs staffed and supplied equitably?
-- Where do *we*, as nurses, push back against disparate care?
+[Patient, 82]{.who}
+::::
+:::::
 
-Justice asks us to look up from the individual patient and notice the pattern.
+::: {.aside-note}
+[Beneficence]{.key-term} sounds obvious until you ask *whose* idea of good we are using. The team has a medical judgment. The daughter has her fear of losing him. He has his own wishes, formed over a long life. Doing good for someone means finding out what *they* count as a life worth living.
+
+There is a second question: *how many* people's good? Read narrowly, beneficence is about this patient. Read broadly, it covers everyone's welfare, which is where many public health arguments begin.
 :::
 
-## The Four Together
+## Non-Maleficence: Is the Risk Worth It?
+
+::: {.principle-marker}
+[Non-maleficence]{.pill .pill-nonmal} [Do not cause harm without a good enough reason.]{.tag}
+:::
+
+::::: {.dialogue}
+:::: {.speaker}
+![](../images/characters/figures/staff-01.png){fig-alt="A doctor with braids in a white coat holding a tablet"}
+
+[Doctor]{.who}
+::::
+:::: {.bubbles}
+::: {.bubble .left}
+This drug sends the cancer away for about 3 in 10 people.
+:::
+::: {.bubble .right}
+And the bad news?
+:::
+::: {.bubble .left}
+About 1 in 20 die from the heart damage it causes. The usual treatment is safer, but it won't send the cancer away.
+:::
+::: {.bubble .right}
+So the thing that might save me might kill me.
+:::
+::::
+:::: {.speaker .flip}
+![](../images/characters/figures/patient-05.png){fig-alt="A man in his forties in a sweater, holding a folder of printouts"}
+
+[Patient]{.who}
+::::
+:::::
+
+::: {.aside-note}
+[Non-maleficence]{.key-term} is often put as "first, do no harm" (*primum non nocere*), an idea linked to the Hippocratic tradition of ancient Greece. It cannot mean "never do anything risky." Every surgery cuts, and every drug has side effects. It means the harm must be in proportion to the good, and the patient must know about it. It rules out harm that is hidden, pointless, or out of proportion.
+:::
+
+## Justice: Who Gets What?
+
+::: {.principle-marker}
+[Justice]{.pill .pill-justice} [Share benefits, burdens, and access fairly.]{.tag}
+:::
+
+::::: {.dialogue}
+:::: {.speaker}
+![](../images/characters/figures/nurse-05.png){fig-alt="A nurse with locs in charcoal scrubs"}
+
+[Nurse]{.who}
+::::
+:::: {.bubbles}
+::: {.bubble .left}
+Two patients, both 55, same chest pain. Why is only one getting a heart scan?
+:::
+::: {.bubble .right}
+The other one's on Medicaid. I figured he wouldn't come back for the follow-up.
+:::
+::: {.bubble .left}
+Did he say that?
+:::
+::: {.bubble .right}
+…No. I didn't ask.
+:::
+::::
+:::: {.speaker .flip}
+![](../images/characters/figures/staff-04.png){fig-alt="A young doctor with glasses in a short white coat, holding coffee"}
+
+[Resident]{.who}
+::::
+:::::
+
+::: {.aside-note}
+[Justice]{.key-term} comes in at least three forms. **Distributive** justice asks who gets the kidney, the ICU bed, or the new drug. **Procedural** justice asks whether the process was fair. **Social** justice asks about the history and conditions behind unequal health. Justice asks us to look up from one patient and notice the pattern. It gets a full chapter later in the course.
+:::
+
+## The Four Together {.big}
 
 ::: {.principle-grid}
 
 ::: {.pg-card .pg-autonomy}
 [Autonomy]{.pg-name}
-[Respect her choices about her own body and care.]{.pg-gloss}
+[Respect people's choices about their own bodies and care.]{.pg-gloss}
 [*Whose call is this?*]{.pg-q}
 :::
 
 ::: {.pg-card .pg-beneficence}
 [Beneficence]{.pg-name}
-[Promote welfare — hers, and sometimes other people's too.]{.pg-gloss}
+[Do good for the patient, and sometimes for others too.]{.pg-gloss}
 [*Who does this help?*]{.pg-q}
 :::
 
 ::: {.pg-card .pg-nonmal}
-[Non-Maleficence]{.pg-name}
-[Do not impose harm without proportionate benefit.]{.pg-gloss}
+[Non-maleficence]{.pg-name}
+[Do not cause harm without a good enough reason.]{.pg-gloss}
 [*Who could this hurt?*]{.pg-q}
 :::
 
 ::: {.pg-card .pg-justice}
 [Justice]{.pg-name}
-[Distribute benefits, burdens, and access fairly.]{.pg-gloss}
+[Share benefits, burdens, and access fairly.]{.pg-gloss}
 [*Who else has a claim?*]{.pg-q}
 :::
 
 :::
 
-A *framework*, not an algorithm: the four tell you what to weigh, not how much each weighs. Every one of them is also a question about *who*, and none of the four settles on its own how far its own concern reaches.
+The four tell you **what** to weigh. They do not tell you **how much** each one weighs.
 
-## Principles Are *Prima Facie*, Not Absolute
+## When Principles Collide {.big}
 
-[Prima facie]{.key-term} ("at first sight") — a principle is **binding unless, in this case, it is outweighed** by a stronger competing principle. None of the four is absolute.
+Most hard cases are not good against evil. They are good against good.
 
-[Balancing]{.key-term} — the deliberate **weighing** of competing principles *in the situation in front of you*.
-
-- There is **no fixed ranking**: autonomy does not always beat beneficence, or vice versa
-- Balancing is judgment — but not whim: you must give reasons another reasonable person could weigh
-- *Example:* a competent patient refuses a feeding tube. Autonomy and non-maleficence pull one way, beneficence the other. Balancing usually favors the refusal — *if the reasons are stated, not just felt*
-
-## When May One Principle Override Another?
-
-Disciplined balancing. Before letting principle **X** override principle **Y**, you should be able to say:
-
-- **Effective** — overriding Y will realistically achieve the aim
-- **Necessary** — no weaker option would work
-- **Least infringement** — you intrude on Y as little as possible
-- **Proportionate** — the good gained outweighs the norm set aside
-- **Consistent** — you would judge any relevantly similar case the same way
-
-*Example:* warning one named, seriously threatened person can meet these conditions; announcing a patient's diagnosis "just to be safe" cannot.
-
-## Specification: From General Norm to Working Rule
-
-[Specification]{.key-term} — narrowing a broad principle into concrete, action-guiding rules for particular contexts.
-
-| Specified through… | "Respect autonomy" becomes… |
+| The collision | Where you might see it |
 |---|---|
-| **Law** | The right to refuse treatment; informed-consent statutes |
-| **Institutional policy** | The hospital's consent form and capacity workflow |
-| **Professional codes** | Nursing confidentiality and scope-of-practice duties |
-| **Clinical protocol** | When a second clinician must confirm capacity |
+| [Autonomy]{.pill .pill-autonomy} vs. [Beneficence]{.pill .pill-beneficence} | A patient refuses the blood that would save her. |
+| [Beneficence]{.pill .pill-beneficence} vs. [Non-maleficence]{.pill .pill-nonmal} | A surgery could cure him or kill him. |
+| [Autonomy]{.pill .pill-autonomy} vs. [Justice]{.pill .pill-justice} | A parent refuses vaccines, and other people's children are exposed. |
+| [Beneficence]{.pill .pill-beneficence} vs. [Justice]{.pill .pill-justice} | One patient needs a week of ICU care. So do three others. |
 
-- **Balancing** decides *this case*; **specification** builds *standing rules* so we do not re-argue every case from zero
+## Your Turn: Name the Collision {.big}
 
-**Your turn.** Take "respect autonomy" and specify it once more: write one concrete rule a specific unit could actually post on the wall.
+:::: {.columns}
+::: {.column width="74%"}
+::: {.thought-question}
+Think of a time, at work, at home, or in the news, when two of the four principles pulled against each other.
 
-## Why Do Careful People Still Disagree?
+1. Which two were they, and which one won?
+2. Was that the right call? What would you say to someone who thinks it wasn't?
+:::
+:::
+::: {.column width="26%"}
+![](../images/characters/figures/staff-09.png){fig-alt="A research coordinator in a mustard cardigan"}
+:::
+::::
 
-Most — though not all — people accept the common morality. So deep disagreement in bioethics is usually **not** good vs. evil. It has four main sources:
+## When Can One Principle Win?
 
-| Source | What is really in dispute | Example |
+Each principle is [prima facie]{.key-term}: it binds you **unless something weightier stands against it here**. Weighing them is called [balancing]{.key-term}. Before you set a principle aside, ask:
+
+| Test | Warn a named person your patient has threatened? | Tell his employer, "just in case"? |
 |---|---|---|
-| **Facts** | The empirical situation | "*How likely* is this harm?" |
-| **Balancing** | How to weigh shared norms here | Autonomy vs. beneficence in a refusal |
-| **Specification** | Which concrete rule the norm becomes | What counts as *informed* consent |
-| **Deep value clash** | A real disagreement at the margins | The moral status of an embryo |
-
-Naming the source is the first move: a factual dispute is resolved very differently from a values dispute.
-
-## Moral Conflict vs. Moral Dilemma
-
-- [Moral conflict]{.key-term} — moral reasons pull both ways, but one course is, on balance, **better justified**. Most hard cases are like this.
-- [Moral dilemma]{.key-term} — there are strong moral reasons for **incompatible** actions and **no clean option**: the better choice still breaks a real obligation.
-- [Moral residue]{.key-term} — the regret or duty-to-repair that remains *even when you choose well*. Its presence signals a true dilemma, not just a tough call.
-
-::: {.context-box}
-**Example.** Two patients, one ICU bed, equal need. Choosing is not "solving" it — the patient not chosen was still owed care. The residue you feel is *appropriate*, not irrational.
-:::
-
-## When Principles Conflict
-
-Most interesting bioethics cases are conflicts *between* principles, not conflicts between good and evil. Four collisions you will meet all semester:
-
-```{dot}
-//| fig-width: 7.5
-//| fig-height: 3.1
-graph tensions {
-  layout=neato;
-  bgcolor="transparent";
-  splines=true;
-  node [shape=box, style="rounded,filled", fontname="Inter", fontsize=13, penwidth=1.6, margin="0.20,0.11"];
-  edge [color="#94a3b8", fontname="Inter", fontsize=10, fontcolor="#475569", penwidth=1.5];
-
-  A [label="Autonomy",        pos="-2.0,0.85!",  fillcolor="#e6f1f2", color="#0e7c86", fontcolor="#0e7c86"];
-  B [label="Beneficence",     pos="2.0,0.85!",   fillcolor="#fce9d6", color="#b07d1a", fontcolor="#8a5f12"];
-  N [label="Non-maleficence", pos="2.0,-0.85!",  fillcolor="#fad7d2", color="#c0392b", fontcolor="#9d2f23"];
-  J [label="Justice",         pos="-2.0,-0.85!", fillcolor="#dfe6ee", color="#334155", fontcolor="#334155"];
-
-  A -- B [label="  she refuses a transfusion  "];
-  B -- N [label="  risky surgery  "];
-  A -- J [label="  vaccine refusal  "];
-  B -- J [label="  one patient, or many?  "];
-}
-```
-
-The four principles do not resolve these tensions. They make them **visible** so we can argue about them carefully.
-
-## Your Turn — Name the Collision
-
-::: {.thought-question}
-Think of a situation from clinical, work, family, or the news in which two of these four principles pulled against each other.
-
-- Which two were they? Name them.
-- Which one won — and was that the right call?
-:::
-
-## Thought Question
-
-::: {.thought-question}
-Return to our trauma-bay patient — a signed refusal, a patient who cannot confirm it, parents at the door. Now you have vocabulary for what was hard.
-
-- Which principles point *toward* transfusing her? Which point *away*?
-- Which counts as the "harm" — letting her die, or doing to her body the thing she put in writing that she refused?
-- Which principle would you weight most heavily, and why?
-- What single fact, if changed, would change your answer?
-:::
-
-## After You've Discussed
-
-::: {.callout-note}
-**Harm is not a fixed quantity. It depends on whose life it is.** The *same act* changes category depending on whose account of her good you use. Transfusing her rescues a body and overrides a person. Honoring the card respects a person and loses a body. Both descriptions are accurate, and that is the difficulty— not a trick of wording.
-
-This is why the principles do not settle cases. They give us shared language for arguing about which description of the act is the one that matters here.
-:::
-
-# Reading a Moral Argument {.section-divider}
-
-A skill we will use in every remaining lecture.
-
-## What Is an Argument?
-
-An **argument**, in philosophy, is not a quarrel. It is a structured piece of reasoning:
-
-- One or more **premises** (claims offered as support)
-- A **conclusion** (the claim the premises are meant to support)
-
-The job of the careful reader: **find the conclusion first, then the premises, then ask whether the premises are true and whether they actually support the conclusion.**
-
-## Worked Example
-
-A short argument you might hear on the floor:
-
-> *"We have to transfuse her — she'll die otherwise, and our job is to save lives."*
-
-```{dot}
-//| fig-width: 6
-//| fig-height: 2.4
-digraph argument {
-  rankdir=TB;
-  bgcolor="transparent";
-  node [shape=box, style="rounded,filled", fontname="Inter", fontsize=11, color="#94a3b8", fillcolor="#f8fafc", fontcolor="#0f172a", margin="0.15,0.08"];
-  edge [color="#64748b", arrowsize=0.7];
-  P1 [label="Premise 1\nWithout a transfusion,\nthe patient will die."];
-  P2 [label="Premise 2\nOur job is\nto save lives."];
-  C  [label="∴  Conclusion\nWe should transfuse her.", fillcolor="#e6f1f2", color="#0e7c86", fontcolor="#0e7c86"];
-  P1 -> C;
-  P2 -> C;
-}
-```
-
-## Hidden Assumptions
-
-Sounds airtight — until you notice what's *missing.* That argument quietly assumes:
-
-- "Saving lives" *always* outweighs the patient's other wishes.
-- The patient's refusal can be set aside because it's "irrational."
-- A refusal she cannot repeat right now is not really a refusal.
-- A nurse's professional duty is identical to "extending biological life."
-
-Each of those is contestable. **Surfacing hidden assumptions** is half the work of bioethics.
-
-## What Is a Fallacy?
-
-A **fallacy** is an error in *reasoning* — an argument that looks like good support but isn't.
-
-- Not the same as a lie. The speaker may sincerely believe it.
-- A fallacious argument can still have a **true conclusion** — the defect is in the *structure*, not the conclusion.
-- Most bioethics fallacies are **informal**: the form looks fine, but the content misleads through irrelevance, ambiguity, or hidden assumption.
-
-The next two slides cover the six you will see most often.
-
-## Common Fallacies in Bioethics (1/2)
-
-::: {.fallacy-grid}
-
-::: {.fallacy-card}
-[Appeal to Nature]{.name}
-[Inferring that something is good (or bad) merely because it is natural (or unnatural).]{.defn}
-[*"IVF lets older women conceive — but it's unnatural, so it must be wrong."*]{.ex}
-:::
-
-::: {.fallacy-card}
-[Slippery Slope]{.name}
-[Predicting that allowing X will inevitably lead to a much worse Y, without showing how the slide actually happens.]{.defn}
-[*"If we permit medical aid in dying for the terminally ill, we'll end up euthanizing the disabled."*]{.ex}
-:::
-
-::: {.fallacy-card}
-[Ad Hominem]{.name}
-[Attacking the person making the argument rather than the argument itself.]{.defn}
-[*"You can't take Peter Singer seriously on animal ethics — he holds a lot of unpopular views."*]{.ex}
-:::
-
-:::
-
-## Common Fallacies in Bioethics (2/2)
-
-::: {.fallacy-grid}
-
-::: {.fallacy-card}
-[Naturalistic Fallacy]{.name}
-[Inferring an *ought* directly from an *is* — that what happens in nature shows what should happen morally.]{.defn}
-[*"Humans evolved as omnivores, therefore eating meat is morally permissible."*]{.ex}
-:::
-
-::: {.fallacy-card}
-[False Dichotomy]{.name}
-[Framing a complex issue as if there were only two options, when others exist.]{.defn}
-[*"Either we let the market ration health care, or the system will collapse."*]{.ex}
-:::
-
-::: {.fallacy-card}
-[Appeal to Authority]{.name}
-[Treating the testimony of an authority as decisive even when they speak outside their expertise — or when other experts disagree.]{.defn}
-[*"My favorite podcaster says vaccines cause autism, and he has done a lot of research."*]{.ex}
-:::
-
-:::
-
-## Practice — Spot the Fallacy
-
-::: {.thought-question}
-Name the fallacy in each, then say what has actually gone wrong in the reasoning.
-
-1. "Gene editing is wrong — it's playing God."
-2. "If we let doctors help patients die, we'll end up euthanizing the disabled."
-3. "You can't trust her opinion on vaccines — she's not even a real scientist."
-4. "Either we ration care by ability to pay, or the system collapses."
-:::
+| Will it work? | Yes, they can get to safety | Unclear |
+| Is it needed? | Yes, if nothing milder will do | No |
+| Is it the least you can do? | Yes, tell only who must know | No |
+| Is the good worth the cost? | Yes, a life | No |
 
 ::: {.aside-note}
-Naming the fallacy is the easy half. The half that matters is saying *why* the premises fail to support the conclusion — and remembering that a bad argument can still have a true conclusion.
+There is no fixed ranking. Autonomy does not always beat beneficence, or the reverse. Balancing takes judgment, but it is not a matter of whim: you have to give reasons that another reasonable person could weigh. A fifth test is **consistency**: would you make the same call in any case that is alike in the ways that matter?
 :::
 
-## Your Turn — Bring Your Own
+## Making a Principle Usable
 
+"Respect autonomy" is too vague to follow at 3 a.m. [Specification]{.key-term} means turning a broad principle into a rule someone can use.
+
+::: {.timeline-strip}
+::: {.tl-step}
+[Principle]{.tl-date}
+Respect autonomy.
+:::
+::: {.tl-step}
+[Policy]{.tl-date}
+Get informed consent before surgery.
+:::
+::: {.tl-step}
+[Rule on the wall]{.tl-date}
+Before giving a sedative, have patients say in their own words what will be done.
+:::
+:::
+
+**Your turn:** pick another principle. Write one rule you could post at a clinic, a school, or your job.
+
+::: {.aside-note}
+Balancing decides *this* case. Specification builds standing rules, so a team does not have to argue every case from scratch.
+:::
+
+## Why Careful People Still Disagree {.big}
+
+| They may disagree about… | For example |
+|---|---|
+| **The facts** | How likely is she to survive without blood? |
+| **The weighing** | Does her choice outweigh her survival? |
+| **What the rule means** | Does a card count as informed refusal? |
+| **Deep values** | Is a human embryo a person? |
+
+Find out which kind of disagreement you are in. You can look up a fact. You cannot look up a value.
+
+## What Is Left Over {.big}
+
+:::: {.columns}
+::: {.column width="50%"}
+**[Moral conflict]{.key-term}:** good reasons pull both ways, but one choice is better supported. Most hard cases are like this.
+
+**[Moral dilemma]{.key-term}:** every choice breaks a real duty. Nothing you do is clean.
+:::
+::: {.column width="50%"}
+::: {.context-box}
+Two patients need the last ICU bed equally. You must choose one.
+
+The other patient was still owed care. The regret you feel afterward is called [moral residue]{.key-term}. It does not mean you chose wrong. It means the duty was real.
+:::
+:::
+::::
+
+## Back to the Trauma Bay {.big}
+
+:::: {.columns}
+::: {.column width="74%"}
 ::: {.thought-question}
-Think of one argument about health you have actually heard — from family, a provider, a patient, or social media.
+The card says no blood. She cannot confirm it. Her mother is asking you to save her. You have sixty seconds with her mother before the surgeon needs an answer.
 
-- What is wrong with it?
-- What would have to be true for it to work?
+1. What do you say to her mother?
+2. Would you give the blood? What one fact, if it changed, would change your mind?
 :::
+:::
+::: {.column width="26%"}
+![](../images/characters/figures/family-05.png){fig-alt="The patient's mother, an older woman in a teal and gold salwar kameez"}
+:::
+::::
+
+::: {.aside-note}
+Notice that "harm" does not have one fixed meaning here. Giving blood saves her body and overrides her. Honoring the card respects her and may lose her life. Both descriptions are accurate. The principles do not pick between them. They give us words for arguing about which one matters most.
+:::
+
+# Taking an Argument Apart {.section-divider}
+
+## What an Argument Is
+
+In philosophy, an [argument]{.key-term} is not a fight. It is a **conclusion** plus the reasons, called **premises**, offered for it. Here is one you might hear in the trauma bay:
+
+```{dot}
+//| fig-width: 8.6
+//| fig-height: 2.9
+digraph argument {
+  rankdir=TB; bgcolor="transparent"; nodesep=0.7; ranksep=0.5;
+  node [shape=box, style="rounded,filled", fontname="Inter", fontsize=15, penwidth=1.6, color="#94a3b8", fillcolor="#f8fafc", fontcolor="#0f172a", margin="0.25,0.14"];
+  edge [color="#64748b", penwidth=1.6];
+  P1 [label="Premise 1\nWithout blood, she will die."];
+  P2 [label="Premise 2\nOur job is to save lives."];
+  C  [label="Conclusion\nWe should give her blood.", fillcolor="#e6f1f2", color="#0e7c86", fontcolor="#095058"];
+  P1 -> C; P2 -> C;
+}
+```
+
+**Find the conclusion first.** Then the premises. Then ask two things: are the premises true, and do they really support the conclusion?
+
+## What the Argument Leaves Out
+
+```{dot}
+//| fig-width: 8.6
+//| fig-height: 3.9
+digraph hidden {
+  rankdir=TB; bgcolor="transparent"; nodesep=0.6; ranksep=0.42;
+  node [shape=box, style="rounded,filled", fontname="Inter", fontsize=15, penwidth=1.6, color="#94a3b8", fillcolor="#f8fafc", fontcolor="#0f172a", margin="0.34,0.14"];
+  edge [color="#64748b", penwidth=1.6];
+  P1 [label="Without blood, she will die."];
+  P2 [label="Our job is to save lives."];
+  C  [label="We should give her blood.", fillcolor="#e6f1f2", color="#0e7c86", fontcolor="#095058"];
+  H1 [label="Saving a life matters more\nthan what the patient wants.", style="rounded,filled,dashed", color="#c0392b", fillcolor="#fdf1ef", fontcolor="#9d2f23"];
+  H2 [label="A refusal she cannot repeat\nis not a real refusal.", style="rounded,filled,dashed", color="#c0392b", fillcolor="#fdf1ef", fontcolor="#9d2f23"];
+  P1 -> C; P2 -> C;
+  C -> H1 [dir=back, style=dashed, color="#c0392b"]; C -> H2 [dir=back, style=dashed, color="#c0392b"];
+}
+```
+
+The dashed boxes are [hidden assumptions]{.key-term}. The argument needs them, but nobody said them out loud.
+
+## Six Bad Arguments You Will Hear
+
+A [fallacy]{.key-term} is a mistake in reasoning. It looks like support, but it isn't.
+
+::: {.fallacy-grid}
+
+::: {.fallacy-card}
+[Appeal to nature]{.name}
+[*"IVF isn't natural, so it's wrong."*]{.ex}
+[So are eyeglasses.]{.defn}
+:::
+
+::: {.fallacy-card}
+[Slippery slope]{.name}
+[*"Allow this, and soon anything goes."*]{.ex}
+[How, step by step?]{.defn}
+:::
+
+::: {.fallacy-card}
+[Ad hominem]{.name}
+[*"Don't listen to him. He's weird."*]{.ex}
+[That attacks the person, not the point.]{.defn}
+:::
+
+::: {.fallacy-card}
+[Is-to-ought]{.name}
+[*"People have always eaten meat, so it's fine."*]{.ex}
+[What we do is not what we should do.]{.defn}
+:::
+
+::: {.fallacy-card}
+[False choice]{.name}
+[*"Ration by price, or the system collapses."*]{.ex}
+[Are those the only two options?]{.defn}
+:::
+
+::: {.fallacy-card}
+[Bad authority]{.name}
+[*"My favorite podcaster says so."*]{.ex}
+[Is that person an expert on this?]{.defn}
+:::
+
+:::
+
+A bad argument can still have a **true conclusion**. It just gives you no reason to believe it.
+
+:::: {.content-hidden when-format="revealjs"}
+
+### More on the six fallacies
+
+- **Appeal to nature** treats "natural" as if it meant "good." Insulin is unnatural, and smallpox is natural.
+- **Slippery slope** predicts that one step will lead to something much worse, without showing how. A slope argument that *does* show the steps, with evidence, may be a good argument.
+- **Ad hominem** attacks the speaker. Someone's credentials can affect how much you rely on their word, but not whether their evidence is sound.
+- **Is-to-ought** (often called the *naturalistic fallacy*) moves straight from how things are to how they should be.
+- **False choice** (or *false dichotomy*) offers two options when there are more.
+- **Bad authority** (*appeal to authority*) relies on someone who is not an expert on the subject, or ignores that the real experts disagree.
+
+### Practice: spot the fallacy
+
+Name the fallacy in each one. Then say what has gone wrong in the reasoning.
+
+1. "Gene editing is wrong. It's playing God."
+2. "If we let doctors help patients die, we'll end up euthanizing the disabled."
+3. "You can't trust her opinion on vaccines. She's not even a real scientist."
+4. "Either we ration care by ability to pay, or the system collapses."
+
+::::
+
+## Someone You Trust, a Claim You Doubt {.big}
+
+:::: {.columns}
+::: {.column width="74%"}
+::: {.thought-question}
+Most of us love someone who believes a health claim we doubt.
+
+1. What is the claim, and what is the best reason they could give for it?
+2. How would you talk with them about it without damaging the relationship?
+:::
+:::
+::: {.column width="26%"}
+![](../images/characters/figures/family-02.png){fig-alt="A father in a navy pullover, looking concerned"}
+:::
+::::
 
 ## Wrapping Up Part A
 
 ::: {.recap}
-Bioethics is the systematic study of moral questions in medicine, research, and policy. It is mostly *applied normative* ethics — distinct from descriptive and metaethical inquiry, and not the same as law, religion, or personal preference. The **four principles** — autonomy, beneficence, non-maleficence, justice — are an explication of the common morality we already share, made usable through **balancing** and **specification**, and they give us a shared vocabulary for the conflicts we'll see all semester. And every claim in this course will be evaluated as an *argument*: premises, conclusion, hidden assumptions, possible fallacies.
+- **Bioethics** looks for reasons people can share. Those reasons are not the same as law, religion, or taste.
+- **Four principles** (autonomy, beneficence, non-maleficence, justice) name what is at stake. You still have to do the weighing.
+- **Arguments** have premises, a conclusion, and often something left unsaid. Look for the unsaid part.
+:::
 
-In **Part B**, we ask the next question: *where do these principles come from?* We meet the major ethical theories — utilitarian, Kantian, virtue, and care — that ground and sometimes contest the four principles.
+**Next, in Part B:** when principles collide, what tells us which one should win?
 
-<br/>
-*All uncredited slide illustrations and scenario visualizations were generated using Gemini.*
+::: {.attribution}
+Character illustrations were generated using Gemini.
 :::
 
 ## Review Questions
@@ -746,24 +746,31 @@ In a pluralistic hospital, should policy be justified only with publicly shareab
 
 :::
 
+:::: {.content-hidden when-format="revealjs"}
+
 ## Key Terms
 
 - **Bioethics** — the field that studies ethical questions raised by biomedicine, health care, and the life sciences.
-- **Descriptive ethics** — the empirical study of what people actually believe and do about morality.
+- **Descriptive ethics** — the study of what people actually believe and do about morality.
 - **Normative ethics** — the study of what people morally ought to do; bioethics is *applied* normative ethics.
-- **Metaethics** — the study of the nature, meaning, and justification of moral claims themselves.
-- **Common morality** — the core set of moral norms shared by all morally serious persons across cultures.
+- **Metaethics** — the study of what moral claims are and what could make them true.
+- **Common morality** — basic moral rules that thoughtful people across cultures share.
 - **Four principles** — Beauchamp and Childress's framework: autonomy, beneficence, non-maleficence, justice.
 - **Autonomy** — the patient's right to make informed, voluntary decisions about their own care.
 - **Beneficence** — the duty to act for the patient's benefit.
 - **Non-maleficence** — the duty not to inflict harm (*primum non nocere*).
 - **Justice** — fair distribution of benefits, burdens, and access to care.
-- **Prima facie** — binding unless outweighed by another duty in the particular case.
-- **Balancing** — weighing competing prima facie duties when they conflict.
-- **Specification** — narrowing an abstract principle into a more concrete action-guiding rule.
+- **Prima facie** — binding unless something weightier stands against it in this case.
+- **Balancing** — weighing principles against each other when they conflict.
+- **Specification** — turning a broad principle into a rule someone can actually follow.
 - **Moral conflict** — a situation where principles pull in different directions but a defensible choice is possible.
 - **Moral dilemma** — a conflict in which every available option violates a real moral duty.
-- **Moral residue** — the lingering moral cost of having had to set aside a duty one still recognized.
+- **Moral residue** — the regret, or duty to make amends, left over when you had to set aside a real duty.
+- **Argument** — a conclusion plus the premises offered to support it.
+- **Hidden assumption** — an unstated premise that an argument needs in order to work.
+- **Fallacy** — a mistake in reasoning that can look like good support.
+
+::::
 
 ## References
 

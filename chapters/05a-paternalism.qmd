@@ -87,7 +87,7 @@ Stringency alone does not explain this. Singapore and Japan are *harsher* than t
 — John Stuart Mill, *On Liberty* (1859), ch. 1
 :::
 
-[@mill1863]
+[@mill1859]
 
 - Read strictly, this bans paternalism: the state may stop you from harming *others*, never only *yourself*.
 - Mill's own exceptions: **children**, and the man about to cross a bridge he doesn't know is broken. You may stop him until he knows.
@@ -376,7 +376,7 @@ Climbing the ladder, the overridden choice gets *more* competent, so Mill's case
 ::: {.column width="48%"}
 In the late 1980s, the Medical University of South Carolina in Charleston began a **secret urine drug-testing program** on some pregnant patients. Positive results went to police. Hospital staff wrote the rules; the local prosecutor signed off. Triggers included things like "no prenatal care."
 
-Ten of the eleven women arrested were Black. The eleventh was a white woman whose chart noted she "lives with her boyfriend, who is a Negro."
+Of the 30 women arrested, 29 were Black. The other was a white woman whose chart noted she "lives with her boyfriend, who is a Negro."
 :::
 ::: {.column width="4%"}
 :::
@@ -416,30 +416,29 @@ This is **deterrence-of-care**: a policy that drives the people it claims to pro
 
 [@faherty2019]
 
-## The Scale, and a Name
-
+## The Scale, and a Name {.shrink}
 :::: {.columns}
 
 ::: {.column width="58%"}
-- **Paltrow and Flavin** counted **1,396** arrests and forced interventions on pregnant women in the US from 1973 to 2005: 71% low-income, 59% women of color. The most common charge involved drugs; the second, *refusing care*.
-- In 2021 an Oklahoma jury convicted **Brittney Poolaw**, 21, of first-degree manslaughter for a pregnancy loss at about seventeen weeks. The medical examiner found no cause, and the state's own toxicologist said the trace methamphetamine was not clearly the cause. About one in five pregnancies is lost on its own at that stage. She was sentenced to four years.
+- **1973–2005:** Paltrow and Flavin found **413** arrests and forced interventions on pregnant women. About 71% were poor enough for a public defender, and 59% were women of color.
+- **2006 to June 2022:** Pregnancy Justice counted **1,396** arrests, over three times as many in half the time.
+- In 2021 an Oklahoma jury convicted **Brittney Poolaw**, 21, of manslaughter after a pregnancy loss at about seventeen weeks. She was sentenced to four years. The medical examiner had found no clear cause.
 :::
 
 ::: {.column width="4%"}
 :::
 
 ::: {.column width="38%"}
-**Read the number carefully.** 1,396 is not the count of pregnant women who used drugs. It is the count who were *charged, jailed, or forced into a procedure*.
+**Read the numbers carefully.** They count women who were *arrested, jailed, or forced into a procedure*, not all who used drugs.
 
 **Dorothy Roberts**'s *Killing the Black Body* (1997) explains why these patterns track race and class.
 :::
 
 ::::
 
-[@paltrow_flavin2013; @roberts1997]
+[@paltrow_flavin2013; @pregnancyjustice2023_rise; @roberts1997]
 
-## Where the Profession Draws the Line
-
+## Where the Profession Draws the Line {.shrink}
 ::: {.columns}
 ::: {.column width="48%"}
 **ACOG Committee Opinions 473 / 664:**
@@ -461,7 +460,7 @@ That kind of agreement between an ethical argument and the empirical record is r
 
 [@acog473; @acog664; @faherty2019]
 
-## Thought Question — A Patient on Methamphetamine
+## Thought Question — A Patient on Methamphetamine {.shrink}
 
 ::: {.thought-question}
 A 32-week-pregnant patient arrives in early labor. Her urine is positive for methamphetamine. She has had three prenatal visits, no other problems, and says she used "yesterday, maybe the day before." State law requires reporting drug exposure to CPS; the hospital may choose whether to involve police.
@@ -471,7 +470,7 @@ A 32-week-pregnant patient arrives in early labor. Her urine is positive for met
 1. Which rows of the pressure-spectrum are in play here, and which would you actually use?
 2. The attending asks whether to call CPS now or after delivery. What is the right answer, and why?
 3. Does your answer change if the drug is alcohol? Fentanyl? Cannabis that is legal in this state? Be honest about why.
-4. Since *Dobbs*, prosecutions for pregnancy outcomes have risen from about fifty a year to at least **412** in two years, nearly all for substance use [@pregnancyjustice2025_twoyears]. Does that change what you do at this bedside?
+4. Since *Dobbs*, pregnancy-related prosecutions have reached at least **412** in two years, against about 85 arrests a year before (the methods differ). Nearly all were for substance use [@pregnancyjustice2025_twoyears]. Does that change what you do at this bedside?
 :::
 
 :::: {.content-hidden when-format="revealjs"}
@@ -482,7 +481,7 @@ A 32-week-pregnant patient arrives in early labor. Her urine is positive for met
 ::: {.column width="48%"}
 **Three live trends, 2022–2025:**
 
-- Pregnancy Justice documented a sharp jump in prosecutions for pregnancy outcomes since *Dobbs* — from roughly fifty a year nationally to **at least 412 cases in the two years** following the decision (June 2022–June 2024), the highest totals it has recorded. The overwhelming majority — 399 of 412 — involved alleged substance use during pregnancy; 31 targeted people who had experienced a pregnancy *loss*, and 9 involved abortion allegations [@pregnancyjustice2025_twoyears].
+- Pregnancy Justice documented **at least 412 pregnancy-related prosecutions in the two years** after *Dobbs* (June 2022–June 2024). Its earlier count averaged about 85 arrests a year, though the methods differ, so the size of the increase is uncertain. The overwhelming majority — 399 of 412 — involved alleged substance use during pregnancy; 31 targeted people who had experienced a pregnancy *loss*, and 9 involved abortion allegations [@pregnancyjustice2025_twoyears].
 - Since 2022, at least nine states have introduced fetal-personhood bills that would widen the basis for charges like Poolaw's.
 - Federal CAPTA still requires a **Plan of Safe Care** for every substance-exposed newborn — a *service* model that some states run as support and others as surveillance.
 :::

@@ -18,7 +18,7 @@ format:
 ::: {.thought-question}
 You are the doctor on call in Lubbock, Texas. A 26-year-old patient arrives at **20 weeks** after her water has broken. She has a fever of 101.8°F, and test results are still pending. The fetus cannot survive at this stage. Continuing the pregnancy is likely to lead to serious infection, including sepsis. Right now her vital signs are stable, and there is still fetal cardiac activity.
 
-Texas law allows abortion only for "a life-threatening physical condition" that creates "a serious risk of substantial impairment of a major bodily function."
+Texas law allows abortion only for "a life-threatening physical condition" that creates "a serious risk of substantial impairment of a major bodily function." Since 2025, it also says the danger does not have to be *imminent*.
 
 1. What would you want to do for her, clinically, and why?
 2. Does the wording of the law clearly allow it?
@@ -30,7 +30,7 @@ Texas law allows abortion only for "a life-threatening physical condition" that 
 ::: {.callout-note}
 **The exception is clear on paper and unclear at the bedside.** Previable rupture of membranes, sepsis from an incomplete miscarriage, an ectopic pregnancy at risk of rupture: at what point is the threat serious enough? The statute is read by prosecutors, not physicians. Act too early and a clinician risks a felony carrying up to 99 years; wait too long and the patient's life is at risk.
 
-In *Zurawski v. Texas*, more than twenty women denied care under this statute sued. In **May 2024** the Texas Supreme Court ruled against them, holding that the "medical emergency" language was already clear and that physicians were misreading it. The paired case study follows **Kate Cox**, who was refused the same exception in December 2023.
+In *Zurawski v. Texas*, more than twenty women denied care under this statute sued. In **May 2024** the Texas Supreme Court ruled against them, holding that the "medical emergency" language was already clear and that physicians were misreading it. The paired case study follows **Kate Cox**, who was refused the same exception in December 2023. In 2025, Texas passed SB 31, which says the danger need not be imminent [@texas_sb31]. Whether doctors now feel safe acting early is still being tested.
 :::
 
 :::: {.content-hidden when-format="revealjs"}
@@ -93,7 +93,7 @@ Between roughly 1830 and 1880, every US state outlawed abortion at every stage o
 
 Criminalization did not end abortion; it moved it underground.
 
-- 1930s: illegal abortion was a leading cause of **maternal death** — 5,000 to 17,000 deaths per year.
+- In 1930, abortion was the official cause of death for almost **2,700** women, nearly one in five recorded maternal deaths [@gold2003]. The true number was probably higher.
 - **Sherri Finkbine (1962):** a Phoenix TV host took thalidomide, learned of its effects on fetal development, and traveled to Sweden for an abortion. A turning point in US opinion.
 - **The Jane Collective (Chicago, 1969–1973):** a clandestine, mostly non-medical network that performed an estimated **11,000 abortions** before *Roe*.
 - By the early 1970s, **fourteen states** had reformed their laws; four (Alaska, Hawaii, New York, Washington) had legalized abortion on request before *Roe*.
@@ -391,7 +391,7 @@ Wikimedia Commons, "Gestational limits for elective abortion in the United State
 | Tier | Approx. gestational limit | Representative states |
 |---|---|---|
 | **No state restriction beyond federal law** | Up to viability or later (some allow later for health) | Colorado, New Jersey, Minnesota, Oregon |
-| **Viability standard (~24 wk)** | Roughly the pre-*Dobbs* federal floor | California, Illinois, New York, Wisconsin |
+| **Viability standard (~24 wk)** | Roughly the pre-*Dobbs* federal floor | California, Illinois, New York |
 | **Mid gestational limit** | 12–22 weeks | North Carolina (12 wk), Nebraska (12 wk), Utah (18 wk) |
 | **Six-week ("heartbeat") laws** | ~6 weeks LMP — before many know they're pregnant | Florida, Georgia, Iowa, South Carolina |
 | **Near-total ban** | Conception, with narrow life/health exceptions | Alabama, Arkansas, Kentucky, Mississippi, Texas, ~7 others |
@@ -403,7 +403,7 @@ Compiled from Guttmacher Institute state-policy tracking [@guttmacher_state_poli
 ::: {.aside-note}
 **Missouri: why a tier table is never finished.** Missouri held a near-total ban until **November 2024**, when voters passed a constitutional amendment (Amendment 3) making reproductive freedom a state right — the first time a public vote overturned a near-total ban. What followed was two years of trench warfare: injunctions blocking the ban, the Missouri Supreme Court reinstating it on procedural grounds in **May 2025**, then further rulings restoring access, including a **June 2026** circuit-court decision striking down most remaining restrictions.
 
-The fight is not over. A **new** Amendment 3 — drafted by the legislature to re-ban abortion, with exceptions for life and, up to 12 weeks, rape and incest — goes before Missouri voters on **November 3, 2026**, in the middle of our term [@ballotpedia2026_missouri_amendment3]. Watch it as it happens: you are seeing a state's abortion law contested through courts *and* ballots at the same time.
+Then the legislature put a **new** Amendment 3 on the ballot to re-ban abortion, with exceptions for life and, up to 12 weeks, rape and incest. On **November 3, 2026**, Missouri voters rejected it, about 55% to 45%, so the 2024 protections stand [@ballotpedia2026_missouri_amendment3]. The same day, Nevada voters approved a right to abortion before viability.
 :::
 
 ## Medication Abortion and the Comstock Act
@@ -555,7 +555,7 @@ Poland was already among Europe's most restrictive. In 2020 its constitutional t
 ## Activity — Why Does the World Converge Around 12–15 Weeks?
 
 ::: {.thought-question}
-A striking pattern: nearly every liberal democracy that has settled the question — Germany, France, Italy, Belgium, Spain, the Netherlands, Argentina, Ireland — has landed on a first-trimester (or slightly later) **on-request window**, with stricter standards beyond it.
+A striking pattern: many democracies — including Germany, France, Italy, Belgium, Spain, Argentina, and Ireland — have landed on a first-trimester (or slightly later) **on-request window**, with stricter standards beyond it.
 
 **Write or discuss:**
 

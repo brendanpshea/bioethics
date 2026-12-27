@@ -99,20 +99,20 @@ violated *most*, and defend your choice against the obvious rival.
 Images in a landmark Alzheimer's paper were manipulated. Hundreds of papers cited the work. Enormous
 funding followed the amyloid hypothesis.
 
-> **Question: Who was wronged by this fraud — and is weak-but-honest science a *different* kind of
+> **Question: Who was wronged when manipulated images went unnoticed for 16 years — and is weak-but-honest science a *different* kind of
 > problem, or the same kind?**
 
 - **¶1 — Your position.** Name who was wronged most, and say whether honest-but-weak science belongs
   in the same category. One sentence.
-- **¶2 — The case.** The conflict is between fraud as an individual crime and fraud as a symptom of
+- **¶2 — The case.** The conflict is between image manipulation as one person's wrong and as a symptom of
   how the field was already working. Include **one specific detail** — the manipulated images, the
   citation count, or the cost of the drugs that followed.
 - **¶3 — The class material.** Use **Schrag's Argument** and **The "Robustness" Reply** — the claim
-  that the field's conclusions never really rested on the faked images. Name the premise they
+  that the field's conclusions never really rested on the manipulated images. Name the premise they
   disagree about.
   - 🔍 **Explain like I'm 12:** *replication*, *peer review*, *the amyloid hypothesis*.
 - **¶4 — The other side.** Bring in **The Medical Nihilism Argument** or **The Gentle Medicine
-  Argument**. If a field absorbed fraud that smoothly, what does that say about the rest of its
+  Argument**. If a field absorbed bad data that smoothly, what does that say about the rest of its
   evidence — and is that a reason to trust medicine less, or to expect less of it?
 - **¶5 — You.** Think of a time you trusted an expert, a doctor, or an official source and later had
   reason to doubt it. What would it have taken to restore your trust? Tie that to what you said in ¶1

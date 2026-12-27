@@ -286,7 +286,7 @@ This is **allocational** and **infrastructural** vulnerability by design.
 
 # Research Without a Trial: Tissue and Data {.section-divider}
 
-## Henrietta Lacks
+## Henrietta Lacks {.dense}
 
 :::: {.columns}
 
@@ -294,7 +294,7 @@ This is **allocational** and **infrastructural** vulnerability by design.
 - In 1951 **Henrietta Lacks**, a Black woman, was treated for cervical cancer at Johns Hopkins
 - Without her knowledge, cells from her tumor were taken and grown
 - They became **HeLa**, the first immortal human cell line, used in countless studies and products
-- She was never asked. Her family was not told for decades, and shared in none of the benefit.
+- She was never asked. Her family was not told for decades. Her estate later sued companies that profited, and settled with Thermo Fisher (2023) and Novartis (2026).
 - No drug, no placebo, no "arm," and still a major research-ethics failure. The vulnerability here was *never being asked at all*.
 :::
 
@@ -413,7 +413,7 @@ A landmark paper by **John Ioannidis** argued that most published findings can b
 
 ## It Is Systemic, Not Rare
 
-- **Psychology:** a large replication project reproduced only about **39%** of published findings [@osc2015]. The casualties included **power posing**, **ego depletion**, and **social priming**: TED talks, textbooks, and bestsellers.
+- **Psychology:** a large replication project reproduced only about **39%** of published findings [@osc2015]. In separate retests, famous ideas such as **power posing**, **ego depletion**, and **social priming** also failed to hold up.
 - **Preclinical cancer:** one team could confirm just **6 of 53** landmark studies [@begley2012]
 - These are not fringe journals. They are the literature clinicians rely on.
 - "Published" and "peer-reviewed" are a **floor, not a guarantee**
@@ -428,7 +428,7 @@ Power posing: a "confident" stance was said to change hormones and risk-taking; 
 
 ::: {.column width="60%"}
 ::: {.context-box}
-In **2006**, a *Nature* paper named a specific amyloid protein, **Aβ*56**, as a cause of memory loss. It became one of the most-cited Alzheimer's papers of its era and helped lock in the "amyloid hypothesis" that steered roughly **16 years** of funding and drug development.
+In **2006**, a *Nature* paper named a specific amyloid protein, **Aβ\*56**, as a cause of memory loss. It became one of the most-cited Alzheimer's papers of its era and helped lock in the "amyloid hypothesis" that steered roughly **16 years** of funding and drug development.
 
 In **2022**, a six-month *Science* investigation found that key images in that paper, and in many related ones, appear to have been **manipulated** [@piller2022].
 :::
@@ -445,7 +445,7 @@ Beta-amyloid plaque formation. National Institute on Aging, NIH. Public domain.
 ::::
 
 - Through those years amyloid-targeting drugs **failed trial after trial**, and participants received infusions with real risks: brain swelling and microbleeds
-- A possibly faked result may have redirected a field while patients volunteered for drugs built on it
+- An unreliable result may have redirected a field while patients volunteered for drugs built on it
 
 ## Medicine: Treatments Patients Received That Didn't Work
 
