@@ -5056,7 +5056,7 @@
     "href": "chapters/06b-genomics-enhancement.html",
     "title": "Lecture 6 — Genomics and Enhancement",
     "section": "",
-    "text": "You and your partner are doing IVF. Six embryos make it to the testing stage. The clinic offers a new add-on for $50,000. They will read each embryo’s whole genome and rank them on predicted IQ, height, and risk for common diseases. You can pick the embryo at the top of the list. The doctor stresses that it is legal, voluntary, and currently used by other couples in the clinic.\nWrite or discuss:\n\nIs this medical treatment, disease prevention, or something else? Does the label matter?\nThe expected IQ gain from picking the top embryo is about 2 points. Does that change your answer?\nIf you would not pay $50,000 for this, but it became free tomorrow, would you take it then?\n\n\n\nThis scenario is not hypothetical. US fertility clinics began offering whole-embryo polygenic scoring around 2020, and the companies selling it appear later in this chapter.",
+    "text": "You and your partner are doing IVF. You have six healthy embryos, and you can use one now.\nA company offers to read all their DNA. For a few thousand dollars, you’d get a chart that ranks the six by:\n\nrisk of diabetes\nlikely height\npredicted IQ\n\nIt’s legal, and real couples in the US are doing it.",
     "crumbs": [
       "Home",
       "6. Genomics & Enhancement",
@@ -5535,8 +5535,8 @@
     "objectID": "chapters/06b-genomics-enhancement.html#review-questions",
     "href": "chapters/06b-genomics-enhancement.html#review-questions",
     "title": "Lecture 6 — Genomics and Enhancement",
-    "section": "5.8 Review Questions",
-    "text": "5.8 Review Questions\nWrite a brief answer to each, or use them as discussion prompts.\n\n\nRecall\nState the three accounts of the treatment-enhancement distinction in your own words. For each, name one concrete example where it gives an unhelpful answer.\n\n\nApply\nA young woman with sickle-cell disease is considering Casgevy, but her state’s Medicaid program may not cover it. Name two things she needs to understand about the treatment, and one ethical issue that goes beyond her individual case.\n\n\nDebate\nA US state legislature is considering a bill that would ban polygenic embryo selection for non-disease traits in fertility clinics. Take a position. Identify the strongest argument against your position and respond to it.",
+    "section": "4.7 Review Questions",
+    "text": "4.7 Review Questions\nWrite a brief answer to each, or use them as discussion prompts.\n\n\nRecall\nState the three accounts of the treatment-enhancement distinction in your own words. For each, name one concrete example where it gives an unhelpful answer.\n\n\nApply\nA young woman with sickle-cell disease is considering Casgevy, but her state’s Medicaid program may not cover it. Name two things she needs to understand about the treatment, and one ethical issue that goes beyond her individual case.\n\n\nDebate\nA US state legislature is considering a bill that would ban polygenic embryo selection for non-disease traits in fertility clinics. Take a position. Identify the strongest argument against your position and respond to it.",
     "crumbs": [
       "Home",
       "6. Genomics & Enhancement",
@@ -5547,8 +5547,8 @@
     "objectID": "chapters/06b-genomics-enhancement.html#key-terms",
     "href": "chapters/06b-genomics-enhancement.html#key-terms",
     "title": "Lecture 6 — Genomics and Enhancement",
-    "section": "5.9 Key Terms",
-    "text": "5.9 Key Terms\n\n\n\nTreatment vs. enhancement — treatment restores normal functioning; enhancement improves a person beyond the normal range. The line matters for insurance, professional duty, and regulation — but all three standard accounts of where to draw it keep collapsing.\nNormal-function account — Boorse and Daniels’s view that health is the ability to perform what people of your age and sex can typically perform; treatment restores that capacity, enhancement exceeds it.\nNosological elasticity — the tendency of disease categories to expand to match demand for the drugs or procedures that treat them, as seen in ADHD diagnosis rates tracking stimulant prescriptions.\nSomatic vs. germline — somatic edits change one tissue in one person and are not heritable; germline edits change reproductive cells and pass to every descendant. The same molecular tool can do either; the moral weight is in which cells it touches.\nCRISPR-Cas9 — a programmable gene-editing system that uses a short guide RNA to direct a cutting enzyme (Cas9) to a specific DNA sequence, where it makes a break the cell then repairs, leaving the intended edit in place.\n\n\n\n\n\nProcreative beneficence — Savulescu’s principle that parents have a moral reason to select or engineer the child with the best expected life, applying consequentialist reasoning to both disease risk and ordinary traits.\nGiftedness (Sandel) — Sandel’s term for the parental disposition to accept a child as she comes, rather than as the product of design; he argues that engineering children corrodes unconditional love and social solidarity.\nMaking vs. growing (Habermas) — Habermas’s distinction between a child who comes into existence through nature’s contingency (and can own her own life) and one who is designed toward a parental plan (and cannot retroactively consent to being someone else’s project).\nNon-identity problem — Parfit’s puzzle: a person who exists because of a decision that seemed harmful cannot claim to be worse off than she would otherwise have been, because the alternative was that she would never exist at all.\nPolygenic embryo selection — an IVF add-on that sequences multiple embryos, calculates polygenic risk scores for disease or traits, and lets parents choose which embryo to implant; no editing is performed — only selection among what already exists.",
+    "section": "4.9 Key Terms",
+    "text": "4.9 Key Terms\n\nTreatment vs. enhancement — treatment restores normal functioning; enhancement improves a person beyond the normal range. The line matters for insurance, professional duty, and regulation — but all three standard accounts of where to draw it keep collapsing.\nNormal-function account — Boorse and Daniels’s view that health is the ability to perform what people of your age and sex can typically perform; treatment restores that capacity, enhancement exceeds it.\nNosological elasticity — the tendency of disease categories to expand to match demand for the drugs or procedures that treat them, as seen in ADHD diagnosis rates tracking stimulant prescriptions.\nSomatic vs. germline — somatic edits change one tissue in one person and are not heritable; germline edits change reproductive cells and pass to every descendant. The same molecular tool can do either; the moral weight is in which cells it touches.\nCRISPR-Cas9 — a programmable gene-editing system that uses a short guide RNA to direct a cutting enzyme (Cas9) to a specific DNA sequence, where it makes a break the cell then repairs, leaving the intended edit in place.\nProcreative beneficence — Savulescu’s principle that parents have a moral reason to select or engineer the child with the best expected life, applying consequentialist reasoning to both disease risk and ordinary traits.\nGiftedness (Sandel) — Sandel’s term for the parental disposition to accept a child as she comes, rather than as the product of design; he argues that engineering children corrodes unconditional love and social solidarity.\nMaking vs. growing (Habermas) — Habermas’s distinction between a child who comes into existence through nature’s contingency (and can own her own life) and one who is designed toward a parental plan (and cannot retroactively consent to being someone else’s project).\nNon-identity problem — Parfit’s puzzle: a person who exists because of a decision that seemed harmful cannot claim to be worse off than she would otherwise have been, because the alternative was that she would never exist at all.\nPolygenic embryo selection — an IVF add-on that sequences multiple embryos, calculates polygenic risk scores for disease or traits, and lets parents choose which embryo to implant; no editing is performed — only selection among what already exists.",
     "crumbs": [
       "Home",
       "6. Genomics & Enhancement",
@@ -5559,8 +5559,8 @@
     "objectID": "chapters/06b-genomics-enhancement.html#further-reading",
     "href": "chapters/06b-genomics-enhancement.html#further-reading",
     "title": "Lecture 6 — Genomics and Enhancement",
-    "section": "5.10 Further Reading",
-    "text": "5.10 Further Reading\n\nMichael Sandel, The Case Against Perfection: Ethics in the Age of Genetic Engineering (Harvard, 2007).\nJürgen Habermas, The Future of Human Nature (Polity, 2003).\nDaniel Moseley and Eric Juengst, “Human Enhancement,” Stanford Encyclopedia of Philosophy (Winter 2025).\nJulian Savulescu, “Procreative Beneficence: Why We Should Select the Best Children,” Bioethics 15 (2001).\nJames Tabery, Tyranny of the Gene (Knopf, 2023).",
+    "section": "4.10 Further Reading",
+    "text": "4.10 Further Reading\n\nMichael Sandel, The Case Against Perfection: Ethics in the Age of Genetic Engineering (Harvard, 2007).\nJürgen Habermas, The Future of Human Nature (Polity, 2003).\nDaniel Moseley and Eric Juengst, “Human Enhancement,” Stanford Encyclopedia of Philosophy (Winter 2025).\nJulian Savulescu, “Procreative Beneficence: Why We Should Select the Best Children,” Bioethics 15 (2001).\nJames Tabery, Tyranny of the Gene (Knopf, 2023).",
     "crumbs": [
       "Home",
       "6. Genomics & Enhancement",
@@ -5571,8 +5571,8 @@
     "objectID": "chapters/06b-genomics-enhancement.html#references",
     "href": "chapters/06b-genomics-enhancement.html#references",
     "title": "Lecture 6 — Genomics and Enhancement",
-    "section": "5.11 References",
-    "text": "5.11 References\n\n\nBoorse, Christopher. 1977. “Health as a Theoretical Concept.” Philosophy of Science 44 (4): 542–73. https://doi.org/10.1086/288768.\n\n\nFeinberg, Joel. 1980. “The Child’s Right to an Open Future.” In Whose Child? Children’s Rights, Parental Authority, and State Power, edited by William Aiken and Hugh LaFollette. Littlefield, Adams.\n\n\nGert, Bernard, Charles M. Culver, and K. Danner Clouser. 2006. Bioethics: A Systematic Approach. 2nd ed. Oxford University Press.\n\n\nHabermas, Jürgen. 2003. The Future of Human Nature. Polity Press.\n\n\nMoseley, Daniel, and Eric Juengst. 2025. Human Enhancement. The Stanford Encyclopedia of Philosophy (Winter 2025 Edition), Edward N. Zalta and Uri Nodelman (eds.). https://plato.stanford.edu/archives/win2025/entries/enhancement/.\n\n\nParfit, Derek. 1984. Reasons and Persons. Oxford University Press.\n\n\nSandel, Michael J. 2007. The Case Against Perfection: Ethics in the Age of Genetic Engineering. Belknap Press of Harvard University Press.\n\n\nSavulescu, Julian. 2001. “Procreative Beneficence: Why We Should Select the Best Children.” Bioethics 15 (5–6): 413–26. https://doi.org/10.1111/1467-8519.00251.",
+    "section": "4.11 References",
+    "text": "4.11 References\n\n\nBoorse, Christopher. 1977. “Health as a Theoretical Concept.” Philosophy of Science 44 (4): 542–73. https://doi.org/10.1086/288768.\n\n\nBowman, Elizabeth, David Coghill, Carsten Murawski, and Peter Bossaerts. 2023. “Not so Smart? ‘Smart’ Drugs Increase the Level but Decrease the Quality of Cognitive Effort.” Science Advances 9 (24): eadd4165. https://pmc.ncbi.nlm.nih.gov/articles/PMC10266726.\n\n\nBuchanan, Allen, Dan W. Brock, Norman Daniels, and Daniel Wikler. 2000. From Chance to Choice: Genetics and Justice. Cambridge University Press.\n\n\nChildren’s Hospital of Philadelphia. 2026. One-Year Anniversary of World’s First Personalized CRISPR Gene Therapy for Child with Rare Genetic Disease. https://www.chop.edu/news/one-year-anniversary-worlds-first-personalized-crispr-gene-therapy-child-rare-genetic-disease.\n\n\nDanielson, Melissa L. et al. 2024. “ADHD Prevalence Among U.S. Children and Adolescents in 2022: Diagnosis, Severity, Co-Occurring Disorders, and Treatment.” Journal of Clinical Child & Adolescent Psychology 53 (3): 343–60.\n\n\nGert, Bernard, Charles M. Culver, and K. Danner Clouser. 2006. Bioethics: A Systematic Approach. 2nd ed. Oxford University Press.\n\n\nGreely, Henry T. 2019. “CRISPR’d Babies: Human Germline Genome Editing in the ‘He Jiankui Affair’.” Journal of Law and the Biosciences 6 (1): 111–83. https://doi.org/10.1093/jlb/lsz010.\n\n\nHabermas, Jürgen. 2003. The Future of Human Nature. Polity Press.\n\n\nIrish Examiner. 2026. “Enhanced Games” Sees Just One World Record Broken as Three “Clean” Athletes Win. https://www.irishexaminer.com/news/arid-41851086.html.\n\n\nKaravani, Ehud et al. 2019. “Screening Human Embryos for Polygenic Traits Has Limited Utility.” Cell 179 (6): 1424–35. https://pmc.ncbi.nlm.nih.gov/articles/PMC6957074.\n\n\nMoseley, Daniel, and Eric Juengst. 2025. Human Enhancement. The Stanford Encyclopedia of Philosophy (Winter 2025 Edition), Edward N. Zalta and Uri Nodelman (eds.). https://plato.stanford.edu/archives/win2025/entries/enhancement/.\n\n\nNature Medicine. 2026. “A Binding Ban, and Its Limits: Japan Legislates on Heritable Human Genome Editing.” Nature Medicine. https://www.nature.com/articles/s41591-026-04641-x.\n\n\nNPR. 2026. Making Gene-Edited Babies Is Illegal. This Startup Says It May Be Time to Reconsider. https://www.wcbu.org/npr-news/2026-09-29/making-gene-edited-babies-is-illegal-this-startup-says-it-may-be-time-to-reconsider.\n\n\nParfit, Derek. 1984. Reasons and Persons. Oxford University Press.\n\n\nSandel, Michael J. 2007. The Case Against Perfection: Ethics in the Age of Genetic Engineering. Belknap Press of Harvard University Press.\n\n\nSavulescu, Julian. 2001. “Procreative Beneficence: Why We Should Select the Best Children.” Bioethics 15 (5–6): 413–26. https://doi.org/10.1111/1467-8519.00251.\n\n\nStein, Rob. 2026. These Companies Help Parents Try to Pick Their Babies’ Traits. Experts Are Wary. https://www.npr.org/2026/05/06/nx-s1-5704317/genetic-embryo-screening.\n\n\nStern, Alexandra Minna. 2002. “Making Better Babies: Public Health and Race Betterment in Indiana, 1920–1935.” American Journal of Public Health 92 (5): 742–52.\n\n\nUS Food and Drug Administration. 2023. FDA Approves First Gene Therapies to Treat Patients with Sickle Cell Disease.\n\n\nVertex Pharmaceuticals. 2026. Vertex Reports Third Quarter 2026 Financial Results. https://news.vrtx.com/news-releases/news-release-details/vertex-reports-third-quarter-2026-financial-results.\n\n\nXu, Guifeng, Lane Strathearn, Buyun Liu, Binrang Yang, and Wei Bao. 2018. “Twenty-Year Trends in Diagnosed Attention-Deficit/Hyperactivity Disorder Among US Children and Adolescents, 1997–2016.” JAMA Network Open 1 (4): e181471.",
     "crumbs": [
       "Home",
       "6. Genomics & Enhancement",
@@ -5878,7 +5878,7 @@
     "href": "chapters/06b-genomics-enhancement-slides.html#references",
     "title": "Lecture 6 — Genomics and Enhancement",
     "section": "References",
-    "text": "References\n\n\nBoorse, Christopher. 1977. “Health as a Theoretical Concept.” Philosophy of Science 44 (4): 542–73. https://doi.org/10.1086/288768.\n\n\nFeinberg, Joel. 1980. “The Child’s Right to an Open Future.” In Whose Child? Children’s Rights, Parental Authority, and State Power, edited by William Aiken and Hugh LaFollette. Littlefield, Adams.\n\n\nGert, Bernard, Charles M. Culver, and K. Danner Clouser. 2006. Bioethics: A Systematic Approach. 2nd ed. Oxford University Press.\n\n\nHabermas, Jürgen. 2003. The Future of Human Nature. Polity Press.\n\n\nMoseley, Daniel, and Eric Juengst. 2025. Human Enhancement. The Stanford Encyclopedia of Philosophy (Winter 2025 Edition), Edward N. Zalta and Uri Nodelman (eds.). https://plato.stanford.edu/archives/win2025/entries/enhancement/.\n\n\nParfit, Derek. 1984. Reasons and Persons. Oxford University Press.\n\n\nSavulescu, Julian. 2001. “Procreative Beneficence: Why We Should Select the Best Children.” Bioethics 15 (5–6): 413–26. https://doi.org/10.1111/1467-8519.00251."
+    "text": "References\n\n\nBoorse, Christopher. 1977. “Health as a Theoretical Concept.” Philosophy of Science 44 (4): 542–73. https://doi.org/10.1086/288768.\n\n\nBowman, Elizabeth, David Coghill, Carsten Murawski, and Peter Bossaerts. 2023. “Not so Smart? ‘Smart’ Drugs Increase the Level but Decrease the Quality of Cognitive Effort.” Science Advances 9 (24): eadd4165. https://pmc.ncbi.nlm.nih.gov/articles/PMC10266726.\n\n\nBuchanan, Allen, Dan W. Brock, Norman Daniels, and Daniel Wikler. 2000. From Chance to Choice: Genetics and Justice. Cambridge University Press.\n\n\nChildren’s Hospital of Philadelphia. 2026. One-Year Anniversary of World’s First Personalized CRISPR Gene Therapy for Child with Rare Genetic Disease. https://www.chop.edu/news/one-year-anniversary-worlds-first-personalized-crispr-gene-therapy-child-rare-genetic-disease.\n\n\nDanielson, Melissa L. et al. 2024. “ADHD Prevalence Among U.S. Children and Adolescents in 2022: Diagnosis, Severity, Co-Occurring Disorders, and Treatment.” Journal of Clinical Child & Adolescent Psychology 53 (3): 343–60.\n\n\nGert, Bernard, Charles M. Culver, and K. Danner Clouser. 2006. Bioethics: A Systematic Approach. 2nd ed. Oxford University Press.\n\n\nGreely, Henry T. 2019. “CRISPR’d Babies: Human Germline Genome Editing in the ‘He Jiankui Affair’.” Journal of Law and the Biosciences 6 (1): 111–83. https://doi.org/10.1093/jlb/lsz010.\n\n\nHabermas, Jürgen. 2003. The Future of Human Nature. Polity Press.\n\n\nIrish Examiner. 2026. “Enhanced Games” Sees Just One World Record Broken as Three “Clean” Athletes Win. https://www.irishexaminer.com/news/arid-41851086.html.\n\n\nKaravani, Ehud et al. 2019. “Screening Human Embryos for Polygenic Traits Has Limited Utility.” Cell 179 (6): 1424–35. https://pmc.ncbi.nlm.nih.gov/articles/PMC6957074.\n\n\nNature Medicine. 2026. “A Binding Ban, and Its Limits: Japan Legislates on Heritable Human Genome Editing.” Nature Medicine. https://www.nature.com/articles/s41591-026-04641-x.\n\n\nNPR. 2026. Making Gene-Edited Babies Is Illegal. This Startup Says It May Be Time to Reconsider. https://www.wcbu.org/npr-news/2026-09-29/making-gene-edited-babies-is-illegal-this-startup-says-it-may-be-time-to-reconsider.\n\n\nParfit, Derek. 1984. Reasons and Persons. Oxford University Press.\n\n\nSandel, Michael J. 2007. The Case Against Perfection: Ethics in the Age of Genetic Engineering. Belknap Press of Harvard University Press.\n\n\nSavulescu, Julian. 2001. “Procreative Beneficence: Why We Should Select the Best Children.” Bioethics 15 (5–6): 413–26. https://doi.org/10.1111/1467-8519.00251.\n\n\nStein, Rob. 2026. These Companies Help Parents Try to Pick Their Babies’ Traits. Experts Are Wary. https://www.npr.org/2026/05/06/nx-s1-5704317/genetic-embryo-screening.\n\n\nStern, Alexandra Minna. 2002. “Making Better Babies: Public Health and Race Betterment in Indiana, 1920–1935.” American Journal of Public Health 92 (5): 742–52.\n\n\nUS Food and Drug Administration. 2023. FDA Approves First Gene Therapies to Treat Patients with Sickle Cell Disease.\n\n\nVertex Pharmaceuticals. 2026. Vertex Reports Third Quarter 2026 Financial Results. https://news.vrtx.com/news-releases/news-release-details/vertex-reports-third-quarter-2026-financial-results.\n\n\nXu, Guifeng, Lane Strathearn, Buyun Liu, Binrang Yang, and Wei Bao. 2018. “Twenty-Year Trends in Diagnosed Attention-Deficit/Hyperactivity Disorder Among US Children and Adolescents, 1997–2016.” JAMA Network Open 1 (4): e181471."
   },
   {
     "objectID": "chapters/05b-reproductive-markets.html",
@@ -16978,14 +16978,14 @@
     "href": "chapters/07a-death-dying-slides.html#references",
     "title": "Lecture 7 — End-of-Life Care",
     "section": "References",
-    "text": "References\n\n\nAd Hoc Committee of the Harvard Medical School to Examine the Definition of Brain Death. 1968. “A Definition of Irreversible Coma.” JAMA 205 (6): 337–40. https://doi.org/10.1001/jama.1968.03140320031009.\n\n\nCowart, Dax, and Robert Burt. 1998. “Confronting Death: Who Chooses, Who Controls?” Hastings Center Report 28 (1): 14–24. https://doi.org/10.2307/3528337.\n\n\nDavis, John K. 2024. Advance Directives and Substitute Decision-Making. The Stanford Encyclopedia of Philosophy (Fall 2024 Edition), Edward N. Zalta and Uri Nodelman (eds.). https://plato.stanford.edu/archives/fall2024/entries/advance-directives/.\n\n\nDeGrazia, David. 2021. The Definition of Death. The Stanford Encyclopedia of Philosophy (Summer 2021 Edition), Edward N. Zalta (ed.). https://plato.stanford.edu/archives/sum2021/entries/death-definition/.\n\n\nNational Conference of Commissioners on Uniform State Laws. 1981. Uniform Determination of Death Act. Uniform Law Commission. https://www.uniformlaws.org/committees/community-home?CommunityKey=155faf5d-03c2-4027-99ba-ee4c99019d6c.\n\n\nPresident’s Commission for the Study of Ethical Problems in Medicine and Biomedical and Behavioral Research. 1981. Defining Death: Medical, Legal and Ethical Issues in the Determination of Death. U.S. Government Printing Office.\n\n\nQuill, Timothy E. 2005. “Terri Schiavo—a Tragedy Compounded.” New England Journal of Medicine 352 (16): 1630–33. https://doi.org/10.1056/NEJMp058062.\n\n\nSupreme Court of the United States. 1990. Cruzan v. Director, Missouri Department of Health, 497 u.s. 261. Supreme Court of the United States.\n\n\nThe Multi-Society Task Force on PVS. 1994. “Medical Aspects of the Persistent Vegetative State (First of Two Parts).” New England Journal of Medicine 330 (21): 1499–508. https://doi.org/10.1056/NEJM199405263302107.\n\n\nWatson, Katie. 2025. “Brain Death in Pregnancy—Abortion, Advance-Directive, or End-of-Life Law?” In New England Journal of Medicine, No. 4, vol. 393. https://doi.org/10.1056/NEJMP2507544."
+    "text": "References\n\n\nAd Hoc Committee of the Harvard Medical School to Examine the Definition of Brain Death. 1968. “A Definition of Irreversible Coma.” JAMA 205 (6): 337–40. https://doi.org/10.1001/jama.1968.03140320031009.\n\n\nAMA Journal of Ethics. 2001. Departed, Jan 11, 1983; at Peace, Dec 26, 1990. https://journalofethics.ama-assn.org/article/departed-jan-11-1983-peace-dec-26-1990/2001-07.\n\n\nBodien, Yelena G. et al. 2024. “Cognitive Motor Dissociation in Disorders of Consciousness.” New England Journal of Medicine 391: 598–608. https://doi.org/10.1056/NEJMoa2400645.\n\n\nFins, Joseph J. 2023. “The Complicated Legacy of Terry Wallis and His Brain Injury.” Issues in Science and Technology. https://issues.org/terry-wallis-brain-injury-neuroscience-care-fins/.\n\n\nLewis, Ariane, Gwendolyn Quinn, and Kimberly Mutcherson. 2025. “Ethical Controversies in the Adriana Smith Case in Georgia: Brain Death/Death by Neurologic Criteria in Pregnancy.” The American Journal of Bioethics, ahead of print. https://doi.org/10.1080/15265161.2025.2533359.\n\n\nNational Conference of Commissioners on Uniform State Laws. 1981. Uniform Determination of Death Act. Uniform Law Commission. https://www.uniformlaws.org/committees/community-home?CommunityKey=155faf5d-03c2-4027-99ba-ee4c99019d6c.\n\n\nNBC News. 2005. Schiavo Autopsy Shows Irreversible Brain Damage. https://www.nbcnews.com/id/8225637/ns/us_news/t/schiavo-autopsyshows-irreversiblebrain-damage/.\n\n\nNPR. 2018. Jahi McMath, Teen at Center of Medical and Religious Debate on Brain Death, Has Died. https://www.npr.org/2018/06/29/624641317.\n\n\nOffice of Minnesota Attorney General. 2025. Probate and Planning: Health Care Directives. https://www.ag.state.mn.us/consumer/handbooks/probate/CH6.asp.\n\n\nOffice of the Attorney General of Georgia. 2025. Response to State Senator Nabilah Islam Parkes Regarding the LIFE Act and Brain-Dead Pregnant Patients. Office of the Georgia Attorney General.\n\n\nQuill, Timothy E. 2005. “Terri Schiavo—a Tragedy Compounded.” New England Journal of Medicine 352 (16): 1630–33. https://doi.org/10.1056/NEJMp058062.\n\n\nShalowitz, David I., Elizabeth Garrett-Mayer, and David Wendler. 2006. “The Accuracy of Surrogate Decision Makers: A Systematic Review.” Archives of Internal Medicine 166 (5): 493–97.\n\n\nSupreme Court of the United States. 1990. Cruzan v. Director, Missouri Department of Health, 497 u.s. 261. Supreme Court of the United States.\n\n\nThe Multi-Society Task Force on PVS. 1994. “Medical Aspects of the Persistent Vegetative State (First of Two Parts).” New England Journal of Medicine 330 (21): 1499–508. https://doi.org/10.1056/NEJM199405263302107.\n\n\nYadav, Kuldeep N. et al. 2017. “Approximately One in Three US Adults Completes Any Type of Advance Directive for End-of-Life Care.” Health Affairs 36 (7): 1244–51."
   },
   {
     "objectID": "chapters/07a-death-dying.html",
     "href": "chapters/07a-death-dying.html",
     "title": "Lecture 7 — End-of-Life Care",
     "section": "",
-    "text": "In January 1983, 25-year-old Nancy Cruzan lost control of her car on an icy Missouri road and was thrown into a ditch. Paramedics restarted her heart, but her brain had gone too long without oxygen. She never woke up.\nYears later she still breathes on her own. Her eyes open. She has cycles of sleep and waking. But she never tracks a face, never responds, never shows a sign that anyone is home. Her parents say she would have hated living this way, and they ask the hospital to stop the feeding tube that keeps her alive.\nWrite or discuss:\n\nIs Nancy alive? Is she still there?\nShould her parents’ word be enough to stop the feeding tube?\nWho, exactly, should get to decide — and on what basis?\n\n\n\n\n\n\n\n\n\n\n\nNote\n\n\n\nNancy’s case hides two different questions that people constantly run together.\n\nIs the person gone? This is a clinical question — about brains, breathing, and consciousness.\nWho decides what happens next, and on what basis? This is a legal and ethical question — about consent, evidence, and family.\n\nA patient can be clearly gone with no decision left to make (she is simply dead), or fully present but unable to speak for herself, or — like Nancy — somewhere in between, where both questions are live at once. Today we take them one at a time.\n\n\n\n\n\n\nBy the end of Part A, you will be able to:\n\nDistinguish coma, persistent vegetative state, minimally conscious state, and locked-in syndrome by their clinical signs.\nExplain the whole-brain standard of death, where it came from (Harvard 1968), and how the law codified it.\nApply the two surrogate standards — substituted judgment and best interest — to a patient who cannot speak.\nTell a living will, a durable power of attorney, and a POLST apart: what each is, who fills it out, and when it takes effect.\nExplain why the Cruzan ruling drove the spread of advance directives.\nSay what made the Quinlan, Cruzan, and Schiavo cases different from one another.\n\n\n\n\n\nThe everyday words for this topic are loaded. “Vegetable,” “life support,” and “pulling the plug” all smuggle in judgments before the argument starts.\n\nWe will use the clinical terms — vegetative state, mechanical ventilation, withdrawing treatment — not because they are colder, but because they are more precise.\nPrecision matters here because the words decide real outcomes. Whether a body counts as a living patient or a dead body changes who may touch it, who may stop, and who may grieve.\n\nThe vocabulary is often where the ethics is hiding.",
+    "text": "Room 1. A woman lies in bed. Her eyes are open. She breathes on her own. She sleeps and wakes. In seven years, she has never once answered anyone.\nRoom 2. A woman lies in bed. A machine moves her chest up and down. Her skin is warm. Her heart is beating.\nOne of these women is alive. The other is legally dead.",
     "crumbs": [
       "Home",
       "7. End-of-Life Care",
@@ -17512,8 +17512,8 @@
     "objectID": "chapters/07a-death-dying.html#review-questions",
     "href": "chapters/07a-death-dying.html#review-questions",
     "title": "Lecture 7 — End-of-Life Care",
-    "section": "5.8 Review Questions",
-    "text": "5.8 Review Questions\n\n\nRecall\nName the two clauses of the Uniform Determination of Death Act, and explain how a vegetative state differs from whole-brain death.\n\n\nApply\nA patient with advanced dementia and no advance directive develops pneumonia. Her three children disagree about antibiotics. Which surrogate standard applies, and what would you need to know to use it?\n\n\nDebate\nShould states be allowed to require “clear and convincing evidence” of a patient’s wishes before a family may stop treatment, as Cruzan permits — or does that set the bar too high?",
+    "section": "4.9 Review Questions",
+    "text": "4.9 Review Questions\n\n\nRecall\nName the two clauses of the Uniform Determination of Death Act, and explain how a vegetative state differs from whole-brain death.\n\n\nApply\nA patient with advanced dementia and no advance directive develops pneumonia. Her three children disagree about antibiotics. Which surrogate standard applies, and what would you need to know to use it?\n\n\nDebate\nShould states be allowed to require “clear and convincing evidence” of a patient’s wishes before a family may stop treatment, as Cruzan permits — or does that set the bar too high?",
     "crumbs": [
       "Home",
       "7. End-of-Life Care",
@@ -17524,8 +17524,8 @@
     "objectID": "chapters/07a-death-dying.html#key-terms",
     "href": "chapters/07a-death-dying.html#key-terms",
     "title": "Lecture 7 — End-of-Life Care",
-    "section": "5.9 Key Terms",
-    "text": "5.9 Key Terms\n\nComa — deep unresponsiveness with no arousal and no awareness; usually temporary.\nVegetative state — arousal (eyes open, sleep-wake cycles) without awareness.\nMinimally conscious state — inconsistent but genuine signs of awareness.\nLocked-in syndrome — full awareness with near-total paralysis.\nWhole-brain death — irreversible loss of all brain function, including the brainstem; legally death.\nSurrogate — a stand-in decision-maker for a patient who lacks capacity.\nSubstituted judgment — deciding as this patient would have wanted.\nBest interest — deciding what is best for someone in the patient’s situation.\nAdvance directive — instructions made while competent for a time of incapacity.\nLiving will / Durable power of attorney / POLST — wishes / a named agent / a portable medical order.",
+    "section": "4.11 Key Terms",
+    "text": "4.11 Key Terms\n\nComa — deep unresponsiveness with no arousal and no awareness; usually temporary.\nVegetative state — arousal (eyes open, sleep-wake cycles) without awareness.\nMinimally conscious state — inconsistent but genuine signs of awareness.\nLocked-in syndrome — full awareness with near-total paralysis.\nWhole-brain death — irreversible loss of all brain function, including the brainstem; legally death.\nSurrogate — a stand-in decision-maker for a patient who lacks capacity.\nSubstituted judgment — deciding as this patient would have wanted.\nBest interest — deciding what is best for someone in the patient’s situation.\nAdvance directive — instructions made while competent for a time of incapacity.\nLiving will / Durable power of attorney / POLST — wishes / a named agent / a portable medical order.",
     "crumbs": [
       "Home",
       "7. End-of-Life Care",
@@ -17536,8 +17536,8 @@
     "objectID": "chapters/07a-death-dying.html#further-reading",
     "href": "chapters/07a-death-dying.html#further-reading",
     "title": "Lecture 7 — End-of-Life Care",
-    "section": "5.10 Further Reading",
-    "text": "5.10 Further Reading\n\nPresident’s Commission. Defining Death. U.S. Government Printing Office, 1981.\nCowart, Dax, and Robert Burt. “Confronting Death: Who Chooses, Who Controls?” (Cowart and Burt 1998)\nDeGrazia, David. “The Definition of Death.” Stanford Encyclopedia of Philosophy. (DeGrazia 2021)\nDavis, John K. “Advance Directives and Substitute Decision-Making.” Stanford Encyclopedia of Philosophy. (Davis 2024)",
+    "section": "4.12 Further Reading",
+    "text": "4.12 Further Reading\n\nPresident’s Commission. Defining Death. U.S. Government Printing Office, 1981.\nCowart, Dax, and Robert Burt. “Confronting Death: Who Chooses, Who Controls?” (Cowart and Burt 1998)\nDeGrazia, David. “The Definition of Death.” Stanford Encyclopedia of Philosophy. (DeGrazia 2021)\nDavis, John K. “Advance Directives and Substitute Decision-Making.” Stanford Encyclopedia of Philosophy. (Davis 2024)",
     "crumbs": [
       "Home",
       "7. End-of-Life Care",
@@ -17548,8 +17548,8 @@
     "objectID": "chapters/07a-death-dying.html#references",
     "href": "chapters/07a-death-dying.html#references",
     "title": "Lecture 7 — End-of-Life Care",
-    "section": "5.11 References",
-    "text": "5.11 References\n\n\nAd Hoc Committee of the Harvard Medical School to Examine the Definition of Brain Death. 1968. “A Definition of Irreversible Coma.” JAMA 205 (6): 337–40. https://doi.org/10.1001/jama.1968.03140320031009.\n\n\nCowart, Dax, and Robert Burt. 1998. “Confronting Death: Who Chooses, Who Controls?” Hastings Center Report 28 (1): 14–24. https://doi.org/10.2307/3528337.\n\n\nDavis, John K. 2024. Advance Directives and Substitute Decision-Making. The Stanford Encyclopedia of Philosophy (Fall 2024 Edition), Edward N. Zalta and Uri Nodelman (eds.). https://plato.stanford.edu/archives/fall2024/entries/advance-directives/.\n\n\nDeGrazia, David. 2021. The Definition of Death. The Stanford Encyclopedia of Philosophy (Summer 2021 Edition), Edward N. Zalta (ed.). https://plato.stanford.edu/archives/sum2021/entries/death-definition/.\n\n\nNational Conference of Commissioners on Uniform State Laws. 1981. Uniform Determination of Death Act. Uniform Law Commission. https://www.uniformlaws.org/committees/community-home?CommunityKey=155faf5d-03c2-4027-99ba-ee4c99019d6c.\n\n\nPresident’s Commission for the Study of Ethical Problems in Medicine and Biomedical and Behavioral Research. 1981. Defining Death: Medical, Legal and Ethical Issues in the Determination of Death. U.S. Government Printing Office.\n\n\nQuill, Timothy E. 2005. “Terri Schiavo—a Tragedy Compounded.” New England Journal of Medicine 352 (16): 1630–33. https://doi.org/10.1056/NEJMp058062.\n\n\nSupreme Court of the United States. 1990. Cruzan v. Director, Missouri Department of Health, 497 u.s. 261. Supreme Court of the United States.\n\n\nThe Multi-Society Task Force on PVS. 1994. “Medical Aspects of the Persistent Vegetative State (First of Two Parts).” New England Journal of Medicine 330 (21): 1499–508. https://doi.org/10.1056/NEJM199405263302107.\n\n\nWatson, Katie. 2025. “Brain Death in Pregnancy—Abortion, Advance-Directive, or End-of-Life Law?” In New England Journal of Medicine, No. 4, vol. 393. https://doi.org/10.1056/NEJMP2507544.",
+    "section": "4.13 References",
+    "text": "4.13 References\n\n\nAd Hoc Committee of the Harvard Medical School to Examine the Definition of Brain Death. 1968. “A Definition of Irreversible Coma.” JAMA 205 (6): 337–40. https://doi.org/10.1001/jama.1968.03140320031009.\n\n\nAMA Journal of Ethics. 2001. Departed, Jan 11, 1983; at Peace, Dec 26, 1990. https://journalofethics.ama-assn.org/article/departed-jan-11-1983-peace-dec-26-1990/2001-07.\n\n\nBodien, Yelena G. et al. 2024. “Cognitive Motor Dissociation in Disorders of Consciousness.” New England Journal of Medicine 391: 598–608. https://doi.org/10.1056/NEJMoa2400645.\n\n\nCowart, Dax, and Robert Burt. 1998. “Confronting Death: Who Chooses, Who Controls?” Hastings Center Report 28 (1): 14–24. https://doi.org/10.2307/3528337.\n\n\nDavis, John K. 2024. Advance Directives and Substitute Decision-Making. The Stanford Encyclopedia of Philosophy (Fall 2024 Edition), Edward N. Zalta and Uri Nodelman (eds.). https://plato.stanford.edu/archives/fall2024/entries/advance-directives/.\n\n\nDeGrazia, David. 2021. The Definition of Death. The Stanford Encyclopedia of Philosophy (Summer 2021 Edition), Edward N. Zalta (ed.). https://plato.stanford.edu/archives/sum2021/entries/death-definition/.\n\n\nFins, Joseph J. 2023. “The Complicated Legacy of Terry Wallis and His Brain Injury.” Issues in Science and Technology. https://issues.org/terry-wallis-brain-injury-neuroscience-care-fins/.\n\n\nLewis, Ariane, Gwendolyn Quinn, and Kimberly Mutcherson. 2025. “Ethical Controversies in the Adriana Smith Case in Georgia: Brain Death/Death by Neurologic Criteria in Pregnancy.” The American Journal of Bioethics, ahead of print. https://doi.org/10.1080/15265161.2025.2533359.\n\n\nNational Conference of Commissioners on Uniform State Laws. 1981. Uniform Determination of Death Act. Uniform Law Commission. https://www.uniformlaws.org/committees/community-home?CommunityKey=155faf5d-03c2-4027-99ba-ee4c99019d6c.\n\n\nNBC News. 2005. Schiavo Autopsy Shows Irreversible Brain Damage. https://www.nbcnews.com/id/8225637/ns/us_news/t/schiavo-autopsyshows-irreversiblebrain-damage/.\n\n\nNPR. 2018. Jahi McMath, Teen at Center of Medical and Religious Debate on Brain Death, Has Died. https://www.npr.org/2018/06/29/624641317.\n\n\nOffice of Minnesota Attorney General. 2025. Probate and Planning: Health Care Directives. https://www.ag.state.mn.us/consumer/handbooks/probate/CH6.asp.\n\n\nOffice of the Attorney General of Georgia. 2025. Response to State Senator Nabilah Islam Parkes Regarding the LIFE Act and Brain-Dead Pregnant Patients. Office of the Georgia Attorney General.\n\n\nQuill, Timothy E. 2005. “Terri Schiavo—a Tragedy Compounded.” New England Journal of Medicine 352 (16): 1630–33. https://doi.org/10.1056/NEJMp058062.\n\n\nShalowitz, David I., Elizabeth Garrett-Mayer, and David Wendler. 2006. “The Accuracy of Surrogate Decision Makers: A Systematic Review.” Archives of Internal Medicine 166 (5): 493–97.\n\n\nSupreme Court of the United States. 1990. Cruzan v. Director, Missouri Department of Health, 497 u.s. 261. Supreme Court of the United States.\n\n\nThe Multi-Society Task Force on PVS. 1994. “Medical Aspects of the Persistent Vegetative State (First of Two Parts).” New England Journal of Medicine 330 (21): 1499–508. https://doi.org/10.1056/NEJM199405263302107.\n\n\nYadav, Kuldeep N. et al. 2017. “Approximately One in Three US Adults Completes Any Type of Advance Directive for End-of-Life Care.” Health Affairs 36 (7): 1244–51.",
     "crumbs": [
       "Home",
       "7. End-of-Life Care",
@@ -30406,5 +30406,1150 @@
     "title": "Lecture 6 — Genomics and Enhancement",
     "section": "Wrapping Up Part A",
     "text": "Wrapping Up Part A\n\n\nGenes matter, but they work together with the world around you. Watch out for “the gene for…”\nThe tools were built mostly from people of European ancestry, so they work best for them.\nBefore you test, ask: what could I do with the answer? For a child, ask if it can wait.\nYour DNA is also your family’s. The law protects some of it, some of the time.\n\n\nSo: do you spit in the tube? Next time we stop reading genes and start changing them.\n\nThe DNA kit is an AI-generated illustration."
+  },
+  {
+    "objectID": "chapters/06b-genomics-enhancement.html#six-embryos",
+    "href": "chapters/06b-genomics-enhancement.html#six-embryos",
+    "title": "Lecture 6 — Genomics and Enhancement",
+    "section": "",
+    "text": "You and your partner are doing IVF. You have six healthy embryos, and you can use one now.\nA company offers to read all their DNA. For a few thousand dollars, you’d get a chart that ranks the six by:\n\nrisk of diabetes\nlikely height\npredicted IQ\n\nIt’s legal, and real couples in the US are doing it.",
+    "crumbs": [
+      "Home",
+      "6. Genomics & Enhancement",
+      "Part B — Engineering Persons"
+    ]
+  },
+  {
+    "objectID": "chapters/06b-genomics-enhancement.html#do-you-look",
+    "href": "chapters/06b-genomics-enhancement.html#do-you-look",
+    "title": "Lecture 6 — Genomics and Enhancement",
+    "section": "Do You Look?",
+    "text": "Do You Look?\n\nThe chart is in a sealed envelope.\n\nDo you open it? Which line would you read first, and is there one you’d skip?\nSuppose you don’t open it, and your child gets diabetes at 30. Did you do something wrong?",
+    "crumbs": [
+      "Home",
+      "6. Genomics & Enhancement",
+      "Part B — Engineering Persons"
+    ]
+  },
+  {
+    "objectID": "chapters/06b-genomics-enhancement.html#todays-question",
+    "href": "chapters/06b-genomics-enhancement.html#todays-question",
+    "title": "Lecture 6 — Genomics and Enhancement",
+    "section": "Today’s Question",
+    "text": "Today’s Question\nWhen does healing people turn into improving them, and should we stop there?\n\nBy the end of Part B, you will be able to:\n\nExplain why it’s so hard to draw a line between treating and enhancing\nTell apart a change to one person and a change that gets passed down\nCompare three views on choosing a child’s traits\nSay who, if anyone, is wronged when a child is “designed”\n\n\n\n\n\n\n\n\nWe’ll talk about height, ADHD, and sickle-cell disease as if someone in the room lives with them. Someone probably does.",
+    "crumbs": [
+      "Home",
+      "6. Genomics & Enhancement",
+      "Part B — Engineering Persons"
+    ]
+  },
+  {
+    "objectID": "chapters/06b-genomics-enhancement.html#two-words",
+    "href": "chapters/06b-genomics-enhancement.html#two-words",
+    "title": "Lecture 6 — Genomics and Enhancement",
+    "section": "1.1 Two Words",
+    "text": "1.1 Two Words\n\n\nTreatment Helps you get back to health, or stay there. Insulin. A cast. A vaccine.\n\n\nEnhancement Goes past what health needs. Being taller, sharper, or stronger than you’d otherwise be.\n\n\nThe word matters. Insurance usually pays for treatment. Doctors owe you treatment.\nSo who gets to say which is which?",
+    "crumbs": [
+      "Home",
+      "6. Genomics & Enhancement",
+      "Part B — Engineering Persons"
+    ]
+  },
+  {
+    "objectID": "chapters/06b-genomics-enhancement.html#two-short-boys",
+    "href": "chapters/06b-genomics-enhancement.html#two-short-boys",
+    "title": "Lecture 6 — Genomics and Enhancement",
+    "section": "1.2 Two Short Boys",
+    "text": "1.2 Two Short Boys\n\n\n\n\n\nBoth are 11. Shots of growth hormone could make either boy a bit taller (Buchanan et al. 2000).\n\nThis pair comes from a well-known thought experiment. In 2003 the FDA approved growth hormone for healthy children who are very short for no known reason, so real doctors now face Billy’s case.",
+    "crumbs": [
+      "Home",
+      "6. Genomics & Enhancement",
+      "Part B — Engineering Persons"
+    ]
+  },
+  {
+    "objectID": "chapters/06b-genomics-enhancement.html#who-gets-the-shots",
+    "href": "chapters/06b-genomics-enhancement.html#who-gets-the-shots",
+    "title": "Lecture 6 — Genomics and Enhancement",
+    "section": "1.3 Who Gets the Shots?",
+    "text": "1.3 Who Gets the Shots?\n\nA shot every day, for years. Tens of thousands of dollars a year.\n\nShould insurance pay for Johnny? For Billy? They’ll be teased the same amount.\nIs being short a health problem, or do we have a problem with short people? Where have you seen that?",
+    "crumbs": [
+      "Home",
+      "6. Genomics & Enhancement",
+      "Part B — Engineering Persons"
+    ]
+  },
+  {
+    "objectID": "chapters/06b-genomics-enhancement.html#three-ways-to-draw-the-line",
+    "href": "chapters/06b-genomics-enhancement.html#three-ways-to-draw-the-line",
+    "title": "Lecture 6 — Genomics and Enhancement",
+    "section": "1.4 Three Ways to Draw the Line",
+    "text": "1.4 Three Ways to Draw the Line\n\n\n\n\n\n\n\nThe idea\nThe trouble\n\n\n\n\nAsk the doctors. Treatment is whatever medicine agrees to do.\nMedicine keeps agreeing to do more.\n\n\nAsk what’s normal. Treatment gets you back to what’s typical for people your age.\nA vaccine makes you better than typical.\n\n\nAsk if there’s a disease. No disease, no treatment.\nWe keep adding to the list of diseases.\n\n\n\nEach one helps. None of them works every time (Boorse 1977; Gert et al. 2006).\n\nPhilosophers call these the professional-domain account, the normal-function account (Christopher Boorse and Norman Daniels), and the disease-based account (Bernard Gert, Charles Culver, and K. Danner Clouser).",
+    "crumbs": [
+      "Home",
+      "6. Genomics & Enhancement",
+      "Part B — Engineering Persons"
+    ]
+  },
+  {
+    "objectID": "chapters/06b-genomics-enhancement.html#the-stretchy-list",
+    "href": "chapters/06b-genomics-enhancement.html#the-stretchy-list",
+    "title": "Lecture 6 — Genomics and Enhancement",
+    "section": "1.5 The Stretchy List",
+    "text": "1.5 The Stretchy List\nIn the late 1990s, about 6% of US children had ever been told they have ADHD. By 2022, it was about 11% (Xu et al. 2018; Danielson et al. 2024).\nTwo things can be true at once:\n\nDoctors are finding kids they used to miss, girls above all. That’s good.\nWhen there’s a pill for something, more people start to look like they have it.\n\nThe second one has a name: nosological elasticity. The list of diseases stretches to fit the treatments we want.\n\nThe two numbers come from two different national surveys of parents, so treat the size of the jump as approximate.",
+    "crumbs": [
+      "Home",
+      "6. Genomics & Enhancement",
+      "Part B — Engineering Persons"
+    ]
+  },
+  {
+    "objectID": "chapters/06b-genomics-enhancement.html#do-study-pills-work",
+    "href": "chapters/06b-genomics-enhancement.html#do-study-pills-work",
+    "title": "Lecture 6 — Genomics and Enhancement",
+    "section": "1.6 Do Study Pills Work?",
+    "text": "1.6 Do Study Pills Work?\nAbout 40 healthy adults were given hard puzzles. Some days they took a “smart drug,” such as Ritalin. Other days they took a fake pill (Bowman et al. 2023).\nOn the drugs, they:\n\ntried harder, and took longer\ndid no better overall\noften did worse if they’d been good at it to begin with\n\nIf you have ADHD, these medicines can really help. If you don’t, they may mostly make you feel smart.\n\nThe drugs were methylphenidate (Ritalin), modafinil, and dextroamphetamine. It is one small study with one kind of puzzle. Taking someone else’s prescription stimulant is also illegal, and it can cause sleep loss, a racing heart, and dependence.",
+    "crumbs": [
+      "Home",
+      "6. Genomics & Enhancement",
+      "Part B — Engineering Persons"
+    ]
+  },
+  {
+    "objectID": "chapters/06b-genomics-enhancement.html#just-one-pill",
+    "href": "chapters/06b-genomics-enhancement.html#just-one-pill",
+    "title": "Lecture 6 — Genomics and Enhancement",
+    "section": "1.7 Just One Pill",
+    "text": "1.7 Just One Pill\n\nIt’s the night before the nursing boards. Your roommate is shaking. She asks for one of your Adderall. “Everyone does it.”\n\nWhat do you say to her? What if you’d had three coffees yourself?\nSuppose the pill worked, and was safe. Would it be cheating? Would you want your own nurse to take it?",
+    "crumbs": [
+      "Home",
+      "6. Genomics & Enhancement",
+      "Part B — Engineering Persons"
+    ]
+  },
+  {
+    "objectID": "chapters/06b-genomics-enhancement.html#crispr-in-four-steps",
+    "href": "chapters/06b-genomics-enhancement.html#crispr-in-four-steps",
+    "title": "Lecture 6 — Genomics and Enhancement",
+    "section": "2.1 CRISPR in Four Steps",
+    "text": "2.1 CRISPR in Four Steps\n\n\n1. Write Scientists make a short “guide” that matches one spot in the DNA.\n\n\n2. Find The guide leads a protein, Cas9, to that spot.\n\n\n3. Cut Cas9 cuts the DNA there.\n\n\n4. Repair The cell fixes the cut, and the change stays.\n\n\nCRISPR-Cas9 is close to “find and replace” for DNA. Sometimes it also changes a spot it shouldn’t.",
+    "crumbs": [
+      "Home",
+      "6. Genomics & Enhancement",
+      "Part B — Engineering Persons"
+    ]
+  },
+  {
+    "objectID": "chapters/06b-genomics-enhancement.html#a-medicine-for-one-baby",
+    "href": "chapters/06b-genomics-enhancement.html#a-medicine-for-one-baby",
+    "title": "Lecture 6 — Genomics and Enhancement",
+    "section": "2.2 A Medicine for One Baby",
+    "text": "2.2 A Medicine for One Baby\nKJ Muldoon was born in 2024 with a rare gene problem. His body couldn’t clear ammonia, a poison that can destroy the brain. About half of babies with it die.\nDoctors in Philadelphia built a gene-editing medicine for his exact mutation. It took about six months. He got the first dose in February 2025.\nA year later, he was walking and talking (Children’s Hospital of Philadelphia 2026).\nIt was made for one child, and it probably won’t work for anyone else. How do we do this for the next baby?\n\nKJ has severe CPS1 deficiency. His treatment used base editing, a newer form of CRISPR that swaps one DNA letter without cutting through both strands. He isn’t necessarily cured, and doctors will follow him for years. In February 2026 the FDA proposed rules for approving custom treatments like his.",
+    "crumbs": [
+      "Home",
+      "6. Genomics & Enhancement",
+      "Part B — Engineering Persons"
+    ]
+  },
+  {
+    "objectID": "chapters/06b-genomics-enhancement.html#a-cure-for-a-few",
+    "href": "chapters/06b-genomics-enhancement.html#a-cure-for-a-few",
+    "title": "Lecture 6 — Genomics and Enhancement",
+    "section": "2.3 A Cure, for a Few",
+    "text": "2.3 A Cure, for a Few\nCasgevy was the first CRISPR medicine sold in the US (December 2023). It treats sickle-cell disease, which causes terrible pain and mostly affects Black Americans. In the main study, 29 of 31 people went a year without a severe pain crisis (US Food and Drug Administration 2023).\n\n\n\n\n\nIt costs about $2.2 million, and it means strong chemo and weeks in the hospital.\n\nThe 200 or so treatments (Vertex Pharmaceuticals 2026) are worldwide, and they include people with a second blood disease, so the true share of Americans with sickle cell is even smaller. Not everyone needs or could safely have it. The chemotherapy can also leave people unable to have children. Since 2025, 33 states have joined a federal plan that ties what Medicaid pays to whether the treatment works.",
+    "crumbs": [
+      "Home",
+      "6. Genomics & Enhancement",
+      "Part B — Engineering Persons"
+    ]
+  },
+  {
+    "objectID": "chapters/06b-genomics-enhancement.html#one-person-or-a-whole-family-line",
+    "href": "chapters/06b-genomics-enhancement.html#one-person-or-a-whole-family-line",
+    "title": "Lecture 6 — Genomics and Enhancement",
+    "section": "2.4 One Person, or a Whole Family Line",
+    "text": "2.4 One Person, or a Whole Family Line\n\n\n\n\n\nKJ and Casgevy are somatic. Editing an embryo, an egg, or sperm is germline.",
+    "crumbs": [
+      "Home",
+      "6. Genomics & Enhancement",
+      "Part B — Engineering Persons"
+    ]
+  },
+  {
+    "objectID": "chapters/06b-genomics-enhancement.html#the-man-who-did-it-anyway",
+    "href": "chapters/06b-genomics-enhancement.html#the-man-who-did-it-anyway",
+    "title": "Lecture 6 — Genomics and Enhancement",
+    "section": "2.5 The Man Who Did It Anyway",
+    "text": "2.5 The Man Who Did It Anyway\nIn 2018, a Chinese scientist, He Jiankui, said that he had edited human embryos. Twin girls had already been born.\n\nHe tried to block the gene CCR5, so that they couldn’t catch HIV.\nThey didn’t need it. There were already safe ways to keep them from getting HIV.\nThe consent form told the parents that it was an “AIDS vaccine” project (Greely 2019).\n\nHe went to prison for three years. Now he’s out, and he wants to edit embryos again. (See the full case.)",
+    "crumbs": [
+      "Home",
+      "6. Genomics & Enhancement",
+      "Part B — Engineering Persons"
+    ]
+  },
+  {
+    "objectID": "chapters/06b-genomics-enhancement.html#will-the-line-hold",
+    "href": "chapters/06b-genomics-enhancement.html#will-the-line-hold",
+    "title": "Lecture 6 — Genomics and Enhancement",
+    "section": "2.6 Will the Line Hold?",
+    "text": "2.6 Will the Line Hold?\nAround 70 countries ban making a baby from an edited embryo. Japan passed its own ban, with penalties, in July 2026 (Nature Medicine 2026).\nIn the US, a rule from Congress stops the FDA from even looking at a request to try it.\nBut some US startups want that to change. They say that it could wipe out terrible diseases, one family at a time (NPR 2026).\nCritics answer that most of those families already have a safer choice: test the embryos, and use one without the disease.",
+    "crumbs": [
+      "Home",
+      "6. Genomics & Enhancement",
+      "Part B — Engineering Persons"
+    ]
+  },
+  {
+    "objectID": "chapters/06b-genomics-enhancement.html#one-letter",
+    "href": "chapters/06b-genomics-enhancement.html#one-letter",
+    "title": "Lecture 6 — Genomics and Enhancement",
+    "section": "2.7 One Letter",
+    "text": "2.7 One Letter\n\nYou carry the gene for Huntington’s, the disease from last time. Suppose that one safe edit to an embryo would end it in your family forever.\n\nDo you do it? Who else should have a say?\nYour great-grandchildren can’t agree to this. But we make choices for them all the time. Is this one different?",
+    "crumbs": [
+      "Home",
+      "6. Genomics & Enhancement",
+      "Part B — Engineering Persons"
+    ]
+  },
+  {
+    "objectID": "chapters/06b-genomics-enhancement.html#no-editing-just-picking",
+    "href": "chapters/06b-genomics-enhancement.html#no-editing-just-picking",
+    "title": "Lecture 6 — Genomics and Enhancement",
+    "section": "3.1 No Editing, Just Picking",
+    "text": "3.1 No Editing, Just Picking\n\n\n1. IVF Make several embryos.\n\n\n2. Read Take a few cells from each. Read the DNA.\n\n\n3. Score Add up thousands of tiny risks for each one.\n\n\n4. Rank The parents pick from the list.\n\n\nThis is polygenic embryo selection. Clinics have long tested for diseases caused by one gene.\nNow US companies sell scores for heart disease, height, and IQ (Stein 2026). No federal law stops them.",
+    "crumbs": [
+      "Home",
+      "6. Genomics & Enhancement",
+      "Part B — Engineering Persons"
+    ]
+  },
+  {
+    "objectID": "chapters/06b-genomics-enhancement.html#what-youd-really-get",
+    "href": "chapters/06b-genomics-enhancement.html#what-youd-really-get",
+    "title": "Lecture 6 — Genomics and Enhancement",
+    "section": "3.2 What You’d Really Get",
+    "text": "3.2 What You’d Really Get\n\n\n\n\n\nThat’s a careful 2019 estimate (Karavani et al. 2019). One company now claims up to 9 points. It hasn’t had time to check: those children are babies.\n\nThe estimate assumes ten embryos to choose from; with fewer, the gain shrinks. The study also looked at 28 real families with many grown children. The child whose DNA predicted the greatest height was actually the tallest in only 7 of them. Today’s scores explain roughly 10–15% of the differences in IQ between people, and less for people without European ancestry.",
+    "crumbs": [
+      "Home",
+      "6. Genomics & Enhancement",
+      "Part B — Engineering Persons"
+    ]
+  },
+  {
+    "objectID": "chapters/06b-genomics-enhancement.html#you-should-pick-the-best",
+    "href": "chapters/06b-genomics-enhancement.html#you-should-pick-the-best",
+    "title": "Lecture 6 — Genomics and Enhancement",
+    "section": "3.3 You Should Pick the Best",
+    "text": "3.3 You Should Pick the Best\n\n\nBased on Julian Savulescu, “Procreative Beneficence” (2001)\n\n\nParents should want their child to have a good life.\nIf you can choose, it makes sense to choose the child likely to have the best life.\nSome traits, not just diseases, can make a life go better.\nSo parents have a good reason to pick for those traits, too.\n\n\nHe calls this procreative beneficence. He’d let parents decide, but he thinks they’d be making a mistake not to look.",
+    "crumbs": [
+      "Home",
+      "6. Genomics & Enhancement",
+      "Part B — Engineering Persons"
+    ]
+  },
+  {
+    "objectID": "chapters/06b-genomics-enhancement.html#a-child-is-a-gift",
+    "href": "chapters/06b-genomics-enhancement.html#a-child-is-a-gift",
+    "title": "Lecture 6 — Genomics and Enhancement",
+    "section": "3.4 A Child Is a Gift",
+    "text": "3.4 A Child Is a Gift\nMichael Sandel isn’t mainly worried about the child. He’s worried about the parents (Sandel 2007).\nTo love a child as a gift is to take the one you get. You help them grow, but you don’t place an order.\nIf you picked your son for his brains, what happens when he hates school? You might start to ask if you got what you paid for.\nThere’s a wider worry. If talent is luck, we owe something to people with less of it. If talent is bought, we might stop feeling that way.",
+    "crumbs": [
+      "Home",
+      "6. Genomics & Enhancement",
+      "Part B — Engineering Persons"
+    ]
+  },
+  {
+    "objectID": "chapters/06b-genomics-enhancement.html#made-or-grown",
+    "href": "chapters/06b-genomics-enhancement.html#made-or-grown",
+    "title": "Lecture 6 — Genomics and Enhancement",
+    "section": "3.5 Made, or Grown?",
+    "text": "3.5 Made, or Grown?\nJürgen Habermas worries about the child once she has grown up (Habermas 2003).\nYou can argue with your parents. You can quit the piano. You can move to Alaska.\nBut you can’t talk back to a choice that was built into your body before you were born. Someone else wrote the first page of your story.\nHe says that a person should be able to feel that she grew, and wasn’t made.\nWhat would Savulescu say? Nobody chooses their genes. Why is luck better?",
+    "crumbs": [
+      "Home",
+      "6. Genomics & Enhancement",
+      "Part B — Engineering Persons"
+    ]
+  },
+  {
+    "objectID": "chapters/06b-genomics-enhancement.html#pushy-parents",
+    "href": "chapters/06b-genomics-enhancement.html#pushy-parents",
+    "title": "Lecture 6 — Genomics and Enhancement",
+    "section": "3.6 Pushy Parents",
+    "text": "3.6 Pushy Parents\n\nTutors. Travel hockey. Piano at age four. Private school.\n\nWhat did the adults in your life push you to do? Are you glad now?\nIs choosing a child’s genes just more of the same, or is it different? What makes it different?",
+    "crumbs": [
+      "Home",
+      "6. Genomics & Enhancement",
+      "Part B — Engineering Persons"
+    ]
+  },
+  {
+    "objectID": "chapters/06b-genomics-enhancement.html#the-girl-who-waits",
+    "href": "chapters/06b-genomics-enhancement.html#the-girl-who-waits",
+    "title": "Lecture 6 — Genomics and Enhancement",
+    "section": "4.1 The Girl Who Waits",
+    "text": "4.1 The Girl Who Waits\nA 14-year-old wants to have a baby now. If she waits until she’s 25, she can give a child a much better life.\nMost of us would say, “Wait. It’s better for your child.”\nBut is it? If she waits, it’ll be a different egg, and a different child. The first child doesn’t get a better life. He never exists at all.\nSo if she has him now, and he’s glad to be alive, who did she wrong?\nThis is Derek Parfit’s non-identity problem (Parfit 1984). It shows up any time that our choice decides who gets born.",
+    "crumbs": [
+      "Home",
+      "6. Genomics & Enhancement",
+      "Part B — Engineering Persons"
+    ]
+  },
+  {
+    "objectID": "chapters/06b-genomics-enhancement.html#so-whats-wrong-with-it",
+    "href": "chapters/06b-genomics-enhancement.html#so-whats-wrong-with-it",
+    "title": "Lecture 6 — Genomics and Enhancement",
+    "section": "4.2 So What’s Wrong with It?",
+    "text": "4.2 So What’s Wrong with It?\nWithout He Jiankui’s experiment, his twins might never have been born. Can they say that he hurt them?\nMaybe the wrong isn’t about being worse off. Maybe it’s about how they were treated.\n\nFeinberg: choices that should have been theirs were made for them. (That’s the open future again.)\nHabermas: they were made to fit someone else’s plan.\nResearch ethics: he used children to test an idea, and he misled their parents.\n\nYou can treat someone wrongly even if they’re glad to be here.\n\nNot everyone agrees that the puzzle fits editing. If the same embryo would have been used either way, then the edit happened to someone who would have existed anyway, and she could be harmed by it. The puzzle fits picking an embryo much more cleanly.",
+    "crumbs": [
+      "Home",
+      "6. Genomics & Enhancement",
+      "Part B — Engineering Persons"
+    ]
+  },
+  {
+    "objectID": "chapters/06b-genomics-enhancement.html#if-everyone-does-it",
+    "href": "chapters/06b-genomics-enhancement.html#if-everyone-does-it",
+    "title": "Lecture 6 — Genomics and Enhancement",
+    "section": "4.3 If Everyone Does It",
+    "text": "4.3 If Everyone Does It\nAt the first Enhanced Games, held in Las Vegas in May 2026, performance drugs were allowed. Only one athlete beat a world record. Three of the winners said that they’d taken nothing (Irish Examiner 2026).\nBut suppose a boost did work, and everybody took it. You’d be right back where you started, only now you have to take it.\nIt’s like a concert. One person stands up to see better. Then everyone has to stand, and nobody sees any better.\nBeing healthy isn’t like that. Your good health doesn’t make mine worth less.",
+    "crumbs": [
+      "Home",
+      "6. Genomics & Enhancement",
+      "Part B — Engineering Persons"
+    ]
+  },
+  {
+    "objectID": "chapters/06b-genomics-enhancement.html#better-babies",
+    "href": "chapters/06b-genomics-enhancement.html#better-babies",
+    "title": "Lecture 6 — Genomics and Enhancement",
+    "section": "4.4 “Better Babies”",
+    "text": "4.4 “Better Babies”\nIn the 1910s and ’20s, state fairs held Better Babies contests. Judges measured babies and filled in scorecards, much as they did for the livestock (Stern 2002).\nIt looked like harmless fun. It also taught people that some babies were worth more than others. The same movement, eugenics, pushed for the forced sterilizations that we met in Lecture 2.\nToday, no government is ordering anyone to do this. Parents choose, one at a time.\nDoes that fix the problem? Or can millions of free choices add up to the same message?",
+    "crumbs": [
+      "Home",
+      "6. Genomics & Enhancement",
+      "Part B — Engineering Persons"
+    ]
+  },
+  {
+    "objectID": "chapters/06b-genomics-enhancement.html#wheres-your-line",
+    "href": "chapters/06b-genomics-enhancement.html#wheres-your-line",
+    "title": "Lecture 6 — Genomics and Enhancement",
+    "section": "4.5 Where’s Your Line?",
+    "text": "4.5 Where’s Your Line?\n\nGlasses. Braces. A vaccine. Growth shots for Billy. A study pill. Picking an embryo for less diabetes. Picking for IQ. Editing an embryo.\n\nPut these in order, from “of course” to “never.” Where does your line go?\nCompare with someone near you. Find the first one that you disagree on. Why that one?",
+    "crumbs": [
+      "Home",
+      "6. Genomics & Enhancement",
+      "Part B — Engineering Persons"
+    ]
+  },
+  {
+    "objectID": "chapters/06b-genomics-enhancement.html#wrapping-up-part-b",
+    "href": "chapters/06b-genomics-enhancement.html#wrapping-up-part-b",
+    "title": "Lecture 6 — Genomics and Enhancement",
+    "section": "4.6 Wrapping Up Part B",
+    "text": "4.6 Wrapping Up Part B\n\n\nThe line between treating and enhancing matters, but nobody has drawn it well.\nChanging one patient is very different from changing a family line.\nEmbryo scores promise a lot and deliver a little, so far.\nThe deepest worries may not be about harm. They’re about how parents see children, and how we see each other.\n\n\nSo: do you open the envelope? Next time we go from the start of life to the end of it.\n\nThe DNA model is an AI-generated illustration.",
+    "crumbs": [
+      "Home",
+      "6. Genomics & Enhancement",
+      "Part B — Engineering Persons"
+    ]
+  },
+  {
+    "objectID": "chapters/06b-genomics-enhancement.html#going-further",
+    "href": "chapters/06b-genomics-enhancement.html#going-further",
+    "title": "Lecture 6 — Genomics and Enhancement",
+    "section": "4.8 Going Further",
+    "text": "4.8 Going Further\nThese sections go beyond the slides.\n\n4.8.1 A Working Definition\nThe standard definition in the philosophical literature is precise.\nEnhancement = biomedical interventions used to improve human form or functioning beyond what is necessary to restore or sustain health.\nA few implications travel with that definition.\n\nIt is the use, not the technology, that makes something an enhancement. The same drug can be treatment for one patient and enhancement for the next.\nMost enhancement-capable drugs and procedures enter medicine first as treatments. They show up as enhancements later, off-label.\nThe definition rests on what counts as “health”, which is itself a matter of debate. (Moseley and Juengst 2025)\n\n\n\n4.8.2 The Professional-Domain Account\n\nThe idea. Treatment is whatever doctors agree they should do. Enhancement is whatever they refuse. Medical societies set the line by professional consensus.\nWhy it collapses. Medicine has a track record of medicalization — absorbing new conditions into its scope as cultural demand grows. Shyness became social anxiety disorder. Restlessness in boys became ADHD. Aging in men became “low T.” Each was once outside medicine. Each is now inside.\nIf the profession’s own boundaries shift with demand, the profession’s word for what counts as treatment cannot be the bedrock of the distinction.\n\n\n\n4.8.3 The Normal-Function Account\n\n\nThe idea (Boorse, Daniels)\nHealth is the ability to do what people of your age and sex can typically do. Treatment restores you to that range. Enhancement pushes you above it.\nThis account anchors the distinction in physiology, not professional opinion.\n\n\n\nWhere it collapses\n\nPrevention. A vaccine pushes your immune response above normal on purpose. Statins lower cholesterol below the average for your age. Both look like enhancement under this account, but are clearly treatment in practice.\nDisability. A powered wheelchair that travels faster than a healthy walker counts as enhancement here. That verdict seems wrong.\n\n\n\n(Boorse 1977)\n\n\n4.8.4 The Disease-Based Account\n\nThe idea (Gert, Culver, Clouser). Treatment addresses a malady — a condition that involves real harm and has no good external cause. Enhancement acts on a healthy system that has no malady to address.\nWhy it collapses. The list of recognized maladies keeps growing — and often grows to match what the profession (and the market) want to provide. This is nosological elasticity: coining new diseases to license new interventions.\nFor example, ADHD diagnoses and stimulant prescriptions have both climbed for decades. Some of that is doctors finding people they used to miss. Some of it may be demand for focus at school and work. The disease-based account can’t tell us which is which.\n\n(Gert et al. 2006)\n\n\n4.8.5 Why the Line Keeps Collapsing\nEach account does something the other two cannot.\n\nThe professional-domain account is honest about who actually decides. It gives no principled answer.\nThe normal-function account is honest about biology. It collapses on prevention.\nThe disease-based account is honest about clinical practice. It collapses under medicalization.\n\nThe distinction does not vanish, but it cannot be settled from the outside. (Moseley and Juengst 2025)\n\n\n4.8.6 Luxturna and the Broader Picture\nLuxturna (FDA 2017) treats an inherited form of blindness caused by a mutation in the RPE65 gene. A working copy of the gene is injected directly into the retina. About $425,000 per eye.\nSeveral other somatic gene therapies are now approved or in late-stage trials — for hemophilia, for spinal muscular atrophy, for some inherited immune disorders.\nAll of them are clearly treatment under all three accounts of the line. None of the moral arguments later in this lecture apply to them.\nThe hard cases start when the same tools are used in embryos — or in healthy people.\n\n\n4.8.7 Sandel — Verbatim\n\n“To appreciate children as gifts is to accept them as they come, not as objects of our design, or products of our will, or instruments of our ambition. Parental love is not contingent on the talents and attributes the child happens to have.”\n— Michael Sandel, The Case Against Perfection: Ethics in the Age of Genetic Engineering (2007), p. 45.\n\n(Sandel 2007)\n\n\n4.8.8 The Future Person Who Never Consented\nHabermas and Feinberg meet at the He Jiankui twins.\n\nHabermas: they were made, in a way that makes their lives the project of someone else’s plan.\nFeinberg: a future they might have chosen for themselves was foreclosed in the embryo dish.\nNon-identity problem: they cannot complain that they were harmed, because the alternative was nonexistence.\n\nThe wrong, then, is not to the twins-vs-no-twins comparison. It is to the kind of relationship He Jiankui’s experiment set up between him, the parents, and two future adults who could never have agreed to be designed this way.\n\n\n4.8.9 Treatment or Enhancement?\n\n\n\n\n\n\n\n\nWhere it shows up\nLooks like treatment because\nLooks like enhancement because\n\n\n\n\nCasgevy for sickle cell\nTreats a clear malady; restores normal hemoglobin\nPermanent edit; price puts it out of reach for most patients\n\n\nAdderall off-label\nSame molecule as the prescription drug\nActs on a healthy brain; gives a competitive edge\n\n\nHe Jiankui’s CCR5 edit\nFramed as HIV prevention\nHealthy embryos; no clear medical need; heritable\n\n\nPolygenic disease screening\nSelects against future illness\nTreats embryos as products to be ranked\n\n\nPolygenic IQ selection\nSold as “best chance for your child”\nNo malady; pure trait selection\n\n\nFuture germline editing\nCould prevent inherited disease\nCould redesign human capacities",
+    "crumbs": [
+      "Home",
+      "6. Genomics & Enhancement",
+      "Part B — Engineering Persons"
+    ]
+  },
+  {
+    "objectID": "chapters/06b-genomics-enhancement-slides.html#six-embryos",
+    "href": "chapters/06b-genomics-enhancement-slides.html#six-embryos",
+    "title": "Lecture 6 — Genomics and Enhancement",
+    "section": "Six Embryos",
+    "text": "Six Embryos\n\n\n\n\nYou and your partner are doing IVF. You have six healthy embryos, and you can use one now.\nA company offers to read all their DNA. For a few thousand dollars, you’d get a chart that ranks the six by:\n\nrisk of diabetes\nlikely height\npredicted IQ\n\nIt’s legal, and real couples in the US are doing it."
+  },
+  {
+    "objectID": "chapters/06b-genomics-enhancement-slides.html#do-you-look",
+    "href": "chapters/06b-genomics-enhancement-slides.html#do-you-look",
+    "title": "Lecture 6 — Genomics and Enhancement",
+    "section": "Do You Look?",
+    "text": "Do You Look?\n\nThe chart is in a sealed envelope.\n\nDo you open it? Which line would you read first, and is there one you’d skip?\nSuppose you don’t open it, and your child gets diabetes at 30. Did you do something wrong?"
+  },
+  {
+    "objectID": "chapters/06b-genomics-enhancement-slides.html#todays-question",
+    "href": "chapters/06b-genomics-enhancement-slides.html#todays-question",
+    "title": "Lecture 6 — Genomics and Enhancement",
+    "section": "Today’s Question",
+    "text": "Today’s Question\nWhen does healing people turn into improving them, and should we stop there?\n\nBy the end of Part B, you will be able to:\n\nExplain why it’s so hard to draw a line between treating and enhancing\nTell apart a change to one person and a change that gets passed down\nCompare three views on choosing a child’s traits\nSay who, if anyone, is wronged when a child is “designed”\n\n\n\n\n\n\n\n\nWe’ll talk about height, ADHD, and sickle-cell disease as if someone in the room lives with them. Someone probably does."
+  },
+  {
+    "objectID": "chapters/06b-genomics-enhancement-slides.html#two-words",
+    "href": "chapters/06b-genomics-enhancement-slides.html#two-words",
+    "title": "Lecture 6 — Genomics and Enhancement",
+    "section": "Two Words",
+    "text": "Two Words\n\n\nTreatment Helps you get back to health, or stay there. Insulin. A cast. A vaccine.\n\n\nEnhancement Goes past what health needs. Being taller, sharper, or stronger than you’d otherwise be.\n\n\nThe word matters. Insurance usually pays for treatment. Doctors owe you treatment.\nSo who gets to say which is which?"
+  },
+  {
+    "objectID": "chapters/06b-genomics-enhancement-slides.html#two-short-boys",
+    "href": "chapters/06b-genomics-enhancement-slides.html#two-short-boys",
+    "title": "Lecture 6 — Genomics and Enhancement",
+    "section": "Two Short Boys",
+    "text": "Two Short Boys\n\nBoth are 11. Shots of growth hormone could make either boy a bit taller (Buchanan et al. 2000).\n\nThis pair comes from a well-known thought experiment. In 2003 the FDA approved growth hormone for healthy children who are very short for no known reason, so real doctors now face Billy’s case."
+  },
+  {
+    "objectID": "chapters/06b-genomics-enhancement-slides.html#who-gets-the-shots",
+    "href": "chapters/06b-genomics-enhancement-slides.html#who-gets-the-shots",
+    "title": "Lecture 6 — Genomics and Enhancement",
+    "section": "Who Gets the Shots?",
+    "text": "Who Gets the Shots?\n\nA shot every day, for years. Tens of thousands of dollars a year.\n\nShould insurance pay for Johnny? For Billy? They’ll be teased the same amount.\nIs being short a health problem, or do we have a problem with short people? Where have you seen that?"
+  },
+  {
+    "objectID": "chapters/06b-genomics-enhancement-slides.html#three-ways-to-draw-the-line",
+    "href": "chapters/06b-genomics-enhancement-slides.html#three-ways-to-draw-the-line",
+    "title": "Lecture 6 — Genomics and Enhancement",
+    "section": "Three Ways to Draw the Line",
+    "text": "Three Ways to Draw the Line\n\n\n\n\n\n\n\nThe idea\nThe trouble\n\n\n\n\nAsk the doctors. Treatment is whatever medicine agrees to do.\nMedicine keeps agreeing to do more.\n\n\nAsk what’s normal. Treatment gets you back to what’s typical for people your age.\nA vaccine makes you better than typical.\n\n\nAsk if there’s a disease. No disease, no treatment.\nWe keep adding to the list of diseases.\n\n\n\nEach one helps. None of them works every time (Boorse 1977; Gert et al. 2006).\n\nPhilosophers call these the professional-domain account, the normal-function account (Christopher Boorse and Norman Daniels), and the disease-based account (Bernard Gert, Charles Culver, and K. Danner Clouser)."
+  },
+  {
+    "objectID": "chapters/06b-genomics-enhancement-slides.html#the-stretchy-list",
+    "href": "chapters/06b-genomics-enhancement-slides.html#the-stretchy-list",
+    "title": "Lecture 6 — Genomics and Enhancement",
+    "section": "The Stretchy List",
+    "text": "The Stretchy List\nIn the late 1990s, about 6% of US children had ever been told they have ADHD. By 2022, it was about 11% (Xu et al. 2018; Danielson et al. 2024).\nTwo things can be true at once:\n\nDoctors are finding kids they used to miss, girls above all. That’s good.\nWhen there’s a pill for something, more people start to look like they have it.\n\nThe second one has a name: nosological elasticity. The list of diseases stretches to fit the treatments we want.\n\nThe two numbers come from two different national surveys of parents, so treat the size of the jump as approximate."
+  },
+  {
+    "objectID": "chapters/06b-genomics-enhancement-slides.html#do-study-pills-work",
+    "href": "chapters/06b-genomics-enhancement-slides.html#do-study-pills-work",
+    "title": "Lecture 6 — Genomics and Enhancement",
+    "section": "Do Study Pills Work?",
+    "text": "Do Study Pills Work?\nAbout 40 healthy adults were given hard puzzles. Some days they took a “smart drug,” such as Ritalin. Other days they took a fake pill (Bowman et al. 2023).\nOn the drugs, they:\n\ntried harder, and took longer\ndid no better overall\noften did worse if they’d been good at it to begin with\n\nIf you have ADHD, these medicines can really help. If you don’t, they may mostly make you feel smart.\n\nThe drugs were methylphenidate (Ritalin), modafinil, and dextroamphetamine. It is one small study with one kind of puzzle. Taking someone else’s prescription stimulant is also illegal, and it can cause sleep loss, a racing heart, and dependence."
+  },
+  {
+    "objectID": "chapters/06b-genomics-enhancement-slides.html#just-one-pill",
+    "href": "chapters/06b-genomics-enhancement-slides.html#just-one-pill",
+    "title": "Lecture 6 — Genomics and Enhancement",
+    "section": "Just One Pill",
+    "text": "Just One Pill\n\nIt’s the night before the nursing boards. Your roommate is shaking. She asks for one of your Adderall. “Everyone does it.”\n\nWhat do you say to her? What if you’d had three coffees yourself?\nSuppose the pill worked, and was safe. Would it be cheating? Would you want your own nurse to take it?"
+  },
+  {
+    "objectID": "chapters/06b-genomics-enhancement-slides.html#crispr-in-four-steps",
+    "href": "chapters/06b-genomics-enhancement-slides.html#crispr-in-four-steps",
+    "title": "Lecture 6 — Genomics and Enhancement",
+    "section": "CRISPR in Four Steps",
+    "text": "CRISPR in Four Steps\n\n\n1. Write Scientists make a short “guide” that matches one spot in the DNA.\n\n\n2. Find The guide leads a protein, Cas9, to that spot.\n\n\n3. Cut Cas9 cuts the DNA there.\n\n\n4. Repair The cell fixes the cut, and the change stays.\n\n\nCRISPR-Cas9 is close to “find and replace” for DNA. Sometimes it also changes a spot it shouldn’t."
+  },
+  {
+    "objectID": "chapters/06b-genomics-enhancement-slides.html#a-medicine-for-one-baby",
+    "href": "chapters/06b-genomics-enhancement-slides.html#a-medicine-for-one-baby",
+    "title": "Lecture 6 — Genomics and Enhancement",
+    "section": "A Medicine for One Baby",
+    "text": "A Medicine for One Baby\nKJ Muldoon was born in 2024 with a rare gene problem. His body couldn’t clear ammonia, a poison that can destroy the brain. About half of babies with it die.\nDoctors in Philadelphia built a gene-editing medicine for his exact mutation. It took about six months. He got the first dose in February 2025.\nA year later, he was walking and talking (Children’s Hospital of Philadelphia 2026).\nIt was made for one child, and it probably won’t work for anyone else. How do we do this for the next baby?\n\nKJ has severe CPS1 deficiency. His treatment used base editing, a newer form of CRISPR that swaps one DNA letter without cutting through both strands. He isn’t necessarily cured, and doctors will follow him for years. In February 2026 the FDA proposed rules for approving custom treatments like his."
+  },
+  {
+    "objectID": "chapters/06b-genomics-enhancement-slides.html#a-cure-for-a-few",
+    "href": "chapters/06b-genomics-enhancement-slides.html#a-cure-for-a-few",
+    "title": "Lecture 6 — Genomics and Enhancement",
+    "section": "A Cure, for a Few",
+    "text": "A Cure, for a Few\nCasgevy was the first CRISPR medicine sold in the US (December 2023). It treats sickle-cell disease, which causes terrible pain and mostly affects Black Americans. In the main study, 29 of 31 people went a year without a severe pain crisis (US Food and Drug Administration 2023).\n\nIt costs about $2.2 million, and it means strong chemo and weeks in the hospital.\n\nThe 200 or so treatments (Vertex Pharmaceuticals 2026) are worldwide, and they include people with a second blood disease, so the true share of Americans with sickle cell is even smaller. Not everyone needs or could safely have it. The chemotherapy can also leave people unable to have children. Since 2025, 33 states have joined a federal plan that ties what Medicaid pays to whether the treatment works."
+  },
+  {
+    "objectID": "chapters/06b-genomics-enhancement-slides.html#one-person-or-a-whole-family-line",
+    "href": "chapters/06b-genomics-enhancement-slides.html#one-person-or-a-whole-family-line",
+    "title": "Lecture 6 — Genomics and Enhancement",
+    "section": "One Person, or a Whole Family Line",
+    "text": "One Person, or a Whole Family Line\n\nKJ and Casgevy are somatic. Editing an embryo, an egg, or sperm is germline."
+  },
+  {
+    "objectID": "chapters/06b-genomics-enhancement-slides.html#the-man-who-did-it-anyway",
+    "href": "chapters/06b-genomics-enhancement-slides.html#the-man-who-did-it-anyway",
+    "title": "Lecture 6 — Genomics and Enhancement",
+    "section": "The Man Who Did It Anyway",
+    "text": "The Man Who Did It Anyway\nIn 2018, a Chinese scientist, He Jiankui, said that he had edited human embryos. Twin girls had already been born.\n\nHe tried to block the gene CCR5, so that they couldn’t catch HIV.\nThey didn’t need it. There were already safe ways to keep them from getting HIV.\nThe consent form told the parents that it was an “AIDS vaccine” project (Greely 2019).\n\nHe went to prison for three years. Now he’s out, and he wants to edit embryos again. (See the full case.)"
+  },
+  {
+    "objectID": "chapters/06b-genomics-enhancement-slides.html#will-the-line-hold",
+    "href": "chapters/06b-genomics-enhancement-slides.html#will-the-line-hold",
+    "title": "Lecture 6 — Genomics and Enhancement",
+    "section": "Will the Line Hold?",
+    "text": "Will the Line Hold?\nAround 70 countries ban making a baby from an edited embryo. Japan passed its own ban, with penalties, in July 2026 (Nature Medicine 2026).\nIn the US, a rule from Congress stops the FDA from even looking at a request to try it.\nBut some US startups want that to change. They say that it could wipe out terrible diseases, one family at a time (NPR 2026).\nCritics answer that most of those families already have a safer choice: test the embryos, and use one without the disease."
+  },
+  {
+    "objectID": "chapters/06b-genomics-enhancement-slides.html#one-letter",
+    "href": "chapters/06b-genomics-enhancement-slides.html#one-letter",
+    "title": "Lecture 6 — Genomics and Enhancement",
+    "section": "One Letter",
+    "text": "One Letter\n\nYou carry the gene for Huntington’s, the disease from last time. Suppose that one safe edit to an embryo would end it in your family forever.\n\nDo you do it? Who else should have a say?\nYour great-grandchildren can’t agree to this. But we make choices for them all the time. Is this one different?"
+  },
+  {
+    "objectID": "chapters/06b-genomics-enhancement-slides.html#no-editing-just-picking",
+    "href": "chapters/06b-genomics-enhancement-slides.html#no-editing-just-picking",
+    "title": "Lecture 6 — Genomics and Enhancement",
+    "section": "No Editing, Just Picking",
+    "text": "No Editing, Just Picking\n\n\n1. IVF Make several embryos.\n\n\n2. Read Take a few cells from each. Read the DNA.\n\n\n3. Score Add up thousands of tiny risks for each one.\n\n\n4. Rank The parents pick from the list.\n\n\nThis is polygenic embryo selection. Clinics have long tested for diseases caused by one gene.\nNow US companies sell scores for heart disease, height, and IQ (Stein 2026). No federal law stops them."
+  },
+  {
+    "objectID": "chapters/06b-genomics-enhancement-slides.html#what-youd-really-get",
+    "href": "chapters/06b-genomics-enhancement-slides.html#what-youd-really-get",
+    "title": "Lecture 6 — Genomics and Enhancement",
+    "section": "What You’d Really Get",
+    "text": "What You’d Really Get\n\nThat’s a careful 2019 estimate (Karavani et al. 2019). One company now claims up to 9 points. It hasn’t had time to check: those children are babies.\n\nThe estimate assumes ten embryos to choose from; with fewer, the gain shrinks. The study also looked at 28 real families with many grown children. The child whose DNA predicted the greatest height was actually the tallest in only 7 of them. Today’s scores explain roughly 10–15% of the differences in IQ between people, and less for people without European ancestry."
+  },
+  {
+    "objectID": "chapters/06b-genomics-enhancement-slides.html#you-should-pick-the-best",
+    "href": "chapters/06b-genomics-enhancement-slides.html#you-should-pick-the-best",
+    "title": "Lecture 6 — Genomics and Enhancement",
+    "section": "You Should Pick the Best",
+    "text": "You Should Pick the Best\n\n\nBased on Julian Savulescu, “Procreative Beneficence” (2001)\n\n\nParents should want their child to have a good life.\nIf you can choose, it makes sense to choose the child likely to have the best life.\nSome traits, not just diseases, can make a life go better.\nSo parents have a good reason to pick for those traits, too.\n\n\nHe calls this procreative beneficence. He’d let parents decide, but he thinks they’d be making a mistake not to look."
+  },
+  {
+    "objectID": "chapters/06b-genomics-enhancement-slides.html#a-child-is-a-gift",
+    "href": "chapters/06b-genomics-enhancement-slides.html#a-child-is-a-gift",
+    "title": "Lecture 6 — Genomics and Enhancement",
+    "section": "A Child Is a Gift",
+    "text": "A Child Is a Gift\nMichael Sandel isn’t mainly worried about the child. He’s worried about the parents (Sandel 2007).\nTo love a child as a gift is to take the one you get. You help them grow, but you don’t place an order.\nIf you picked your son for his brains, what happens when he hates school? You might start to ask if you got what you paid for.\nThere’s a wider worry. If talent is luck, we owe something to people with less of it. If talent is bought, we might stop feeling that way."
+  },
+  {
+    "objectID": "chapters/06b-genomics-enhancement-slides.html#made-or-grown",
+    "href": "chapters/06b-genomics-enhancement-slides.html#made-or-grown",
+    "title": "Lecture 6 — Genomics and Enhancement",
+    "section": "Made, or Grown?",
+    "text": "Made, or Grown?\nJürgen Habermas worries about the child once she has grown up (Habermas 2003).\nYou can argue with your parents. You can quit the piano. You can move to Alaska.\nBut you can’t talk back to a choice that was built into your body before you were born. Someone else wrote the first page of your story.\nHe says that a person should be able to feel that she grew, and wasn’t made.\nWhat would Savulescu say? Nobody chooses their genes. Why is luck better?"
+  },
+  {
+    "objectID": "chapters/06b-genomics-enhancement-slides.html#pushy-parents",
+    "href": "chapters/06b-genomics-enhancement-slides.html#pushy-parents",
+    "title": "Lecture 6 — Genomics and Enhancement",
+    "section": "Pushy Parents",
+    "text": "Pushy Parents\n\nTutors. Travel hockey. Piano at age four. Private school.\n\nWhat did the adults in your life push you to do? Are you glad now?\nIs choosing a child’s genes just more of the same, or is it different? What makes it different?"
+  },
+  {
+    "objectID": "chapters/06b-genomics-enhancement-slides.html#the-girl-who-waits",
+    "href": "chapters/06b-genomics-enhancement-slides.html#the-girl-who-waits",
+    "title": "Lecture 6 — Genomics and Enhancement",
+    "section": "The Girl Who Waits",
+    "text": "The Girl Who Waits\nA 14-year-old wants to have a baby now. If she waits until she’s 25, she can give a child a much better life.\nMost of us would say, “Wait. It’s better for your child.”\nBut is it? If she waits, it’ll be a different egg, and a different child. The first child doesn’t get a better life. He never exists at all.\nSo if she has him now, and he’s glad to be alive, who did she wrong?\nThis is Derek Parfit’s non-identity problem (Parfit 1984). It shows up any time that our choice decides who gets born."
+  },
+  {
+    "objectID": "chapters/06b-genomics-enhancement-slides.html#so-whats-wrong-with-it",
+    "href": "chapters/06b-genomics-enhancement-slides.html#so-whats-wrong-with-it",
+    "title": "Lecture 6 — Genomics and Enhancement",
+    "section": "So What’s Wrong with It?",
+    "text": "So What’s Wrong with It?\nWithout He Jiankui’s experiment, his twins might never have been born. Can they say that he hurt them?\nMaybe the wrong isn’t about being worse off. Maybe it’s about how they were treated.\n\nFeinberg: choices that should have been theirs were made for them. (That’s the open future again.)\nHabermas: they were made to fit someone else’s plan.\nResearch ethics: he used children to test an idea, and he misled their parents.\n\nYou can treat someone wrongly even if they’re glad to be here.\n\nNot everyone agrees that the puzzle fits editing. If the same embryo would have been used either way, then the edit happened to someone who would have existed anyway, and she could be harmed by it. The puzzle fits picking an embryo much more cleanly."
+  },
+  {
+    "objectID": "chapters/06b-genomics-enhancement-slides.html#if-everyone-does-it",
+    "href": "chapters/06b-genomics-enhancement-slides.html#if-everyone-does-it",
+    "title": "Lecture 6 — Genomics and Enhancement",
+    "section": "If Everyone Does It",
+    "text": "If Everyone Does It\nAt the first Enhanced Games, held in Las Vegas in May 2026, performance drugs were allowed. Only one athlete beat a world record. Three of the winners said that they’d taken nothing (Irish Examiner 2026).\nBut suppose a boost did work, and everybody took it. You’d be right back where you started, only now you have to take it.\nIt’s like a concert. One person stands up to see better. Then everyone has to stand, and nobody sees any better.\nBeing healthy isn’t like that. Your good health doesn’t make mine worth less."
+  },
+  {
+    "objectID": "chapters/06b-genomics-enhancement-slides.html#better-babies",
+    "href": "chapters/06b-genomics-enhancement-slides.html#better-babies",
+    "title": "Lecture 6 — Genomics and Enhancement",
+    "section": "“Better Babies”",
+    "text": "“Better Babies”\nIn the 1910s and ’20s, state fairs held Better Babies contests. Judges measured babies and filled in scorecards, much as they did for the livestock (Stern 2002).\nIt looked like harmless fun. It also taught people that some babies were worth more than others. The same movement, eugenics, pushed for the forced sterilizations that we met in Lecture 2.\nToday, no government is ordering anyone to do this. Parents choose, one at a time.\nDoes that fix the problem? Or can millions of free choices add up to the same message?"
+  },
+  {
+    "objectID": "chapters/06b-genomics-enhancement-slides.html#wheres-your-line",
+    "href": "chapters/06b-genomics-enhancement-slides.html#wheres-your-line",
+    "title": "Lecture 6 — Genomics and Enhancement",
+    "section": "Where’s Your Line?",
+    "text": "Where’s Your Line?\n\nGlasses. Braces. A vaccine. Growth shots for Billy. A study pill. Picking an embryo for less diabetes. Picking for IQ. Editing an embryo.\n\nPut these in order, from “of course” to “never.” Where does your line go?\nCompare with someone near you. Find the first one that you disagree on. Why that one?"
+  },
+  {
+    "objectID": "chapters/06b-genomics-enhancement-slides.html#wrapping-up-part-b",
+    "href": "chapters/06b-genomics-enhancement-slides.html#wrapping-up-part-b",
+    "title": "Lecture 6 — Genomics and Enhancement",
+    "section": "Wrapping Up Part B",
+    "text": "Wrapping Up Part B\n\n\nThe line between treating and enhancing matters, but nobody has drawn it well.\nChanging one patient is very different from changing a family line.\nEmbryo scores promise a lot and deliver a little, so far.\nThe deepest worries may not be about harm. They’re about how parents see children, and how we see each other.\n\n\nSo: do you open the envelope? Next time we go from the start of life to the end of it.\n\nThe DNA model is an AI-generated illustration."
+  },
+  {
+    "objectID": "chapters/07a-death-dying.html#two-rooms",
+    "href": "chapters/07a-death-dying.html#two-rooms",
+    "title": "Lecture 7 — End-of-Life Care",
+    "section": "",
+    "text": "Room 1. A woman lies in bed. Her eyes are open. She breathes on her own. She sleeps and wakes. In seven years, she has never once answered anyone.\nRoom 2. A woman lies in bed. A machine moves her chest up and down. Her skin is warm. Her heart is beating.\nOne of these women is alive. The other is legally dead.",
+    "crumbs": [
+      "Home",
+      "7. End-of-Life Care",
+      "Part A — Death, Dying & Advance Planning"
+    ]
+  },
+  {
+    "objectID": "chapters/07a-death-dying.html#which-one",
+    "href": "chapters/07a-death-dying.html#which-one",
+    "title": "Lecture 7 — End-of-Life Care",
+    "section": "Which One?",
+    "text": "Which One?\n\nYou’re the nurse, walking from Room 1 to Room 2.\n\nWhich woman do you think is dead? What made you say that?\nWhat would you need to see to believe that someone is really gone?",
+    "crumbs": [
+      "Home",
+      "7. End-of-Life Care",
+      "Part A — Death, Dying & Advance Planning"
+    ]
+  },
+  {
+    "objectID": "chapters/07a-death-dying.html#todays-question",
+    "href": "chapters/07a-death-dying.html#todays-question",
+    "title": "Lecture 7 — End-of-Life Care",
+    "section": "Today’s Question",
+    "text": "Today’s Question\nWhen someone can’t speak for themselves, who should decide?\n\nBy the end of Part A, you will be able to:\n\nTell apart a coma, a vegetative state, a minimally conscious state, and locked-in syndrome\nExplain what “brain death” means, and why some people don’t accept it\nDescribe two ways to decide for someone who can’t\nChoose between a living will and naming a person, and say why\n\n\n\n\n\n\n\n\nMany of you have lost someone, or are caring for someone now. Share only what you want to. You can step out at any time.",
+    "crumbs": [
+      "Home",
+      "7. End-of-Life Care",
+      "Part A — Death, Dying & Advance Planning"
+    ]
+  },
+  {
+    "objectID": "chapters/07a-death-dying.html#the-woman-in-room-1",
+    "href": "chapters/07a-death-dying.html#the-woman-in-room-1",
+    "title": "Lecture 7 — End-of-Life Care",
+    "section": "1.1 The Woman in Room 1",
+    "text": "1.1 The Woman in Room 1\nIn January 1983, Nancy Cruzan was 25. Her car went off an icy road in Missouri.\nParamedics got her heart going again. But her brain had gone too long without oxygen.\nShe never woke up. Her eyes opened, and she breathed on her own. A feeding tube kept her alive.\nHer parents visited for years. In time, they came to believe that she would have hated this. They asked the hospital to take out the tube.\nThe hospital said no.",
+    "crumbs": [
+      "Home",
+      "7. End-of-Life Care",
+      "Part A — Death, Dying & Advance Planning"
+    ]
+  },
+  {
+    "objectID": "chapters/07a-death-dying.html#awake-isnt-the-same-as-aware",
+    "href": "chapters/07a-death-dying.html#awake-isnt-the-same-as-aware",
+    "title": "Lecture 7 — End-of-Life Care",
+    "section": "1.2 Awake Isn’t the Same as Aware",
+    "text": "1.2 Awake Isn’t the Same as Aware\n\n\n\n\n\nNancy was in a vegetative state: awake, with no sign that she was aware of anything.\n\nA coma rarely lasts more than a few weeks. People recover, move into one of the other states, or die. A vegetative state is called persistent after a month (The Multi-Society Task Force on PVS 1994). Doctors used to call it “permanent” after 3 months, or after 12 if the cause was a blow to the head. Many now say “chronic” instead, because a few people do improve later. Some prefer “unresponsive wakefulness” to “vegetative,” which can sound like an insult.",
+    "crumbs": [
+      "Home",
+      "7. End-of-Life Care",
+      "Part A — Death, Dying & Advance Planning"
+    ]
+  },
+  {
+    "objectID": "chapters/07a-death-dying.html#mom",
+    "href": "chapters/07a-death-dying.html#mom",
+    "title": "Lecture 7 — End-of-Life Care",
+    "section": "1.3 “Mom”",
+    "text": "1.3 “Mom”\nTerry Wallis was 19 when his truck went off a bridge in Arkansas in 1984. His family was told that he’d never get better.\nThey kept visiting. They brought him home on weekends.\nIn 2003, after 19 years, he said a word: “Mom.” Soon after came “Pepsi.”\nDoctors now think that he’d been minimally conscious for most of that time. He’d been in there, off and on, all along (Fins 2023).\nHis case is very rare. But the mistake isn’t.",
+    "crumbs": [
+      "Home",
+      "7. End-of-Life Care",
+      "Part A — Death, Dying & Advance Planning"
+    ]
+  },
+  {
+    "objectID": "chapters/07a-death-dying.html#one-in-four",
+    "href": "chapters/07a-death-dying.html#one-in-four",
+    "title": "Lecture 7 — End-of-Life Care",
+    "section": "1.4 One in Four",
+    "text": "1.4 One in Four\nIn 2024, researchers asked patients who seemed not to respond to imagine moving, such as playing tennis or opening a hand. Then they watched their brains (Bodien et al. 2024).\n\n\n\n\n\nMost hospitals can’t do this test. So how sure can we be about who’s “gone”?\n\nThe study called this cognitive motor dissociation. The patients weren’t a random sample: some families signed up after hearing about the study. So the true share could be higher or lower than one in four.",
+    "crumbs": [
+      "Home",
+      "7. End-of-Life Care",
+      "Part A — Death, Dying & Advance Planning"
+    ]
+  },
+  {
+    "objectID": "chapters/07a-death-dying.html#a-book-written-by-blinking",
+    "href": "chapters/07a-death-dying.html#a-book-written-by-blinking",
+    "title": "Lecture 7 — End-of-Life Care",
+    "section": "1.5 A Book Written by Blinking",
+    "text": "1.5 A Book Written by Blinking\nJean-Dominique Bauby ran a famous French magazine. In 1995 a stroke left him with locked-in syndrome. His mind was completely fine. He could move one eyelid.\nA helper read the alphabet out loud, again and again. He blinked when she got to the right letter.\nOne letter at a time, he wrote a whole book: The Diving Bell and the Butterfly.\nFrom the door of his room, you might have thought that no one was home.",
+    "crumbs": [
+      "Home",
+      "7. End-of-Life Care",
+      "Part A — Death, Dying & Advance Planning"
+    ]
+  },
+  {
+    "objectID": "chapters/07a-death-dying.html#do-you-keep-talking",
+    "href": "chapters/07a-death-dying.html#do-you-keep-talking",
+    "title": "Lecture 7 — End-of-Life Care",
+    "section": "1.6 Do You Keep Talking?",
+    "text": "1.6 Do You Keep Talking?\n\nYour grandfather hasn’t responded to anyone in a month.\n\nDo you still talk to him when you visit? What about? Does it matter if he can’t hear you?\nA doctor says there’s a one-in-four chance that he’s aware. Does that make you want to keep going, or to stop?",
+    "crumbs": [
+      "Home",
+      "7. End-of-Life Care",
+      "Part A — Death, Dying & Advance Planning"
+    ]
+  },
+  {
+    "objectID": "chapters/07a-death-dying.html#a-machine-changed-the-answer",
+    "href": "chapters/07a-death-dying.html#a-machine-changed-the-answer",
+    "title": "Lecture 7 — End-of-Life Care",
+    "section": "2.1 A Machine Changed the Answer",
+    "text": "2.1 A Machine Changed the Answer\n\n\nBefore 1950 Your heart stops, your breathing stops, and you’re dead. It all happens together.\n\n\n1950s The ventilator can breathe for you. A heart can beat after the brain is destroyed.\n\n\n1968 A Harvard committee says that a brain that will never work again counts as death.\n\n\n1981 A model law says the same. Every state now accepts it in some form.\n\n\nAnother reason they needed an answer: doctors had learned to transplant hearts (Ad Hoc Committee of the Harvard Medical School to Examine the Definition of Brain Death 1968; National Conference of Commissioners on Uniform State Laws 1981).",
+    "crumbs": [
+      "Home",
+      "7. End-of-Life Care",
+      "Part A — Death, Dying & Advance Planning"
+    ]
+  },
+  {
+    "objectID": "chapters/07a-death-dying.html#two-ways-to-be-dead",
+    "href": "chapters/07a-death-dying.html#two-ways-to-be-dead",
+    "title": "Lecture 7 — End-of-Life Care",
+    "section": "2.2 Two Ways to Be Dead",
+    "text": "2.2 Two Ways to Be Dead\n\n\nHeart and lungs Your blood and breathing have stopped, and they won’t start again.\n\n\nThe whole brain Your entire brain has stopped, even the part that runs breathing, and it won’t start again.\n\n\nEither one counts. The second is whole-brain death. It isn’t a coma, and it isn’t “nearly dead.” In the law, it’s dead.\nNancy Cruzan was not brain-dead. Part of her brain still worked.\n\nThis is the Uniform Determination of Death Act. An effort to update its wording was put on hold in 2023, because the experts couldn’t agree.",
+    "crumbs": [
+      "Home",
+      "7. End-of-Life Care",
+      "Part A — Death, Dying & Advance Planning"
+    ]
+  },
+  {
+    "objectID": "chapters/07a-death-dying.html#how-doctors-make-sure",
+    "href": "chapters/07a-death-dying.html#how-doctors-make-sure",
+    "title": "Lecture 7 — End-of-Life Care",
+    "section": "2.3 How Doctors Make Sure",
+    "text": "2.3 How Doctors Make Sure\n\n\n1. Know why Find the cause. Rule out drugs, cold, and anything else that could look like this.\n\n\n2. Check reflexes Light in the eyes. A tube in the throat. Ice water in the ear. Nothing happens.\n\n\n3. Pause the machine Does the body try to take even one breath? This is the apnea test.\n\n\nIf every answer is no, the person is dead. That’s true even while the machine keeps the chest moving.\nSome movements can still happen. They come from the spine, not the brain. For a family, that can be very hard to see.",
+    "crumbs": [
+      "Home",
+      "7. End-of-Life Care",
+      "Part A — Death, Dying & Advance Planning"
+    ]
+  },
+  {
+    "objectID": "chapters/07a-death-dying.html#dead-in-one-state",
+    "href": "chapters/07a-death-dying.html#dead-in-one-state",
+    "title": "Lecture 7 — End-of-Life Care",
+    "section": "2.4 Dead in One State",
+    "text": "2.4 Dead in One State\nIn 2013, Jahi McMath, 13, had throat surgery in Oakland, California. She bled badly, and her heart stopped. Doctors said that she was brain-dead. California made out a death certificate.\nHer mother, a Christian, said that Jahi’s heart was beating, so she was alive.\nShe took Jahi to New Jersey. There, a family can reject brain death for religious reasons.\nJahi’s body grew. She went through puberty. In 2018 she died again, and New Jersey made out a second death certificate (NPR 2018).",
+    "crumbs": [
+      "Home",
+      "7. End-of-Life Care",
+      "Part A — Death, Dying & Advance Planning"
+    ]
+  },
+  {
+    "objectID": "chapters/07a-death-dying.html#a-line-on-a-map",
+    "href": "chapters/07a-death-dying.html#a-line-on-a-map",
+    "title": "Lecture 7 — End-of-Life Care",
+    "section": "2.5 A Line on a Map",
+    "text": "2.5 A Line on a Map\n\nJahi was dead in one state and alive in another.\n\nIs death a fact that doctors discover, or a line that people agree to draw? Could it be both?\nWhat does your family, faith, or culture say about when a person is gone? Should a hospital go along with that? For how long?",
+    "crumbs": [
+      "Home",
+      "7. End-of-Life Care",
+      "Part A — Death, Dying & Advance Planning"
+    ]
+  },
+  {
+    "objectID": "chapters/07a-death-dying.html#the-woman-in-room-2",
+    "href": "chapters/07a-death-dying.html#the-woman-in-room-2",
+    "title": "Lecture 7 — End-of-Life Care",
+    "section": "2.6 The Woman in Room 2",
+    "text": "2.6 The Woman in Room 2\nAdriana Smith, a nurse in Atlanta, was 30. In February 2025 she was declared brain-dead. She was about nine weeks pregnant.\nHer mother says the hospital told her that Georgia’s abortion law meant they had to keep the machines on. The state’s attorney general said the law required no such thing (Office of the Attorney General of Georgia 2025).\nThe machines ran for almost four months. In June, doctors delivered a son, Chance, at under two pounds. By early 2026 he was home.\nHer mother said, “The decision should have been left to us” (Lewis et al. 2025). (See the full case.)",
+    "crumbs": [
+      "Home",
+      "7. End-of-Life Care",
+      "Part A — Death, Dying & Advance Planning"
+    ]
+  },
+  {
+    "objectID": "chapters/07a-death-dying.html#can-the-dead-say-no",
+    "href": "chapters/07a-death-dying.html#can-the-dead-say-no",
+    "title": "Lecture 7 — End-of-Life Care",
+    "section": "2.7 Can the Dead Say No?",
+    "text": "2.7 Can the Dead Say No?\n\nAdriana was legally dead. She’d never written down what she would want.\n\nCan you still do something wrong to a person who has died? Think of a promise, a grave, or a will.\nWho should have decided: her mother, the baby’s father, the doctors, the state? What if they disagreed?",
+    "crumbs": [
+      "Home",
+      "7. End-of-Life Care",
+      "Part A — Death, Dying & Advance Planning"
+    ]
+  },
+  {
+    "objectID": "chapters/07a-death-dying.html#start-with-the-patient",
+    "href": "chapters/07a-death-dying.html#start-with-the-patient",
+    "title": "Lecture 7 — End-of-Life Care",
+    "section": "3.1 Start with the Patient",
+    "text": "3.1 Start with the Patient\n\n\n1. Ask them Can they understand the choice and tell you what they want? Then it’s their call.\n\n\n2. Whom did they pick? If they named someone ahead of time, that person decides.\n\n\n3. What did they write? Follow what they put on paper.\n\n\n4. Turn to family Most states have a list: often spouse, then adult children, then parents.\n\n\nSomeone who decides for a patient is a surrogate.\nMinnesota has no such list. If you haven’t named anyone, the law doesn’t say who’s in charge.\n\nIn practice, Minnesota doctors usually talk with close family and look for agreement. If the family splits, a court may have to name a guardian. A bill to add a list was introduced in 2025, but it hadn’t passed by the end of the 2026 session.",
+    "crumbs": [
+      "Home",
+      "7. End-of-Life Care",
+      "Part A — Death, Dying & Advance Planning"
+    ]
+  },
+  {
+    "objectID": "chapters/07a-death-dying.html#two-ways-to-decide",
+    "href": "chapters/07a-death-dying.html#two-ways-to-decide",
+    "title": "Lecture 7 — End-of-Life Care",
+    "section": "3.2 Two Ways to Decide",
+    "text": "3.2 Two Ways to Decide\n\n\nSubstituted judgment What would she have wanted? Use what she said, what she believed, and how she lived.\n\n\nBest interest What would be best for someone in this spot? Use this when you can’t know: a baby, or a stranger.\n\n\nNotice what isn’t on the list: “What do I want?”\nThat’s the hardest part. A surrogate may have to say the words that they least want to say.",
+    "crumbs": [
+      "Home",
+      "7. End-of-Life Care",
+      "Part A — Death, Dying & Advance Planning"
+    ]
+  },
+  {
+    "objectID": "chapters/07a-death-dying.html#how-well-do-we-guess",
+    "href": "chapters/07a-death-dying.html#how-well-do-we-guess",
+    "title": "Lecture 7 — End-of-Life Care",
+    "section": "3.3 How Well Do We Guess?",
+    "text": "3.3 How Well Do We Guess?\nResearchers asked patients what they’d want. Then they asked the people closest to them to guess. They pooled 16 studies (Shalowitz et al. 2006).\n\n\n\n\n\nBeing the one who was picked didn’t help. Having talked about it before didn’t seem to help much, either.\nSo why let family decide? Maybe being right isn’t the only point. Many people want someone who loves them to do it, even if they get it wrong.",
+    "crumbs": [
+      "Home",
+      "7. End-of-Life Care",
+      "Part A — Death, Dying & Advance Planning"
+    ]
+  },
+  {
+    "objectID": "chapters/07a-death-dying.html#nancy-goes-to-the-supreme-court",
+    "href": "chapters/07a-death-dying.html#nancy-goes-to-the-supreme-court",
+    "title": "Lecture 7 — End-of-Life Care",
+    "section": "3.4 Nancy Goes to the Supreme Court",
+    "text": "3.4 Nancy Goes to the Supreme Court\nMissouri said that it wouldn’t stop the tube without strong proof of what Nancy wanted. Her parents’ word wasn’t enough.\nIn 1990 the US Supreme Court ruled, 5 to 4 (Supreme Court of the United States 1990):\n\nIt accepted that a person has the right to refuse treatment, and that includes a feeding tube.\nBut if she can’t speak, a state may ask for clear and convincing evidence of what she’d want.\n\nMissouri had won. The tube stayed in.",
+    "crumbs": [
+      "Home",
+      "7. End-of-Life Care",
+      "Part A — Death, Dying & Advance Planning"
+    ]
+  },
+  {
+    "objectID": "chapters/07a-death-dying.html#three-dates",
+    "href": "chapters/07a-death-dying.html#three-dates",
+    "title": "Lecture 7 — End-of-Life Care",
+    "section": "3.5 Three Dates",
+    "text": "3.5 Three Dates\nThen the news did something the lawyers couldn’t. People who had worked with Nancy saw the story. They remembered her saying that she’d never want to live “like a vegetable.”\nA judge said that was enough. The tube came out, and she died twelve days later, the day after Christmas.\n\nBorn July 20, 1957\nDeparted January 11, 1983\nAt peace December 26, 1990\n\nFrom Nancy Cruzan’s gravestone (AMA Journal of Ethics 2001)\n\n\nWhich of the last two is the day she died?",
+    "crumbs": [
+      "Home",
+      "7. End-of-Life Care",
+      "Part A — Death, Dying & Advance Planning"
+    ]
+  },
+  {
+    "objectID": "chapters/07a-death-dying.html#your-dad",
+    "href": "chapters/07a-death-dying.html#your-dad",
+    "title": "Lecture 7 — End-of-Life Care",
+    "section": "3.6 Your Dad",
+    "text": "3.6 Your Dad\n\nYour father has had a huge stroke. He can’t talk or swallow. Do they put in a feeding tube? Years ago, leaving a nursing home, he told you, “Don’t ever let me end up like that.”\n\nWhat did he mean by “that”? Is it enough to go on?\nYour sister says, “You’re giving up on him.” What do you say?",
+    "crumbs": [
+      "Home",
+      "7. End-of-Life Care",
+      "Part A — Death, Dying & Advance Planning"
+    ]
+  },
+  {
+    "objectID": "chapters/07a-death-dying.html#three-kinds-of-paper",
+    "href": "chapters/07a-death-dying.html#three-kinds-of-paper",
+    "title": "Lecture 7 — End-of-Life Care",
+    "section": "4.1 Three Kinds of Paper",
+    "text": "4.1 Three Kinds of Paper\n\n\n\n\n\n\n\n\n\nWhat it is\nWho it’s for\n\n\n\n\nLiving will\nA list of what you’d want and not want\nAny adult\n\n\nHealth care agent\nThe name of the person who’ll decide for you\nAny adult\n\n\nPOLST\nA doctor’s order. An ambulance crew must follow it.\nPeople who are very sick or frail\n\n\n\nThe first two are kinds of advance directive. After Nancy’s case, Congress made hospitals ask every patient if they have one.\n\nThe formal name for naming an agent is a durable power of attorney for health care. “Durable” means that it still works after you can’t decide for yourself. In Minnesota, one form, the health care directive, can do both of the first two jobs.",
+    "crumbs": [
+      "Home",
+      "7. End-of-Life Care",
+      "Part A — Death, Dying & Advance Planning"
+    ]
+  },
+  {
+    "objectID": "chapters/07a-death-dying.html#a-list-or-a-person",
+    "href": "chapters/07a-death-dying.html#a-list-or-a-person",
+    "title": "Lecture 7 — End-of-Life Care",
+    "section": "4.2 A List or a Person?",
+    "text": "4.2 A List or a Person?\nThe trouble with a list. You can’t guess everything. “No machines” sounds clear. But what about a machine for three days, until you get better?\nThe trouble with a person. They may be scared, or far away, or wrong about you.\nMany nurses and doctors will tell you: if you do only one thing, name a person. Then talk to them. A list can’t answer a new question.",
+    "crumbs": [
+      "Home",
+      "7. End-of-Life Care",
+      "Part A — Death, Dying & Advance Planning"
+    ]
+  },
+  {
+    "objectID": "chapters/07a-death-dying.html#the-fight-over-terri-schiavo",
+    "href": "chapters/07a-death-dying.html#the-fight-over-terri-schiavo",
+    "title": "Lecture 7 — End-of-Life Care",
+    "section": "4.3 The Fight over Terri Schiavo",
+    "text": "4.3 The Fight over Terri Schiavo\n\n\n1990 Terri Schiavo, 26, collapses in Florida. She never wakes up. She left nothing in writing.\n\n\n1998 Her husband asks to stop the feeding tube. Her parents say no.\n\n\n2003 Florida passes a law to put the tube back in. A court later throws it out.\n\n\nMarch 2005 Congress passes a law just for her. The judges don’t budge. The tube comes out, and she dies.\n\n\nAn autopsy found that her brain had shrunk to about half its normal weight (Quill 2005; NBC News 2005).\nIt changed few minds. The fight had never been only about her brain.",
+    "crumbs": [
+      "Home",
+      "7. End-of-Life Care",
+      "Part A — Death, Dying & Advance Planning"
+    ]
+  },
+  {
+    "objectID": "chapters/07a-death-dying.html#three-women-three-questions",
+    "href": "chapters/07a-death-dying.html#three-women-three-questions",
+    "title": "Lecture 7 — End-of-Life Care",
+    "section": "4.4 Three Women, Three Questions",
+    "text": "4.4 Three Women, Three Questions\n\n\n\n\n\n\n\n\n\nThe question\nThe answer\n\n\n\n\nKaren Quinlan (1976)\nMay a family turn off a ventilator?\nYes\n\n\nNancy Cruzan (1990)\nMay a state ask for strong proof of her wishes?\nYes\n\n\nTerri Schiavo (2005)\nWhat if the family can’t agree?\nA judge decides\n\n\n\nWhen Karen’s ventilator was turned off, she kept breathing. She lived nine more years.\nAll three were in their twenties when it happened. None had written anything down.",
+    "crumbs": [
+      "Home",
+      "7. End-of-Life Care",
+      "Part A — Death, Dying & Advance Planning"
+    ]
+  },
+  {
+    "objectID": "chapters/07a-death-dying.html#stopping-and-not-starting",
+    "href": "chapters/07a-death-dying.html#stopping-and-not-starting",
+    "title": "Lecture 7 — End-of-Life Care",
+    "section": "4.5 Stopping and Not Starting",
+    "text": "4.5 Stopping and Not Starting\nIs it worse to take out a feeding tube than to never put it in?\nTo many families, and many nurses, it feels worse.\nBut law and medical ethics say that they’re the same. If it’s okay not to start, it’s okay to stop.\nThere’s a good reason for the rule. If you could never stop, doctors might be afraid to try.\nHold on to that feeling, though. Part B starts with it: is there a real difference between letting someone die and helping them die?",
+    "crumbs": [
+      "Home",
+      "7. End-of-Life Care",
+      "Part A — Death, Dying & Advance Planning"
+    ]
+  },
+  {
+    "objectID": "chapters/07a-death-dying.html#two-out-of-three-of-us",
+    "href": "chapters/07a-death-dying.html#two-out-of-three-of-us",
+    "title": "Lecture 7 — End-of-Life Care",
+    "section": "4.6 Two out of Three of Us",
+    "text": "4.6 Two out of Three of Us\n\n\n\n\n\nOnly about 1 in 3 US adults has an advance directive (Yadav et al. 2017).\nIn Minnesota it’s free, and you don’t need a lawyer. You must be 18. Write it down, date it, and sign it in front of a notary or two witnesses. Your agent can’t be a witness (Office of Minnesota Attorney General 2025).",
+    "crumbs": [
+      "Home",
+      "7. End-of-Life Care",
+      "Part A — Death, Dying & Advance Planning"
+    ]
+  },
+  {
+    "objectID": "chapters/07a-death-dying.html#the-phone-call",
+    "href": "chapters/07a-death-dying.html#the-phone-call",
+    "title": "Lecture 7 — End-of-Life Care",
+    "section": "4.7 The Phone Call",
+    "text": "4.7 The Phone Call\n\nYou’ve been hurt, and you can’t speak. The hospital is going to call one person.\n\nWho is it? Do they know that you’d pick them?\nWhat’s one thing they’d need to know about you that isn’t in your medical chart?",
+    "crumbs": [
+      "Home",
+      "7. End-of-Life Care",
+      "Part A — Death, Dying & Advance Planning"
+    ]
+  },
+  {
+    "objectID": "chapters/07a-death-dying.html#wrapping-up-part-a",
+    "href": "chapters/07a-death-dying.html#wrapping-up-part-a",
+    "title": "Lecture 7 — End-of-Life Care",
+    "section": "4.8 Wrapping Up Part A",
+    "text": "4.8 Wrapping Up Part A\n\n\nBeing awake and being aware are different things, and we sometimes get it wrong.\nBrain death is death in the law. Not everyone accepts it.\nWhen a patient can’t speak, ask what they would want. If you can’t know, ask what’s best for them.\nThe best gift you can give your family is to name a person, and talk.\n\n\nRoom 1 was alive. Room 2 was dead. And in both rooms, the family had to fight to be heard.\n\nThe ventilator is an AI-generated illustration.",
+    "crumbs": [
+      "Home",
+      "7. End-of-Life Care",
+      "Part A — Death, Dying & Advance Planning"
+    ]
+  },
+  {
+    "objectID": "chapters/07a-death-dying.html#going-further",
+    "href": "chapters/07a-death-dying.html#going-further",
+    "title": "Lecture 7 — End-of-Life Care",
+    "section": "4.10 Going Further",
+    "text": "4.10 Going Further\nThese sections go beyond the slides.\n\n4.10.1 A Note on Language\nThe everyday words for this topic are loaded. “Vegetable,” “life support,” and “pulling the plug” all smuggle in judgments before the argument starts.\n\nWe will use the clinical terms — vegetative state, mechanical ventilation, withdrawing treatment — not because they are colder, but because they are more precise.\nPrecision matters here because the words decide real outcomes. Whether a body counts as a living patient or a dead body changes who may touch it, who may stop, and who may grieve.\n\nThe vocabulary is often where the ethics is hiding.\n\n\n4.10.2 The Harvard Criteria (1968)\n\n“A Definition of Irreversible Coma”\nIn 1968 an ad hoc committee at Harvard Medical School proposed a new basis for declaring death: not a stopped heart, but a permanently nonfunctioning brain. (Ad Hoc Committee of the Harvard Medical School to Examine the Definition of Brain Death 1968)\nTheir tests were practical and strict — no response to stimuli, no movement or breathing, no reflexes, a flat EEG — repeated after 24 hours to confirm irreversibility.\nThis was a genuine shift. For the first time, a breathing, beating body could be declared dead on the basis of its brain.\n\n\n\n4.10.3 Is Death a Fact or a Line We Draw?\n\n\nThe whole-brain standard (the law)\nDeath is the irreversible loss of the brain’s role as the body’s integrator. It is a biological fact we discover.\n\n\n\nThe challengers\n\nHigher-brain view: what matters is the person — consciousness. On this view a permanently unaware patient is, in the sense that counts, already gone.\nCirculatory view: bodies with brain death can be maintained for years, so “brain = death” may be a useful convention, not a discovery. (DeGrazia 2021)\n\n\n\nThe legal line and the philosophical question do not perfectly match — the law fixes a usable boundary where the metaphysics stays open.\n\n\n4.10.4 The Living Will\nA living will states, in advance, what treatments you would or would not want if you become unable to decide and are terminally ill or permanently unconscious.\n\nIt speaks for you when you cannot — “no ventilator, no feeding tube, no CPR,” or the opposite.\nIts blind spot: it can only address situations you foresaw. Medicine is full of cases no one wrote down, and a living will goes silent on those.\nIt also requires someone to find it and read it at the right moment — which does not always happen.\n\n\n\n4.10.5 The Durable Power of Attorney\n\n\nA durable power of attorney for health care does something different: instead of guessing every scenario, you name a person to decide for you.\n“Durable” means it stays in effect after you lose capacity — which is the whole point.\nThe named agent can respond to the actual situation, ask questions, and reason the way you would, rather than being limited to a checklist written years earlier.\n\n\n\n\n\n\n\nNote\n\n\n\nWhy many ethicists prefer it\nA scenario you never imagined cannot be covered by a living will. But a trusted person who knows your values can adapt. Naming an agent transfers judgment, not just instructions.\n\n\n\n\n\n\n4.10.6 POLST: A Different Kind of Document\nA POLST (Physician Orders for Life-Sustaining Treatment; MOLST in some states) is not an advance directive. The difference matters.\n\nA living will is a patient’s wish. A POLST is a medical order, signed by a clinician, that other clinicians must follow immediately.\nIt is meant for the seriously ill — people for whom these decisions are not hypothetical but likely within the year.\nIt travels with the patient across settings (home, nursing facility, ambulance) and tells a paramedic at 3 a.m. exactly what to do, with no time to hunt for a lawyer’s document.\n\n\n\n4.10.7 What a Directive Looks Like\n\nA simplified living-will excerpt (illustrative only)\n\nIf I am terminally ill or permanently unconscious, and two physicians agree my condition will not improve, I direct that:\n\nI do not want cardiopulmonary resuscitation (CPR).\nI do not want a breathing machine to be used or continued.\nI do want medication to keep me comfortable, even if it shortens my life.\n\nI appoint my sister, Maria, as my health care agent to make any decision not covered above.\n\nReal forms are longer and state-specific — but this is the shape of the thing.\n\n\n\n4.10.8 Where Directives Fail\nAdvance directives are powerful, but they are not a solution to everything.\n\nMost people never fill one out — estimates put completion well under half of adults.\nA directive that exists but cannot be found in the emergency does no good.\nMany are too vague (“no heroic measures”) to guide a concrete decision.\nAnd a family that disagrees can stall or override even a clear document at the bedside.\n\nThese gaps are where the worst end-of-life conflicts begin.\n\n\n4.10.9 The Escalation\nWhat made Schiavo unique was not the medicine — it was how far the fight traveled. (Quill 2005)\n\nFlorida courts repeatedly found, on the evidence, that Terri was in a PVS and would have refused the tube.\nThe Florida legislature passed “Terri’s Law” (2003) to let the governor order the tube reinserted; the state supreme court struck it down.\nIn March 2005, Congress passed and the President signed a law moving the case to federal court.\nThe federal courts declined to overturn the findings.",
+    "crumbs": [
+      "Home",
+      "7. End-of-Life Care",
+      "Part A — Death, Dying & Advance Planning"
+    ]
+  },
+  {
+    "objectID": "chapters/07a-death-dying-slides.html#two-rooms",
+    "href": "chapters/07a-death-dying-slides.html#two-rooms",
+    "title": "Lecture 7 — End-of-Life Care",
+    "section": "Two Rooms",
+    "text": "Two Rooms\n\n\n\n\nRoom 1. A woman lies in bed. Her eyes are open. She breathes on her own. She sleeps and wakes. In seven years, she has never once answered anyone.\nRoom 2. A woman lies in bed. A machine moves her chest up and down. Her skin is warm. Her heart is beating.\nOne of these women is alive. The other is legally dead."
+  },
+  {
+    "objectID": "chapters/07a-death-dying-slides.html#which-one",
+    "href": "chapters/07a-death-dying-slides.html#which-one",
+    "title": "Lecture 7 — End-of-Life Care",
+    "section": "Which One?",
+    "text": "Which One?\n\nYou’re the nurse, walking from Room 1 to Room 2.\n\nWhich woman do you think is dead? What made you say that?\nWhat would you need to see to believe that someone is really gone?"
+  },
+  {
+    "objectID": "chapters/07a-death-dying-slides.html#todays-question",
+    "href": "chapters/07a-death-dying-slides.html#todays-question",
+    "title": "Lecture 7 — End-of-Life Care",
+    "section": "Today’s Question",
+    "text": "Today’s Question\nWhen someone can’t speak for themselves, who should decide?\n\nBy the end of Part A, you will be able to:\n\nTell apart a coma, a vegetative state, a minimally conscious state, and locked-in syndrome\nExplain what “brain death” means, and why some people don’t accept it\nDescribe two ways to decide for someone who can’t\nChoose between a living will and naming a person, and say why\n\n\n\n\n\n\n\n\nMany of you have lost someone, or are caring for someone now. Share only what you want to. You can step out at any time."
+  },
+  {
+    "objectID": "chapters/07a-death-dying-slides.html#the-woman-in-room-1",
+    "href": "chapters/07a-death-dying-slides.html#the-woman-in-room-1",
+    "title": "Lecture 7 — End-of-Life Care",
+    "section": "The Woman in Room 1",
+    "text": "The Woman in Room 1\nIn January 1983, Nancy Cruzan was 25. Her car went off an icy road in Missouri.\nParamedics got her heart going again. But her brain had gone too long without oxygen.\nShe never woke up. Her eyes opened, and she breathed on her own. A feeding tube kept her alive.\nHer parents visited for years. In time, they came to believe that she would have hated this. They asked the hospital to take out the tube.\nThe hospital said no."
+  },
+  {
+    "objectID": "chapters/07a-death-dying-slides.html#awake-isnt-the-same-as-aware",
+    "href": "chapters/07a-death-dying-slides.html#awake-isnt-the-same-as-aware",
+    "title": "Lecture 7 — End-of-Life Care",
+    "section": "Awake Isn’t the Same as Aware",
+    "text": "Awake Isn’t the Same as Aware\n\nNancy was in a vegetative state: awake, with no sign that she was aware of anything.\n\nA coma rarely lasts more than a few weeks. People recover, move into one of the other states, or die. A vegetative state is called persistent after a month (The Multi-Society Task Force on PVS 1994). Doctors used to call it “permanent” after 3 months, or after 12 if the cause was a blow to the head. Many now say “chronic” instead, because a few people do improve later. Some prefer “unresponsive wakefulness” to “vegetative,” which can sound like an insult."
+  },
+  {
+    "objectID": "chapters/07a-death-dying-slides.html#mom",
+    "href": "chapters/07a-death-dying-slides.html#mom",
+    "title": "Lecture 7 — End-of-Life Care",
+    "section": "“Mom”",
+    "text": "“Mom”\nTerry Wallis was 19 when his truck went off a bridge in Arkansas in 1984. His family was told that he’d never get better.\nThey kept visiting. They brought him home on weekends.\nIn 2003, after 19 years, he said a word: “Mom.” Soon after came “Pepsi.”\nDoctors now think that he’d been minimally conscious for most of that time. He’d been in there, off and on, all along (Fins 2023).\nHis case is very rare. But the mistake isn’t."
+  },
+  {
+    "objectID": "chapters/07a-death-dying-slides.html#one-in-four",
+    "href": "chapters/07a-death-dying-slides.html#one-in-four",
+    "title": "Lecture 7 — End-of-Life Care",
+    "section": "One in Four",
+    "text": "One in Four\nIn 2024, researchers asked patients who seemed not to respond to imagine moving, such as playing tennis or opening a hand. Then they watched their brains (Bodien et al. 2024).\n\nMost hospitals can’t do this test. So how sure can we be about who’s “gone”?\n\nThe study called this cognitive motor dissociation. The patients weren’t a random sample: some families signed up after hearing about the study. So the true share could be higher or lower than one in four."
+  },
+  {
+    "objectID": "chapters/07a-death-dying-slides.html#a-book-written-by-blinking",
+    "href": "chapters/07a-death-dying-slides.html#a-book-written-by-blinking",
+    "title": "Lecture 7 — End-of-Life Care",
+    "section": "A Book Written by Blinking",
+    "text": "A Book Written by Blinking\nJean-Dominique Bauby ran a famous French magazine. In 1995 a stroke left him with locked-in syndrome. His mind was completely fine. He could move one eyelid.\nA helper read the alphabet out loud, again and again. He blinked when she got to the right letter.\nOne letter at a time, he wrote a whole book: The Diving Bell and the Butterfly.\nFrom the door of his room, you might have thought that no one was home."
+  },
+  {
+    "objectID": "chapters/07a-death-dying-slides.html#do-you-keep-talking",
+    "href": "chapters/07a-death-dying-slides.html#do-you-keep-talking",
+    "title": "Lecture 7 — End-of-Life Care",
+    "section": "Do You Keep Talking?",
+    "text": "Do You Keep Talking?\n\nYour grandfather hasn’t responded to anyone in a month.\n\nDo you still talk to him when you visit? What about? Does it matter if he can’t hear you?\nA doctor says there’s a one-in-four chance that he’s aware. Does that make you want to keep going, or to stop?"
+  },
+  {
+    "objectID": "chapters/07a-death-dying-slides.html#a-machine-changed-the-answer",
+    "href": "chapters/07a-death-dying-slides.html#a-machine-changed-the-answer",
+    "title": "Lecture 7 — End-of-Life Care",
+    "section": "A Machine Changed the Answer",
+    "text": "A Machine Changed the Answer\n\n\nBefore 1950 Your heart stops, your breathing stops, and you’re dead. It all happens together.\n\n\n1950s The ventilator can breathe for you. A heart can beat after the brain is destroyed.\n\n\n1968 A Harvard committee says that a brain that will never work again counts as death.\n\n\n1981 A model law says the same. Every state now accepts it in some form.\n\n\nAnother reason they needed an answer: doctors had learned to transplant hearts (Ad Hoc Committee of the Harvard Medical School to Examine the Definition of Brain Death 1968; National Conference of Commissioners on Uniform State Laws 1981)."
+  },
+  {
+    "objectID": "chapters/07a-death-dying-slides.html#two-ways-to-be-dead",
+    "href": "chapters/07a-death-dying-slides.html#two-ways-to-be-dead",
+    "title": "Lecture 7 — End-of-Life Care",
+    "section": "Two Ways to Be Dead",
+    "text": "Two Ways to Be Dead\n\n\nHeart and lungs Your blood and breathing have stopped, and they won’t start again.\n\n\nThe whole brain Your entire brain has stopped, even the part that runs breathing, and it won’t start again.\n\n\nEither one counts. The second is whole-brain death. It isn’t a coma, and it isn’t “nearly dead.” In the law, it’s dead.\nNancy Cruzan was not brain-dead. Part of her brain still worked.\n\nThis is the Uniform Determination of Death Act. An effort to update its wording was put on hold in 2023, because the experts couldn’t agree."
+  },
+  {
+    "objectID": "chapters/07a-death-dying-slides.html#how-doctors-make-sure",
+    "href": "chapters/07a-death-dying-slides.html#how-doctors-make-sure",
+    "title": "Lecture 7 — End-of-Life Care",
+    "section": "How Doctors Make Sure",
+    "text": "How Doctors Make Sure\n\n\n1. Know why Find the cause. Rule out drugs, cold, and anything else that could look like this.\n\n\n2. Check reflexes Light in the eyes. A tube in the throat. Ice water in the ear. Nothing happens.\n\n\n3. Pause the machine Does the body try to take even one breath? This is the apnea test.\n\n\nIf every answer is no, the person is dead. That’s true even while the machine keeps the chest moving.\nSome movements can still happen. They come from the spine, not the brain. For a family, that can be very hard to see."
+  },
+  {
+    "objectID": "chapters/07a-death-dying-slides.html#dead-in-one-state",
+    "href": "chapters/07a-death-dying-slides.html#dead-in-one-state",
+    "title": "Lecture 7 — End-of-Life Care",
+    "section": "Dead in One State",
+    "text": "Dead in One State\nIn 2013, Jahi McMath, 13, had throat surgery in Oakland, California. She bled badly, and her heart stopped. Doctors said that she was brain-dead. California made out a death certificate.\nHer mother, a Christian, said that Jahi’s heart was beating, so she was alive.\nShe took Jahi to New Jersey. There, a family can reject brain death for religious reasons.\nJahi’s body grew. She went through puberty. In 2018 she died again, and New Jersey made out a second death certificate (NPR 2018)."
+  },
+  {
+    "objectID": "chapters/07a-death-dying-slides.html#a-line-on-a-map",
+    "href": "chapters/07a-death-dying-slides.html#a-line-on-a-map",
+    "title": "Lecture 7 — End-of-Life Care",
+    "section": "A Line on a Map",
+    "text": "A Line on a Map\n\nJahi was dead in one state and alive in another.\n\nIs death a fact that doctors discover, or a line that people agree to draw? Could it be both?\nWhat does your family, faith, or culture say about when a person is gone? Should a hospital go along with that? For how long?"
+  },
+  {
+    "objectID": "chapters/07a-death-dying-slides.html#the-woman-in-room-2",
+    "href": "chapters/07a-death-dying-slides.html#the-woman-in-room-2",
+    "title": "Lecture 7 — End-of-Life Care",
+    "section": "The Woman in Room 2",
+    "text": "The Woman in Room 2\nAdriana Smith, a nurse in Atlanta, was 30. In February 2025 she was declared brain-dead. She was about nine weeks pregnant.\nHer mother says the hospital told her that Georgia’s abortion law meant they had to keep the machines on. The state’s attorney general said the law required no such thing (Office of the Attorney General of Georgia 2025).\nThe machines ran for almost four months. In June, doctors delivered a son, Chance, at under two pounds. By early 2026 he was home.\nHer mother said, “The decision should have been left to us” (Lewis et al. 2025). (See the full case.)"
+  },
+  {
+    "objectID": "chapters/07a-death-dying-slides.html#can-the-dead-say-no",
+    "href": "chapters/07a-death-dying-slides.html#can-the-dead-say-no",
+    "title": "Lecture 7 — End-of-Life Care",
+    "section": "Can the Dead Say No?",
+    "text": "Can the Dead Say No?\n\nAdriana was legally dead. She’d never written down what she would want.\n\nCan you still do something wrong to a person who has died? Think of a promise, a grave, or a will.\nWho should have decided: her mother, the baby’s father, the doctors, the state? What if they disagreed?"
+  },
+  {
+    "objectID": "chapters/07a-death-dying-slides.html#start-with-the-patient",
+    "href": "chapters/07a-death-dying-slides.html#start-with-the-patient",
+    "title": "Lecture 7 — End-of-Life Care",
+    "section": "Start with the Patient",
+    "text": "Start with the Patient\n\n\n1. Ask them Can they understand the choice and tell you what they want? Then it’s their call.\n\n\n2. Whom did they pick? If they named someone ahead of time, that person decides.\n\n\n3. What did they write? Follow what they put on paper.\n\n\n4. Turn to family Most states have a list: often spouse, then adult children, then parents.\n\n\nSomeone who decides for a patient is a surrogate.\nMinnesota has no such list. If you haven’t named anyone, the law doesn’t say who’s in charge.\n\nIn practice, Minnesota doctors usually talk with close family and look for agreement. If the family splits, a court may have to name a guardian. A bill to add a list was introduced in 2025, but it hadn’t passed by the end of the 2026 session."
+  },
+  {
+    "objectID": "chapters/07a-death-dying-slides.html#two-ways-to-decide",
+    "href": "chapters/07a-death-dying-slides.html#two-ways-to-decide",
+    "title": "Lecture 7 — End-of-Life Care",
+    "section": "Two Ways to Decide",
+    "text": "Two Ways to Decide\n\n\nSubstituted judgment What would she have wanted? Use what she said, what she believed, and how she lived.\n\n\nBest interest What would be best for someone in this spot? Use this when you can’t know: a baby, or a stranger.\n\n\nNotice what isn’t on the list: “What do I want?”\nThat’s the hardest part. A surrogate may have to say the words that they least want to say."
+  },
+  {
+    "objectID": "chapters/07a-death-dying-slides.html#how-well-do-we-guess",
+    "href": "chapters/07a-death-dying-slides.html#how-well-do-we-guess",
+    "title": "Lecture 7 — End-of-Life Care",
+    "section": "How Well Do We Guess?",
+    "text": "How Well Do We Guess?\nResearchers asked patients what they’d want. Then they asked the people closest to them to guess. They pooled 16 studies (Shalowitz et al. 2006).\n\nBeing the one who was picked didn’t help. Having talked about it before didn’t seem to help much, either.\nSo why let family decide? Maybe being right isn’t the only point. Many people want someone who loves them to do it, even if they get it wrong."
+  },
+  {
+    "objectID": "chapters/07a-death-dying-slides.html#nancy-goes-to-the-supreme-court",
+    "href": "chapters/07a-death-dying-slides.html#nancy-goes-to-the-supreme-court",
+    "title": "Lecture 7 — End-of-Life Care",
+    "section": "Nancy Goes to the Supreme Court",
+    "text": "Nancy Goes to the Supreme Court\nMissouri said that it wouldn’t stop the tube without strong proof of what Nancy wanted. Her parents’ word wasn’t enough.\nIn 1990 the US Supreme Court ruled, 5 to 4 (Supreme Court of the United States 1990):\n\nIt accepted that a person has the right to refuse treatment, and that includes a feeding tube.\nBut if she can’t speak, a state may ask for clear and convincing evidence of what she’d want.\n\nMissouri had won. The tube stayed in."
+  },
+  {
+    "objectID": "chapters/07a-death-dying-slides.html#three-dates",
+    "href": "chapters/07a-death-dying-slides.html#three-dates",
+    "title": "Lecture 7 — End-of-Life Care",
+    "section": "Three Dates",
+    "text": "Three Dates\nThen the news did something the lawyers couldn’t. People who had worked with Nancy saw the story. They remembered her saying that she’d never want to live “like a vegetable.”\nA judge said that was enough. The tube came out, and she died twelve days later, the day after Christmas.\n\nBorn July 20, 1957\nDeparted January 11, 1983\nAt peace December 26, 1990\n\nFrom Nancy Cruzan’s gravestone (AMA Journal of Ethics 2001)\n\n\nWhich of the last two is the day she died?"
+  },
+  {
+    "objectID": "chapters/07a-death-dying-slides.html#your-dad",
+    "href": "chapters/07a-death-dying-slides.html#your-dad",
+    "title": "Lecture 7 — End-of-Life Care",
+    "section": "Your Dad",
+    "text": "Your Dad\n\nYour father has had a huge stroke. He can’t talk or swallow. Do they put in a feeding tube? Years ago, leaving a nursing home, he told you, “Don’t ever let me end up like that.”\n\nWhat did he mean by “that”? Is it enough to go on?\nYour sister says, “You’re giving up on him.” What do you say?"
+  },
+  {
+    "objectID": "chapters/07a-death-dying-slides.html#three-kinds-of-paper",
+    "href": "chapters/07a-death-dying-slides.html#three-kinds-of-paper",
+    "title": "Lecture 7 — End-of-Life Care",
+    "section": "Three Kinds of Paper",
+    "text": "Three Kinds of Paper\n\n\n\n\n\n\n\n\n\nWhat it is\nWho it’s for\n\n\n\n\nLiving will\nA list of what you’d want and not want\nAny adult\n\n\nHealth care agent\nThe name of the person who’ll decide for you\nAny adult\n\n\nPOLST\nA doctor’s order. An ambulance crew must follow it.\nPeople who are very sick or frail\n\n\n\nThe first two are kinds of advance directive. After Nancy’s case, Congress made hospitals ask every patient if they have one.\n\nThe formal name for naming an agent is a durable power of attorney for health care. “Durable” means that it still works after you can’t decide for yourself. In Minnesota, one form, the health care directive, can do both of the first two jobs."
+  },
+  {
+    "objectID": "chapters/07a-death-dying-slides.html#a-list-or-a-person",
+    "href": "chapters/07a-death-dying-slides.html#a-list-or-a-person",
+    "title": "Lecture 7 — End-of-Life Care",
+    "section": "A List or a Person?",
+    "text": "A List or a Person?\nThe trouble with a list. You can’t guess everything. “No machines” sounds clear. But what about a machine for three days, until you get better?\nThe trouble with a person. They may be scared, or far away, or wrong about you.\nMany nurses and doctors will tell you: if you do only one thing, name a person. Then talk to them. A list can’t answer a new question."
+  },
+  {
+    "objectID": "chapters/07a-death-dying-slides.html#the-fight-over-terri-schiavo",
+    "href": "chapters/07a-death-dying-slides.html#the-fight-over-terri-schiavo",
+    "title": "Lecture 7 — End-of-Life Care",
+    "section": "The Fight over Terri Schiavo",
+    "text": "The Fight over Terri Schiavo\n\n\n1990 Terri Schiavo, 26, collapses in Florida. She never wakes up. She left nothing in writing.\n\n\n1998 Her husband asks to stop the feeding tube. Her parents say no.\n\n\n2003 Florida passes a law to put the tube back in. A court later throws it out.\n\n\nMarch 2005 Congress passes a law just for her. The judges don’t budge. The tube comes out, and she dies.\n\n\nAn autopsy found that her brain had shrunk to about half its normal weight (Quill 2005; NBC News 2005).\nIt changed few minds. The fight had never been only about her brain."
+  },
+  {
+    "objectID": "chapters/07a-death-dying-slides.html#three-women-three-questions",
+    "href": "chapters/07a-death-dying-slides.html#three-women-three-questions",
+    "title": "Lecture 7 — End-of-Life Care",
+    "section": "Three Women, Three Questions",
+    "text": "Three Women, Three Questions\n\n\n\n\n\n\n\n\n\nThe question\nThe answer\n\n\n\n\nKaren Quinlan (1976)\nMay a family turn off a ventilator?\nYes\n\n\nNancy Cruzan (1990)\nMay a state ask for strong proof of her wishes?\nYes\n\n\nTerri Schiavo (2005)\nWhat if the family can’t agree?\nA judge decides\n\n\n\nWhen Karen’s ventilator was turned off, she kept breathing. She lived nine more years.\nAll three were in their twenties when it happened. None had written anything down."
+  },
+  {
+    "objectID": "chapters/07a-death-dying-slides.html#stopping-and-not-starting",
+    "href": "chapters/07a-death-dying-slides.html#stopping-and-not-starting",
+    "title": "Lecture 7 — End-of-Life Care",
+    "section": "Stopping and Not Starting",
+    "text": "Stopping and Not Starting\nIs it worse to take out a feeding tube than to never put it in?\nTo many families, and many nurses, it feels worse.\nBut law and medical ethics say that they’re the same. If it’s okay not to start, it’s okay to stop.\nThere’s a good reason for the rule. If you could never stop, doctors might be afraid to try.\nHold on to that feeling, though. Part B starts with it: is there a real difference between letting someone die and helping them die?"
+  },
+  {
+    "objectID": "chapters/07a-death-dying-slides.html#two-out-of-three-of-us",
+    "href": "chapters/07a-death-dying-slides.html#two-out-of-three-of-us",
+    "title": "Lecture 7 — End-of-Life Care",
+    "section": "Two out of Three of Us",
+    "text": "Two out of Three of Us\n\nOnly about 1 in 3 US adults has an advance directive (Yadav et al. 2017).\nIn Minnesota it’s free, and you don’t need a lawyer. You must be 18. Write it down, date it, and sign it in front of a notary or two witnesses. Your agent can’t be a witness (Office of Minnesota Attorney General 2025)."
+  },
+  {
+    "objectID": "chapters/07a-death-dying-slides.html#the-phone-call",
+    "href": "chapters/07a-death-dying-slides.html#the-phone-call",
+    "title": "Lecture 7 — End-of-Life Care",
+    "section": "The Phone Call",
+    "text": "The Phone Call\n\nYou’ve been hurt, and you can’t speak. The hospital is going to call one person.\n\nWho is it? Do they know that you’d pick them?\nWhat’s one thing they’d need to know about you that isn’t in your medical chart?"
+  },
+  {
+    "objectID": "chapters/07a-death-dying-slides.html#wrapping-up-part-a",
+    "href": "chapters/07a-death-dying-slides.html#wrapping-up-part-a",
+    "title": "Lecture 7 — End-of-Life Care",
+    "section": "Wrapping Up Part A",
+    "text": "Wrapping Up Part A\n\n\nBeing awake and being aware are different things, and we sometimes get it wrong.\nBrain death is death in the law. Not everyone accepts it.\nWhen a patient can’t speak, ask what they would want. If you can’t know, ask what’s best for them.\nThe best gift you can give your family is to name a person, and talk.\n\n\nRoom 1 was alive. Room 2 was dead. And in both rooms, the family had to fight to be heard.\n\nThe ventilator is an AI-generated illustration."
   }
 ]

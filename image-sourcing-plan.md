@@ -50,6 +50,10 @@ Drawn for Lecture 4B: `abortion_states_2026.svg` (KFF state list, November 16, 2
 change). It replaces `abortion_laws_us_states.svg` (May 2025). `abortion_laws_world.svg` was also dropped,
 because its ten or so colors have no key. Drawn for Lecture 5A: `smoking_1965_2022.svg` (CDC surveys),
 `overdose_four_countries.svg`, and `newborn_withdrawal.svg`.
+Drawn for Lecture 6B: `two_short_boys.svg`, `casgevy_one_in_500.svg` (one dot per 200 people),
+`somatic_germline_tree.svg`, and `embryo_iq_gain.svg` (curve and gap to scale). Drawn for Lecture 7A:
+`awake_aware_map.svg`, `hidden_awareness_241.svg` (one dot per patient), `surrogate_guesses_68.svg`, and
+`directive_one_in_three.svg`. Object art: `dna-tweezers.png` (6B) and `ventilator.png` (7A).
 Drawn for Lecture 5B: `one_child_five_people.svg` and `one_donor_197.svg` (one dot per child). Drawn for
 Lecture 6A: `pku_two_diets.svg`, `reference_one_man.svg`, `risk_score_accuracy.svg` (Martin and others, 2019;
 to scale), and `cousin_tree.svg`.

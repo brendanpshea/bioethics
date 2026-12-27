@@ -13,518 +13,424 @@ format:
     output-file: 07a-death-dying-slides.html
 ---
 
-# A Woman Who Is Neither Awake Nor Dead {.section-divider}
+## Two Rooms {.unnumbered}
 
-## A Case to Sit With
+:::: {.columns}
+::: {.column width="34%"}
+![](../images/objects/ventilator.png){.nostretch width="250px" fig-alt="A hospital ventilator on wheels, with a blank screen and a breathing tube"}
+:::
+::: {.column width="66%"}
+**Room 1.** A woman lies in bed. Her eyes are open. She breathes on her own. She sleeps and wakes. In seven years, she has never once answered anyone.
+
+**Room 2.** A woman lies in bed. A machine moves her chest up and down. Her skin is warm. Her heart is beating.
+
+One of these women is alive. The other is legally **dead**.
+:::
+::::
+
+## Which One? {.ask .unnumbered}
 
 ::: {.thought-question}
-In January 1983, 25-year-old Nancy Cruzan lost control of her car on an icy Missouri road and was thrown into a ditch. Paramedics restarted her heart, but her brain had gone too long without oxygen. She never woke up.
+You're the nurse, walking from Room 1 to Room 2.
 
-Years later she still breathes on her own. Her eyes open. She has cycles of sleep and waking. But she never tracks a face, never responds, never shows a sign that anyone is home. Her parents say she would have hated living this way, and they ask the hospital to stop the feeding tube that keeps her alive.
-
-**Write or discuss:**
-
-1. Is Nancy alive? Is she still *there*?
-2. Should her parents' word be enough to stop the feeding tube?
-3. Who, exactly, should get to decide — and on what basis?
+1. Which woman do you think is dead? What made you say that?
+2. What would you need to see to believe that someone is **really gone**?
 :::
 
-## After You've Discussed
+## Today's Question {.unnumbered}
 
-::: {.callout-note}
-Nancy's case hides **two different questions** that people constantly run together.
-
-- **Is the person gone?** This is a *clinical* question — about brains, breathing, and consciousness.
-- **Who decides what happens next, and on what basis?** This is a *legal and ethical* question — about consent, evidence, and family.
-
-A patient can be clearly gone with no decision left to make (she is simply dead), or fully present but unable to speak for herself, or — like Nancy — somewhere in between, where both questions are live at once. Today we take them one at a time.
-:::
-
-## Today
+**When someone can't speak for themselves, who should decide?**
 
 ::: {.learning-outcomes}
 By the end of Part A, you will be able to:
 
-- Distinguish **coma**, **persistent vegetative state**, **minimally conscious state**, and **locked-in syndrome** by their clinical signs.
-- Explain the **whole-brain** standard of death, where it came from (Harvard 1968), and how the law codified it.
-- Apply the two surrogate standards — **substituted judgment** and **best interest** — to a patient who cannot speak.
-- Tell a **living will**, a **durable power of attorney**, and a **POLST** apart: what each is, who fills it out, and when it takes effect.
-- Explain why the **Cruzan** ruling drove the spread of advance directives.
-- Say what made the **Quinlan**, **Cruzan**, and **Schiavo** cases different from one another.
+- Tell apart a coma, a vegetative state, a minimally conscious state, and locked-in syndrome
+- Explain what "brain death" means, and why some people don't accept it
+- Describe two ways to decide for someone who can't
+- Choose between a living will and naming a person, and say why
 :::
 
-## A Note on Language
-
-The everyday words for this topic are loaded. "Vegetable," "life support," and "pulling the plug" all smuggle in judgments before the argument starts.
-
-- We will use the clinical terms — *vegetative state*, *mechanical ventilation*, *withdrawing treatment* — not because they are colder, but because they are **more precise**.
-- Precision matters here because the words decide real outcomes. Whether a body counts as a *living patient* or a *dead body* changes who may touch it, who may stop, and who may grieve.
-
-The vocabulary is often where the ethics is hiding.
-
-# Question One: Is the Person Gone? {.section-divider}
-
-## Two Things We Mix Up
-
-::: {.context-box}
-**Arousal vs. awareness**
-
-Consciousness has two parts, and they can come apart.
-
-- **Arousal** is wakefulness — eyes open, sleep-wake cycles. It is run by the brainstem.
-- **Awareness** is *content* — actually experiencing something, recognizing a face, feeling pain as pain. It depends on the cortex.
-
-A patient can be **aroused but not aware** (eyes open, no one home). That combination is what makes end-of-life cases so hard, and why "unconscious" is too blunt a word for these states.
+::: {.callout-note appearance="simple"}
+Many of you have lost someone, or are caring for someone now. Share only what you want to. You can step out at any time.
 :::
 
-## The Spectrum of Consciousness
+# Is She Still There? {.section-divider}
 
-```{dot}
-//| fig-width: 9
-digraph G {
-  rankdir=LR;
-  node [shape=box, style="rounded,filled", fontname="Helvetica", fillcolor="#eef3f8"];
-  edge [color="#888888"];
-  coma  [label="Coma\n(no arousal,\nno awareness)"];
-  pvs   [label="Vegetative\nstate\n(arousal,\nno awareness)"];
-  mcs   [label="Minimally\nconscious\n(arousal,\nflickers of\nawareness)"];
-  li    [label="Locked-in\n(full awareness,\nno movement)", fillcolor="#f8eeee"];
-  aware [label="Full\nawareness", fillcolor="#eef8ee"];
-  coma -> pvs -> mcs -> aware;
-  mcs -> li [style=dashed, label="different\naxis"];
-}
-```
+## The Woman in Room 1
 
-These are not stops on a single dial. Locked-in patients are *fully* aware, off on their own axis — proof of how wrong a bedside guess can be.
+In January 1983, **Nancy Cruzan** was 25. Her car went off an icy road in Missouri.
 
-## Coma
+Paramedics got her heart going again. But her brain had gone too long without oxygen.
 
-A [coma]{.key-term} is a state of deep unresponsiveness: no arousal and no awareness. The eyes stay closed, and there are no sleep-wake cycles.
+She never woke up. Her eyes opened, and she breathed on her own. A **feeding tube** kept her alive.
 
-- It is caused by damage to the brainstem or to large areas of both hemispheres.
-- Coma is usually **temporary**. Within two to four weeks, most patients either recover some function, progress to a vegetative state, or die.
-- A coma is *not* the same as brain death, and it is *not* the same as deep anesthesia or sleep, though it can look similar from the bedside.
+Her parents visited for years. In time, they came to believe that she would have **hated** this. They asked the hospital to take out the tube.
 
-## Persistent Vegetative State
+The hospital said no.
 
-::: {.columns}
-::: {.column width="52%"}
-In a [vegetative state]{.key-term}, the brainstem recovers enough for **arousal** but the cortex does not recover **awareness**. The patient's eyes open, they have sleep-wake cycles, they may grimace or moan — but there is no sign of experience.
+## Awake Isn't the Same as Aware
 
-The word *persistent* means it has lasted a while; *permanent* is a prediction that it will not reverse — generally after 3 months (non-traumatic) or 12 months (traumatic injury). [@multisociety1994]
-:::
-::: {.column width="48%"}
-::: {.callout-important}
-**This is where Nancy Cruzan was.**
+![](../images/awake_aware_map.svg){width="88%" fig-align="center" fig-alt="A map with awake across and aware going up. Coma is neither. Vegetative state is awake but not aware. Minimally conscious is awake and partly aware. Locked-in syndrome is both."}
 
-Her eyes opened. She had sleep-wake cycles. Reflexes worked. To a visitor she could look almost awake — which is exactly why her family's request to stop her feeding tube struck many people as killing, not letting die.
-:::
-:::
-::::
+Nancy was in a [vegetative state]{.key-term}: awake, with no sign that she was **aware** of anything.
 
-## Minimally Conscious State
-
-A [minimally conscious state]{.key-term} is a step up from vegetative: the patient shows **inconsistent but real** signs of awareness — following a simple command once, tracking a person with their eyes, reaching for a cup.
-
-- The signs come and go, which makes the diagnosis genuinely hard.
-- The stakes of getting it wrong are enormous. Studies have found that a large share of patients labeled "vegetative" are, on careful testing, actually minimally conscious.
-- "Minimally conscious" still means **conscious**. Someone is in there, at least intermittently — and that changes every decision that follows.
-
-## Locked-In Syndrome
-
-::: {.columns}
-::: {.column width="55%"}
-[Locked-in syndrome]{.key-term} is the mirror image of the vegetative state. Damage to the *ventral pons* in the brainstem paralyzes nearly every voluntary muscle, while the cortex is **completely intact**.
-
-The patient is fully awake and aware — thinking, feeling, hearing every word said over the bed — but can often move only their eyes. They are not gone at all. They are trapped.
-:::
-::: {.column width="45%"}
-::: {.context-box}
-**Why it belongs here**
-
-Locked-in patients have been mistaken for vegetative for months. From the outside, a fully conscious person and an unaware one can look the same — so any confidence about "no one is home" should carry a margin of doubt.
-:::
-:::
-::::
-
-## From a Stopped Heart to a Stopped Brain
-
-For most of history, death was obvious: the heart stopped, breathing stopped, the body went cold. You did not need a definition.
-
-Two mid-century technologies broke that simplicity.
-
-- The **mechanical ventilator** could keep a body breathing and a heart beating after the brain had been destroyed. Now there were warm, pulsing bodies with no brain function at all.
-- **Organ transplantation** raised the stakes: organs had to be taken from a body that was legally dead, but still perfused. *When* someone counted as dead suddenly had life-or-death consequences for others.
-
-## The Harvard Criteria (1968)
-
-::: {.context-box}
-**"A Definition of Irreversible Coma"**
-
-In 1968 an ad hoc committee at Harvard Medical School proposed a new basis for declaring death: not a stopped heart, but a permanently nonfunctioning brain. [@harvard1968]
-
-Their tests were practical and strict — no response to stimuli, no movement or breathing, no reflexes, a flat EEG — repeated after 24 hours to confirm irreversibility.
-
-This was a genuine shift. For the first time, a breathing, beating body could be declared **dead** on the basis of its brain.
+::: {.aside-note}
+A [coma]{.key-term} rarely lasts more than a few weeks. People recover, move into one of the other states, or die. A vegetative state is called *persistent* after a month [@multisociety1994]. Doctors used to call it "permanent" after 3 months, or after 12 if the cause was a blow to the head. Many now say "chronic" instead, because a few people do improve later. Some prefer "unresponsive wakefulness" to "vegetative," which can sound like an insult.
 :::
 
-## Whole-Brain Death Becomes Law
+## "Mom"
 
-By 1981 the idea had matured into a legal standard. The President's Commission endorsed it [@presidents_commission_1981], and the **Uniform Determination of Death Act** put it into statute across the states [@udda1981].
+**Terry Wallis** was 19 when his truck went off a bridge in Arkansas in 1984. His family was told that he'd never get better.
 
-A person is dead who has sustained **either**:
+They kept visiting. They brought him home on weekends.
 
-1. irreversible cessation of **circulatory and respiratory** functions, **or**
-2. irreversible cessation of **all functions of the entire brain**, including the brainstem.
+In 2003, after **19 years**, he said a word: "Mom." Soon after came "Pepsi."
 
-The second clause is [whole-brain death]{.key-term}. Both routes are legally death — equally final, equally complete.
+Doctors now think that he'd been [minimally conscious]{.key-term} for most of that time. He'd been in there, off and on, all along [@fins2023_wallis].
 
-## How Brain Death Is Tested
+His case is very rare. But the mistake isn't.
 
-Declaring whole-brain death is not a guess; it follows a fixed clinical protocol.
+## One in Four
 
-- **No responsiveness** and a known, irreversible cause.
-- **No brainstem reflexes** — pupils fixed, no gag, no cough, no response to cold water in the ear.
-- **The apnea test** — the ventilator is briefly removed; if carbon dioxide rises and the patient still makes no effort to breathe, the brainstem is not driving respiration.
+In 2024, researchers asked patients who seemed not to respond to **imagine** moving, such as playing tennis or opening a hand. Then they watched their brains [@bodien2024].
 
-Only when every part fails, with no reversible cause, is the patient declared dead — even while the ventilator keeps the chest rising.
+![](../images/hidden_awareness_241.svg){width="82%" fig-align="center" fig-alt="241 dots. 60 of them, about one in four, are colored to show patients whose brains responded to instructions."}
 
-## Is Death a Fact or a Line We Draw?
+Most hospitals can't do this test. So how sure can we be about who's "gone"?
 
-::: {.columns}
-::: {.column width="48%"}
-**The whole-brain standard (the law)**
-
-Death is the irreversible loss of the brain's role as the body's integrator. It is a biological fact we *discover*.
+::: {.aside-note}
+The study called this *cognitive motor dissociation*. The patients weren't a random sample: some families signed up after hearing about the study. So the true share could be higher or lower than one in four.
 :::
-::: {.column width="4%"}
-:::
-::: {.column width="48%"}
-**The challengers**
 
-- **Higher-brain** view: what matters is the *person* — consciousness. On this view a permanently unaware patient is, in the sense that counts, already gone.
-- **Circulatory** view: bodies with brain death can be maintained for years, so "brain = death" may be a useful *convention*, not a discovery. [@sep_death]
-:::
-::::
+## A Book Written by Blinking
 
-The legal line and the philosophical question do not perfectly match — the law fixes a usable boundary where the metaphysics stays open.
+**Jean-Dominique Bauby** ran a famous French magazine. In 1995 a stroke left him with [locked-in syndrome]{.key-term}. His mind was **completely fine**. He could move one eyelid.
 
-## Make It Contemporary
+A helper read the alphabet out loud, again and again. He blinked when she got to the right letter.
+
+One letter at a time, he wrote a whole book: *The Diving Bell and the Butterfly*.
+
+From the door of his room, you might have thought that no one was home.
+
+## Do You Keep Talking? {.ask}
 
 ::: {.thought-question}
-In 2025, **Adriana Smith**, a pregnant nurse in Georgia, was declared brain-dead after a medical emergency. By the whole-brain standard, she was legally **dead**.
+Your grandfather hasn't responded to anyone in a month.
 
-But she was about nine weeks pregnant, and hospital staff read Georgia's strict abortion law as requiring them to keep her body on support to let the fetus develop. Her body was maintained for months over her family's objections.
-
-**Discuss:**
-
-1. If Adriana was legally dead, whose decision was it to continue support?
-2. Does a brain-death declaration end a person's interests, or can the law assign her body new obligations?
+1. Do you still talk to him when you visit? What about? Does it matter if he can't hear you?
+2. A doctor says there's a one-in-four chance that he's aware. Does that make you want to **keep going**, or to **stop**?
 :::
 
-## Make It Contemporary (cont.)
+# When Is Someone Dead? {.section-divider}
+
+## A Machine Changed the Answer {.big}
+
+::: {.timeline-strip}
+::: {.tl-step}
+[Before 1950]{.tl-date}
+Your heart stops, your breathing stops, and you're dead. It all happens together.
+:::
+::: {.tl-step}
+[1950s]{.tl-date}
+The [ventilator]{.key-term} can breathe for you. A heart can beat after the brain is destroyed.
+:::
+::: {.tl-step}
+[1968]{.tl-date}
+A **Harvard** committee says that a brain that will never work again counts as death.
+:::
+::: {.tl-step}
+[1981]{.tl-date}
+A model law says the same. Every state now accepts it in some form.
+:::
+:::
+
+Another reason they needed an answer: doctors had learned to **transplant** hearts [@harvard1968; @udda1981].
+
+## Two Ways to Be Dead {.big}
+
+::: {.principle-grid}
+
+::: {.pg-card .pg-nonmal}
+[Heart and lungs]{.pg-name}
+[Your blood and breathing have stopped, and they won't start again.]{.pg-gloss}
+:::
+
+::: {.pg-card .pg-justice}
+[The whole brain]{.pg-name}
+[Your *entire* brain has stopped, even the part that runs breathing, and it won't start again.]{.pg-gloss}
+:::
+
+:::
+
+**Either one** counts. The second is [whole-brain death]{.key-term}. It isn't a coma, and it isn't "nearly dead." In the law, it's dead.
+
+Nancy Cruzan was **not** brain-dead. Part of her brain still worked.
+
+::: {.aside-note}
+This is the Uniform Determination of Death Act. An effort to update its wording was put on hold in 2023, because the experts couldn't agree.
+:::
+
+## How Doctors Make Sure {.big}
+
+::: {.timeline-strip}
+::: {.tl-step}
+[1. Know why]{.tl-date}
+Find the cause. Rule out drugs, cold, and anything else that could look like this.
+:::
+::: {.tl-step}
+[2. Check reflexes]{.tl-date}
+Light in the eyes. A tube in the throat. Ice water in the ear. Nothing happens.
+:::
+::: {.tl-step}
+[3. Pause the machine]{.tl-date}
+Does the body try to take even **one breath**? This is the *apnea test*.
+:::
+:::
+
+If **every** answer is no, the person is dead. That's true even while the machine keeps the chest moving.
+
+Some movements can still happen. They come from the spine, not the brain. For a family, that can be very hard to see.
+
+## Dead in One State
+
+In 2013, **Jahi McMath**, 13, had throat surgery in Oakland, California. She bled badly, and her heart stopped. Doctors said that she was brain-dead. California made out a death certificate.
+
+Her mother, a Christian, said that Jahi's heart was beating, so she was **alive**.
+
+She took Jahi to **New Jersey**. There, a family can reject brain death for religious reasons.
+
+Jahi's body grew. She went through puberty. In 2018 she died again, and New Jersey made out a **second** death certificate [@npr2018_jahi].
+
+## A Line on a Map {.ask}
 
 ::: {.thought-question}
-The Adriana Smith case is a collision of three bodies of law that rarely meet.
+Jahi was dead in one state and alive in another.
 
-- **Brain-death law** said she was dead and her treatment could stop.
-- **Abortion law** was read to say the pregnancy must be protected.
-- **Advance-directive law** normally lets a person or family refuse continued intervention — but the law was unclear whether a dead woman could still "refuse." [@watson2025braindeath]
-
-**Discuss:** When these three frameworks conflict, which should win — and who should decide that they conflict at all?
+1. Is death a **fact** that doctors discover, or a **line** that people agree to draw? Could it be both?
+2. What does your family, faith, or culture say about when a person is gone? Should a hospital go along with that? For how long?
 :::
 
-## After You've Discussed
+## The Woman in Room 2
 
-::: {.callout-note}
-The Smith case turns on a distinction worth stating outright.
+**Adriana Smith**, a nurse in Atlanta, was 30. In February 2025 she was declared brain-dead. She was about **nine weeks pregnant**.
 
-- **Being dead** is a fact about the body — Adriana met the legal definition of death.
-- **Being allowed to die** is a *decision* about a still-living patient — the question Nancy Cruzan's family faced.
+Her mother says the hospital told her that Georgia's abortion law meant they had to keep the machines on. The state's attorney general said the law required **no such thing** [@carr_life_act_letter2025].
 
-These are not the same problem. Confusing them is the single most common mistake in end-of-life debates: arguing about *what someone is* when the real disagreement is about *what we are permitted to do*.
-:::
+The machines ran for almost four months. In June, doctors delivered a son, **Chance**, at under two pounds. By early 2026 he was home.
 
-# Question Two: Who Decides? {.section-divider}
+Her mother said, "The decision should have been left to us" [@lewis2025smith]. (See the [full case](../cases/05-adriana-smith.qmd).)
 
-## When the Patient Can't Speak
-
-A competent adult may accept or refuse any treatment, including life-sustaining treatment — that is settled ground. The hard cases begin only when the patient **loses the capacity** to decide.
-
-- Capacity is decision-specific: it is the ability to understand the choice, weigh it, and communicate it.
-- When capacity is gone and cannot be regained in time, the decision must pass to someone else.
-- The question then is *who* that someone is, and *how* they are supposed to decide.
-
-## The Surrogate Hierarchy
-
-When a patient cannot decide, most states follow an ordered chain to find a [surrogate]{.key-term} — a stand-in decision-maker.
-
-- First, anyone the patient **named in advance** (a healthcare proxy).
-- If no one was named, a **default hierarchy** kicks in: usually spouse, then adult children, then parents, then siblings.
-- The exact order is set by **state law and varies**, which is why two families in two states can face the same crisis and get different answers about who is in charge.
-
-## Who Decides? — A Flowchart
-
-```{dot}
-//| fig-width: 8
-digraph G {
-  rankdir=TB;
-  node [shape=box, style="rounded,filled", fontname="Helvetica", fillcolor="#eef3f8"];
-  edge [fontname="Helvetica", fontsize=10, color="#888888"];
-  cap   [label="Does the patient\nhave capacity?"];
-  pt    [label="Patient decides", fillcolor="#eef8ee"];
-  proxy [label="Did they name\na proxy?"];
-  named [label="Named proxy decides"];
-  doc   [label="Did they leave\nwritten wishes?"];
-  follow[label="Follow the directive"];
-  surr  [label="Default surrogate decides\n(state hierarchy)"];
-  cap -> pt [label="yes"];
-  cap -> proxy [label="no"];
-  proxy -> named [label="yes"];
-  proxy -> doc [label="no"];
-  doc -> follow [label="yes"];
-  doc -> surr [label="no"];
-}
-```
-
-## Standard One: Substituted Judgment
-
-::: {.context-box}
-**Substituted judgment**
-
-The surrogate asks: *"What would **this patient** have wanted?"* — not what the surrogate wants, and not what is best in the abstract.
-
-It is an attempt to honor the patient's own values when she can no longer voice them. Past statements, religious commitments, and how she lived all become evidence.
-
-**Its weakness:** we are often guessing. Studies show surrogates predict patients' wishes only a little better than chance. The harder the case, the thinner the evidence tends to be.
-:::
-
-## Standard Two: Best Interest
-
-::: {.context-box}
-**Best interest**
-
-When we have **no idea** what the patient would have wanted — a young child, a lifelong intellectual disability, a stranger with no record — substituted judgment has nothing to work with.
-
-Then the surrogate falls back to asking: *"What is best for someone in this situation?"* — weighing benefits, burdens, pain, and prospects for recovery.
-
-This standard is more objective, but it is also more **paternalistic**: it can override what an unusual patient might actually have chosen for herself.
-:::
-
-## The Two Standards Side by Side
-
-| | Substituted judgment | Best interest |
-|---|---|---|
-| **Question asked** | What would *this patient* have wanted? | What is best for someone here? |
-| **Needs** | Evidence of the patient's values | A judgment about benefits/burdens |
-| **Used when** | We know something about the patient | We know little or nothing |
-| **Risk** | Guessing, projection | Paternalism |
-
-Courts generally **prefer substituted judgment** when there is real evidence, and treat best interest as the fallback — which is exactly why written evidence became so valuable.
-
-## Cruzan Reaches the Supreme Court (1990)
-
-Nancy's parents asked Missouri to let them stop her feeding tube. The state refused, and in 1990 the case became the first "right to die" dispute the U.S. Supreme Court ever heard. [@cruzan1990]
-
-The Court's holding was narrow but pivotal:
-
-- A competent person **does** have a constitutional right to refuse treatment, including artificial nutrition.
-- But a state **may require "clear and convincing evidence"** of an incompetent patient's own wishes before a surrogate stops treatment.
-- Missouri's standard was constitutional — and Nancy's family had not yet met it.
-
-## Cruzan's Ending
-
-The ruling sent the family back to find better evidence — and they did.
-
-- After the decision, **former coworkers came forward** with specific memories of Nancy saying she would never want to live "like a vegetable."
-- A Missouri court found this met the clear-and-convincing standard.
-- Her feeding tube was removed in December 1990, and **Nancy Cruzan died on December 26, 1990**, nearly eight years after the crash.
-
-The case that demanded *evidence of her wishes* is the reason millions of Americans now write those wishes down.
-
-# The Paperwork Cruzan Created {.section-divider}
-
-## Why Directives Exploded After Cruzan
-
-If the law would honor a patient's wishes only with **clear evidence**, the obvious response was to create the evidence in advance.
-
-- Within months of the ruling, Congress passed the **Patient Self-Determination Act of 1990**, requiring hospitals to ask every admitted patient whether they have an advance directive — and to tell them they may make one.
-- An [advance directive]{.key-term} is simply a set of instructions, made while you have capacity, for a time when you do not.
-- There are two main kinds, plus a third document that works differently. [@sep_advance_directives]
-
-## The Living Will
-
-A [living will]{.key-term} states, in advance, **what treatments you would or would not want** if you become unable to decide and are terminally ill or permanently unconscious.
-
-- It speaks for you when you cannot — "no ventilator, no feeding tube, no CPR," or the opposite.
-- Its blind spot: it can only address situations you **foresaw**. Medicine is full of cases no one wrote down, and a living will goes silent on those.
-- It also requires someone to *find it* and *read it* at the right moment — which does not always happen.
-
-## The Durable Power of Attorney
-
-::: {.columns}
-::: {.column width="55%"}
-A [durable power of attorney for health care]{.key-term} does something different: instead of guessing every scenario, you **name a person** to decide for you.
-
-"Durable" means it stays in effect *after* you lose capacity — which is the whole point.
-
-The named agent can respond to the actual situation, ask questions, and reason the way you would, rather than being limited to a checklist written years earlier.
-:::
-::: {.column width="45%"}
-::: {.callout-note}
-**Why many ethicists prefer it**
-
-A scenario you never imagined cannot be covered by a living will. But a trusted person who knows your values can adapt. Naming an agent transfers *judgment*, not just instructions.
-:::
-:::
-::::
-
-## POLST: A Different Kind of Document
-
-A [POLST]{.key-term} (Physician Orders for Life-Sustaining Treatment; **MOLST** in some states) is **not** an advance directive. The difference matters.
-
-- A living will is a *patient's wish*. A POLST is a **medical order**, signed by a clinician, that other clinicians must follow immediately.
-- It is meant for the **seriously ill** — people for whom these decisions are not hypothetical but likely within the year.
-- It travels with the patient across settings (home, nursing facility, ambulance) and tells a paramedic at 3 a.m. exactly what to do, with no time to hunt for a lawyer's document.
-
-## Three Documents at a Glance
-
-| | Living will | Durable POA | POLST / MOLST |
-|---|---|---|---|
-| **What it is** | Your stated wishes | A named decision-maker | A doctor's standing order |
-| **Who fills it out** | Any adult | Any adult | Clinician + patient |
-| **For whom** | Anyone planning ahead | Anyone planning ahead | The seriously/terminally ill |
-| **When it kicks in** | You lose capacity | You lose capacity | Immediately, as an order |
-| **Binds EMS?** | Not directly | Through the agent | **Yes, directly** |
-
-## What a Directive Looks Like
-
-::: {.context-box}
-**A simplified living-will excerpt (illustrative only)**
-
-> *If I am terminally ill or permanently unconscious, and two physicians agree my condition will not improve, I direct that:*
->
-> - *I do **not** want cardiopulmonary resuscitation (CPR).*
-> - *I do **not** want a breathing machine to be used or continued.*
-> - *I **do** want medication to keep me comfortable, even if it shortens my life.*
->
-> *I appoint my sister, Maria, as my health care agent to make any decision not covered above.*
-
-Real forms are longer and state-specific — but this is the shape of the thing.
-:::
-
-## Where Directives Fail
-
-Advance directives are powerful, but they are not a solution to everything.
-
-- Most people **never fill one out** — estimates put completion well under half of adults.
-- A directive that exists but **cannot be found** in the emergency does no good.
-- Many are **too vague** ("no heroic measures") to guide a concrete decision.
-- And a family that **disagrees** can stall or override even a clear document at the bedside.
-
-These gaps are where the worst end-of-life conflicts begin.
-
-## Thought Question
+## Can the Dead Say No? {.ask}
 
 ::: {.thought-question}
-Your father has had a massive stroke and cannot communicate or swallow. The team asks whether to place a feeding tube. He left **no living will**, but years ago he named **you** as his health care agent.
+Adriana was legally dead. She'd never written down what she would want.
 
-You remember him saying, after visiting his own mother in a nursing home, "Don't ever let me end up like that." But you are not certain he meant *this*.
-
-1. Are you reasoning by substituted judgment or best interest right now?
-2. How strong is your evidence — would it meet "clear and convincing"?
-3. Does being the *named agent* change what you are allowed to decide, versus a default surrogate?
+1. Can you still do something **wrong** to a person who has died? Think of a promise, a grave, or a will.
+2. Who should have decided: her mother, the baby's father, the doctors, the state? What if they disagreed?
 :::
 
-## Make It Contemporary
+# Who Decides? {.section-divider}
+
+## Start with the Patient {.big}
+
+::: {.timeline-strip}
+::: {.tl-step}
+[1. Ask them]{.tl-date}
+Can they understand the choice and tell you what they want? Then it's **their** call.
+:::
+::: {.tl-step}
+[2. Whom did they pick?]{.tl-date}
+If they named someone ahead of time, that person decides.
+:::
+::: {.tl-step}
+[3. What did they write?]{.tl-date}
+Follow what they put on paper.
+:::
+::: {.tl-step}
+[4. Turn to family]{.tl-date}
+Most states have a list: often spouse, then adult children, then parents.
+:::
+:::
+
+Someone who decides for a patient is a [surrogate]{.key-term}.
+
+**Minnesota has no such list.** If you haven't named anyone, the law doesn't say who's in charge.
+
+::: {.aside-note}
+In practice, Minnesota doctors usually talk with close family and look for agreement. If the family splits, a court may have to name a guardian. A bill to add a list was introduced in 2025, but it hadn't passed by the end of the 2026 session.
+:::
+
+## Two Ways to Decide {.big}
+
+::: {.principle-grid}
+
+::: {.pg-card .pg-autonomy}
+[Substituted judgment]{.pg-name}
+[What would **she** have wanted? Use what she said, what she believed, and how she lived.]{.pg-gloss}
+:::
+
+::: {.pg-card .pg-beneficence}
+[Best interest]{.pg-name}
+[What would be **best** for someone in this spot? Use this when you can't know: a baby, or a stranger.]{.pg-gloss}
+:::
+
+:::
+
+Notice what isn't on the list: "What do **I** want?"
+
+That's the hardest part. A surrogate may have to say the words that they least want to say.
+
+## How Well Do We Guess?
+
+Researchers asked patients what they'd want. Then they asked the people closest to them to **guess**. They pooled 16 studies [@shalowitz2006].
+
+![](../images/surrogate_guesses_68.svg){width="84%" fig-align="center" fig-alt="One hundred squares. 68 are right guesses and 32 are wrong."}
+
+Being the one who was **picked** didn't help. Having talked about it before didn't seem to help much, either.
+
+So why let family decide? Maybe being right isn't the only point. Many people want someone who **loves** them to do it, even if they get it wrong.
+
+## Nancy Goes to the Supreme Court
+
+Missouri said that it wouldn't stop the tube without **strong proof** of what Nancy wanted. Her parents' word wasn't enough.
+
+In 1990 the US Supreme Court ruled, 5 to 4 [@cruzan1990]:
+
+- It accepted that a person has the right to **refuse** treatment, and that includes a feeding tube.
+- But if she can't speak, a state may ask for [clear and convincing evidence]{.key-term} of what she'd want.
+
+Missouri had won. The tube stayed in.
+
+## Three Dates
+
+Then the news did something the lawyers couldn't. People who had **worked with** Nancy saw the story. They remembered her saying that she'd never want to live "like a vegetable."
+
+A judge said that was enough. The tube came out, and she died twelve days later, the day after Christmas.
+
+::: {.quote-card}
+Born July 20, 1957\
+Departed January 11, 1983\
+At peace December 26, 1990
+
+::: {.attribution}
+From Nancy Cruzan's gravestone [@ama2001_cruzan]
+:::
+:::
+
+Which of the last two is the day she died?
+
+## Your Dad {.ask}
 
 ::: {.thought-question}
-States have tried to make the 3 a.m. version of your father's case easier.
+Your father has had a huge stroke. He can't talk or swallow. Do they put in a feeding tube? Years ago, leaving a nursing home, he told you, "Don't ever let me end up like that."
 
-- **POLST programs** (now in most states) would let his physician convert "no feeding tube" into a portable medical order that EMS must honor.
-- **Default-surrogate statutes** name, in law, who decides when no agent was appointed — but the order of relatives **differs by state**.
-
-**Discuss:** Would a POLST have made your decision easier, or just moved the hard judgment earlier — onto the doctor who signed it?
+1. What did he mean by "that"? Is it enough to go on?
+2. Your sister says, "You're giving up on him." What do you say?
 :::
 
-## After You've Discussed
+# Say It Now {.section-divider}
 
-::: {.callout-note}
-A distinction clinicians feel even though the law treats the two alike:
+## Three Kinds of Paper {.big}
 
-- **Withholding** treatment is never starting it (not placing the feeding tube).
-- **Withdrawing** treatment is stopping something already running (removing the tube).
+| | What it is | Who it's for |
+|----|--------|-----|
+| **Living will** | A list of what you'd want and not want | Any adult |
+| **Health care agent** | The name of the **person** who'll decide for you | Any adult |
+| **POLST** | A doctor's **order**. An ambulance crew must follow it. | People who are very sick or frail |
 
-Ethically and legally, these are considered **equivalent** — if it is permissible not to start, it is permissible to stop. But many caregivers feel withdrawing is far harder, as if it *causes* the death. That gap between law and feeling is where Part B begins.
+The first two are kinds of [advance directive]{.key-term}. After Nancy's case, Congress made hospitals **ask** every patient if they have one.
+
+::: {.aside-note}
+The formal name for naming an agent is a [durable power of attorney for health care]{.key-term}. "Durable" means that it still works after you can't decide for yourself. In Minnesota, one form, the *health care directive*, can do both of the first two jobs.
 :::
 
-# When the Tools Aren't Enough: Schiavo {.section-divider}
+## A List or a Person?
 
-## Theresa Schiavo
+**The trouble with a list.** You can't guess everything. "No machines" sounds clear. But what about a machine for three days, until you get better?
 
-In February 1990, 26-year-old **Terri Schiavo** collapsed at home in Florida from cardiac arrest. Like Nancy Cruzan, her brain was starved of oxygen, and she entered a **persistent vegetative state**.
+**The trouble with a person.** They may be scared, or far away, or wrong about you.
 
-- Her husband, **Michael**, became her legal guardian.
-- She left **no living will** and had named no health care agent.
-- For several years the family was united in hoping she might recover.
+Many nurses and doctors will tell you: if you do only one thing, **name a person**. Then **talk** to them. A list can't answer a new question.
 
-The tools we just studied — the directive, the named agent — were exactly what she did not have.
+## The Fight over Terri Schiavo {.big}
 
-## The Conflict
+::: {.timeline-strip}
+::: {.tl-step}
+[1990]{.tl-date}
+**Terri Schiavo**, 26, collapses in Florida. She never wakes up. She left **nothing in writing**.
+:::
+::: {.tl-step}
+[1998]{.tl-date}
+Her husband asks to stop the feeding tube. Her parents say no.
+:::
+::: {.tl-step}
+[2003]{.tl-date}
+Florida passes a law to put the tube back in. A court later throws it out.
+:::
+::: {.tl-step}
+[March 2005]{.tl-date}
+Congress passes a law just for her. The judges don't budge. The tube comes out, and she dies.
+:::
+:::
 
-By the late 1990s the family had split, and the split was total.
+An autopsy found that her brain had shrunk to about **half** its normal weight [@quill2005_schiavo; @nbc2005_schiavo].
 
-- **Michael Schiavo** said Terri would never have wanted to be kept alive this way, and asked to remove her feeding tube — a substituted-judgment claim based on past remarks.
-- Her parents, the **Schindlers**, disputed that she was truly vegetative, believed she responded to them, and wanted treatment continued.
+It changed few minds. The fight had never been only about her brain.
 
-With no written directive, the case became a **contest of credibility**: whose account of Terri's wishes should the court believe?
+## Three Women, Three Questions {.big}
 
-## The Escalation
+| | The question | The answer |
+|----|--------|------|
+| **Karen Quinlan** (1976) | May a family turn off a ventilator? | Yes |
+| **Nancy Cruzan** (1990) | May a state ask for strong proof of her wishes? | Yes |
+| **Terri Schiavo** (2005) | What if the family can't agree? | A judge decides |
 
-What made Schiavo unique was not the medicine — it was how far the fight traveled. [@quill2005_schiavo]
+When Karen's ventilator was turned off, she kept **breathing**. She lived nine more years.
 
-- **Florida courts** repeatedly found, on the evidence, that Terri was in a PVS and would have refused the tube.
-- The **Florida legislature** passed "Terri's Law" (2003) to let the governor order the tube reinserted; the state supreme court struck it down.
-- In March 2005, **Congress** passed and the **President** signed a law moving the case to federal court.
-- The federal courts declined to overturn the findings.
+All three were in their twenties when it happened. None had written anything down.
 
-## The Autopsy
+## Stopping and Not Starting
 
-Terri Schiavo's feeding tube was removed, and she died on **March 31, 2005**, fifteen years after her collapse.
+Is it worse to **take out** a feeding tube than to never put it in?
 
-- The autopsy found her brain had **atrophied to about half its normal weight** — damage that was massive and irreversible.
-- It confirmed she had been **blind**, making claims that she "tracked" visitors impossible.
+To many families, and many nurses, it **feels** worse.
 
-The autopsy settled the *medical* facts. It did not settle the **ethical and political** dispute — by then the case had become a national argument about life, disability, and who should decide, and the autopsy changed almost no one's mind.
+But law and medical ethics say that they're the same. If it's okay not to start, it's okay to stop.
 
-## Three Cases, Three Lessons
+There's a good reason for the rule. If you could never stop, doctors might be afraid to **try**.
 
-| Case | Year | State | The new question it raised |
-|---|---|---|---|
-| **Quinlan** | 1976 | NJ | May a surrogate *withdraw a ventilator*? (Yes.) |
-| **Cruzan** | 1990 | MO | May a state demand *clear evidence* of wishes? (Yes.) |
-| **Schiavo** | 2005 | FL | What happens when *the family itself splits*? |
+Hold on to that feeling, though. Part B starts with it: is there a real difference between **letting** someone die and **helping** them die?
 
-Quinlan opened the door to refusing treatment. Cruzan set the evidentiary price. Schiavo showed that even with both settled, a divided family and a missing directive can still tear everything apart.
+## Two out of Three of Us
 
-*(Karen Ann Quinlan, notably, kept breathing for nearly a decade after her ventilator was removed — a reminder that "removing life support" does not always mean immediate death.)*
+![](../images/directive_one_in_three.svg){width="68%" fig-align="center" fig-alt="Three people. One has something in writing. Two have nothing."}
 
-## Why These Cases Keep Happening
+Only about **1 in 3** US adults has an advance directive [@yadav2017].
 
-The Schiavo circus was extreme, but its ingredients are ordinary.
+In **Minnesota** it's free, and you don't need a lawyer. You must be 18. Write it down, date it, and sign it in front of a notary or two witnesses. Your agent can't be a witness [@mn_ag_directive].
 
-- **Most people leave no directive** — so there is nothing clear to follow.
-- **Families disagree**, often out of love pulling in opposite directions.
-- **The diagnosis itself can be contested**, especially the PVS/minimally-conscious line.
+## The Phone Call {.ask}
 
-Every tool in this lecture exists to keep an ordinary tragedy from becoming a Schiavo. None of them works if the documents are never filled out.
+::: {.thought-question}
+You've been hurt, and you can't speak. The hospital is going to call **one** person.
 
-## Mini-Recap
+1. Who is it? Do they know that you'd pick them?
+2. What's one thing they'd need to know about you that isn't in your medical chart?
+:::
+
+## Wrapping Up Part A
 
 ::: {.recap}
-We took two questions in turn. *Is the person gone?* led us through coma, vegetative and minimally conscious states, and the whole-brain definition of death. *Who decides?* led us through the surrogate hierarchy, substituted judgment versus best interest, and the documents — living wills, durable powers of attorney, and POLST — that Cruzan made essential.
+- Being **awake** and being **aware** are different things, and we sometimes get it wrong.
+- **Brain death** is death in the law. Not everyone accepts it.
+- When a patient can't speak, ask what **they** would want. If you can't know, ask what's best for them.
+- The best gift you can give your family is to name a person, and **talk**.
+:::
 
-Every case so far shared one feature: the question was whether to **let** the dying happen — to stop or withhold treatment. Part B crosses a sharper line: not letting die, but **actively ending** a life on request. The same patient, the same suffering — but a question that divides medicine far more deeply.
+**Room 1 was alive. Room 2 was dead.** And in both rooms, the family had to fight to be heard.
+
+::: {.attribution}
+The ventilator is an AI-generated illustration.
 :::
 
 ## Review Questions
@@ -551,6 +457,124 @@ Should states be allowed to require "clear and convincing evidence" of a patient
 
 :::
 
+::::: {.content-hidden when-format="revealjs"}
+
+## Going Further
+
+These sections go beyond the slides.
+
+### A Note on Language
+
+The everyday words for this topic are loaded. "Vegetable," "life support," and "pulling the plug" all smuggle in judgments before the argument starts.
+
+- We will use the clinical terms — *vegetative state*, *mechanical ventilation*, *withdrawing treatment* — not because they are colder, but because they are **more precise**.
+- Precision matters here because the words decide real outcomes. Whether a body counts as a *living patient* or a *dead body* changes who may touch it, who may stop, and who may grieve.
+
+The vocabulary is often where the ethics is hiding.
+
+### The Harvard Criteria (1968)
+
+::: {.context-box}
+**"A Definition of Irreversible Coma"**
+
+In 1968 an ad hoc committee at Harvard Medical School proposed a new basis for declaring death: not a stopped heart, but a permanently nonfunctioning brain. [@harvard1968]
+
+Their tests were practical and strict — no response to stimuli, no movement or breathing, no reflexes, a flat EEG — repeated after 24 hours to confirm irreversibility.
+
+This was a genuine shift. For the first time, a breathing, beating body could be declared **dead** on the basis of its brain.
+:::
+
+### Is Death a Fact or a Line We Draw?
+
+::: {.columns}
+::: {.column width="48%"}
+**The whole-brain standard (the law)**
+
+Death is the irreversible loss of the brain's role as the body's integrator. It is a biological fact we *discover*.
+:::
+::: {.column width="4%"}
+:::
+::: {.column width="48%"}
+**The challengers**
+
+- **Higher-brain** view: what matters is the *person* — consciousness. On this view a permanently unaware patient is, in the sense that counts, already gone.
+- **Circulatory** view: bodies with brain death can be maintained for years, so "brain = death" may be a useful *convention*, not a discovery. [@sep_death]
+:::
+::::
+
+The legal line and the philosophical question do not perfectly match — the law fixes a usable boundary where the metaphysics stays open.
+
+### The Living Will
+
+A [living will]{.key-term} states, in advance, **what treatments you would or would not want** if you become unable to decide and are terminally ill or permanently unconscious.
+
+- It speaks for you when you cannot — "no ventilator, no feeding tube, no CPR," or the opposite.
+- Its blind spot: it can only address situations you **foresaw**. Medicine is full of cases no one wrote down, and a living will goes silent on those.
+- It also requires someone to *find it* and *read it* at the right moment — which does not always happen.
+
+### The Durable Power of Attorney
+
+::: {.columns}
+::: {.column width="55%"}
+A [durable power of attorney for health care]{.key-term} does something different: instead of guessing every scenario, you **name a person** to decide for you.
+
+"Durable" means it stays in effect *after* you lose capacity — which is the whole point.
+
+The named agent can respond to the actual situation, ask questions, and reason the way you would, rather than being limited to a checklist written years earlier.
+:::
+::: {.column width="45%"}
+::: {.callout-note}
+**Why many ethicists prefer it**
+
+A scenario you never imagined cannot be covered by a living will. But a trusted person who knows your values can adapt. Naming an agent transfers *judgment*, not just instructions.
+:::
+:::
+::::
+
+### POLST: A Different Kind of Document
+
+A [POLST]{.key-term} (Physician Orders for Life-Sustaining Treatment; **MOLST** in some states) is **not** an advance directive. The difference matters.
+
+- A living will is a *patient's wish*. A POLST is a **medical order**, signed by a clinician, that other clinicians must follow immediately.
+- It is meant for the **seriously ill** — people for whom these decisions are not hypothetical but likely within the year.
+- It travels with the patient across settings (home, nursing facility, ambulance) and tells a paramedic at 3 a.m. exactly what to do, with no time to hunt for a lawyer's document.
+
+### What a Directive Looks Like
+
+::: {.context-box}
+**A simplified living-will excerpt (illustrative only)**
+
+> *If I am terminally ill or permanently unconscious, and two physicians agree my condition will not improve, I direct that:*
+>
+> - *I do **not** want cardiopulmonary resuscitation (CPR).*
+> - *I do **not** want a breathing machine to be used or continued.*
+> - *I **do** want medication to keep me comfortable, even if it shortens my life.*
+>
+> *I appoint my sister, Maria, as my health care agent to make any decision not covered above.*
+
+Real forms are longer and state-specific — but this is the shape of the thing.
+:::
+
+### Where Directives Fail
+
+Advance directives are powerful, but they are not a solution to everything.
+
+- Most people **never fill one out** — estimates put completion well under half of adults.
+- A directive that exists but **cannot be found** in the emergency does no good.
+- Many are **too vague** ("no heroic measures") to guide a concrete decision.
+- And a family that **disagrees** can stall or override even a clear document at the bedside.
+
+These gaps are where the worst end-of-life conflicts begin.
+
+### The Escalation
+
+What made Schiavo unique was not the medicine — it was how far the fight traveled. [@quill2005_schiavo]
+
+- **Florida courts** repeatedly found, on the evidence, that Terri was in a PVS and would have refused the tube.
+- The **Florida legislature** passed "Terri's Law" (2003) to let the governor order the tube reinserted; the state supreme court struck it down.
+- In March 2005, **Congress** passed and the **President** signed a law moving the case to federal court.
+- The federal courts declined to overturn the findings.
+
 ## Key Terms
 
 - **Coma** — deep unresponsiveness with no arousal and no awareness; usually temporary.
@@ -571,7 +595,9 @@ Should states be allowed to require "clear and convincing evidence" of a patient
 - DeGrazia, David. "The Definition of Death." *Stanford Encyclopedia of Philosophy.* [@sep_death]
 - Davis, John K. "Advance Directives and Substitute Decision-Making." *Stanford Encyclopedia of Philosophy.* [@sep_advance_directives]
 
-## References
+:::::
+
+## References {.small-refs}
 
 ::: {#refs}
 :::

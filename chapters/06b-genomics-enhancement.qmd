@@ -13,493 +13,388 @@ format:
     output-file: 06b-genomics-enhancement-slides.html
 ---
 
-## Would You Select?
+## Six Embryos {.unnumbered}
+
+:::: {.columns}
+::: {.column width="36%"}
+![](../images/objects/dna-tweezers.png){.nostretch width="270px" fig-alt="A model of a DNA double helix with metal tweezers pulling out one of its rungs"}
+:::
+::: {.column width="64%"}
+You and your partner are doing IVF. You have **six healthy embryos**, and you can use one now.
+
+A company offers to read all their DNA. For a few thousand dollars, you'd get a chart that ranks the six by:
+
+- risk of diabetes
+- likely height
+- predicted **IQ**
+
+It's legal, and real couples in the US are doing it.
+:::
+::::
+
+## Do You Look? {.ask .unnumbered}
 
 ::: {.thought-question}
-You and your partner are doing IVF. Six embryos make it to the testing stage. The clinic offers a new add-on for $50,000. They will read each embryo's whole genome and rank them on predicted IQ, height, and risk for common diseases. You can pick the embryo at the top of the list. The doctor stresses that it is legal, voluntary, and currently used by other couples in the clinic.
+The chart is in a sealed envelope.
 
-**Write or discuss:**
-
-1. Is this medical treatment, disease prevention, or something else? Does the label matter?
-2. The expected IQ gain from picking the top embryo is about 2 points. Does that change your answer?
-3. If you would not pay $50,000 for this, but it became free tomorrow, would you take it then?
+1. Do you open it? Which line would you read first, and is there one you'd skip?
+2. Suppose you don't open it, and your child gets diabetes at 30. Did you do something wrong?
 :::
 
-::: {.aside-note}
-This scenario is not hypothetical. US fertility clinics began offering whole-embryo polygenic scoring around 2020, and the companies selling it appear later in this chapter.
-:::
+## Today's Question {.unnumbered}
 
-## After You've Discussed
-
-::: {.callout-note}
-- **Treatment** restores normal function — an antibiotic for an infection, insulin for diabetes.
-- **Prevention** keeps you out of harm — a vaccine, a statin.
-- **Enhancement** improves you *beyond* the normal range — sharper memory, taller body, longer life.
-:::
-
-## Today
+**When does healing people turn into improving them, and should we stop there?**
 
 ::: {.learning-outcomes}
 By the end of Part B, you will be able to:
 
-- State three accounts of the **treatment-enhancement distinction** and explain why each one keeps collapsing.
-- Tell **somatic** from **germline** editing, and explain why this does most of the moral work in the gene-editing debate.
-- Describe what **Casgevy** (FDA 2023) does, and why somatic gene therapy is much less contested than germline editing.
-- Compare three positions on enhancement: **Savulescu**'s procreative beneficence, **Sandel**'s giftedness argument, and **Habermas** on making vs. growing.
-- Explain the **non-identity problem** and apply it to a real case.
-- Describe what **polygenic embryo selection** is doing in US fertility clinics today, and what it can and cannot deliver.
+- Explain why it's so hard to draw a line between treating and enhancing
+- Tell apart a change to one person and a change that gets passed down
+- Compare three views on choosing a child's traits
+- Say who, if anyone, is wronged when a child is "designed"
 :::
 
-# The Treatment-Enhancement Line {.section-divider}
-
-## Why This Line Matters in Practice
-
-The line between treatment and enhancement does work in three places.
-
-- **Insurance.** Health insurers pay for treatment. They do not pay for enhancement. Whether a procedure is one or the other decides who can afford it.
-- **Professional duty.** Doctors have an obligation to treat. They do not have an obligation to enhance. A patient cannot demand enhancement the way she can demand treatment.
-- **Regulation.** The FDA approves drugs as treatments for specific conditions. Off-label and enhancement uses fall outside its main review.
-
-Move a procedure from one side of the line to the other, and three different systems respond.
-
-:::: {.content-hidden when-format="revealjs"}
-
-## A Working Definition
-
-The standard definition in the philosophical literature is precise.
-
-**Enhancement** = biomedical interventions used to improve human form or functioning *beyond what is necessary to restore or sustain health*.
-
-A few implications travel with that definition.
-
-- It is the *use*, not the technology, that makes something an enhancement. The same drug can be treatment for one patient and enhancement for the next.
-- Most enhancement-capable drugs and procedures enter medicine first as treatments. They show up as enhancements later, off-label.
-- The definition rests on what counts as "health", which is itself a matter of debate. [@sep_enhancement]
-
-::::
-
-## Three Accounts of the Line
-
-| Account | Treatment is… | Where it breaks |
-|---|---|---|
-| **Professional-domain** | Whatever the profession agrees to do | The profession's scope grows with demand: shyness became social anxiety disorder, aging became "low T" |
-| **Normal-function** (Boorse, Daniels) | Restoring species-typical function | Prevention: a vaccine pushes immunity *above* normal on purpose, yet is plainly medicine |
-| **Disease-based** (Gert, Culver, Clouser) | Addressing a diagnosable malady | **Nosological elasticity**: disease categories expand to license the interventions people want |
-
-Each account does real work in clinical practice, and each has a failure it cannot fix [@sep_enhancement; @boorse1977; @gert_culver_clouser_2006].
-
-:::: {.content-hidden when-format="revealjs"}
-
-## The Professional-Domain Account
-
-::: {.context-box}
-**The idea.** Treatment is whatever doctors agree they should do. Enhancement is whatever they refuse. Medical societies set the line by professional consensus.
-
-**Why it collapses.** Medicine has a track record of *medicalization* — absorbing new conditions into its scope as cultural demand grows. Shyness became social anxiety disorder. Restlessness in boys became ADHD. Aging in men became "low T." Each was once outside medicine. Each is now inside.
-
-If the profession's own boundaries shift with demand, the profession's word for what counts as treatment cannot be the bedrock of the distinction.
+::: {.callout-note appearance="simple"}
+We'll talk about height, ADHD, and sickle-cell disease as if someone in the room lives with them. Someone probably does.
 :::
 
-::::
+# Fixing or Improving? {.section-divider}
 
-:::: {.content-hidden when-format="revealjs"}
+## Two Words {.big}
 
-## The Normal-Function Account
+::: {.principle-grid}
 
-::: {.columns}
-::: {.column width="48%"}
-**The idea (Boorse, Daniels)**
-
-Health is the ability to do what people of your age and sex can typically do. Treatment restores you to that range. Enhancement pushes you above it.
-
-This account anchors the distinction in physiology, not professional opinion.
-:::
-::: {.column width="4%"}
-:::
-::: {.column width="48%"}
-**Where it collapses**
-
-- **Prevention.** A vaccine pushes your immune response above normal *on purpose*. Statins lower cholesterol *below* the average for your age. Both look like enhancement under this account, but are clearly treatment in practice.
-- **Disability.** A powered wheelchair that travels faster than a healthy walker counts as enhancement here. That verdict seems wrong.
-:::
-::::
-
-[@boorse1977]
-
-::::
-
-:::: {.content-hidden when-format="revealjs"}
-
-## The Disease-Based Account
-
-::: {.context-box}
-**The idea (Gert, Culver, Clouser).** Treatment addresses a *malady* — a condition that involves real harm and has no good external cause. Enhancement acts on a healthy system that has no malady to address.
-
-**Why it collapses.** The list of recognized maladies keeps growing — and often grows to match what the profession (and the market) want to provide. This is **nosological elasticity**: coining new diseases to license new interventions.
-
-For example, ADHD diagnosis rates have moved in lockstep with stimulant prescriptions, which have moved in lockstep with classroom and workplace demand for focus. Each step was inside the disease-based account. The aggregate looks more like enhancement.
+::: {.pg-card .pg-autonomy}
+[Treatment]{.pg-name}
+[Helps you get back to health, or stay there. Insulin. A cast. A vaccine.]{.pg-gloss}
 :::
 
-[@gert_culver_clouser_2006]
-
-::::
-
-:::: {.content-hidden when-format="revealjs"}
-
-## Why the Line Keeps Collapsing
-
-Each account does something the other two cannot.
-
-- The professional-domain account is honest about who actually decides. It gives no principled answer.
-- The normal-function account is honest about biology. It collapses on prevention.
-- The disease-based account is honest about clinical practice. It collapses under medicalization.
-
-The distinction does not vanish, but it cannot be settled from the outside.  [@sep_enhancement]
-
-::::
-
-# From Somatic to Germline {.section-divider}
-
-## Somatic vs. Germline
-
-::: {.columns}
-::: {.column width="48%"}
-**Somatic changes**
-
-- In one tissue, in one person.
-- Not in sperm or egg cells.
-- Not inherited.
-- The change dies with the patient.
-- All currently approved gene therapies are somatic.
-:::
-::: {.column width="4%"}
-:::
-::: {.column width="48%"}
-**Germline changes**
-
-- In every cell of the resulting person, including reproductive cells.
-- Heritable. Passed to children.
-- Each descendant inherits it.
-- Banned for clinical use in nearly every country.
-- The He Jiankui case is the only known human germline edit to date.
-:::
-::::
-
-The same molecular tool can do either. The moral weight is in *which cells* it touches.
-
-## CRISPR-Cas9 — How It Works
-
-```{dot}
-//| fig-height: 2.6
-digraph CRISPR {
-  rankdir=LR;
-  graph [bgcolor="transparent"];
-  node [shape=box, style="rounded,filled", fillcolor="#f3f4f6", fontname="Helvetica", fontsize=11];
-  edge [arrowhead=vee, color="#6b7280"];
-  "Design a short\nguide RNA" -> "Guide RNA + Cas9\nenter the cell" -> "Guide finds matching\nDNA sequence" -> "Cas9 cuts\nthe DNA" -> "Cell repairs the cut\n(edit takes effect)";
-}
-```
-
-**CRISPR-Cas9** is, in plain terms, a programmable find-and-replace for DNA. You design a short guide molecule that matches the sequence you want to change. The guide drags Cas9 (a cutting enzyme) to that spot. Cas9 cuts. The cell tries to repair the cut, and the edit ends up in place.
-
-## Casgevy (FDA, December 2023)
-
-- The first CRISPR therapy approved in the US treats **sickle-cell disease**, which affects about 100,000 Americans, most of them Black.
-- Doctors harvest the patient's stem cells, edit them to switch on a different form of hemoglobin, and reinfuse them after weeks of chemotherapy.
-- It is a **somatic** edit: it changes the patient, not her future children.
-- The list price is about **$2.2 million**, and Medicaid coverage varies by state. The access question is a justice question.
-
-:::: {.content-hidden when-format="revealjs"}
-
-## Luxturna and the Broader Picture
-
-**Luxturna** (FDA 2017) treats an inherited form of blindness caused by a mutation in the *RPE65* gene. A working copy of the gene is injected directly into the retina. About $425,000 per eye.
-
-Several other somatic gene therapies are now approved or in late-stage trials — for hemophilia, for spinal muscular atrophy, for some inherited immune disorders.
-
-All of them are clearly treatment under all three accounts of the line. None of the moral arguments later in this lecture apply to them.
-
-The hard cases start when the same tools are used in embryos — or in healthy people.
-
-::::
-
-## He Jiankui — Briefly
-
-::: {.context-box}
-**What he did.** In November 2018, Chinese scientist **He Jiankui** announced he had used CRISPR to edit the **CCR5** gene in human embryos. He had implanted the embryos. Twin girls — Lulu and Nana — had been born. A third edited child was born shortly after.
-
-His stated goal was to confer resistance to HIV. The edit was performed without serious clinical justification, with deeply flawed consent, and outside any sanctioned oversight.
-
-He was sentenced to three years in prison in 2019 and released in 2022. The international consensus against clinical germline editing has held so far.
+::: {.pg-card .pg-beneficence}
+[Enhancement]{.pg-name}
+[Goes past what health needs. Being taller, sharper, or stronger than you'd otherwise be.]{.pg-gloss}
 :::
 
-> **Paired case:** [He Jiankui's CRISPR Twins](../cases/06-he-jiankui.qmd) — the full case study, including the consent failures and the scientific community's response.
-
-# Cognitive Enhancement {.section-divider}
-
-## Off-Label Stimulants in Healthy Adults
-
-- The most common enhancement today involves a prescription pad, not CRISPR. Roughly **1 in 6** US college students reports nonmedical use of stimulants like Adderall, with higher rates in nursing, medical, and law programs.
-- In **diagnosed ADHD**, stimulants clearly improve attention.
-- In **healthy adults**, the effect is small: a modest boost on simple attention tasks and almost none on complex problem-solving. The largest effect is on *perceived* productivity.
-- Side effects are real: insomnia, anxiety, raised heart rate, dependence.
-- US childhood ADHD diagnoses rose from about 3% in 1997 to about 11% in 2022, as the criteria broadened.
-
-:::: {.content-hidden when-format="revealjs"}
-
-## ADHD Diagnosis Over Time
-
-| Year | US children diagnosed with ADHD | Adult stimulant prescriptions |
-|---|---|---|
-| **1997** | ~3% | uncommon |
-| **2007** | ~7% | rising |
-| **2016** | ~10% | common in adults |
-| **2022** | ~11% | sharply higher; telehealth-driven |
-
-The diagnosis rate has roughly tripled in twenty-five years. The criteria have broadened in each DSM revision since 1994.
-
-Some of that increase is real recognition of a real condition. Some of it is the disease-based account collapsing in slow motion: as demand for the drug grew, the criteria for the diagnosis that justifies the drug expanded to match. **Nosological elasticity** in real time.
-
-::::
-
-## Thought Question — A Roommate's NCLEX Request
-
-::: {.thought-question}
-Your roommate, a healthy nursing student with no ADHD diagnosis, asks to borrow one of your Adderall pills the night before NCLEX. She is anxious. She has heard from upperclassmen that "everyone uses it." You are prescribed it for a diagnosis you have had since high school.
-
-**Write or discuss.**
-
-1. Apply the three accounts of the treatment-enhancement line to her request. Which one makes the strongest case for "no"?
-2. Does the answer change if she says she just wants to *try* one pill at a normal dose?
-3. If you would say no to your roommate, would you say no to *yourself* using the same drug to gain an edge on the same test?
 :::
 
-## After You've Discussed
+The word matters. Insurance usually pays for **treatment**. Doctors owe you **treatment**.
 
-::: {.callout-note}
-**The equity angle.** If passing NCLEX increasingly requires stimulants, the test starts measuring access to a diagnosis, not nursing knowledge. An enhancement that everyone uses stops being an advantage and becomes a requirement.
-:::
+So who gets to say which is which?
+
+## Two Short Boys
+
+![](../images/two_short_boys.svg){width="90%" fig-align="center" fig-alt="Two boys, each expected to reach 5 feet 3 inches. A brain tumor stopped Johnny's growth hormone. Billy is healthy, with very short parents."}
+
+Both are 11. Shots of growth hormone could make **either** boy a bit taller [@buchanan2000_chance].
 
 ::: {.aside-note}
-The three accounts give three different reasons for "no." **Professional-domain**: prescribing is a professional act, and sharing a prescription with someone undiagnosed is outside it. **Normal-function**: the drug pushes attention *above* the normal range in a healthy user. **Disease-based**: she has no malady, so there is nothing to treat.
+This pair comes from a well-known thought experiment. In 2003 the FDA approved growth hormone for healthy children who are very short for no known reason, so real doctors now face Billy's case.
 :::
 
-# Who Is Wronged? The Enhancement Debate {.section-divider}
-
-## Parfit's 14-Year-Old Girl
-
-::: {.callout-important}
-**The thought experiment**
-
-Imagine a 14-year-old girl who is thinking about having a child. If she has the child now, the child will have a difficult start — limited resources, an inexperienced parent, predictable hardships. If she waits until she is 22, she will be more prepared, more stable, and the child she has *then* will have a much better life.
-
-It seems obvious that waiting is the right thing to do.
-
-But here is the puzzle. The child she would have at 14 is *not the same person* as the child she would have at 22. Different egg, different sperm, different person. If she waits, the first child never exists. He doesn't get a better life; he simply does not get a life at all.
-
-Adapted from Derek Parfit, *Reasons and Persons* (1984)
-:::
-
-## Parfit's Puzzle
-
-So who was *wronged* by the early pregnancy?
-
-- Not the actual child. His alternative was nonexistence. He is glad to be alive. He has no complaint.
-- Not the never-existing child. That child has no complaints, because that child never existed.
-
-We feel a strong intuition that the early pregnancy was wrong. However, the standard person-affecting reasoning cannot say *who* was wronged. [@parfit1984]
-
-This matters everywhere we *choose* the conditions of someone's existence — embryo selection, germline editing, even decisions about when to conceive.
-
-:::: {.content-hidden when-format="revealjs"}
-
-## He Jiankui's Twins Through This Lens
-
-Lulu and Nana exist only because their parents took part in He Jiankui's experiment. A different embryo would have meant a different child — or no child at all.
-
-So on the simplest reading: the twins were not *wronged* by being edited. The alternative was that they not exist.
-
-That cannot be where the analysis ends. Most people share a strong sense that what He did was wrong. The non-identity problem forces us to locate the wrong somewhere other than "harm to the specific child who exists."
-
-Two candidate locations show up later in the lecture: a wrong to the **kind of relationship** parents and children should have (Sandel, Habermas), and a wrong to the **future adult** who was set up without consent (Feinberg, Habermas).
-
-::::
-
-:::: {.content-hidden when-format="revealjs"}
-
-## The Central Question
-
-If safe, accurate gene editing or embryo selection were available — and many forms already are — should parents use them to give their children advantages they would not otherwise have?
-
-Three answers from the philosophical literature:
-
-- **Savulescu**: yes, and parents have a *positive duty* to do so.
-- **Sandel**: no, because doing so corrodes something valuable in the parent-child relationship.
-- **Habermas**: no, because the child cannot consent to being someone else's project.
-
-::::
-
-## Savulescu — Procreative Beneficence
-
-::: {.context-box}
-**The argument.** If you are going to bring a child into existence, you have a moral reason to bring the child *with the best expected life*. The reasoning is straightforward consequentialism: more well-being is better than less well-being, all else equal.
-
-The argument applies the same way to disease risk and to traits. If a parent should pick the embryo less likely to develop cancer, the parent should also pick the embryo more likely to be tall, intelligent, or cheerful — to the extent those traits track well-being.
-
-Savulescu calls this **procreative beneficence**. It is the most permissive position in the contemporary literature.
-:::
-
-[@savulescu2001_procreative]
-
-:::: {.content-hidden when-format="revealjs"}
-
-## Sandel — Verbatim
-
-::: {.quote-card}
-"To appreciate children as gifts is to accept them as they come, not as objects of our design, or products of our will, or instruments of our ambition. Parental love is not contingent on the talents and attributes the child happens to have."
-
-— Michael Sandel, *The Case Against Perfection: Ethics in the Age of Genetic Engineering* (2007), p. 45.
-:::
-
-[@sandel2007_perfection]
-
-::::
-
-## Sandel's Giftedness Argument
-
-The argument is not that enhancement makes children worse off. It often does not. The argument is about what enhancement does to the *parent* and to the *practice* of parenting.
-
-- A parent who accepts the child as a gift can love the child unconditionally. Effort goes into the child's flourishing on the child's own terms.
-- A parent who designs the child treats the child as a project. Love starts to track *how well the project is going*.
-- Beyond the family, a society of designed children loses what Sandel calls **solidarity** — the sense that we are all subject to the same lottery and owe each other something for it.
-
-The argument is not against medicine. It is against the idea that parenting is a manufacturing problem.
-
-## Habermas — Making vs. Growing
-
-For Habermas, the wrong of enhancement is not in the child's outcomes. It is in the *kind of being* a designed child is.
-
-- A child who *grew* — under nature's contingency — can come to understand her life as her own. The traits she has are not someone else's choice.
-- A child who was *made* — selected or edited toward a specific design — is, in a real sense, the project of her parents' lives. She cannot retroactively consent to that. She cannot un-design herself.
-
-This is not a religious argument. It is instead an argument about the structure of autonomy. The future adult is owed a life that is *hers*, not an extension of someone else's plan. [@habermas2003_future]
-
-## Three Positions at a Glance
-
-| | **Savulescu** | **Sandel** | **Habermas** |
-|---|---|---|---|
-| **Enhancement is** | A duty, where it improves the child's life | A corrosion of the parent-child relationship | A wrong to the future autonomous adult |
-| **What's lost without it** | Well-being the child could have had | Nothing — the giftedness is the point | Nothing — the autonomy is the point |
-| **What's lost with it** | Nothing intrinsic; only access concerns | Unconditional love; social solidarity | The child's authorship of her own life |
-| **Polygenic IQ scoring is** | Permissible; perhaps obligatory if affordable | The textbook example of the drive to mastery | The clearest case of *making* a person |
-
-All three can agree that Casgevy is fine, but split on embryo selection.
-
-## Open Future, Now for the Body
-
-- Part A used **Feinberg**'s open future for genetic *information*: don't tell an eight-year-old her BRCA risk before she can decide whether to know.
-- The *engineering* version: don't *build* her toward a specific future before she can decide what future she wants [@feinberg1980_open_future].
-- This answers the non-identity puzzle for He Jiankui's twins. They cannot say they were harmed, since the alternative was not existing. The wrong lies in the *relationship* the experiment set up with two future adults who could never agree to be designed.
-
-:::: {.content-hidden when-format="revealjs"}
-
-## The Future Person Who Never Consented
-
-Habermas and Feinberg meet at the He Jiankui twins.
-
-- Habermas: they were *made*, in a way that makes their lives the project of someone else's plan.
-- Feinberg: a future they might have chosen for themselves was foreclosed in the embryo dish.
-- Non-identity problem: they cannot complain that they were harmed, because the alternative was nonexistence.
-
-The wrong, then, is not to the twins-vs-no-twins comparison. It is to the *kind of relationship* He Jiankui's experiment set up between him, the parents, and two future adults who could never have agreed to be designed this way.
-
-::::
-
-# Polygenic Embryo Selection {.section-divider}
-
-## What Polygenic Embryo Selection Is
-
-```{dot}
-//| fig-height: 2.6
-digraph PGTPRS {
-  rankdir=LR;
-  graph [bgcolor="transparent"];
-  node [shape=box, style="rounded,filled", fillcolor="#f3f4f6", fontname="Helvetica", fontsize=11];
-  edge [arrowhead=vee, color="#6b7280"];
-  "IVF\n(6–10 embryos)" -> "Biopsy a few cells\nfrom each embryo" -> "Sequence the DNA" -> "Calculate polygenic\nrisk scores" -> "Rank embryos" -> "Implant the chosen\nembryo";
-}
-```
-
-- No editing and no CRISPR, only selection among embryos that already exist.
-- Clinics have screened out single-gene diseases (Tay-Sachs, cystic fibrosis) for decades. What is new is selecting on *risk of common disease*, and on traits like height or predicted IQ.
-- **Orchid Health** sells whole-genome embryo screening across hundreds of conditions. **Heliospect Genomics** explicitly scores for IQ. Both operate legally in the US; no federal law forbids it.
-
-:::: {.content-hidden when-format="revealjs"}
-
-## From Disease Screening to Trait Selection
-
-The standard preimplantation test screens for things almost no one wants — a fatal childhood disease, a chromosomal abnormality. The new market screens for things that look more like preferences.
-
-- Risk of adult heart disease.
-- Risk of type 2 diabetes.
-- Predicted height.
-- Predicted educational attainment.
-- Predicted IQ.
-
-Each step looks like a small extension of the last. However, the aggregate has crossed a line the field used to police more carefully. There is no US federal law against it.
-
-::::
-
-:::: {.content-hidden when-format="revealjs"}
-
-## Orchid Health and Heliospect
-
-Two US companies are the live edge of the field.
-
-- **Orchid Health** (San Francisco) offers what it calls "whole-genome embryo screening" — sequencing every embryo and reporting risk scores across hundreds of conditions, including some adult-onset ones. Prices range from a few thousand dollars per embryo upward.
-- **Heliospect Genomics** offers polygenic embryo selection that explicitly includes scoring for **IQ**. Reporting by *The Guardian* in 2024 documented the service in detail.
-
-Both operate legally in the US. The market is small but growing. Neither product is available in most European countries.
-
-::::
-
-## How Accurate Is a Polygenic IQ Score?
-
-- Current polygenic scores for IQ explain about **10–15%** of the variance in intelligence-test performance. The rest is environment, gene-environment interaction, and noise.
-- For a couple selecting among 6–10 sibling embryos, the expected IQ gain from picking the top-ranked one is roughly **2–4 points**. Within the noise of the test itself.
-- Predictions work best in the population the score was trained on — overwhelmingly people of European ancestry, as Part A noted.
-- Almost everything that makes a person's life go well — temperament, motivation, the household they grow up in — is *not* in the score.
-
-The product is a small statistical nudge, not a designer baby.
-
-## Back to the Clinic
+## Who Gets the Shots? {.ask}
 
 ::: {.thought-question}
-Return to the six embryos from the start of class. The top embryo's predicted IQ is 2.3 points above the bottom one, and the counselor says "most of our families choose the top."
+A shot every day, for years. Tens of thousands of dollars a year.
 
-1. Has your answer changed, now that you know what the score can and cannot do?
-2. Suppose the gap were 10 points instead of 2.3. Does that change it?
-3. If you would not select for IQ, would you select for low risk of type 2 diabetes? What is different about the two choices?
+1. Should insurance pay for Johnny? For Billy? They'll be teased the same amount.
+2. Is being short a health problem, or do we have a problem with short people? Where have you seen that?
 :::
 
-## After You've Discussed
+## Three Ways to Draw the Line {.big}
 
-::: {.callout-note}
-- **What is actually selected.** The "best" embryo is best only in *expectation*, and the expectation is small. The choice is a probability bet, not a guarantee.
-- **What is left out.** Most of what shapes a child's life is environment and chance — neither of which is in the score. Selection promises agency over a slice of the outcome and quiet about the rest.
-- **Equity.** The service is currently sold at price points that exclude most American families. If it works at all, it works to widen advantage that money already buys.
+| The idea | The trouble |
+|------|------|
+| **Ask the doctors.** Treatment is whatever medicine agrees to do. | Medicine keeps agreeing to do more. |
+| **Ask what's normal.** Treatment gets you back to what's typical for people your age. | A vaccine makes you **better** than typical. |
+| **Ask if there's a disease.** No disease, no treatment. | We keep adding to the list of diseases. |
+
+Each one helps. None of them works every time [@boorse1977; @gert_culver_clouser_2006].
+
+::: {.aside-note}
+Philosophers call these the [professional-domain account]{.key-term}, the [normal-function account]{.key-term} (Christopher Boorse and Norman Daniels), and the [disease-based account]{.key-term} (Bernard Gert, Charles Culver, and K. Danner Clouser).
 :::
 
-## Treatment or Enhancement?
+## The Stretchy List
 
-| Where it shows up | Looks like treatment because | Looks like enhancement because |
-|---|---|---|
-| **Casgevy for sickle cell** | Treats a clear malady; restores normal hemoglobin | Permanent edit; price puts it out of reach for most patients |
-| **Adderall off-label** | Same molecule as the prescription drug | Acts on a healthy brain; gives a competitive edge |
-| **He Jiankui's CCR5 edit** | Framed as HIV prevention | Healthy embryos; no clear medical need; heritable |
-| **Polygenic disease screening** | Selects against future illness | Treats embryos as products to be ranked |
-| **Polygenic IQ selection** | Sold as "best chance for your child" | No malady; pure trait selection |
-| **Future germline editing** | Could prevent inherited disease | Could redesign human capacities |
+In the late 1990s, about **6%** of US children had ever been told they have ADHD. By 2022, it was about **11%** [@xu2018_adhd; @danielson2024_adhd].
+
+Two things can be true at once:
+
+- Doctors are finding kids they used to **miss**, girls above all. That's good.
+- When there's a pill for something, more people start to look like they **have** it.
+
+The second one has a name: [nosological elasticity]{.key-term}. The list of diseases stretches to fit the treatments we want.
+
+::: {.aside-note}
+The two numbers come from two different national surveys of parents, so treat the size of the jump as approximate.
+:::
+
+## Do Study Pills Work?
+
+About 40 healthy adults were given hard puzzles. Some days they took a "smart drug," such as Ritalin. Other days they took a fake pill [@bowman2023_smart].
+
+On the drugs, they:
+
+- tried **harder**, and took **longer**
+- did **no better** overall
+- often did **worse** if they'd been good at it to begin with
+
+If you have ADHD, these medicines can really help. If you don't, they may mostly make you **feel** smart.
+
+::: {.aside-note}
+The drugs were methylphenidate (Ritalin), modafinil, and dextroamphetamine. It is one small study with one kind of puzzle. Taking someone else's prescription stimulant is also illegal, and it can cause sleep loss, a racing heart, and dependence.
+:::
+
+## Just One Pill {.ask}
+
+::: {.thought-question}
+It's the night before the nursing boards. Your roommate is shaking. She asks for one of your Adderall. "Everyone does it."
+
+1. What do you say to her? What if you'd had three coffees yourself?
+2. Suppose the pill worked, and was safe. Would it be **cheating**? Would you want your own nurse to take it?
+:::
+
+# Changing the Code {.section-divider}
+
+## CRISPR in Four Steps {.big}
+
+::: {.timeline-strip}
+::: {.tl-step}
+[1. Write]{.tl-date}
+Scientists make a short "guide" that matches one spot in the DNA.
+:::
+::: {.tl-step}
+[2. Find]{.tl-date}
+The guide leads a protein, **Cas9**, to that spot.
+:::
+::: {.tl-step}
+[3. Cut]{.tl-date}
+Cas9 cuts the DNA there.
+:::
+::: {.tl-step}
+[4. Repair]{.tl-date}
+The cell fixes the cut, and the change stays.
+:::
+:::
+
+[CRISPR-Cas9]{.key-term} is close to "find and replace" for DNA. Sometimes it also changes a spot it **shouldn't**.
+
+## A Medicine for One Baby
+
+**KJ Muldoon** was born in 2024 with a rare gene problem. His body couldn't clear ammonia, a poison that can destroy the brain. About half of babies with it die.
+
+Doctors in Philadelphia built a gene-editing medicine for **his** exact mutation. It took about **six months**. He got the first dose in February 2025.
+
+A year later, he was walking and talking [@chop2026_kj].
+
+It was made for one child, and it probably won't work for anyone else. How do we do this for the **next** baby?
+
+::: {.aside-note}
+KJ has severe CPS1 deficiency. His treatment used *base editing*, a newer form of CRISPR that swaps one DNA letter without cutting through both strands. He isn't necessarily cured, and doctors will follow him for years. In February 2026 the FDA proposed rules for approving custom treatments like his.
+:::
+
+## A Cure, for a Few
+
+[Casgevy]{.key-term} was the first CRISPR medicine sold in the US (December 2023). It treats **sickle-cell disease**, which causes terrible pain and mostly affects Black Americans. In the main study, **29 of 31** people went a year without a severe pain crisis [@fda2023_casgevy].
+
+![](../images/casgevy_one_in_500.svg){width="80%" fig-align="center" fig-alt="Five hundred dots stand for 100,000 Americans with sickle-cell disease. One red dot stands for the roughly 200 treatments given so far."}
+
+It costs about **$2.2 million**, and it means strong chemo and weeks in the hospital.
+
+::: {.aside-note}
+The 200 or so treatments [@vertex2026_q3] are worldwide, and they include people with a second blood disease, so the true share of Americans with sickle cell is even smaller. Not everyone needs or could safely have it. The chemotherapy can also leave people unable to have children. Since 2025, 33 states have joined a federal plan that ties what Medicaid pays to whether the treatment works.
+:::
+
+## One Person, or a Whole Family Line
+
+![](../images/somatic_germline_tree.svg){width="88%" fig-align="center" fig-alt="Two family trees. In the somatic tree only the first person carries the edit. In the germline tree the edit can be passed to children and grandchildren."}
+
+KJ and Casgevy are [somatic]{.key-term}. Editing an embryo, an egg, or sperm is [germline]{.key-term}.
+
+## The Man Who Did It Anyway
+
+In 2018, a Chinese scientist, **He Jiankui**, said that he had edited human embryos. **Twin girls** had already been born.
+
+- He tried to block the gene **CCR5**, so that they couldn't catch HIV.
+- They didn't need it. There were already safe ways to keep them from getting HIV.
+- The consent form told the parents that it was an "AIDS vaccine" project [@greely2019_he_jiankui].
+
+He went to prison for three years. Now he's out, and he wants to edit embryos again. (See the [full case](../cases/06-he-jiankui.qmd).)
+
+## Will the Line Hold?
+
+Around **70 countries** ban making a baby from an edited embryo. Japan passed its own ban, with penalties, in July 2026 [@natmed2026_japan].
+
+In the US, a rule from Congress stops the FDA from even **looking** at a request to try it.
+
+But some US startups want that to change. They say that it could wipe out terrible diseases, one family at a time [@npr2026_origin].
+
+Critics answer that most of those families **already** have a safer choice: test the embryos, and use one without the disease.
+
+## One Letter {.ask}
+
+::: {.thought-question}
+You carry the gene for Huntington's, the disease from last time. Suppose that one safe edit to an embryo would end it in your family **forever**.
+
+1. Do you do it? Who else should have a say?
+2. Your great-grandchildren can't agree to this. But we make choices for them all the time. Is this one different?
+:::
+
+# Better Children? {.section-divider}
+
+## No Editing, Just Picking {.big}
+
+::: {.timeline-strip}
+::: {.tl-step}
+[1. IVF]{.tl-date}
+Make several embryos.
+:::
+::: {.tl-step}
+[2. Read]{.tl-date}
+Take a few cells from each. Read the DNA.
+:::
+::: {.tl-step}
+[3. Score]{.tl-date}
+Add up thousands of tiny risks for each one.
+:::
+::: {.tl-step}
+[4. Rank]{.tl-date}
+The parents pick from the list.
+:::
+:::
+
+This is [polygenic embryo selection]{.key-term}. Clinics have long tested for diseases caused by **one** gene.
+
+Now US companies sell scores for heart disease, height, and IQ [@npr2026_embryos]. No federal law stops them.
+
+## What You'd Really Get
+
+![](../images/embryo_iq_gain.svg){width="84%" fig-align="center" fig-alt="A bell curve of IQ scores. The top-ranked embryo is expected to score about 2.5 points above an average embryo, a tiny shift next to how much people vary."}
+
+That's a careful 2019 estimate [@karavani2019]. One company now claims up to **9** points. It hasn't had time to check: those children are babies.
+
+::: {.aside-note}
+The estimate assumes ten embryos to choose from; with fewer, the gain shrinks. The study also looked at 28 real families with many grown children. The child whose DNA predicted the greatest height was actually the tallest in only 7 of them. Today's scores explain roughly 10–15% of the differences in IQ between people, and less for people without European ancestry.
+:::
+
+## You Should Pick the Best {.big}
+
+::: {.argument}
+::: {.arg-source}
+Based on Julian Savulescu, "Procreative Beneficence" [-@savulescu2001_procreative]
+:::
+
+1. Parents should want their child to have a good life.
+2. If you can choose, it makes sense to choose the child likely to have the **best** life.
+3. Some traits, not just diseases, can make a life go better.
+4. So parents have a good reason to pick for those traits, too.
+:::
+
+He calls this [procreative beneficence]{.key-term}. He'd let parents decide, but he thinks they'd be making a mistake not to look.
+
+## A Child Is a Gift
+
+**Michael Sandel** isn't mainly worried about the child. He's worried about the **parents** [@sandel2007_perfection].
+
+To love a child as a [gift]{.key-term} is to take the one you get. You help them grow, but you don't place an order.
+
+If you picked your son for his brains, what happens when he hates school? You might start to ask if you got what you **paid for**.
+
+There's a wider worry. If talent is luck, we owe something to people with less of it. If talent is **bought**, we might stop feeling that way.
+
+## Made, or Grown?
+
+**Jürgen Habermas** worries about the child once she has grown up [@habermas2003_future].
+
+You can argue with your parents. You can quit the piano. You can move to Alaska.
+
+But you can't talk back to a choice that was built into your **body** before you were born. Someone else wrote the first page of your story.
+
+He says that a person should be able to feel that she [grew]{.key-term}, and wasn't [made]{.key-term}.
+
+What would Savulescu say? *Nobody* chooses their genes. Why is luck better?
+
+## Pushy Parents {.ask}
+
+::: {.thought-question}
+Tutors. Travel hockey. Piano at age four. Private school.
+
+1. What did the adults in your life push you to do? Are you glad now?
+2. Is choosing a child's genes just more of the same, or is it different? What makes it different?
+:::
+
+# Who Gets Hurt? {.section-divider}
+
+## The Girl Who Waits
+
+A 14-year-old wants to have a baby **now**. If she waits until she's 25, she can give a child a much better life.
+
+Most of us would say, "Wait. It's better for your child."
+
+But is it? If she waits, it'll be a **different** egg, and a different child. The first child doesn't get a better life. He never exists at all.
+
+So if she has him now, and he's glad to be alive, **who** did she wrong?
+
+This is Derek Parfit's [non-identity problem]{.key-term} [@parfit1984]. It shows up any time that our choice decides **who gets born**.
+
+## So What's Wrong with It?
+
+Without He Jiankui's experiment, his twins might never have been born. Can they say that he hurt them?
+
+Maybe the wrong isn't about being worse off. Maybe it's about how they were **treated**.
+
+- **Feinberg:** choices that should have been theirs were made for them. (That's the *open future* again.)
+- **Habermas:** they were made to fit someone else's plan.
+- **Research ethics:** he used children to test an idea, and he misled their parents.
+
+You can treat someone wrongly even if they're glad to be here.
+
+::: {.aside-note}
+Not everyone agrees that the puzzle fits *editing*. If the same embryo would have been used either way, then the edit happened to someone who would have existed anyway, and she could be harmed by it. The puzzle fits *picking* an embryo much more cleanly.
+:::
+
+## If Everyone Does It
+
+At the first **Enhanced Games**, held in Las Vegas in May 2026, performance drugs were allowed. Only one athlete beat a world record. Three of the winners said that they'd taken **nothing** [@examiner2026_enhanced].
+
+But suppose a boost did work, and everybody took it. You'd be right back where you started, only now you **have to** take it.
+
+It's like a concert. One person stands up to see better. Then everyone has to stand, and nobody sees any better.
+
+Being **healthy** isn't like that. Your good health doesn't make mine worth less.
+
+## "Better Babies"
+
+In the 1910s and '20s, state fairs held **Better Babies** contests. Judges measured babies and filled in scorecards, much as they did for the livestock [@stern2002_better].
+
+It looked like harmless fun. It also taught people that some babies were **worth more** than others. The same movement, **eugenics**, pushed for the forced sterilizations that we met in Lecture 2.
+
+Today, no government is ordering anyone to do this. **Parents** choose, one at a time.
+
+Does that fix the problem? Or can millions of free choices add up to the same message?
+
+## Where's Your Line? {.ask}
+
+::: {.thought-question}
+Glasses. Braces. A vaccine. Growth shots for Billy. A study pill. Picking an embryo for less diabetes. Picking for IQ. Editing an embryo.
+
+1. Put these in order, from "of course" to "never." Where does your line go?
+2. Compare with someone near you. Find the **first** one that you disagree on. Why that one?
+:::
+
+## Wrapping Up Part B
+
+::: {.recap}
+- The line between **treating** and **enhancing** matters, but nobody has drawn it well.
+- Changing one patient is very different from changing a **family line**.
+- Embryo scores promise a lot and deliver a little, so far.
+- The deepest worries may not be about harm. They're about how parents see children, and how we see each other.
+:::
+
+**So: do you open the envelope?** Next time we go from the start of life to the end of it.
+
+::: {.attribution}
+The DNA model is an AI-generated illustration.
+:::
 
 ## Review Questions
 
@@ -527,28 +422,131 @@ A US state legislature is considering a bill that would ban polygenic embryo sel
 
 :::
 
-## Key Terms
+::::: {.content-hidden when-format="revealjs"}
+
+## Going Further
+
+These sections go beyond the slides.
+
+### A Working Definition
+
+The standard definition in the philosophical literature is precise.
+
+**Enhancement** = biomedical interventions used to improve human form or functioning *beyond what is necessary to restore or sustain health*.
+
+A few implications travel with that definition.
+
+- It is the *use*, not the technology, that makes something an enhancement. The same drug can be treatment for one patient and enhancement for the next.
+- Most enhancement-capable drugs and procedures enter medicine first as treatments. They show up as enhancements later, off-label.
+- The definition rests on what counts as "health", which is itself a matter of debate. [@sep_enhancement]
+
+### The Professional-Domain Account
+
+::: {.context-box}
+**The idea.** Treatment is whatever doctors agree they should do. Enhancement is whatever they refuse. Medical societies set the line by professional consensus.
+
+**Why it collapses.** Medicine has a track record of *medicalization* — absorbing new conditions into its scope as cultural demand grows. Shyness became social anxiety disorder. Restlessness in boys became ADHD. Aging in men became "low T." Each was once outside medicine. Each is now inside.
+
+If the profession's own boundaries shift with demand, the profession's word for what counts as treatment cannot be the bedrock of the distinction.
+:::
+
+### The Normal-Function Account
 
 ::: {.columns}
 ::: {.column width="48%"}
+**The idea (Boorse, Daniels)**
+
+Health is the ability to do what people of your age and sex can typically do. Treatment restores you to that range. Enhancement pushes you above it.
+
+This account anchors the distinction in physiology, not professional opinion.
+:::
+::: {.column width="4%"}
+:::
+::: {.column width="48%"}
+**Where it collapses**
+
+- **Prevention.** A vaccine pushes your immune response above normal *on purpose*. Statins lower cholesterol *below* the average for your age. Both look like enhancement under this account, but are clearly treatment in practice.
+- **Disability.** A powered wheelchair that travels faster than a healthy walker counts as enhancement here. That verdict seems wrong.
+:::
+::::
+
+[@boorse1977]
+
+### The Disease-Based Account
+
+::: {.context-box}
+**The idea (Gert, Culver, Clouser).** Treatment addresses a *malady* — a condition that involves real harm and has no good external cause. Enhancement acts on a healthy system that has no malady to address.
+
+**Why it collapses.** The list of recognized maladies keeps growing — and often grows to match what the profession (and the market) want to provide. This is **nosological elasticity**: coining new diseases to license new interventions.
+
+For example, ADHD diagnoses and stimulant prescriptions have both climbed for decades. Some of that is doctors finding people they used to miss. Some of it may be demand for focus at school and work. The disease-based account can't tell us which is which.
+:::
+
+[@gert_culver_clouser_2006]
+
+### Why the Line Keeps Collapsing
+
+Each account does something the other two cannot.
+
+- The professional-domain account is honest about who actually decides. It gives no principled answer.
+- The normal-function account is honest about biology. It collapses on prevention.
+- The disease-based account is honest about clinical practice. It collapses under medicalization.
+
+The distinction does not vanish, but it cannot be settled from the outside.  [@sep_enhancement]
+
+### Luxturna and the Broader Picture
+
+**Luxturna** (FDA 2017) treats an inherited form of blindness caused by a mutation in the *RPE65* gene. A working copy of the gene is injected directly into the retina. About $425,000 per eye.
+
+Several other somatic gene therapies are now approved or in late-stage trials — for hemophilia, for spinal muscular atrophy, for some inherited immune disorders.
+
+All of them are clearly treatment under all three accounts of the line. None of the moral arguments later in this lecture apply to them.
+
+The hard cases start when the same tools are used in embryos — or in healthy people.
+
+### Sandel — Verbatim
+
+::: {.quote-card}
+"To appreciate children as gifts is to accept them as they come, not as objects of our design, or products of our will, or instruments of our ambition. Parental love is not contingent on the talents and attributes the child happens to have."
+
+— Michael Sandel, *The Case Against Perfection: Ethics in the Age of Genetic Engineering* (2007), p. 45.
+:::
+
+[@sandel2007_perfection]
+
+### The Future Person Who Never Consented
+
+Habermas and Feinberg meet at the He Jiankui twins.
+
+- Habermas: they were *made*, in a way that makes their lives the project of someone else's plan.
+- Feinberg: a future they might have chosen for themselves was foreclosed in the embryo dish.
+- Non-identity problem: they cannot complain that they were harmed, because the alternative was nonexistence.
+
+The wrong, then, is not to the twins-vs-no-twins comparison. It is to the *kind of relationship* He Jiankui's experiment set up between him, the parents, and two future adults who could never have agreed to be designed this way.
+
+### Treatment or Enhancement?
+
+| Where it shows up | Looks like treatment because | Looks like enhancement because |
+|---|---|---|
+| **Casgevy for sickle cell** | Treats a clear malady; restores normal hemoglobin | Permanent edit; price puts it out of reach for most patients |
+| **Adderall off-label** | Same molecule as the prescription drug | Acts on a healthy brain; gives a competitive edge |
+| **He Jiankui's CCR5 edit** | Framed as HIV prevention | Healthy embryos; no clear medical need; heritable |
+| **Polygenic disease screening** | Selects against future illness | Treats embryos as products to be ranked |
+| **Polygenic IQ selection** | Sold as "best chance for your child" | No malady; pure trait selection |
+| **Future germline editing** | Could prevent inherited disease | Could redesign human capacities |
+
+## Key Terms
+
 - [**Treatment vs. enhancement**]{.key-term} — treatment restores normal functioning; enhancement improves a person *beyond* the normal range. The line matters for insurance, professional duty, and regulation — but all three standard accounts of where to draw it keep collapsing.
 - [**Normal-function account**]{.key-term} — Boorse and Daniels's view that health is the ability to perform what people of your age and sex can typically perform; treatment restores that capacity, enhancement exceeds it.
 - [**Nosological elasticity**]{.key-term} — the tendency of disease categories to expand to match demand for the drugs or procedures that treat them, as seen in ADHD diagnosis rates tracking stimulant prescriptions.
 - [**Somatic vs. germline**]{.key-term} — somatic edits change one tissue in one person and are not heritable; germline edits change reproductive cells and pass to every descendant. The same molecular tool can do either; the moral weight is in which cells it touches.
 - [**CRISPR-Cas9**]{.key-term} — a programmable gene-editing system that uses a short guide RNA to direct a cutting enzyme (Cas9) to a specific DNA sequence, where it makes a break the cell then repairs, leaving the intended edit in place.
-:::
-::: {.column width="4%"}
-:::
-::: {.column width="48%"}
 - [**Procreative beneficence**]{.key-term} — Savulescu's principle that parents have a moral reason to select or engineer the child with the best expected life, applying consequentialist reasoning to both disease risk and ordinary traits.
 - [**Giftedness (Sandel)**]{.key-term} — Sandel's term for the parental disposition to accept a child as she comes, rather than as the product of design; he argues that engineering children corrodes unconditional love and social solidarity.
 - [**Making vs. growing (Habermas)**]{.key-term} — Habermas's distinction between a child who comes into existence through nature's contingency (and can own her own life) and one who is designed toward a parental plan (and cannot retroactively consent to being someone else's project).
 - [**Non-identity problem**]{.key-term} — Parfit's puzzle: a person who exists because of a decision that seemed harmful cannot claim to be worse off than she would otherwise have been, because the alternative was that she would never exist at all.
 - [**Polygenic embryo selection**]{.key-term} — an IVF add-on that sequences multiple embryos, calculates polygenic risk scores for disease or traits, and lets parents choose which embryo to implant; no editing is performed — only selection among what already exists.
-:::
-::::
-
-:::: {.content-hidden when-format="revealjs"}
 
 ## Further Reading
 
@@ -558,9 +556,9 @@ A US state legislature is considering a bill that would ban polygenic embryo sel
 - Julian Savulescu, "Procreative Beneficence: Why We Should Select the Best Children," *Bioethics* 15 (2001).
 - James Tabery, *Tyranny of the Gene* (Knopf, 2023).
 
-::::
+:::::
 
-## References
+## References {.small-refs}
 
 ::: {#refs}
 :::
