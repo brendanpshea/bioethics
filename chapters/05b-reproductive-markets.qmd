@@ -13,647 +13,371 @@ format:
     output-file: 05b-reproductive-markets-slides.html
 ---
 
-## A Contract in 1985
+## Ten Thousand Dollars {.unnumbered}
+
+:::: {.columns}
+::: {.column width="36%"}
+![](../images/objects/bassinet-price-tag.png){.nostretch width="290px" fig-alt="An empty hospital bassinet with a blank price tag tied to its side"}
+:::
+::: {.column width="64%"}
+New Jersey, 1985. **William and Elizabeth Stern** want a baby. **Mary Beth Whitehead** agrees to have one for them.
+
+She'll use her own egg and William's sperm. She'll be paid **$10,000**. She signs a contract that says she'll hand over the baby and never act as the mother.
+
+In March 1986 a girl is born. Mary Beth gives her to the Sterns.
+
+A few days later she asks for her back. Then she takes the baby and runs to Florida.
+:::
+::::
+
+## A Deal Is a Deal? {.ask .unnumbered}
 
 ::: {.thought-question}
-In 1985, William Stern and Mary Beth Whitehead signed a contract through a New Jersey surrogacy broker. The contract obligated Whitehead, on the basis of a $10,000 fee, to undergo artificial insemination with Stern's sperm, to abstain from cigarettes, alcohol, and non-prescription medication, to submit to amniocentesis on Stern's request, to terminate the pregnancy if Stern requested it in the event of "physiological abnormality," to deliver the child to the Sterns at birth, and to make no effort to form a parent-child relationship with the child.
+Mary Beth was an adult. She knew what she was signing.
 
-**Write or discuss:**
-
-1. Whitehead signed knowingly and was paid the agreed amount. Why should the law care what she agreed to?
-2. Are the clauses about smoking, drinking, and amniocentesis morally equivalent to the clauses about parental rights, or different in kind?
-3. If the contract is wrong, is the wrong done to Whitehead, to the child, or to the rest of us?
+1. Should she have to keep the deal? Can you promise, ahead of time, not to love someone?
+2. Think of a promise you made and then couldn't keep. What would have been fair to the other person?
 :::
 
-::: {.aside-note}
-These are the actual terms, as summarized in the New Jersey Supreme Court's opinion — *In re Baby M*, 109 N.J. 396 (1988). We return to what the court did with the contract later in this chapter.
-:::
+## Today's Question {.unnumbered}
 
-## After You've Discussed
-
-::: {.callout-note}
-- The same contract has been treated four different ways in four different jurisdictions. New Jersey voided it. California enforces gestational versions of it routinely. India banned it in 2015. France treats arrangements like it as criminal.
-- The disagreement is not about *whether* people will continue to want what the Sterns wanted. It is about what kind of arrangement the law should make available to them.
-:::
-
-## Today
+**What should money not be able to buy?**
 
 ::: {.learning-outcomes}
 By the end of Part B, you will be able to:
 
-- State **Elizabeth Anderson's commodification argument** in standard form and identify its load-bearing premise.
-- Give the strongest version of **John Robertson's** procreative-liberty reply.
-- Describe what **In re Baby M** (1988) and **Johnson v. Calvert** (1993) held, and explain the **intent test** for parenthood.
-- Account for the practical end of donor anonymity in the consumer-DNA era.
-- Explain what the Alabama Supreme Court held in **LePage v. Mobile Infirmary** (2024) and why the legislative "fix" left the underlying holding in place.
+- Explain the best argument against paid surrogacy, and the best one for it
+- Tell apart two different wrongs: using people, and selling the wrong things
+- Compare three ways to decide who a child's parents are
+- Explain what happened when a court said that frozen embryos are children
 :::
 
-## What IVF Actually Does
-
-**In vitro fertilization (IVF)** is the process of combining egg and sperm outside the body and transferring a resulting embryo back into the uterus. A typical cycle proceeds through five steps:
-
-<div class="timeline-strip">
-<div class="tl-step"><span class="tl-date">1</span>Ovarian stimulation</div>
-<div class="tl-step"><span class="tl-date">2</span>Egg retrieval</div>
-<div class="tl-step"><span class="tl-date">3</span>Fertilization (in dish)</div>
-<div class="tl-step"><span class="tl-date">4</span>Embryo culture (3–5 days)</div>
-<div class="tl-step"><span class="tl-date">5</span>Transfer or freeze</div>
-</div>
-
-A cycle takes two to three weeks and costs (in the US, 2025) around $15,000–$25,000 before medications. About one in three transfers results in a live birth under age thirty-five; substantially fewer in older patients.
-
-## ICSI and Why It Exists
-
-:::: {.columns}
-
-::: {.column width="55%"}
-- **Intracytoplasmic sperm injection (ICSI)** injects a single sperm directly into a single egg.
-- It was introduced in 1992 for severe male-factor infertility, where sperm counts were too low for conventional IVF.
-- By 2020 it was used in roughly **70%** of US IVF cycles, far beyond that indication. Patients are rarely told the difference.
+::: {.callout-note appearance="simple"}
+Some people in this room may have used IVF or a donor, been adopted, or come from one of these families. Talk as if they're here.
 :::
 
-::: {.column width="45%"}
-![](../images/icsi_micrograph.png){width="100%" fig-alt="Micrograph of intracytoplasmic sperm injection: a holding pipette steadies an egg while a needle injects a single sperm"}
+# How It Works Now {.section-divider}
+
+## IVF in Four Steps {.big}
+
+::: {.timeline-strip}
+::: {.tl-step}
+[1. Collect]{.tl-date}
+Hormone shots help several eggs ripen at once. A doctor removes them.
+:::
+::: {.tl-step}
+[2. Combine]{.tl-date}
+Eggs meet sperm in a lab dish.
+:::
+::: {.tl-step}
+[3. Grow]{.tl-date}
+Embryos grow for about five days.
+:::
+::: {.tl-step}
+[4. Transfer]{.tl-date}
+One goes into the uterus. The rest are often **frozen**.
+:::
+:::
+
+One round often costs **$15,000 or more**, and many people need several. In the US, about 1 baby in 40 now starts this way.
+
+::: {.aside-note}
+[In vitro fertilization (IVF)]{.key-term} means "fertilization in glass." In many clinics a single sperm is injected straight into the egg, a method called ICSI. It was invented for men with very low sperm counts, and it is now used far more widely than that. The share of births is worked out from federal figures for 2021: about 86,000 babies, out of about 3.7 million.
+:::
+
+## Two Kinds of Surrogacy {.big}
+
+A **surrogate** carries a baby for someone else.
+
+| | Traditional | Gestational |
+|---|---------|---------|
+| **Whose egg?** | Hers | Someone else's |
+| **Is she related by genes?** | Yes | **No** |
+| **Example** | Mary Beth Whitehead | Nearly all US surrogates today |
+
+Why did the first kind almost disappear? After Mary Beth, no one wanted to risk it.
+
+::: {.aside-note}
+In [traditional surrogacy]{.key-term}, the surrogate is also the genetic mother. In [gestational surrogacy]{.key-term}, she has no genetic tie to the child she carries.
+:::
+
+## One Child, Five People
+
+![](../images/one_child_five_people.svg){width="100%" fig-align="center" fig-alt="Five people can be involved in one birth: an egg donor, a sperm donor, a surrogate who gives birth, and two intended parents"}
+
+It used to be simple to say who a baby's mother was. Now the genes, the pregnancy, and the plan can come from **different people**.
+
+And that's before you count the clinic, the agency, and the lawyers.
+
+# Is It for Sale? {.section-divider}
+
+## Not for Sale {.ask}
+
+::: {.thought-question}
+A kidney. A vote. An A in this class. An apology. A place in line. Blood. Human eggs. Nine months of pregnancy.
+
+1. Which of these should people be allowed to **sell**? Where do you and the person next to you disagree?
+2. Pick one that you'd ban. What gets *ruined* when there's a price on it?
+:::
+
+## Some Things Get Ruined {.big}
+
+::: {.argument}
+::: {.arg-source}
+Based on Elizabeth Anderson, "Is Women's Labor a Commodity?" [-@andersonE1990]
+:::
+
+1. Some things are harmed when we treat them like products.
+2. Children are one. We should love them, not order them. Pregnancy is another.
+3. Paid surrogacy treats both like products.
+4. So paid surrogacy is wrong, even when everyone agrees to it.
+:::
+
+Her word for this is [commodification]{.key-term}: treating something like a thing in a store when it isn't one.
+
+## It's Their Choice {.big}
+
+::: {.argument}
+::: {.arg-source}
+Based on John Robertson, *Children of Choice* [-@robertson1994]
+:::
+
+1. Having children is one of the most important choices in a life.
+2. For some people, surrogacy is the only way to do it.
+3. The state may block a choice like that only to stop **real harm**, not because some people find it distasteful.
+4. So the state should set safety rules, not ban it.
+:::
+
+He calls this freedom [procreative liberty]{.key-term}. What would Anderson say that "real harm" leaves out?
+
+## Whose Body?
+
+The legal scholar **Dorothy Roberts** says that both sides skip a question: *who ends up doing this work, and why?* [@roberts1997]
+
+- In the US, the whole process can cost parents **$100,000 to $250,000**. The surrogate often gets about **$30,000 to $65,000** [@axios2026_surrogacy_cost].
+- For years, couples from rich countries hired women in India for far less.
+
+It's rare for a rich woman to carry a baby for a poor one.
+
+This way of thinking is called [reproductive justice]{.key-term}. Don't ask only "Is she free to choose?" Ask what her **other choices** were.
+
+## Two Different Wrongs {.big}
+
+::: {.principle-grid}
+
+::: {.pg-card .pg-nonmal}
+[Using someone]{.pg-name}
+[**Exploitation.** She's desperate, and you take advantage. Could *better pay and better rules* fix it?]{.pg-gloss}
+:::
+
+::: {.pg-card .pg-beneficence}
+[Selling the wrong thing]{.pg-name}
+[**Commodification.** It shouldn't have a price at all. *Better pay* doesn't fix it.]{.pg-gloss}
+:::
+
+:::
+
+They can come apart. A well-paid surrogate with her own lawyer may not be exploited. A sister who does it for free, because the family pushed her, might be.
+
+**Which one bothers you more?**
+
+## The Rules Depend on Where You Are {.big}
+
+| Place | Paid | Unpaid |
+|---|---|---|
+| **California, New York** | Yes | Yes |
+| **United Kingdom** | No, expenses only | Yes |
+| **India** | No, since 2021 | Yes, with limits |
+| **France** | No | No |
+| **Italy** | No, even if you go abroad | No |
+
+When one country says no, the business **moves**. In 2025 Slovakia wrote a ban into its constitution, and a United Nations expert has asked for a ban everywhere.
+
+::: {.aside-note}
+Minnesota has no law that clearly allows or bans surrogacy contracts, so people here work with lawyers and courts case by case. India stopped taking foreign clients in 2015 and banned paid surrogacy in 2021. Italy's 2024 law punishes Italians who use a surrogate in another country. Sources: New York's law [@nyCPSA2021] and European doctors' advice against paid surrogacy [@eshre2025surrogacy].
+:::
+
+## Three Deals {.ask}
+
+::: {.thought-question}
+**(A)** A California couple pays a nurse $60,000. She has two kids and her own lawyer. **(B)** A man pays an agency $40,000. A woman in Mexico gets $7,000 of it. **(C)** A woman carries a baby for her sister, for free. Their mom kept asking.
+
+1. Which one bothers you most? Which one least?
+2. Pick the one that bothers you. What one change would make it OK, or could nothing?
+:::
+
+# Eggs and Sperm {.section-divider}
+
+## Wanted: One Egg
+
+In 1999, an ad ran in the student papers at several top colleges. A couple wanted an egg donor who was:
+
+- at least **5 feet 10 inches** tall
+- athletic
+- a scorer of **1400 or higher** on the SAT
+
+They would pay **$50,000**, many times the usual price.
+
+Today a donor usually gets several thousand dollars. Some still get far more, for the "right" looks or the right school.
+
+**What did that couple think they were buying?**
+
+## One Donor
+
+![](../images/one_donor_197.svg){width="94%" fig-align="center" fig-alt="One red dot stands for a donor. 197 teal dots stand for the children conceived with his sperm, in 14 countries"}
+
+In 2025, reporters found that a Danish sperm bank had sold one man's sperm across Europe. He didn't know that some of it carried a gene that causes **cancer**. Some of the children have died [@stat2025_donor197].
+
+There is **no worldwide limit** on how many children one donor can have.
+
+## No More Secrets
+
+For decades, sperm and egg donors were promised: *no one will ever know it was you.*
+
+Then millions of people mailed in DNA kits. If a **cousin** of yours has taken a test, a child you never met can find you.
+
+- Britain, Sweden, Germany, and France no longer allow secret donors.
+- In the US, **Colorado** was the first state to ban them, starting in 2025 [@aba2026_colorado_donor].
+- In most states, a clinic can still make the promise. It just can't **keep** it.
+
+::: {.aside-note}
+Secret donation is called [donor anonymity]{.key-term}. In Colorado, a child can learn the donor's name at 18. The law covers only donations made after it took effect.
+:::
+
+## Do I Have a Right to Know? {.ask}
+
+::: {.thought-question}
+You're 19. A DNA test says that your dad isn't your genetic father. Your parents used a donor and were always afraid to tell you. The donor was promised that he'd never be found.
+
+1. Were you owed the truth? At what age?
+2. You find him online. Do you write to him? Does he owe you an answer?
+:::
+
+# Who Are the Parents? {.section-divider}
+
+## The Judges and Baby M
+
+In 1988, New Jersey's highest court decided what to do about Mary Beth and the Sterns [@babyM1988].
+
+- **The contract was thrown out.** You can't pay someone to give up her rights as a parent, and you can't make her decide before the birth.
+- **The Sterns raised the child**, because the court thought that was best **for her**. This is the [best interests of the child]{.key-term} rule.
+- Mary Beth was still a legal parent, and could visit.
+
+When the girl, **Melissa**, turned 18, she had Elizabeth Stern legally become her mother [@rutgers_babym].
+
+## Who Planned This?
+
+California, 1990. **Anna Johnson** carried a baby for the Calverts. It was made from *their* egg and *their* sperm. Then she said she wanted to be the mother.
+
+One woman had the genes. The other had given birth. The law said that either could count.
+
+In 1993 the court broke the tie: ask who **planned** to bring this child into the world and raise it [@johnsonCalvert1993].
+
+This is the [intent test]{.key-term}. It made surrogacy a steady business in the US, since everyone could know the answer ahead of time.
+
+## Three Tests {.big}
+
+| Test | The parent is whoever… | But what about… |
+|---|-------|-------|
+| **Genes** | gave the egg or sperm | a donor who never wanted a child? |
+| **Birth** | carried the baby | a surrogate who never planned to keep it? |
+| **Plan** | meant to raise the child | parents who change their minds? |
+
+No test works every time. When they all fail, judges fall back on what's **best for the child**.
+
+## The Wrong Embryo
+
+**Krystena Murray**, of Georgia, wanted a baby. She used IVF with a sperm donor she had picked. In 2023 she gave birth to a boy.
+
+She knew at once that something was wrong. She and her donor were white. The baby was Black. The clinic had given her **someone else's embryo**.
+
+She loved him and raised him for five months. Then his genetic parents went to court. Told that she couldn't win, she gave him up [@abc2025_murray].
+
+::: {.aside-note}
+Murray says she has not seen him since. The clinic apologized and said that it had added new safeguards. This was a mistake, not a surrogacy deal: nobody had agreed to anything. That is what makes it such a hard test for each of the three rules.
+:::
+
+## Whose Son? {.ask}
+
+::: {.thought-question}
+Krystena carried him, gave birth to him, and got up with him at 3 a.m. for five months. The other couple had been trying for a baby, too, and he's made from their genes.
+
+1. Run all three tests. Which one gives the answer that feels right to you?
+2. You're the judge. Must it be one or the other? What would you want for *him*?
+:::
+
+# Embryos in the Freezer {.section-divider}
+
+## Dropped on the Floor
+
+In 2020, a patient at a hospital in Mobile, Alabama, wandered into a storage room and picked up some frozen embryos. They were so cold that they burned the patient's hand. The embryos fell and were destroyed.
+
+The parents sued under a law about the **death of a child**.
+
+In February 2024, Alabama's top court said that they could. That law covers "all unborn children, regardless of their location," even in a freezer [@lepage2024].
+
+The case is ***LePage v. Mobile Infirmary***.
+
+## Eighteen Days {.big}
+
+::: {.timeline-strip}
+::: {.tl-step}
+[February 16]{.tl-date}
+The court rules that frozen embryos count as children.
+:::
+::: {.tl-step}
+[Within a week]{.tl-date}
+Three big clinics stop doing IVF. In IVF some embryos are **always** lost. Is each one now a lawsuit?
+:::
+::: {.tl-step}
+[March 6]{.tl-date}
+Lawmakers protect clinics from being sued or charged over IVF.
+:::
+:::
+
+The new law didn't say that the court was **wrong**. In Alabama, a frozen embryo can still count as a child. IVF just has a shield around it.
+
+::: {.aside-note}
+Later in 2024, two of the couples dropped their lawsuits without saying why [@lawcrime2024_lepage]. Think back to Lecture 4: this is the question of moral status again, moved from the clinic to the freezer.
+:::
+
+## The Leftovers {.ask}
+
+::: {.thought-question}
+A couple has the two kids they hoped for, and four embryos still frozen. Storage costs about $1,000 a year. They could keep paying, throw them out, give them to science, or give them to another family.
+
+1. What would you do? Does it feel like deciding about **property**, a **person**, or something else?
+2. She wants to give them to another family. He doesn't. Who wins?
+:::
+
+## Strange Allies
+
+In 2025 a Florida judge made two men from France the legal parents of a baby carried by a surrogate. He also asked if surrogacy might be **unconstitutional**.
+
+Florida's attorney general joined in. He says that paid surrogacy breaks the ban on **slavery**, because it treats a child as something to buy [@ellenbogen2026florida].
+
+He is a conservative Republican. Anderson is a feminist philosopher. They'd disagree about almost everything else.
+
+If two people like that agree, does it make the argument **stronger**?
+
+::: {.aside-note}
+The case was before a Florida appeals court in mid-2026. We found no ruling as of December 2026. The baby has lived with his fathers the whole time.
+:::
+
+## Wrapping Up Part B
+
+::: {.recap}
+- **Anderson:** some things shouldn't have a price. **Robertson:** people should be free to build a family. **Roberts:** look at who does the work.
+- Using a person and selling the wrong thing are **different wrongs**. They need different fixes.
+- Genes, birth, and plans used to point to the same parents. Now a court may have to **choose**.
+- If an embryo counts as a child, IVF gets very hard to do.
+:::
+
+**What should money not be able to buy?** Would you change the list you made earlier?
 
 ::: {.attribution}
-Dr Elena Kontogianni, via Wikimedia Commons. CC0 1.0.
+The bassinet is an AI-generated illustration.
 :::
-:::
-
-::::
-
-:::: {.content-hidden when-format="revealjs"}
-
-## PGT — What It Tests For
-
-**Preimplantation genetic testing (PGT)** is performed on a few cells biopsied from an embryo before transfer. Three named variants test for different things.
-
-| | What it looks for | What it can tell you |
-|---|---|---|
-| **PGT-A** (aneuploidy) | Wrong chromosome counts | Embryo is likely / unlikely to implant or miscarry |
-| **PGT-M** (monogenic) | Single-gene disorders (Huntington's, cystic fibrosis, Tay-Sachs) | Embryo carries / does not carry the mutation tested |
-| **PGT-SR** (structural) | Translocations and inversions | Embryo has / has not inherited the structural variant |
-
-None of these can tell you whether the resulting child will be healthy. They tell you, with caveats, about one variable at a time.
-
-::::
-
-## Gestational vs. Traditional Surrogacy
-
-::: {.columns}
-::: {.column width="48%"}
-**Traditional surrogacy.** The surrogate is also the genetic mother — her egg is used. The arrangement *Baby M* litigated.
-
-This form has nearly disappeared from the US market since the 1990s. The genetic connection makes the surrogate's parental claim too strong, and contracts cannot reliably override it.
-:::
-::: {.column width="4%"}
-:::
-::: {.column width="48%"}
-**Gestational surrogacy.** The surrogate gestates an embryo created from someone else's egg and sperm. She has no genetic relationship to the child.
-
-Roughly 98% of US surrogacy is now gestational. The legal and ethical questions diverge sharply from the traditional case; *Johnson v. Calvert* (1993) is the foundational ruling.
-:::
-::::
-
-:::: {.content-hidden when-format="revealjs"}
-
-## Who Is in the Room
-
-A modern gestational surrogacy can involve up to seven distinct parties.
-
-::: {.columns}
-::: {.column width="48%"}
-- **Intended parent(s)** — who will raise the child.
-- **Surrogate** — who gestates and gives birth.
-- **Egg donor** — separate from the surrogate in gestational arrangements.
-- **Sperm donor** — sometimes separate from the intended father.
-:::
-::: {.column width="4%"}
-:::
-::: {.column width="48%"}
-- **Surrogate's spouse** — often required as co-signatory.
-- **Broker / agency** — matchmaking, contract.
-- **Fertility clinic** — the medical infrastructure.
-
-The number of parties is part of the ethics. Each connection used to be a single relationship; now each is a separate negotiation.
-:::
-::::
-
-::::
-
-# Commodification and Surrogacy {.section-divider}
-
-:::: {.content-hidden when-format="revealjs"}
-
-## The Question, Stated Sharply
-
-> **When reproduction enters the market, what — if anything — is being bought and sold, and what does that do to the people and the children involved?**
-
-That is the philosophical question Anderson and Robertson disagree about. The disagreement is not about whether commercial surrogacy *exists* — it does. The disagreement is about what kind of moral weight to give the fact that it involves an exchange of money.
-
-::::
-
-## Anderson's Commodification Argument
-
-::: {.argument}
-::: {.arg-name}
-Anderson: Commercial Surrogacy Improperly Commodifies
-:::
-::: {.arg-source}
-Elizabeth Anderson, "Is Women's Labor a Commodity?" (1990)
-:::
-
-1. Some goods have their value diminished or distorted when they are produced, exchanged, or enjoyed under market norms — children and reproductive labor are among them.
-2. The proper mode of valuing a child is *love* (parental rights as *trusts*); the proper mode of valuing women's reproductive labor is one that respects its non-fungible character.
-3. Commercial surrogacy substitutes market norms (use, disposal, fungibility) for these proper modes of valuation.
-4. Therefore, commercial surrogacy improperly commodifies both children and women's reproductive labor.
-:::
-
-The disputed premise is the first: that some goods are *intrinsically* damaged by market exchange.
-
-:::: {.content-hidden when-format="revealjs"}
-
-## Anderson, in Her Own Words
-
-::: {.quote-card}
-"When women's labor is treated as a commodity, the women who perform it are degraded. Furthermore, commercial surrogacy degrades children by reducing their status to that of commodities."
-
-"Commercial surrogacy substitutes market norms for some of the norms of parental love. Most importantly, it requires us to understand parental rights no longer as trusts but as things more like property rights — that is, rights of use and disposal over the things owned."
-
-— Elizabeth Anderson, *Philosophy & Public Affairs* (1990), pp. 75–76
-:::
-
-[@andersonE1990]
-
-::::
-
-## Robertson's Procreative-Liberty Reply
-
-::: {.argument}
-::: {.arg-name}
-Robertson: Procreative Liberty Protects Surrogacy
-:::
-::: {.arg-source}
-John Robertson, *Children of Choice* (1994)
-:::
-
-1. Procreative liberty — the right to decide whether, when, and how to reproduce — is a core liberty interest deserving strong constitutional and moral protection.
-2. Surrogacy arrangements between informed, consenting adults are exercises of that liberty.
-3. The state may restrict procreative liberty only on the basis of *demonstrable harm* to identifiable parties — not on the basis of contested moral views about what reproduction should look like.
-4. Therefore, commercial surrogacy should be permitted, with regulation directed at preventing specific harms (fraud, coercion, harm to children) rather than at suppressing the arrangement itself.
-:::
-
-The soft spot is premise 3's narrow definition of *harm*. Anderson would reply that commodification *is* the harm.
-
-:::: {.content-hidden when-format="revealjs"}
-
-## Sandel's Broader Frame
-
-::: {.callout-note}
-**Michael Sandel, *What Money Can't Buy* (2012):** Not every market exchange corrupts the goods it touches. Some do. Markets in friendship, in apologies, in citizenship — and, Sandel argues, in gestation — change *what the good is*, not just how much of it is available.
-
-Sandel's frame is broader than Anderson's: it covers organ markets, kidney exchanges, congressional access, naming rights to a public building. The pattern it identifies is the same. Some social practices have meanings that *cannot survive* their conversion into market transactions.
-:::
-
-[@sandel2012]
-
-::::
-
-## Roberts and Reproductive Justice
-
-- The Anderson–Robertson debate asks *whether* markets in reproduction are permissible.
-- **Reproductive justice**, the tradition associated with **Dorothy Roberts**, asks *whose* markets, and on whose bodies [@roberts1997].
-- US gestational surrogates are disproportionately women in their twenties and thirties earning under $60,000 a year.
-- Before the 2015 bans, international surrogates were mostly poor women in India, Thailand, and Nepal, paid roughly one-fifth of what the same service cost a US client.
-
-## Commercial vs. Altruistic
-
-| | **Commercial** | **Altruistic** |
-|---|---|---|
-| **What changes hands** | A negotiated fee beyond medical expenses | Medical expenses and (sometimes) lost wages only |
-| **Who chooses the surrogate** | Agency matching, often across state or national lines | Typically a friend or relative |
-| **The implicit ethical picture** | Markets can handle reproductive labor with the right safeguards | Markets cannot handle this; gift-relations can |
-| **Where it is the law** | California, Texas, several other US states; Ukraine | UK, Canada, Australia, most of Europe |
-
-Most jurisdictions choose one regime. The choice is not technical; it is a stance on Anderson and Robertson.
-
-## Where Each Is Legal
-
-| Jurisdiction | Commercial | Altruistic | Status |
-|---|---|---|---|
-| **California** | Permitted | Permitted | Enforceable contracts since *Johnson* (1993) |
-| **New York** | Permitted | Permitted | Legalized 2021 (Child-Parent Security Act) |
-| **United Kingdom** | Prohibited | Permitted | No enforceable contracts; parenthood at birth |
-| **France** | Prohibited | Prohibited | Criminal offense since 1994 |
-| **India** | Prohibited | Permitted (citizens only) | Commercial ban 2015 (Surrogacy Act 2021) |
-| **Italy** | Prohibited | Prohibited | 2024 law criminalizes citizens for using surrogates *abroad* |
-
-[@nyCPSA2021]
-
-When one country bans commercial surrogacy, the market moves: after the 2015 bans in India, Thailand, and Nepal, it shifted to Mexico, Ukraine, and later Colombia and Argentina.
-
-:::: {.content-hidden when-format="revealjs"}
-
-## Cross-Border Surrogacy
-
-::: {.columns}
-::: {.column width="48%"}
-**The pre-2015 international market.** India's commercial-surrogacy industry was estimated at $1.5 billion annually by 2012, with clients drawn from the US, UK, Israel, Australia, and Europe. Thailand and Nepal hosted parallel markets.
-
-A typical international gestational surrogacy in India in 2014 cost the client ~$25,000 — about one-fifth of the equivalent US arrangement. The surrogate's share was typically $6,000–$8,000.
-:::
-::: {.column width="4%"}
-:::
-::: {.column width="48%"}
-**The 2015 cascade.** Thailand banned commercial surrogacy in February 2015 following the Baby Gammy case — an Australian couple who left a Down-syndrome twin with the Thai surrogate and took only the healthy sibling home. India followed in October 2015. Nepal in September. The market migrated to Mexico, then to Ukraine, and after 2022, to Colombia and Argentina.
-
-The industry does not disappear when one jurisdiction bans it. It moves. [@mohapatra2012]
-:::
-::::
-
-::::
-
-## Thought Question — Three Surrogacy Arrangements
-
-::: {.thought-question}
-Three real arrangements, lightly summarized. For each: is the arrangement (a) permissible, (b) permissible with regulation, or (c) impermissible? What is your reason — Anderson, Robertson, reproductive justice, or some combination?
-
-1. A married couple in San Francisco pays a $45,000 fee plus medical expenses to a married woman in Stockton with two children of her own, to gestate an embryo created from the couple's own gametes.
-2. A single man in Tel Aviv pays an Indian-run agency $40,000 to find a gestational surrogate in Cancún, Mexico. The surrogate's share is $7,000.
-3. A woman in London gestates a child for her sister, who cannot carry a pregnancy due to a uterine condition. The arrangement is reimbursed for medical expenses only.
-:::
-
-:::: {.content-hidden when-format="revealjs"}
-
-## The European Professional Consensus
-
-::: {.columns}
-::: {.column width="48%"}
-The European Society of Human Reproduction and Embryology (ESHRE) issued an updated ethics position in March 2025. Headline:
-
-> "Non-commercial surrogacy is an acceptable method of assisted reproduction for specific indications.… Commercial surrogacy arrangements are more likely to result in exploitation than non-commercial ones and therefore should be avoided."
-
-— ESHRE Ethics Committee [@eshre2025surrogacy]
-:::
-::: {.column width="4%"}
-:::
-::: {.column width="48%"}
-**The ten recommendations, in shortest form:**
-
-- Independent counseling and independent legal advice for each party.
-- The surrogate should be able to carry safely, judged medically and psychologically.
-- Surrogacy is *not* acceptable where the intended parent could carry without serious risk.
-- The surrogate should already have at least one child of her own.
-- **Single embryo transfer only.**
-- **Reimbursement for actual expenses only — no incentive payments.**
-- Mandatory registration and follow-up studies.
-:::
-::::
-
-::::
-
-:::: {.content-hidden when-format="revealjs"}
-
-## Make It Contemporary
-
-::: {.columns}
-::: {.column width="48%"}
-**Three live policy debates, 2023–2025:**
-
-- **New York's 2021 legalization** in retrospect — the state has become the second-largest US surrogacy market after California; advocates point to robust statutory protections, critics to commercialization.
-- **Italy's 2024 law** criminalizing Italian citizens for using surrogates abroad — the first extraterritorial enforcement of a surrogacy ban.
-- **The EU's draft framework** seeking common rules on cross-border arrangements, stalled since 2023.
-:::
-::: {.column width="4%"}
-:::
-::: {.column width="48%"}
-**The pattern these share:**
-
-Every regime is reacting to the same thing — gestational surrogacy as a real, growing, technologically reliable practice that the previous generation's law did not anticipate.
-
-What divides them is what each takes the *primary* harm to be: exploitation of surrogates, commodification of children, or restriction of intended parents' procreative liberty.
-:::
-::::
-
-::::
-
-## After You've Discussed
-
-::: {.callout-note}
-**Exploitation** and **commodification** are not the same wrong. A non-exploitative market can still commodify the good it trades in. A non-commodifying arrangement (an altruistic family surrogacy with no money involved) can still exploit the surrogate through emotional pressure or asymmetric power.
-
-Most surrogacy debates assume the two wrongs travel together. They do not. Which wrong drives your judgment shapes what fix you reach for — better contracts and informed consent address exploitation; the ban-it-or-permit-it question addresses commodification.
-:::
-
-# Gamete Markets {.section-divider}
-
-:::: {.content-hidden when-format="revealjs"}
-
-## A Brief History of Sperm Donation
-
-<div class="timeline-strip">
-<div class="tl-step"><span class="tl-date">1884</span>First documented donor insemination (Philadelphia)</div>
-<div class="tl-step"><span class="tl-date">1953</span>First frozen sperm bank</div>
-<div class="tl-step"><span class="tl-date">1980s</span>HIV-driven quarantine protocols</div>
-<div class="tl-step"><span class="tl-date">2005</span>UK bans donor anonymity</div>
-<div class="tl-step"><span class="tl-date">2023</span>Mass DNA identifications begin</div>
-</div>
-
-For most of this history, sperm donation operated on a promise of donor anonymity. That promise — as the right end of the timeline shows — is no longer one the technology lets us keep.
-
-::::
-
-## Paying for Eggs
-
-:::: {.columns}
-
-::: {.column width="48%"}
-- About **one in nine** US IVF cycles now uses donor eggs.
-- Median donor compensation in 2024 was about **$8,000**. High-end programs pay $25,000–$50,000 for donors with specific traits.
-- The ASRM guideline capping compensation at $10,000 has been withdrawn.
-:::
-
-::: {.column width="4%"}
-:::
-
-::: {.column width="48%"}
-In March 1999, ads in the *Yale Daily News*, the *Harvard Crimson*, the *Stanford Daily*, and other elite campus papers sought an egg donor at least 5′10″ tall, with an SAT score above 1400 and no major family medical issues. The offer was **$50,000**, about five times the going rate.
-
-*What, exactly, is being purchased for fifty thousand dollars?*
-:::
-
-::::
-
-## The End of Donor Anonymity
-
-:::: {.columns}
-
-::: {.column width="42%"}
-| Jurisdiction | Anonymity banned |
-|---|---|
-| **Sweden** | 1985 |
-| **UK** | 2005 |
-| **Germany** | 2018 |
-| **France** | 2021 |
-| **United States** | Still permitted |
-:::
-
-::: {.column width="58%"}
-- The US is now an outlier in still permitting anonymous donation [@wilkinson_sep_egg_sperm].
-- **23andMe** and **Ancestry** hold roughly 50 million profiles. A donor with one cousin in either database is, in practice, identifiable.
-- Anonymity is now a term of the contract, not a fact about the world. The open question is whether donors should be told it will not hold.
-:::
-
-::::
-
-# Parental Rights {.section-divider}
-
-:::: {.content-hidden when-format="revealjs"}
-
-## The Question Parental-Rights Cases Force
-
-Three claims can each plausibly ground parenthood:
-
-- **Genetic** — the person whose gametes contributed.
-- **Gestational** — the person who carried and delivered the child.
-- **Intentional** — the person who set the project in motion and means to raise the child.
-
-In a non-contested case, all three line up in the same person. In a contested case, they pull apart. *Baby M* and *Johnson* are the two foundational decisions about which claim wins when they pull apart.
-
-::::
-
-## *In re Baby M* (1988)
-
-- The Sterns contracted with Mary Beth Whitehead: artificial insemination with William Stern's sperm, $10,000, and surrender of the child at birth.
-- Baby M was born in March 1986. Whitehead surrendered her, changed her mind within days, and fled with her to Florida. The trial court enforced the contract.
-
-::: {.callout-important}
-**Held (NJ Supreme Court, 1988):** the contract is **void as against public policy**. The state may not enforce a contract that terminates parental rights before birth or pays for the transfer of a child. Custody went to William Stern under the **best-interests-of-the-child** standard; Whitehead kept parental rights, with visitation.
-:::
-
-[@babyM1988]
-
-## *Johnson v. Calvert* (1993): The Intent Test
-
-- The Calverts supplied both egg and sperm; Anna Johnson gestated the embryo for $10,000. Unlike Whitehead, she had **no genetic tie** to the child.
-- Late in the pregnancy she demanded the remaining payments and threatened to keep the child.
-
-::: {.callout-important}
-**Held (Cal. Supreme Court, 1993):** when gestational and genetic claims conflict, the legal mother is the woman who, at conception, **intended to bring about the birth of a child she intended to raise**. The deciding factor is the *project*, not the biology.
-:::
-
-The decision made gestational surrogacy a stable American institution [@johnsonCalvert1993].
-
-## The Three Tests, Side by Side
-
-| Test | Picks the parent who… | Where it works | Where it fails |
-|---|---|---|---|
-| **Genetic** | Contributed the gametes | Disputes over abandoned IVF embryos | Anonymous donation; egg donation; cases where the genetic parent never intended to raise |
-| **Gestational** | Carried and delivered the child | Traditional surrogacy (*Baby M*); refusal-to-relinquish cases | Gestational surrogacy where the carrier has no genetic tie and never intended to raise |
-| **Intent** | Set the project in motion and meant to raise | Gestational surrogacy with a clean contract | Divorce mid-pregnancy; death of an intended parent; bad-faith intent |
-
-No test handles every case. Most US jurisdictions use **intent** as the default and **best interests** as the backstop.
-
-## Thought Question — Three Mothers
-
-::: {.thought-question}
-A married couple in Los Angeles begins an IVF cycle using a paid egg donor — they intend the resulting child to be raised by the husband and wife together. The embryo is implanted in a paid gestational carrier in San Diego. During the second trimester, the husband and wife separate. The wife disclaims interest in the child. The egg donor — informed of the pregnancy through a friend in the clinic — files a petition for parental rights.
-
-**Write or discuss.**
-
-1. Under the intent test, who is the legal mother?
-2. Under the genetic test? Under the gestational test?
-3. Which test is your test, and what does it commit you to in the cases the other tests handle better?
-:::
-
-## After You've Discussed
-
-::: {.callout-note}
-**The intent test does most of the day-to-day legal work in the US** — fast, contract-friendly, predictable in the typical gestational case. But it **presupposes a clean contract**. When the contract dissolves — death, divorce, dispute, a change of mind — it runs out of inputs, and *Baby M*'s **best-interests-of-the-child** standard is the slower, more discretionary backstop that catches those cases.
-
-The American compromise is to use both: intent as the rule, best interests as the safety net.
-:::
-
-# LePage and the Alabama IVF Aftershock {.section-divider}
-
-## *LePage v. Mobile Infirmary Clinic* (2024)
-
-- In late 2020 a hospital patient wandered into a Mobile, Alabama fertility clinic's storage area, pulled frozen embryos from liquid nitrogen, and dropped them. Three sets of parents sued for wrongful death.
-- The lower courts dismissed the claims: frozen embryos were not "minor children" under Alabama's wrongful-death statute.
-
-::: {.callout-important}
-**Held (Ala. Supreme Court, Feb. 16, 2024):** the Wrongful Death of a Minor Act covers **"all unborn children, regardless of their location,"** including embryos stored outside a uterus.
-:::
-
-[@lepage2024]
-
-:::: {.content-hidden when-format="revealjs"}
-
-## Justice Parker's Concurrence
-
-::: {.quote-card}
-"In summary, the theologically based view of the sanctity of life adopted by the People of Alabama encompasses the following: (1) God made every person in His image; (2) each person therefore has a value that far exceeds the ability of human beings to calculate; and (3) human life cannot be wrongfully destroyed without incurring the wrath of a holy God, who views the destruction of His image as an affront to Himself."
-
-— Parker, C.J., concurring, *LePage v. Mobile Infirmary Clinic* (2024)
-:::
-
-::: {.aside-note}
-A concurrence is not the holding. The majority opinion rests on statutory interpretation; Parker's concurrence supplies the religious framing. Telling those apart matters here — press coverage often quoted the concurrence as though it were the ruling.
-:::
-
-::::
-
-## Eighteen Days: The Pause and the Fix
-
-<div class="timeline-strip">
-<div class="tl-step"><span class="tl-date">Feb 16</span>LePage ruling issued</div>
-<div class="tl-step"><span class="tl-date">Feb 21</span>UAB (Univ. of Alabama at Birmingham) pauses IVF</div>
-<div class="tl-step"><span class="tl-date">Feb 22</span>Alabama Fertility pauses IVF</div>
-<div class="tl-step"><span class="tl-date">Feb 23</span>Infirmary Health pauses IVF</div>
-<div class="tl-step"><span class="tl-date">Mar 6</span>State law signed granting providers immunity</div>
-</div>
-
-- Clinics did not read the ruling as banning IVF. They read it as making *any* embryo loss, routine in IVF, uninsurable.
-- **Alabama Act 2024-21** gave IVF providers and patients civil and criminal immunity for embryo loss *during treatment*.
-- It is a carve-out, not a reversal. Embryos remain "children" under the wrongful-death statute, and some 350,000 frozen in Alabama sit in an unclear legal status.
-
-:::: {.content-hidden when-format="revealjs"}
-
-## The Legislative Fix
-
-::: {.callout-important}
-**Alabama Act 2024-21** (signed March 6, 2024) grants civil and criminal immunity to IVF providers and patients for the death of or damage to an embryo *during the course of IVF treatment*.
-
-The act does **not** disturb the underlying holding that embryos are children for purposes of the Wrongful Death Act. The fix is a carve-out, not a reversal.
-
-The structural question — whether embryos can be the subjects of wrongful-death claims in *any* context outside the IVF clinic — remains open. A donor who destroys leftover embryos; a clinic that disposes of abandoned ones; a researcher who uses them for stem-cell work — each of these is, in principle, exposed.
-:::
-
-::::
-
-:::: {.content-hidden when-format="revealjs"}
-
-## What's Still in Litigation
-
-::: {.columns}
-::: {.column width="48%"}
-**The *LePage* plaintiffs' damages claims** continue. The wrongful-death-of-a-minor statute permits punitive damages with no statutory cap; the question of how a jury values a frozen embryo's "life" is the next frontier.
-
-Several other state legislatures have introduced bills since 2024 that would similarly extend wrongful-death protection to embryos.
-:::
-::: {.column width="4%"}
-:::
-::: {.column width="48%"}
-**Practical consequences in Alabama**, post-Act 2024-21:
-
-- Patients can resume IVF; clinics can continue to dispose of "non-viable" embryos.
-- "Disposition" of remaining embryos at the end of treatment remains legally fraught — providers are quietly recommending against destruction.
-- An estimated 350,000 frozen embryos in Alabama storage occupy an unclear legal status.
-:::
-::::
-
-::::
-
-:::: {.content-hidden when-format="revealjs"}
-
-## After LePage
-
-::: {.callout-note}
-*LePage* is not, strictly, about commodification or about parental rights. It lives in the same neighborhood, and the same legal logic.
-
-If embryos are "children," then their disposition, transfer, storage, and the contracts that govern their fate all become different legal questions. A clinic that "destroys" embryos is now, in Alabama, potentially in the wrongful-death liability landscape that, in the body of medicine, applies to medical errors causing the death of a born patient.
-
-The post-*Dobbs* logic has reached IVF. The next case, wherever it arises, will be about whether the same logic reaches the millions of frozen embryos sitting in storage in jurisdictions whose statutes were never written with them in mind.
-:::
-
-::::
-
-## Florida 2026 — Surrogacy as the Next Front
-
-:::: {.columns}
-
-::: {.column width="48%"}
-- In 2024 a married couple in France contracted with a Florida woman for gestational surrogacy.
-- In August 2025 a Broward County judge granted them parental rights, but wrote that surrogacy may be *unconstitutional* on fetal-personhood grounds.
-- Florida's Attorney General, **James Uthmeier**, moved to intervene, arguing that commercial surrogacy violates the Thirteenth Amendment's ban on slavery.
-:::
-
-::: {.column width="4%"}
-:::
-
-::: {.column width="48%"}
-**Anderson's argument, from the right.** Uthmeier's claim, that surrogacy treats children as property and women's labor as something for sale, is *structurally* Anderson's 1990 argument.
-
-Feminist philosophers on the left and fetal-personhood advocates on the right disagree about almost everything else. They converge on the claim that some things are not properly bought.
-:::
-
-::::
-
-::: {.aside-note}
-As of July 2026 the appeal was pending before Florida's Fourth District Court of Appeal. The child has remained with the fathers throughout.
-:::
-
-[@ellenbogen2026florida]
-
-:::: {.content-hidden when-format="revealjs"}
-
-# Three Quick Frontiers {.section-divider}
-
-## Posthumous Reproduction
-
-::: {.columns}
-::: {.column width="48%"}
-**The practice.** Sperm or eggs retrieved after death, then used to conceive a child. Sperm retrieval up to 36 hours post-mortem is technically feasible; egg retrieval is harder and rarer.
-
-US case law is permissive but inconsistent. Israel and Australia have detailed statutory frameworks.
-:::
-::: {.column width="4%"}
-:::
-::: {.column width="48%"}
-**The question.**
-
-Does consent to *reproduction* survive death? Does explicit consent to *gamete retrieval* imply consent to *reproduction*? The *Jocelyn Edwards* case (New South Wales, Australia, 2011) — a widow who sued for use of her dead husband's sperm — turned on exactly this distinction.
-:::
-::::
-
-## Savior Siblings
-
-::: {.context-box}
-**The Nash family, 2000.** Lisa and Jack Nash's first child, Molly, was born with Fanconi anemia — a fatal genetic blood disorder. The only cure was a stem-cell transplant from a matched sibling donor.
-
-The Nashes used IVF and PGT-M to select an embryo that (a) did not carry the disease and (b) was a tissue match for Molly. Adam Nash was born in August 2000. His umbilical-cord blood was used to treat Molly, who is alive as of 2024.
-
-The ethical question in two sentences: was Adam created *as a means* to Molly's survival? Does it matter that the Nashes intended to love him for his own sake regardless?
-:::
-
-## Mitochondrial Replacement
-
-::: {.callout-note}
-**"Three-parent IVF."** A technique that transfers the nucleus of a fertilized egg into a second egg whose mitochondria are healthy. Used to prevent serious mitochondrial diseases that would otherwise be inherited from the egg donor's mitochondria.
-
-Approved in the UK in 2015; in clinical use since 2016. Roughly 50 children worldwide have been born with mitochondrial DNA from a third party. In **July 2025** the Newcastle team — the only clinic in the world licensed to do this — published the first systematic results: **eight healthy babies** (four girls, four boys, including a set of twins) born to seven women at high risk of passing on mitochondrial disease, with the disease-causing mutations either undetectable or at levels unlikely to cause illness [@newcastle2025_mitochondrial].
-
-The philosophical question is whether the mitochondrial donor is a *parent* at all. She contributes ~0.1% of the child's DNA, no nuclear material, and (typically) no relationship. The intent test says no; a strict genetic test says yes.
-:::
-
-::::
-
-## Three Thinkers, Four Questions
-
-| | Anderson | Robertson | Roberts |
-|---|---|---|---|
-| **Surrogacy** | Commodifies women's labor and children | Procreative liberty; regulate harms, not arrangements | Whose markets? Burdens fall on poor women |
-| **Gamete markets** | Gametes are not commodities | Adult-to-adult exchange with informed consent | DNA-era anonymity is not equally available |
-| **Parental rights** | Trusts, not property | Contract, with the intent test | Whose children each test protects |
-| ***LePage*** | Overreaches, but follows the logic | A category error: embryos are not children | The personhood logic reaches IVF unevenly |
-
-## The Through-Line: Reproduction After *Dobbs*
-
-- **Moral-status** arguments disagree about what the fetus is owed.
-- ***Dobbs*** handed that disagreement to state legislatures.
-- Some states then **prosecuted pregnant women** for pregnancy outcomes, routing enforcement through the clinic.
-- ***LePage*** carried the same personhood logic to **embryos in a freezer**, and Alabama IVF stopped for eighteen days.
-- Each step turned on the same two questions: who counts, and who decides?
 
 ## Review Questions
 
@@ -681,26 +405,181 @@ Anderson says commercial surrogacy is wrong in itself, no matter how well it is 
 
 :::
 
-## Key Terms
+::::: {.content-hidden when-format="revealjs"}
+
+## Going Further
+
+These sections go beyond the slides.
+
+### PGT — What It Tests For
+
+**Preimplantation genetic testing (PGT)** is performed on a few cells biopsied from an embryo before transfer. Three named variants test for different things.
+
+| | What it looks for | What it can tell you |
+|---|---|---|
+| **PGT-A** (aneuploidy) | Wrong chromosome counts | Embryo is likely / unlikely to implant or miscarry |
+| **PGT-M** (monogenic) | Single-gene disorders (Huntington's, cystic fibrosis, Tay-Sachs) | Embryo carries / does not carry the mutation tested |
+| **PGT-SR** (structural) | Translocations and inversions | Embryo has / has not inherited the structural variant |
+
+None of these can tell you whether the resulting child will be healthy. They tell you, with caveats, about one variable at a time.
+
+### Who Is in the Room
+
+A modern gestational surrogacy can involve up to seven distinct parties.
 
 ::: {.columns}
 ::: {.column width="48%"}
-- [**Commodification**]{.key-term} — treating a good as the kind of thing that can properly be produced, exchanged, and disposed of under market norms.
-- [**Procreative liberty**]{.key-term} — Robertson's term for the right to decide whether, when, and how to reproduce.
-- [**Reproductive justice**]{.key-term} — the frame, associated with Dorothy Roberts, asking *whose* reproductive choices are constrained by what social conditions.
-- [**Gestational vs. traditional surrogacy**]{.key-term} — gestational: surrogate has no genetic tie; traditional: surrogate's egg is used.
+- **Intended parent(s)** — who will raise the child.
+- **Surrogate** — who gestates and gives birth.
+- **Egg donor** — separate from the surrogate in gestational arrangements.
+- **Sperm donor** — sometimes separate from the intended father.
 :::
 ::: {.column width="4%"}
 :::
 ::: {.column width="48%"}
+- **Surrogate's spouse** — often required as co-signatory.
+- **Broker / agency** — matchmaking, contract.
+- **Fertility clinic** — the medical infrastructure.
+
+The number of parties is part of the ethics. Each connection used to be a single relationship; now each is a separate negotiation.
+:::
+::::
+
+### Anderson, in Her Own Words
+
+::: {.quote-card}
+"When women's labor is treated as a commodity, the women who perform it are degraded. Furthermore, commercial surrogacy degrades children by reducing their status to that of commodities."
+
+"Commercial surrogacy substitutes market norms for some of the norms of parental love. Most importantly, it requires us to understand parental rights no longer as trusts but as things more like property rights — that is, rights of use and disposal over the things owned."
+
+— Elizabeth Anderson, *Philosophy & Public Affairs* (1990), pp. 75–76
+:::
+
+[@andersonE1990]
+
+### Sandel's Broader Frame
+
+::: {.callout-note}
+**Michael Sandel, *What Money Can't Buy* (2012):** Not every market exchange corrupts the goods it touches. Some do. Markets in friendship, in apologies, in citizenship — and, Sandel argues, in gestation — change *what the good is*, not just how much of it is available.
+
+Sandel's frame is broader than Anderson's: it covers organ markets, kidney exchanges, congressional access, naming rights to a public building. The pattern it identifies is the same. Some social practices have meanings that *cannot survive* their conversion into market transactions.
+:::
+
+[@sandel2012]
+
+### Cross-Border Surrogacy
+
+::: {.columns}
+::: {.column width="48%"}
+**The pre-2015 international market.** India's commercial-surrogacy industry was estimated at $1.5 billion annually by 2012, with clients drawn from the US, UK, Israel, Australia, and Europe. Thailand and Nepal hosted parallel markets.
+
+A typical international gestational surrogacy in India in 2014 cost the client ~$25,000 — about one-fifth of the equivalent US arrangement. The surrogate's share was typically $6,000–$8,000.
+:::
+::: {.column width="4%"}
+:::
+::: {.column width="48%"}
+**The 2015 cascade.** Thailand banned commercial surrogacy in February 2015 following the Baby Gammy case — an Australian couple who left a Down-syndrome twin with the Thai surrogate and took only the healthy sibling home. India closed its clinics to foreigners in late 2015, and banned commercial surrogacy altogether in 2021. Nepal in September. The market migrated to Mexico, then to Ukraine, and after 2022, to Colombia and Argentina.
+
+The industry does not disappear when one jurisdiction bans it. It moves. [@mohapatra2012]
+:::
+::::
+
+### The European Professional Consensus
+
+::: {.columns}
+::: {.column width="48%"}
+The European Society of Human Reproduction and Embryology (ESHRE) issued an updated ethics position in March 2025. Headline:
+
+> "Non-commercial surrogacy is an acceptable method of assisted reproduction for specific indications.… Commercial surrogacy arrangements are more likely to result in exploitation than non-commercial ones and therefore should be avoided."
+
+— ESHRE Ethics Committee [@eshre2025surrogacy]
+:::
+::: {.column width="4%"}
+:::
+::: {.column width="48%"}
+**The ten recommendations, in shortest form:**
+
+- Independent counseling and independent legal advice for each party.
+- The surrogate should be able to carry safely, judged medically and psychologically.
+- Surrogacy is *not* acceptable where the intended parent could carry without serious risk.
+- The surrogate should already have at least one child of her own.
+- **Single embryo transfer only.**
+- **Reimbursement for actual expenses only — no incentive payments.**
+- Mandatory registration and follow-up studies.
+:::
+::::
+
+### A Brief History of Sperm Donation
+
+<div class="timeline-strip">
+<div class="tl-step"><span class="tl-date">1884</span>First documented donor insemination (Philadelphia)</div>
+<div class="tl-step"><span class="tl-date">1953</span>First frozen sperm bank</div>
+<div class="tl-step"><span class="tl-date">1980s</span>HIV-driven quarantine protocols</div>
+<div class="tl-step"><span class="tl-date">2005</span>UK bans donor anonymity</div>
+<div class="tl-step"><span class="tl-date">2023</span>Mass DNA identifications begin</div>
+</div>
+
+For most of this history, sperm donation operated on a promise of donor anonymity. That promise — as the right end of the timeline shows — is no longer one the technology lets us keep.
+
+### Justice Parker's Concurrence
+
+::: {.quote-card}
+"In summary, the theologically based view of the sanctity of life adopted by the People of Alabama encompasses the following: (1) God made every person in His image; (2) each person therefore has a value that far exceeds the ability of human beings to calculate; and (3) human life cannot be wrongfully destroyed without incurring the wrath of a holy God, who views the destruction of His image as an affront to Himself."
+
+— Parker, C.J., concurring, *LePage v. Mobile Infirmary Clinic* (2024)
+:::
+
+::: {.aside-note}
+A concurrence is not the holding. The majority opinion rests on statutory interpretation; Parker's concurrence supplies the religious framing. Telling those apart matters here — press coverage often quoted the concurrence as though it were the ruling.
+:::
+
+### Posthumous Reproduction
+
+::: {.columns}
+::: {.column width="48%"}
+**The practice.** Sperm or eggs retrieved after death, then used to conceive a child. Sperm retrieval up to 36 hours post-mortem is technically feasible; egg retrieval is harder and rarer.
+
+US case law is permissive but inconsistent. Israel and Australia have detailed statutory frameworks.
+:::
+::: {.column width="4%"}
+:::
+::: {.column width="48%"}
+**The question.**
+
+Does consent to *reproduction* survive death? Does explicit consent to *gamete retrieval* imply consent to *reproduction*? The *Jocelyn Edwards* case (New South Wales, Australia, 2011) — a widow who sued for use of her dead husband's sperm — turned on exactly this distinction.
+:::
+::::
+
+### Savior Siblings
+
+::: {.context-box}
+**The Nash family, 2000.** Lisa and Jack Nash's first child, Molly, was born with Fanconi anemia — a fatal genetic blood disorder. The only cure was a stem-cell transplant from a matched sibling donor.
+
+The Nashes used IVF and PGT-M to select an embryo that (a) did not carry the disease and (b) was a tissue match for Molly. Adam Nash was born in August 2000. His umbilical-cord blood was used to treat Molly, who is alive as of 2024.
+
+The ethical question in two sentences: was Adam created *as a means* to Molly's survival? Does it matter that the Nashes intended to love him for his own sake regardless?
+:::
+
+### Mitochondrial Replacement
+
+::: {.callout-note}
+**"Three-parent IVF."** A technique that transfers the nucleus of a fertilized egg into a second egg whose mitochondria are healthy. Used to prevent serious mitochondrial diseases that would otherwise be inherited from the egg donor's mitochondria.
+
+Approved in the UK in 2015; in clinical use since 2016. Roughly 50 children worldwide have been born with mitochondrial DNA from a third party. In **July 2025** the Newcastle team — the only clinic in the world licensed to do this — published the first systematic results: **eight healthy babies** (four girls, four boys, including a set of twins) born to seven women at high risk of passing on mitochondrial disease, with the disease-causing mutations either undetectable or at levels unlikely to cause illness [@newcastle2025_mitochondrial].
+
+The philosophical question is whether the mitochondrial donor is a *parent* at all. She contributes ~0.1% of the child's DNA, no nuclear material, and (typically) no relationship. The intent test says no; a strict genetic test says yes.
+:::
+
+## Key Terms
+
+- [**Commodification**]{.key-term} — treating a good as the kind of thing that can properly be produced, exchanged, and disposed of under market norms.
+- [**Procreative liberty**]{.key-term} — Robertson's term for the right to decide whether, when, and how to reproduce.
+- [**Reproductive justice**]{.key-term} — the frame, associated with Dorothy Roberts, asking *whose* reproductive choices are constrained by what social conditions.
+- [**Gestational vs. traditional surrogacy**]{.key-term} — gestational: surrogate has no genetic tie; traditional: surrogate's egg is used.
 - [**Intent test**]{.key-term} — the rule from *Johnson v. Calvert* that parental rights belong to whoever set the project in motion intending to raise the child.
 - [**Best interests of the child**]{.key-term} — the family-law default standard that decides contested custody when other rules run out.
 - [**Donor anonymity**]{.key-term} — a contractual protection of a gamete donor's identity; increasingly unenforceable in the consumer-DNA era.
 - [**Wrongful-death-of-embryo statute**]{.key-term} — a state law extending wrongful-death liability to the destruction of frozen embryos (Alabama, 2024).
-:::
-::::
-
-:::: {.content-hidden when-format="revealjs"}
 
 ## Further Reading
 
@@ -711,9 +590,9 @@ Anderson says commercial surrogacy is wrong in itself, no matter how well it is 
 - Stephen Wilkinson and Nicola Williams, "The Donation and Sale of Human Eggs and Sperm," *SEP* (2023).
 - *In re Baby M*, 109 N.J. 396 (1988) — the opinion itself is readable.
 
-::::
+:::::
 
-## References
+## References {.small-refs}
 
 ::: {#refs}
 :::
