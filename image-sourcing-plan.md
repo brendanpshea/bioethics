@@ -17,7 +17,7 @@ candidates** and need a click-through before use.
 | `chimpanzee_sanctuary.jpg` | 12A, "The Being the Charge Is About" | CC BY 2.0 (Valentina Storti) |
 | `curb_cut.jpg` | 11B, "The Canonical Example" | CC0 (Ezekielf) |
 | `icsi_micrograph.png` | 5B, "ICSI Under the Microscope" | CC0 (Dr Elena Kontogianni) |
-| `supreme_court_building.jpg` | 11A, "Where It Landed" | Public domain (Highsmith / LoC) |
+| `supreme_court_building.jpg` | 11A, "Where It Landed"; 4B, "How a Court Uses Its Past" | Public domain (Highsmith / LoC) |
 | `chest_xray.jpg` | 10A, "What the Model Sees" | CC0 (Mikael Haggstrom) |
 | `shotgun_sequencing.jpg` | 6A, "Shotgun Sequencing, Illustrated" | Public domain (NHGRI) |
 | `measles_rash.jpg` | Wakefield case study | Public domain (CDC) |
@@ -46,6 +46,10 @@ Drawn for Lecture 1B: `ventilators_two_rules.svg` (invented numbers) and
 `polio_1954_result.svg`, `cast_deaths.svg`, and `who_is_missing.svg` (an invented example).
 Drawn for Lecture 3B: `azt_long_course.svg`, `azt_short_course.svg`, and `did_it_hold_up.svg`.
 Drawn for Lecture 4A: `forty_weeks.svg` and `abortion_when.svg` (both to scale).
+Drawn for Lecture 4B: `abortion_states_2026.svg` (KFF state list, November 16, 2026; recolor it when laws
+change). It replaces `abortion_laws_us_states.svg` (May 2025). `abortion_laws_world.svg` was also dropped,
+because its ten or so colors have no key. Drawn for Lecture 5A: `smoking_1965_2022.svg` (CDC surveys),
+`overdose_four_countries.svg`, and `newborn_withdrawal.svg`.
 
 ### Corrections to this plan
 

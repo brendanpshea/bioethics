@@ -13,655 +13,389 @@ format:
     output-file: 04b-abortion-law-slides.html
 ---
 
-## On Call in Lubbock
+## On Call in Lubbock {.unnumbered}
 
-::: {.thought-question}
-You are the doctor on call in Lubbock, Texas. A 26-year-old patient arrives at **20 weeks** after her water has broken. She has a fever of 101.8°F, and test results are still pending. The fetus cannot survive at this stage. Continuing the pregnancy is likely to lead to serious infection, including sepsis. Right now her vital signs are stable, and there is still fetal cardiac activity.
-
-Texas law allows abortion only for "a life-threatening physical condition" that creates "a serious risk of substantial impairment of a major bodily function." Since 2025, it also says the danger does not have to be *imminent*.
-
-1. What would you want to do for her, clinically, and why?
-2. Does the wording of the law clearly allow it?
-3. If the team waits until she is much sicker, has the law already harmed her, even if she survives?
+:::: {.columns}
+::: {.column width="36%"}
+![](../images/objects/gavel-stethoscope.png){.nostretch width="310px" fig-alt="A judge's gavel with a stethoscope wrapped around it"}
 :::
+::: {.column width="64%"}
+You're the doctor on call in Lubbock, Texas. A 26-year-old comes in at **20 weeks**. Her water has broken, far too early.
 
-## After You've Discussed
+The fetus can't survive. Its heart is still beating.
 
-::: {.callout-note}
-**The exception is clear on paper and unclear at the bedside.** Previable rupture of membranes, sepsis from an incomplete miscarriage, an ectopic pregnancy at risk of rupture: at what point is the threat serious enough? The statute is read by prosecutors, not physicians. Act too early and a clinician risks a felony carrying up to 99 years; wait too long and the patient's life is at risk.
+She has a fever of 101.8. If the infection spreads, it could kill her. Right now she is stable.
 
-In *Zurawski v. Texas*, more than twenty women denied care under this statute sued. In **May 2024** the Texas Supreme Court ruled against them, holding that the "medical emergency" language was already clear and that physicians were misreading it. The paired case study follows **Kate Cox**, who was refused the same exception in December 2023. In 2025, Texas passed SB 31, which says the danger need not be imminent [@texas_sb31]. Whether doctors now feel safe acting early is still being tested.
-:::
-
-:::: {.content-hidden when-format="revealjs"}
-
-## Kate Cox, 31, Texas, December 2023
-
-::: {.columns}
-::: {.column width="55%"}
-At twenty weeks pregnant, Kate Cox learned her fetus had **trisomy 18** — almost always fatal at or shortly after birth. Her physician recommended termination.
-
-Texas law banned abortion except to prevent **"substantial impairment of a major bodily function."** Cox sued. A trial court granted permission; the **Texas Supreme Court reversed** within days. She traveled to New Mexico for care.
-
-She was not alone. *Zurawski v. Texas*, filed the same year, gathered twenty-plus women denied care under the same statute — some after their water broke before viability, some after sepsis set in. In **May 2024** the Texas Supreme Court ruled against them, holding that the statute's "medical emergency" language was already clear enough and that the problem lay with physicians misreading it, not with the law.
-:::
-::: {.column width="4%"}
-:::
-::: {.column width="41%"}
-::: {.thought-question}
-**Write or discuss:**
-
-1. Should the **physician** have been allowed to make this call, or is it right that the legislature draws the line?
-2. The Texas law uses the phrase **"substantial impairment of a major bodily function."** What does that mean to a doctor in a hospital at 2 a.m.?
-3. If a clinician guesses wrong, the penalty is up to **99 years in prison** and loss of license. How does that change how she practices?
-:::
+Texas bans abortion, except in a **medical emergency**. If a prosecutor thinks you got that wrong, you could face life in prison.
 :::
 ::::
 
-::::
+## What Do You Do Tonight? {.ask .unnumbered}
 
-## Today
+::: {.thought-question}
+You can end the pregnancy now, or wait and watch.
+
+1. Which do you choose? What are you most afraid of?
+2. Who do you call first: another doctor, the hospital's lawyer, or her family? What does it say that you had to think about it?
+:::
+
+## Today's Question {.unnumbered}
+
+**When people disagree this deeply, who should decide?**
 
 ::: {.learning-outcomes}
 By the end of Part B, you will be able to:
 
-- Trace how abortion law has varied historically, from common-law "quickening" through 19th-century criminalization
-- Explain precedent and *stare decisis* in plain English
-- Reconstruct the *Roe* and *Dobbs* majorities in standard form and identify the load-bearing premise of each
-- Describe the post-*Dobbs* landscape: state tiers, medication abortion, and conflicts between states
-- Place the US within four global regulatory models
+- Tell the story of abortion law in the US, before and after *Roe*
+- Explain the main argument in *Roe* and in *Dobbs*
+- Describe what the law looks like now, from state to state and around the world
+- Say why "wrong" and "illegal" are two different questions
 :::
 
-# A Brief History {.section-divider}
+::: {.callout-note appearance="simple"}
+Today includes real stories of pregnancy loss and of a woman's death. As in Part A, nobody has to share anything personal.
+:::
 
-## Before the 19th Century
-
-- In ancient Greece and Rome, abortion and **infant exposure** were widely practiced, lightly regulated, and not understood through anything like fetal personhood. Roman law treated the fetus as part of the mother.
-- **Aristotle** held that the soul entered the fetus at 40 days (male) or 90 days (female), a view that shaped European thought for two millennia.
-- For roughly seven hundred years, English common law, inherited by colonial America, made abortion a crime only after [quickening]{.key-term}, the first felt fetal movement at about 16–20 weeks. Even then it was a misdemeanor, not murder.
-- The line was *evidential*, not metaphysical: quickening was the first reliable sign the pregnancy was real. *Roe* later leaned on this history.
-
-## The 19th-Century Criminalization Campaign
-
-Between roughly 1830 and 1880, every US state outlawed abortion at every stage of pregnancy. The driving force was not religion but a **professional movement led by the American Medical Association** (founded 1847).
-
-- **Dr. Horatio Storer** launched an AMA campaign in 1857 arguing that scientific embryology had shown fetal life began at conception — quickening, he said, was obsolete.
-- The campaign also served the AMA's interest in **displacing midwives and homeopaths** from reproductive care.
-- By 1880, abortion was a felony in every US state. The Catholic Church did not formally adopt its current position until **1869** (Pope Pius IX).
-
-## The Back-Alley Era (1900–1973)
-
-Criminalization did not end abortion; it moved it underground.
-
-- In 1930, abortion was the official cause of death for almost **2,700** women, nearly one in five recorded maternal deaths [@gold2003]. The true number was probably higher.
-- **Sherri Finkbine (1962):** a Phoenix TV host took thalidomide, learned of its effects on fetal development, and traveled to Sweden for an abortion. A turning point in US opinion.
-- **The Jane Collective (Chicago, 1969–1973):** a clandestine, mostly non-medical network that performed an estimated **11,000 abortions** before *Roe*.
-- By the early 1970s, **fourteen states** had reformed their laws; four (Alaska, Hawaii, New York, Washington) had legalized abortion on request before *Roe*.
-
-:::: {.content-hidden when-format="revealjs"}
-
-## Activity — A Different Country's History
+## Wrong, or Illegal? {.ask .unnumbered}
 
 ::: {.thought-question}
-Abortion law in **Central Europe and Germany** followed a strikingly different arc:
+Lying to a friend is usually legal. So is breaking a promise to your kid.
 
-- **Weimar Germany (1920s):** broad legalization for medical reasons — among the most liberal in the world at the time.
-- **Nazi Germany (1933–1945):** abortion banned, with the death penalty for some cases — but **forced** on women deemed "racially undesirable."
-- **East Germany (1972) and most of the Eastern Bloc:** abortion on request to 12 weeks, decades before US legalization.
-- **Reunified Germany (1995):** a compromise system — abortion remains technically illegal but unpunished in the first trimester with mandatory counseling.
+1. Name something you think is **wrong** but should stay **legal**. Why shouldn't the law get involved?
+2. So what makes a wrong bad enough for the law? Try your answer out on abortion, from *both* sides.
 :::
 
-[@dienerowitz_david_2026]
+# Before *Roe* {.section-divider}
 
-## Activity 1 - Discuss
+## The First Kick {.big}
 
-1. The same act — terminating a pregnancy — has been called *a right*, *a duty*, *a felony*, and *a regrettable choice* by **the same country** within a single century. What does that tell you about the relationship between abortion and political ideology?
-2. Both Nazi Germany (forcing abortion on some, banning it for others) and Romania (banning it on everyone — we'll see this later) used reproductive law as a tool of **demographic engineering**. What makes that misuse possible?
-
-::::
-
-:::: {.content-hidden when-format="revealjs"}
-
-# How US Legal Argument Works {.section-divider}
-
-## Three Sources of Law
-
-US law comes from three layers; conflicts resolve by going *up* the stack.
-
-```{dot}
-//| fig-width: 9
-//| fig-height: 3.2
-digraph G {
-  rankdir=TB;
-  bgcolor=transparent;
-  node [shape=box, style="rounded,filled", fillcolor="#e6f1f2", color="#0e7c86", fontname="Inter", fontsize=14];
-  edge [color="#64748b", fontname="Inter", fontsize=11];
-
-  C [label="US Constitution\n(highest authority)", fillcolor="#0e7c86", fontcolor=white];
-  S [label="Federal Statutes\n(passed by Congress, signed by President)"];
-  R [label="State Constitutions and Statutes\n(within their own borders)"];
-  CL [label="Common Law\n(judge-made law inherited from England;\nfilled in where statutes are silent)"];
-
-  C -> S [label="trumps"];
-  S -> R [label="preempts on federal matters"];
-  R -> CL [label="overrides where it speaks"];
-}
-```
-
-Most abortion law lives at the **state level** — but federal court rulings on the *US Constitution* can override it. *Roe* and *Dobbs* are both such rulings.
-
-## Precedent — In Plain English
-
-A [precedent]{.key-term} is a prior court decision that later courts treat as authoritative.
-
-- When the Supreme Court decides a case, the **reasoning** — not just the outcome — becomes binding on every lower federal court.
-- Lawyers and judges argue by *analogy*: "the situation in front of us is relevantly like *Miranda*, so the same rule applies."
-- Precedent is what makes law **predictable**. Without it, every case would be argued from scratch.
-
-::: {.callout-note}
-**Example.** In *Miranda v. Arizona* (1966), the Supreme Court ruled that police must inform suspects of their right to remain silent. That single decision is now cited every time a "Miranda warning" is given — millions of times per year. The rule did not exist before *Miranda*; it exists because precedent made it stick.
+::: {.timeline-strip}
+::: {.tl-step}
+[Before the 1820s]{.tl-date}
+In English and early American law, abortion was not a crime until [quickening]{.key-term}: the first kick the mother feels.
+:::
+::: {.tl-step}
+[1857]{.tl-date}
+Dr. Horatio Storer leads a doctors' campaign. Life starts at conception, he says, not at the first kick.
+:::
+::: {.tl-step}
+[By 1880]{.tl-date}
+Nearly every state has made abortion a crime, usually with an exception to save her life.
+:::
 :::
 
-## *Stare Decisis* — and When Courts Overturn It
+The doctors had moral reasons. They also had a business reason: pushing out **midwives**, who competed with them for patients.
 
-[*Stare decisis*]{.key-term} (Latin: "to stand by things decided") is the principle that even when a current judge disagrees with a precedent, the precedent should usually be followed. It is a **presumption**, not an absolute.
-
-When the Supreme Court *does* overturn precedent, it typically invokes one or more of four standard reasons:
-
-1. **Workability** — the rule has proved too vague or unstable for lower courts to apply
-2. **Reliance** — has society reorganized itself around the rule? Strong reliance counts *against* overturning
-3. **Doctrinal coherence** — does the rule fit with related areas of law, or stick out as an anomaly?
-4. **Factual or social change** — have the assumptions on which the rule rested been disproved?
-
-We will see all four contested in the *Roe* → *Casey* → *Dobbs* arc.
-
-## Reading a Court Opinion
-
-Three things in every Supreme Court decision:
-
-::: {.columns}
-::: {.column width="32%"}
-**Majority opinion**
-
-The official ruling. Binds lower courts. Written by one justice on behalf of however many agree — five out of nine is enough.
+::: {.aside-note}
+Why the first kick? Before modern tests, it was the first sure sign that a woman was pregnant at all. Historians still argue about how strictly the old laws were enforced and how much of the doctors' campaign was moral and how much was business. That history became important in court, as you'll see.
 :::
-::: {.column width="2%"}
-:::
-::: {.column width="32%"}
-**Concurrence**
 
-A justice voted with the majority but wants to add reasoning of her own. Often signals where the law may go next.
-:::
-::: {.column width="2%"}
-:::
-::: {.column width="32%"}
-**Dissent**
+## Banned, but Not Gone
 
-A justice disagrees with the majority. Has no legal force *now* — but dissents have a long history of becoming majorities later.
+Women still ended pregnancies. Many did it alone, or paid someone untrained.
+
+- In **1930**, abortion was the official cause of death for almost **2,700** US women [@gold2003].
+- Women with money could travel. In 1962 a TV host named **Sherri Finkbine** flew to Sweden, after learning that a drug she'd taken causes severe birth defects.
+- In Chicago, a secret group called **Jane** did about **11,000** abortions between 1969 and 1973.
+
+By 1973, four states allowed abortion on request. Most still banned nearly all of them.
+
+# Three Big Cases {.section-divider}
+
+*Roe*, *Casey*, *Dobbs*
+
+## How a Court Uses Its Past
+
+:::: {.columns}
+::: {.column width="56%"}
+Courts try to follow their own earlier rulings. An earlier ruling is called a [precedent]{.key-term}.
+
+The rule is called [*stare decisis*]{.key-term}, Latin for "stand by what's decided." It lets people plan their lives around the law.
+
+But it isn't absolute. In 1954 the Court threw out its own rule allowing segregated schools. Few people today think it should have stuck with the old one.
+:::
+::: {.column width="44%"}
+![](../images/supreme_court_building.jpg){.nostretch width="380px" fig-alt="The front of the US Supreme Court building, with tall white columns"}
+
+::: {.attribution}
+Carol M. Highsmith Archive, Library of Congress. Public domain.
+:::
 :::
 ::::
 
-## Legal Argument Is Just Argument
-
-The good news: legal argument follows the same standard-form structure we learned in Part A. A *Roe* or *Dobbs* majority is, at bottom, a numbered list of premises ending in a conclusion. **The premises just happen to be claims about constitutional text, history, and precedent.**
-
-This means the move from Part A still works: locate the premise the disagreement really turns on, and you have an argument worth having.
-
-## Activity — *Miranda* in Standard Form
-
-::: {.thought-question}
-Here is the core of the *Miranda* ruling in everyday language. Reconstruct it as an argument with **three premises and a conclusion**.
-
-> *"The Fifth Amendment protects people from being forced to incriminate themselves. Custodial police interrogation is inherently coercive — being held by armed officers in a closed room is the kind of pressure the Fifth Amendment was meant to guard against. Unless suspects are told they may remain silent and may have an attorney, any 'confession' they give cannot really be called voluntary. Therefore, police must warn suspects of these rights before custodial questioning, or anything they say is inadmissible at trial."*
-
-**Write or discuss:**
-
-1. Pull the passage apart into **P1, P2, P3, C**.
-2. Which premise would a critic of *Miranda* most likely attack?
-3. Notice the structure. We will use the same one for *Roe* and *Dobbs*.
-:::
-
-::::
-
-# The Constitutional Arc: *Roe* → *Casey* → *Dobbs* {.section-divider}
-
-## How to Read a Ruling
-
-- A [precedent]{.key-term} is a prior decision that later courts treat as binding. It is what makes law predictable.
-- [*Stare decisis*]{.key-term} ("stand by things decided") says to follow precedent even when you disagree. It is a presumption, not an absolute.
-- Courts overturn precedent for four standard reasons: the rule is **unworkable**; society has **not relied** on it; it **fits badly** with related law; or its **factual assumptions** have failed.
-- The **majority opinion** binds. A **concurrence** agrees but adds reasoning; a **dissent** has no force now, though dissents sometimes become later majorities.
-- A ruling is an argument whose premises are claims about text, history, and precedent, so the tool from Part A still works.
-
-## *Roe v. Wade* (1973) — What It Actually Held
-
-::: {.columns}
-::: {.column width="58%"}
-- A **7–2** decision written by Justice Harry Blackmun.
-- Held that the **Fourteenth Amendment**'s Due Process Clause implicitly protects a "right of privacy" broad enough to cover the abortion decision.
-- Created the **trimester framework**: 1st — woman and physician decide; 2nd — state may regulate for maternal health; 3rd — state may prohibit except for life or health.
-- Drew on the common-law history of *quickening*.
-:::
-::: {.column width="4%"}
-:::
-::: {.column width="38%"}
-Framed not as creating a new right but as recognizing one already implicit in *Griswold* (1965, contraception) and *Loving* (1967, interracial marriage).
-:::
-::::
-
-## *Roe* in Standard Form
+## 1973: *Roe v. Wade* {.big}
 
 ::: {.argument}
-::: {.arg-name}
-The *Roe* Majority Argument
-:::
 ::: {.arg-source}
-Blackmun, J., for a 7–2 Court [@roe_v_wade_1973]
+The Court's main argument, 7 votes to 2 [@roe_v_wade_1973]
 :::
 
-1. The Fourteenth Amendment's Due Process Clause protects a sphere of personal liberty (the "right of privacy") that the government may not enter without a compelling reason.
-2. The decision whether to terminate a pregnancy lies inside that sphere — it is among the most intimate and consequential choices a person can make.
-3. The state has two interests that *might* override that liberty: protecting maternal health, and protecting "potential life." Neither becomes **compelling** until certain points in pregnancy (roughly the second and third trimesters, respectively).
-4. Therefore, before those points, the state may not prohibit abortion.
+1. The Constitution protects a person's most private decisions, even ones it doesn't list.
+2. Whether to have a child is one of those decisions.
+3. The state may step in only when it has a very strong reason, and early in pregnancy it doesn't.
+4. So a state can't ban abortion early in pregnancy.
 :::
 
-:::: {.content-hidden when-format="revealjs"}
+*Roe* split pregnancy into three parts: the [trimester framework]{.key-term}. The state could do more in each one.
 
-## *Roe*, in Justice Blackmun's Words
+## 1992: *Casey* Changes the Rule
 
-::: {.quote-card}
-> "This right of privacy, whether it be founded in the Fourteenth Amendment's concept of personal liberty and restrictions upon state action, as we feel it is, or, as the District Court determined, in the Ninth Amendment's reservation of rights to the people, is broad enough to encompass a woman's decision whether or not to terminate her pregnancy."
+Many people expected the Court to end *Roe*. It kept the core, partly because people had built their lives around it [@casey_1992].
 
-::: {.attribution}
-*Roe v. Wade*, 410 U.S. 113, 153 (1973). Majority opinion, Blackmun, J. [@roe_v_wade_1973]
-:::
-:::
+The new rule had two parts:
 
-::::
+- Before [viability]{.key-term} (about 24 weeks), a state **can't ban** abortion.
+- It can make rules, such as a waiting period, unless they put an [undue burden]{.key-term} on her: a big obstacle in her way.
 
-## *Planned Parenthood v. Casey* (1992)
+That was the law of the land for the next **30 years**.
 
-::: {.columns}
-::: {.column width="58%"}
-- **5–4** decision; unusual **joint opinion** by three Republican-appointed justices (O'Connor, Kennedy, Souter).
-- The Court was expected to **overturn *Roe***. Instead it reaffirmed the central holding on *stare decisis* grounds.
-- Replaced the trimester framework with **viability** as the dividing line and the **undue burden** standard — states may regulate, but not place substantial obstacles before viability.
-:::
-::: {.column width="4%"}
-:::
-::: {.column width="38%"}
-*Casey* works the four standard reasons for overturning precedent (workability, reliance, coherence, factual change) through in plain view — a controversial exhibit of *stare decisis* in action.
-:::
-::::
-
-:::: {.content-hidden when-format="revealjs"}
-
-## *Casey*, in the Joint Opinion's Words
-
-::: {.quote-card}
-> "At the heart of liberty is the right to define one's own concept of existence, of meaning, of the universe, and of the mystery of human life. Beliefs about these matters could not define the attributes of personhood were they formed under compulsion of the State."
-
-::: {.attribution}
-*Planned Parenthood of Southeastern Pennsylvania v. Casey*, 505 U.S. 833, 851 (1992). Joint opinion of O'Connor, Kennedy, and Souter, JJ. [@casey_1992]
-:::
-:::
-
-This is the famous "mystery passage" — one of the most cited and most mocked sentences in modern constitutional law. Critics call it philosophically empty; supporters call it the most honest articulation of what liberty actually means in a pluralistic society.
-
-::::
-
-## *Dobbs v. Jackson Women's Health* (2022)
-
-
-- **6–3** decision (5 for full overruling, 1 for the narrow result only), Justice Alito writing.
-- The case challenged Mississippi's **15-week ban** — well before viability under *Casey*.
-- The Court overturned **both *Roe* and *Casey*** entirely and returned the question to **state legislatures**. Within a year, 13 states activated "trigger laws."
-- Justice Thomas's **concurrence** suggested the same reasoning could reach *Griswold*, *Lawrence*, and *Obergefell*.
-
-
-## *Dobbs* in Standard Form
+## 2022: *Dobbs* Ends It {.big}
 
 ::: {.argument}
-::: {.arg-name}
-The *Dobbs* Majority Argument
-:::
 ::: {.arg-source}
-Alito, J., for a 5-justice majority [@dobbs_2022]
+The Court's main argument, 5 votes to overturn *Roe* [@dobbs_2022]
 :::
 
-1. Rights protected by the Due Process Clause beyond those listed in the Bill of Rights must be **"deeply rooted in this Nation's history and tradition"** and "implicit in the concept of ordered liberty."
-2. Abortion was a **crime in most American states** from the mid-19th century until *Roe* in 1973 — so it is *not* deeply rooted in our history and tradition.
-3. *Stare decisis* is a presumption, but it gives way when a prior decision was "egregiously wrong" from the start, has proved unworkable, and has not generated strong reliance interests of the kind that justify keeping it.
-4. *Roe* and *Casey* meet that test.
-5. Therefore, *Roe* and *Casey* are overruled; the Constitution does not protect a right to abortion; the question returns to the states.
+1. A right that isn't written in the Constitution counts only if it is **deeply rooted in our history**.
+2. Most states made abortion a crime in the 1800s. So it isn't.
+3. A ruling this badly wrong should not be kept just because it's old.
+4. So there is no constitutional right to abortion. Voters and lawmakers decide.
 :::
 
-:::: {.content-hidden when-format="revealjs"}
+Some states had [trigger laws]{.key-term}: bans written ahead of time, ready to start the day *Roe* fell.
 
-## *Dobbs*, in Justice Alito's Words
+## The Other Side Answers
 
-::: {.quote-card}
-> "We hold that *Roe* and *Casey* must be overruled. The Constitution makes no reference to abortion, and no such right is implicitly protected by any constitutional provision… It is time to heed the Constitution and return the issue of abortion to the people's elected representatives."
+Three justices disagreed. In short, they said:
 
-::: {.attribution}
-*Dobbs v. Jackson Women's Health Organization*, 597 U.S. ___ (2022). Majority opinion, Alito, J. [@dobbs_2022]
-:::
-:::
+- **Look at who wrote that history.** In the 1800s, women couldn't vote, serve on juries, or sit in legislatures.
+- **People relied on this.** Two generations had planned school, work, and family around it.
+- **What else goes?** Birth control isn't in the Constitution either.
 
-::::
-
-:::: {.content-hidden when-format="revealjs"}
-
-## The *Dobbs* Dissent, in Their Words
-
-::: {.quote-card}
-> "Whatever the exact scope of the coming laws, one result of today's decision is certain: the curtailment of women's rights, and of their status as free and equal citizens... With sorrow — for this Court, but more, for the many millions of American women who have today lost a fundamental constitutional protection — we dissent."
-
-::: {.attribution}
-*Dobbs*, joint dissent of Breyer, Sotomayor, and Kagan, JJ. [@dobbs_2022]
-:::
-:::
-
-::::
-
-## Activity — Circle the Weakest Premise
-
-::: {.thought-question}
-You now have both *Roe* and *Dobbs* in standard form. The dispute between them is not really about whether abortion is *moral* — it is about what the *Constitution* requires.
-
-**Write or discuss:**
-
-1. In the **Roe** argument, which premise (P1, P2, P3) carries the most weight, and which would a critic most likely target?
-2. In the **Dobbs** argument, the same question. (Hint: look hard at P1 — is "deeply rooted in history and tradition" really the right test?)
-3. Both arguments could be **valid** while disagreeing fundamentally. If the fight is over which premises are *true*, how should you evaluate the next Supreme Court decision you read?
-:::
-
-# The Post-*Dobbs* US Landscape {.section-divider}
-
-## Where Things Stand — A US Map
-
-![](../images/abortion_laws_us_states.svg){width="92%" fig-alt="Map of the United States showing gestational limits for elective abortion by state as of May 2025"}
-
-::: {.attribution}
-Wikimedia Commons, "Gestational limits for elective abortion in the United States" (May 2025). **This map is a snapshot and is already out of date in places**, Missouri in particular. Treat it as a picture of how *varied* the landscape is, not as a current legal reference. For live status, use the Guttmacher Institute or Center for Reproductive Rights trackers.
-:::
-
-## Five Regulatory Tiers
-
-| Tier | Approx. gestational limit | Representative states |
-|---|---|---|
-| **No state restriction beyond federal law** | Up to viability or later (some allow later for health) | Colorado, New Jersey, Minnesota, Oregon |
-| **Viability standard (~24 wk)** | Roughly the pre-*Dobbs* federal floor | California, Illinois, New York |
-| **Mid gestational limit** | 12–22 weeks | North Carolina (12 wk), Nebraska (12 wk), Utah (18 wk) |
-| **Six-week ("heartbeat") laws** | ~6 weeks LMP — before many know they're pregnant | Florida, Georgia, Iowa, South Carolina |
-| **Near-total ban** | Conception, with narrow life/health exceptions | Alabama, Arkansas, Kentucky, Mississippi, Texas, ~7 others |
-
-::: {.attribution}
-Compiled from Guttmacher Institute state-policy tracking [@guttmacher_state_policies_2024]. **Tiers move constantly — verify before relying on any row.**
-:::
+**The majority answered:** abortion is different, because it ends what the law calls "potential life." And deciding for everyone is not a judge's job. It belongs to the people.
 
 ::: {.aside-note}
-**Missouri: why a tier table is never finished.** Missouri held a near-total ban until **November 2024**, when voters passed a constitutional amendment (Amendment 3) making reproductive freedom a state right — the first time a public vote overturned a near-total ban. What followed was two years of trench warfare: injunctions blocking the ban, the Missouri Supreme Court reinstating it on procedural grounds in **May 2025**, then further rulings restoring access, including a **June 2026** circuit-court decision striking down most remaining restrictions.
-
-Then the legislature put a **new** Amendment 3 on the ballot to re-ban abortion, with exceptions for life and, up to 12 weeks, rape and incest. On **November 3, 2026**, Missouri voters rejected it, about 55% to 45%, so the 2024 protections stand [@ballotpedia2026_missouri_amendment3]. The same day, Nevada voters approved a right to abortion before viability.
+Justice Thomas voted with the majority but wrote separately that the Court *should* take another look at its rulings on birth control and same-sex marriage. No other justice joined that opinion.
 :::
 
-## Medication Abortion and the Comstock Act
-
-- Since 2020, more than **half** of US abortions have been medication abortions (mifepristone + misoprostol).
-- Pills travel by mail, across state lines, and from overseas, which makes abortion **harder to ban completely**.
-- The **Comstock Act** of 1873, an obscenity statute still on the books, prohibits mailing items "intended for producing abortion." For a century it was treated as a dead letter.
-- Access to mifepristone by telehealth and mail now rests on a **Supreme Court stay**, a temporary order, not a settled rule.
-
-::: {.aside-note}
-**Where the pill fight actually stands (as of July 2026).** The federal government has not brought Comstock prosecutions, but the statute is now doing work in *litigation* rather than enforcement.
-
-- **States are suing the FDA.** In *Louisiana v. FDA*, states argue that the FDA's 2016–2023 decisions permitting telehealth prescribing and mail/pharmacy dispensing violated the Administrative Procedure Act **and** the Comstock Act.
-- **May 1, 2026:** a Fifth Circuit panel sided with Louisiana and moved to roll back telehealth and pharmacy dispensing while the appeal proceeded.
-- **May 14, 2026:** the **Supreme Court stayed** that order [@guttmacher2026_scotus_mifepristone]. Mifepristone remains available by telehealth and mail for now. The Court did not rule on the merits — it froze the status quo while the case continues [@kff_louisiana_fda_2026]. In a dissent, Justice Thomas argued the Comstock Act should be enforced as written.
-- **Separately,** the FDA opened a safety review of mifepristone in late 2025. Several other mifepristone cases are paused awaiting its outcome.
-
-Access to the most common method of abortion in the US currently rests on a *stay*, a temporary order, not a settled rule. What does it do to clinical practice when the legality of a standard treatment can change between one semester and the next?
-:::
-
-## Travel, Shield Laws, and Interstate Conflict
-
-::: {.columns}
-::: {.column width="48%"}
-**Travel for care.** After *Dobbs*, abortion travel surged: an estimated **150,000–200,000** Americans now travel for abortion care each year.
-:::
-::: {.column width="4%"}
-:::
-::: {.column width="48%"}
-**Shield laws.** A growing set of states (NY, MA, CA, CO, WA) have passed laws **shielding** their providers from out-of-state subpoenas and prosecutions when they ship pills to or treat patients from ban states. This is no longer a prediction — it is a live fight, likely headed to the Supreme Court under the **Full Faith and Credit Clause**.
-:::
-::::
-
-**Dr. Margaret Carpenter**, a New York physician who mailed pills to patients in ban states, has been indicted in Louisiana, fined more than $100,000 in Texas, and protected by New York. All three claim to be applying the law correctly.
-
-::: {.aside-note}
-**One doctor, two states, two legal universes.** Dr. Margaret Carpenter, a New York physician, prescribed abortion medication by telehealth to patients in ban states.
-
-- **Louisiana** indicted her on a felony charge — the first criminal case against a physician for mailing pills across state lines after *Dobbs*.
-- **Texas** obtained a civil default judgment against her of more than **$100,000**.
-- **New York** refused to cooperate. The governor declined Louisiana's extradition demand, and in **October 2025** a New York court rejected Texas's attempt to enforce its judgment [@texastribune2025_shield_law].
-
-Nothing has been resolved. Carpenter is charged in one state, fined in another, and protected in a third — and all three claim to be applying the law correctly. This is precisely the conflict the **Full Faith and Credit Clause** exists to settle, and it has not yet been settled.
-
-**Write or discuss:** If the same act is a felony in Louisiana and lawful in New York, whose law *should* govern — the state where the doctor sits, or the state where the patient sits? What would each answer do to telemedicine generally, beyond abortion?
-:::
-
-:::: {.content-hidden when-format="revealjs"}
-
-## Conscience Clauses
-
-A second post-*Dobbs* legal fault line: when may a clinician **refuse** to participate?
-
-- Federal **Church Amendments** (1973) protect clinicians who refuse to perform abortions on religious or moral grounds.
-- About **45 states** have their own conscience laws — varying enormously in scope.
-- The **ANA Code of Ethics** (Provision 5) recognizes conscientious objection but requires that the nurse not abandon the patient and provide referral.
-- The hard cases are *referral* (in some states, refusing to refer is also protected) and *emergencies*.
-
-::: {.context-box}
-**EMTALA: the question that got un-asked.** **EMTALA** (1986) requires any hospital taking Medicare to stabilize a patient with an emergency condition. Does that federal duty override a state abortion ban when stabilizing treatment *is* an abortion?
-
-The federal courts came close to answering and then backed away:
-
-- **2024:** in *Moyle v. United States*, the Supreme Court took the Idaho case and then **dismissed it as improvidently granted** — deciding not to decide, and sending it back down.
-- **March 2025:** the federal government **dropped** the Idaho suit entirely.
-- **May 2025:** HHS and CMS **rescinded** the 2022 guidance that had told hospitals EMTALA covered emergency abortion care [@hallrender2025_emtala_rescission].
-
-So the conflict was never resolved on the merits — the case that would have resolved it was withdrawn. What protection remains comes from private suits (Idaho's largest hospital system won an injunction covering only itself) rather than from a national rule. A nurse or physician in a ban state today has *less* federal clarity than in 2023, not more.
-:::
-
-::::
-
-# Abortion Law Around the World {.section-divider}
-
-## A World Map
-
-![](../images/abortion_laws_world.svg){width="92%" fig-alt="World map of abortion laws by country, color-coded by tier of legal access"}
-
-::: {.attribution}
-Wikimedia Commons, "Abortion Laws" — based on the Center for Reproductive Rights' classification [@crr_world_abortion_laws].
-:::
-
-## Four Global Tiers
-
-The Center for Reproductive Rights groups countries into four tiers by legal grounds.
-
-| Tier | Grounds | Examples | % of reprod.-age women |
-|---|---|---|:---:|
-| **I. Prohibited** | None, or only implicit necessity | El Salvador, Nicaragua, Senegal, Egypt | ~5% |
-| **II. To save the woman's life** | Threat to life only | Nigeria, Iran, Indonesia, Brazil | ~22% |
-| **III. Health grounds** | Plus mental/social/economic in some | UK, Finland, Israel, India, Japan | ~14% |
-| **IV. On request** | No grounds, early in pregnancy | Canada, W. Europe, China, S. Africa, most of Latin America | ~36% |
-
-::: {.attribution}
-Estimates from Center for Reproductive Rights, 2024 [@crr_world_abortion_laws; @cfr_abortion_law].
-:::
-
-:::: {.content-hidden when-format="revealjs"}
-
-## The Western European Consensus {.shrink}
-
-Despite enormous cultural variation, most of Western Europe has converged on a **strikingly similar settlement**:
-
-- Abortion **on request** during a first window — most often **12 weeks** (Germany, France, Italy, Belgium, Spain) or **14 weeks** (France since 2022)
-- **Mandatory counseling** and often a brief waiting period (Germany's "*Beratungsregelung*": 3 days)
-- After the first window: only on specific grounds (maternal health, fetal anomaly, rape) — but those grounds are interpreted **fairly broadly** by most national health services
-- Public funding through national health insurance in most countries
-
-::: {.callout-note}
-**The puzzle.** Western Europe's settlement is *more restrictive* than *Casey*'s viability standard (~24 wk) but *less restrictive* than most US ban states. Both sides of the US debate routinely point to Europe to support their position — usually selectively.
-:::
-
-::::
-
-:::: {.content-hidden when-format="revealjs"}
-
-## Latin America's "Green Wave"
-
-For most of the 20th century, Latin America had some of the world's most restrictive abortion laws. That has changed remarkably fast.
-
-- **Argentina (2020):** Senate legalized abortion on request to 14 weeks, after years of mass green-bandana protests
-- **Mexico (2021, 2023):** Supreme Court decriminalized abortion, then extended ruling to all states
-- **Colombia (2022):** Constitutional Court legalized abortion on request to 24 weeks — among the most permissive standards anywhere
-- **Chile (2017, 2024 attempt):** narrowly legalized for three grounds; broader liberalization stalled
-
-::::
-
-:::: {.content-hidden when-format="revealjs"}
-
-## Two European Tipping Points {.shrink}
-
-::: {.columns}
-::: {.column width="48%"}
-**Ireland's Eighth Amendment repeal (2018)**
-
-For 35 years, Ireland's constitution treated the fetus as equal to the mother. The 2012 death of **Savita Halappanavar** from sepsis after being denied an abortion during a miscarriage at 17 weeks galvanized national reform. A 2018 referendum repealed the amendment by **66% to 34%**, ushering in legal abortion on request to 12 weeks.
-:::
-::: {.column width="4%"}
-:::
-::: {.column width="48%"}
-**Poland's tightening (2020)**
-
-Poland was already among Europe's most restrictive. In 2020 its constitutional tribunal — packed with allies of the ruling party — ruled that abortion for severe fetal anomaly was unconstitutional, eliminating the most common legal ground. Mass protests followed. The 2023 election change has so far not produced legislative reform.
-:::
-::::
-
-::::
-
-## Activity — Why Does the World Converge Around 12–15 Weeks?
+## Who Should Decide? {.ask}
 
 ::: {.thought-question}
-A striking pattern: many democracies — including Germany, France, Italy, Belgium, Spain, Argentina, and Ireland — have landed on a first-trimester (or slightly later) **on-request window**, with stricter standards beyond it.
+Judges, state lawmakers, voters, doctors, or the pregnant person. Somebody has to have the last word.
 
-**Write or discuss:**
-
-1. What features of **12–15 weeks** make it a natural settling point? Biological? Practical? Political?
-2. Why might the **US** have failed to reach such a settlement? (Hint: think about the difference between *constitutional* and *legislative* resolution.)
-3. Is convergence here evidence that this is the *right* answer, or only that it is a politically *stable* one?
+1. Who would you pick? Now suppose they decide the *opposite* of what you want. Would you still pick them?
+2. Is there anything a majority should **never** get to vote on? How do you tell what belongs on that list?
 :::
 
-:::: {.content-hidden when-format="revealjs"}
+# Fifty Answers {.section-divider}
 
-# When the State Wants More Babies — or Fewer {.section-divider}
+## The Map, Late 2026
 
-## Coercive Anti-Natalism: China's One-Child Policy (1979–2015) {.shrink}
+![](../images/abortion_states_2026.svg){width="100%" fig-align="center" fig-alt="A tile map of US states. Banned in 13 states, mostly in the South and Plains. Allowed up to 6 or 12 weeks in 6 states. Up to 15 to 22 weeks in 4. About 24 weeks or no limit in 26 states and DC. Wyoming's law is in court."}
 
-After the Great Leap Forward famine and rapid population growth, China in 1979 imposed a **one-child-per-couple policy** on most urban families. Enforcement included:
+Drawn from KFF's list for November 2026 [@kff2026_dashboard]. **This changes often.**
 
-- **Heavy fines** scaled to several years' income
-- **Mandatory IUD insertion** after a first child, **sterilization** after a second — in the hundreds of millions
-- **Forced abortions**, sometimes at late gestational ages, where local quotas were enforced aggressively
-- **Hukou denial** for unregistered children, locking them out of school and health care
-
-Combined with cultural preference for sons, the policy produced an estimated **30 million "missing women"** by 2010.
-
-## China's Sudden Pivot
-
-By 2015 China's birth rate had fallen below replacement, and the country was aging faster than any in history.
-
-- **2015**: two-child policy
-- **2021**: three-child policy
-- **2023**: most restrictions formally removed; tax incentives, housing subsidies, and propaganda campaigns added
-- Birth rates have continued to fall
-
-::: {.callout-note}
-Coercive anti-natalism produced a demographic crisis that coercive pro-natalism has so far been unable to reverse.
+::: {.aside-note}
+"Banned" states all have some exception for the mother's life. Exceptions for health, rape, or a fatal condition in the fetus differ from state to state. The six states in the second group are Florida, Georgia, Iowa, and South Carolina (about 6 weeks), and Nebraska and North Carolina (12 weeks). In Wyoming, the state's high court struck down two bans in January 2026. Lawmakers then passed a new, early limit, and in April a judge put it on hold. Sources disagree about how to count the state, so check before you rely on it. In **Minnesota**, abortion is legal, with no set week limit.
 :::
 
-## Coercive Pro-Natalism: Romania's Decree 770 (1966–1989)
+## What Voters Say {.big}
 
-Under Communist leader Nicolae Ceaușescu, Romania's **Decree 770** banned abortion and most contraception for women under 45 with fewer than five children. The goal: 30 million Romanians by 2000. The consequences:
+In a 2026 Pew poll, **60%** of US adults said abortion should be legal in all or most cases. **38%** said it should be illegal in all or most [@pew2026_abortion].
 
-- **Maternal mortality rose seven-fold** as illegal abortion became the leading cause of death for women of reproductive age
-- The birth rate doubled briefly, then collapsed as families found workarounds
-- Tens of thousands of unwanted children were warehoused in **state orphanages** — discovered by the world only after Ceaușescu's 1989 fall, with conditions that became a textbook case in developmental psychology
+In November 2026, four states voted [@stateline2026_ballot]:
 
-## Non-Coercive Pro-Natalism {.shrink}
+| State | What happened |
+|---|---|
+| **Missouri** | Kept abortion rights (a ban lost, 45% to 55%) |
+| **Nevada** and **Virginia** | Added abortion rights, with over 60% |
+| **Idaho** | Kept its ban (a rights measure lost, 44% to 56%) |
 
-Many democracies face falling birth rates and have responded with **incentives** rather than bans:
+A poll tells you what people think. It doesn't tell you who's right.
 
-::: {.columns}
-::: {.column width="48%"}
-- **Hungary** (since 2019): tax exemptions for life for women with four+ children; subsidized housing loans forgiven on third child; ~5% of GDP on family policy
-- **South Korea**: cash payments per child; expanded parental leave; ~$280 billion spent over 16 years
-- **Singapore**: "Baby Bonus" cash plus subsidized childcare
+## Did the Total Go Down?
+
+No. There were about **1.13 million** US abortions in 2025, more than before *Dobbs* [@wecount2025].
+
+- Some patients **travel** to another state.
+- By the end of 2025, about **3 in 10** abortions were by **telehealth**: an online visit, and pills in the mail.
+
+But a national total hides a lot. For someone with no money, no car, or no time off, a ban can still decide the matter.
+
+::: {.aside-note}
+Be careful with this number in an argument. It doesn't show that bans have no effect: researchers have also found more births in states with bans than would be expected. And nobody knows what the total would have been without *Dobbs*. People on both sides use the figure. Those who favor bans see a reason to stop the mailing of pills. Those who oppose them see proof that bans mostly move abortion rather than end it.
 :::
-::: {.column width="4%"}
-:::
-::: {.column width="48%"}
-- **France**: longstanding family allowances; childcare guarantees; modest but real effect on fertility
-- **Nordic countries**: generous parental leave, near-universal childcare, gender-egalitarian leave-sharing
 
-These have resulted in modest stabilization at best. No incentive package has restored a country to replacement-rate fertility once it fell well below.
-:::
-::::
+## Pills in the Mail {.big}
 
-## Activity — Where Is the Line?
+::: {.timeline-strip}
+::: {.tl-step}
+[1873]{.tl-date}
+Congress passes the [Comstock Act]{.key-term}. It bans mailing "obscene" things, and anything meant to cause abortion.
+:::
+::: {.tl-step}
+[2023]{.tl-date}
+The FDA fully drops its rule that the abortion pill be picked up in person.
+:::
+::: {.tl-step}
+[May 2026]{.tl-date}
+A court orders a stop to mailing it. The Supreme Court puts that order **on hold**.
+:::
+:::
+
+So the most common kind of abortion can still come by mail, but only because of a **temporary order** [@kff_louisiana_fda_2026].
+
+::: {.aside-note}
+The case is *Louisiana v. FDA*. The Supreme Court hasn't said who is right. It has only kept things as they were while the lower courts work. The FDA has also been reviewing the safety of the pill, and has told a court that it expects to finish by about March 2027. For decades nobody enforced the abortion part of the Comstock Act, but it is still on the books, and some people want it used again.
+:::
+
+## One Doctor, Three States {.big}
+
+**Dr. Margaret Carpenter** works in New York. She prescribed pills online to patients in states with bans.
+
+::: {.timeline-strip}
+::: {.tl-step}
+[Louisiana]{.tl-date}
+Charged her with a crime, and asked New York to send her there.
+:::
+::: {.tl-step}
+[Texas]{.tl-date}
+Won a court judgment against her of more than $100,000.
+:::
+::: {.tl-step}
+[New York]{.tl-date}
+Said no to both. Its [shield law]{.key-term} protects her.
+:::
+:::
+
+In 2025 a New York judge threw out Texas's case. Texas has appealed [@texastribune2025_shield_law; @news10_2026_shield].
+
+## Whose Law Counts? {.ask}
 
 ::: {.thought-question}
-A spectrum of state involvement in reproduction:
+The doctor is sitting in New York, where this is legal. The patient is sitting in Louisiana, where it's a crime.
 
-- **A**: free contraception and parental leave
-- **B**: $10,000 tax credit per child
-- **C**: $100,000 tax credit per child
-- **D**: priority access to housing for families with three children
-- **E**: tax *penalties* on childless adults over 30 (proposed in Hungary in 2010s)
-- **F**: criminalize sterilization for adults under 35
-- **G**: ban contraception (Romania, 1966)
-- **H**: forced sterilization of those deemed unfit (China; US, 1907–1979)
-
-**Write or discuss:**
-
-1. Where on this spectrum does **incentive** become **pressure**? Where does **pressure** become **coercion**?
-2. Apply each of the four principles — **autonomy, beneficence, non-maleficence, justice** — to step **C** and to step **E**. Which principle does the most work?
-3. Is the relevant question *whether* the state has a legitimate demographic interest, or *which means* it may use to pursue one?
+1. Which state's law should count? Would you say the same about someone who mails a **gun** or **marijuana** into a state that bans it?
+2. Suppose you're the doctor, and you believe the patient needs you. Do you send the pills?
 :::
 
-::::
+# When Is It an Emergency? {.section-divider}
 
-:::: {.content-hidden when-format="revealjs"}
+## Kate Cox
 
-## The Four Principles, Applied to Law
+Texas, December 2023. Kate Cox, 31, had two children and wanted a third.
 
-| Principle | What it pushes toward in abortion law | Where it pulls back |
-|---|---|---|
-| **Autonomy** | Decisions about one's own body and reproductive future belong to the person living them | Limits when the autonomy of another being is plausibly at stake (later gestational ages, viability) |
-| **Beneficence** | Maximize access to safe care — bans drive abortion underground, not away | Includes weighing the interests of fetuses, families, and future children |
-| **Non-maleficence** | Avoid the foreseeable harms of restrictive regimes — maternal deaths, denied miscarriage care, clinician moral injury | Avoid the foreseeable harms of liberal regimes that some claim (coarsening of moral attitudes, late-term cases) |
-| **Justice** | Equal access — burdens of restrictive laws fall most heavily on the poor and on rural patients | Distributive concerns also push toward considering future generations and demographic balance |
+At about 20 weeks she learned that the fetus had **trisomy 18**, which is almost always fatal before or soon after birth. Her doctor said that going on could cost her the ability to have more children.
 
-::::
+She asked a judge for permission. **The judge said yes. The Texas Supreme Court said no.** By then she had left for New Mexico [@inreTexas2023].
 
-## Mini-Recap
+The court said her doctor hadn't shown that she met the exception. It also said that the law leaves the call to **doctors**, not judges.
+
+Case 4 tells the whole story.
+
+## List It, or Leave It to the Doctor? {.big}
+
+How should a ban describe its emergencies?
+
+| | A list of conditions | "The doctor's judgment" |
+|---|----------|----------|
+| **Good** | Clear. Doctors know the line. | Fits real patients. |
+| **Bad** | Something will be left off. | A jury may second-guess it later. |
+
+In 2025, Texas changed its law. The danger no longer has to be about to happen, and the **state** must prove the doctor was unreasonable [@texas_sb31].
+
+Some Texas doctors say it helped. Others still find it too vague [@kut2026_sb31].
+
+## Ireland, 2012 {.big}
+
+::: {.timeline-strip}
+::: {.tl-step}
+[October 2012]{.tl-date}
+**Savita Halappanavar**, 31, is losing her pregnancy at 17 weeks. She asks for an abortion.
+:::
+::: {.tl-step}
+[The hospital waits]{.tl-date}
+There is still a heartbeat, and Irish law bans it. Infection spreads through her body.
+:::
+::: {.tl-step}
+[One week later]{.tl-date}
+Savita dies.
+:::
+::: {.tl-step}
+[May 2018]{.tl-date}
+Ireland votes, 66% to 34%, to end its ban.
+:::
+:::
+
+Official reviews also found that the hospital missed signs of infection [@cbc2018_savita]. **Was it the law, or the care?** Can you separate them?
+
+## Back to Lubbock {.ask}
+
+::: {.thought-question}
+It's 3 a.m. Your patient is still stable, and her fever is up to 102.4.
+
+1. Would you act now? What changed your mind, or didn't?
+2. Now suppose you **support** the ban. What would you want it to say, so that this patient gets help in time?
+:::
+
+# Around the World {.section-divider}
+
+## Four Answers {.big}
+
+| The law allows abortion… | For example |
+|---|---|
+| **Never**, or almost never | El Salvador, Nicaragua |
+| **To save her life** | Nigeria, Iran |
+| **For health** or hardship | India, Japan, Great Britain |
+| **If she asks**, early on | Canada, France, Argentina, South Africa |
+
+Since 1994, more than 60 countries have loosened their laws. Only **four** have tightened them, and the US is one.
+
+::: {.aside-note}
+The count of countries comes from the Center for Reproductive Rights, which supports abortion rights. The groups are rough: Brazil, for example, allows abortion to save the woman's life, after rape, and for one fatal condition. Many European countries allow it on request up to about 12 to 14 weeks, then only for certain reasons.
+:::
+
+## When the State Wants More Babies, or Fewer {.big}
+
+::: {.principle-grid}
+
+::: {.pg-card .pg-nonmal}
+[Romania, 1966 to 1989]{.pg-name}
+[Wanted **more** babies. Banned abortion and most birth control. Deaths from illegal abortion soared, and orphanages filled up.]{.pg-gloss}
+:::
+
+::: {.pg-card .pg-beneficence}
+[China, 1979 to 2015]{.pg-name}
+[Wanted **fewer**. Most families in cities could have one child. Some women were forced to have abortions or be sterilized.]{.pg-gloss}
+:::
+
+:::
+
+One forced women to have babies. One forced them not to. **What did they have in common?**
+
+## Could We Settle It? {.ask}
+
+::: {.thought-question}
+Much of Europe landed on a deal: legal for about the first 12 to 14 weeks, and only for special reasons after that.
+
+1. Could the US ever agree on something like that? What would each side have to give up?
+2. If most people can *live* with a deal, does that make it **fair**?
+:::
+
+## Wrapping Up Part B
 
 ::: {.recap}
-Law has answered the abortion question in radically different ways across time and place: the common law treated early abortion as no crime; 19th-century America criminalized it everywhere; *Roe* and *Casey* read a privacy-and-liberty right into the Fourteenth Amendment; *Dobbs* returned the question to state legislatures; Latin America has liberalized while the US restricted. The argumentative tool from Part A travels: every Supreme Court opinion and every state statute can be put into standard form and tested at its load-bearing premise.
+- "Is it wrong?" and "Should it be illegal?" are different questions. You need reasons for each.
+- ***Roe*** said the Constitution protects the choice early on. ***Casey*** kept that, with a new rule. ***Dobbs*** said the Constitution is silent, so states decide.
+- Now the answer depends on where you live, and states are fighting over each other's laws.
+- A ban's exceptions have to work at 3 a.m., for a real doctor with a real patient.
 :::
 
+**Who should decide?** Has your answer changed since the start of class?
+
+::: {.attribution}
+The gavel and stethoscope are an AI-generated illustration.
+:::
 
 ## Review Questions
 
@@ -687,6 +421,177 @@ Should a ban's medical exception list specific conditions, or leave the judgment
 
 :::
 
+::::: {.content-hidden when-format="revealjs"}
+
+## Going Further
+
+These sections go beyond the slides.
+
+### Activity — A Different Country's History
+
+::: {.thought-question}
+Abortion law in **Central Europe and Germany** followed a strikingly different arc:
+
+- **Weimar Germany (1920s):** broad legalization for medical reasons — among the most liberal in the world at the time.
+- **Nazi Germany (1933–1945):** abortion banned, with the death penalty for some cases — but **forced** on women deemed "racially undesirable."
+- **East Germany (1972) and most of the Eastern Bloc:** abortion on request to 12 weeks, decades before US legalization.
+- **Reunified Germany (1995):** a compromise system — abortion remains technically illegal but unpunished in the first trimester with mandatory counseling.
+:::
+
+[@dienerowitz_david_2026]
+
+### Activity 1 - Discuss
+
+1. The same act — terminating a pregnancy — has been called *a right*, *a duty*, *a felony*, and *a regrettable choice* by **the same country** within a single century. What does that tell you about the relationship between abortion and political ideology?
+2. Both Nazi Germany (forcing abortion on some, banning it for others) and Romania (banning it on everyone — we'll see this later) used reproductive law as a tool of **demographic engineering**. What makes that misuse possible?
+
+### Reading a Court Opinion
+
+Three things in every Supreme Court decision:
+
+::: {.columns}
+::: {.column width="32%"}
+**Majority opinion**
+
+The official ruling. Binds lower courts. Written by one justice on behalf of however many agree — five out of nine is enough.
+:::
+::: {.column width="2%"}
+:::
+::: {.column width="32%"}
+**Concurrence**
+
+A justice voted with the majority but wants to add reasoning of her own. Often signals where the law may go next.
+:::
+::: {.column width="2%"}
+:::
+::: {.column width="32%"}
+**Dissent**
+
+A justice disagrees with the majority. Has no legal force *now* — but dissents have a long history of becoming majorities later.
+:::
+::::
+
+### *Roe*, in Justice Blackmun's Words
+
+::: {.quote-card}
+> "This right of privacy, whether it be founded in the Fourteenth Amendment's concept of personal liberty and restrictions upon state action, as we feel it is, or, as the District Court determined, in the Ninth Amendment's reservation of rights to the people, is broad enough to encompass a woman's decision whether or not to terminate her pregnancy."
+
+::: {.attribution}
+*Roe v. Wade*, 410 U.S. 113, 153 (1973). Majority opinion, Blackmun, J. [@roe_v_wade_1973]
+:::
+:::
+
+### *Casey*, in the Joint Opinion's Words
+
+::: {.quote-card}
+> "At the heart of liberty is the right to define one's own concept of existence, of meaning, of the universe, and of the mystery of human life. Beliefs about these matters could not define the attributes of personhood were they formed under compulsion of the State."
+
+::: {.attribution}
+*Planned Parenthood of Southeastern Pennsylvania v. Casey*, 505 U.S. 833, 851 (1992). Joint opinion of O'Connor, Kennedy, and Souter, JJ. [@casey_1992]
+:::
+:::
+
+This is the famous "mystery passage" — one of the most cited and most mocked sentences in modern constitutional law. Critics call it philosophically empty; supporters call it the most honest articulation of what liberty actually means in a pluralistic society.
+
+### *Dobbs*, in Justice Alito's Words
+
+::: {.quote-card}
+> "We hold that *Roe* and *Casey* must be overruled. The Constitution makes no reference to abortion, and no such right is implicitly protected by any constitutional provision… It is time to heed the Constitution and return the issue of abortion to the people's elected representatives."
+
+::: {.attribution}
+*Dobbs v. Jackson Women's Health Organization*, 597 U.S. ___ (2022). Majority opinion, Alito, J. [@dobbs_2022]
+:::
+:::
+
+### The *Dobbs* Dissent, in Their Words
+
+::: {.quote-card}
+> "Whatever the exact scope of the coming laws, one result of today's decision is certain: the curtailment of women's rights, and of their status as free and equal citizens... With sorrow — for this Court, but more, for the many millions of American women who have today lost a fundamental constitutional protection — we dissent."
+
+::: {.attribution}
+*Dobbs*, joint dissent of Breyer, Sotomayor, and Kagan, JJ. [@dobbs_2022]
+:::
+:::
+
+### Conscience Clauses
+
+A second post-*Dobbs* legal fault line: when may a clinician **refuse** to participate?
+
+- Federal **Church Amendments** (1973) protect clinicians who refuse to perform abortions on religious or moral grounds.
+- About **45 states** have their own conscience laws — varying enormously in scope.
+- The **ANA Code of Ethics** (Provision 5) recognizes conscientious objection but requires that the nurse not abandon the patient and provide referral.
+- The hard cases are *referral* (in some states, refusing to refer is also protected) and *emergencies*.
+
+::: {.context-box}
+**EMTALA: the question that got un-asked.** **EMTALA** (1986) requires any hospital taking Medicare to stabilize a patient with an emergency condition. Does that federal duty override a state abortion ban when stabilizing treatment *is* an abortion?
+
+The federal courts came close to answering and then backed away:
+
+- **2024:** in *Moyle v. United States*, the Supreme Court took the Idaho case and then **dismissed it as improvidently granted** — deciding not to decide, and sending it back down.
+- **March 2025:** the federal government **dropped** the Idaho suit entirely.
+- **May 2025:** HHS and CMS **rescinded** the 2022 guidance that had told hospitals EMTALA covered emergency abortion care [@hallrender2025_emtala_rescission].
+
+So the conflict was never resolved on the merits — the case that would have resolved it was withdrawn. What protection remains comes from private suits (Idaho's largest hospital system won an injunction covering only itself) rather than from a national rule. A nurse or physician in a ban state today has *less* federal clarity than in 2023, not more.
+:::
+
+### The Western European Consensus
+
+Despite enormous cultural variation, most of Western Europe has converged on a **strikingly similar settlement**:
+
+- Abortion **on request** during a first window — most often **12 weeks** (Germany, France, Italy, Belgium, Spain) or **14 weeks** (France since 2022)
+- **Mandatory counseling** and often a brief waiting period (Germany's "*Beratungsregelung*": 3 days)
+- After the first window: only on specific grounds (maternal health, fetal anomaly, rape) — but those grounds are interpreted **fairly broadly** by most national health services
+- Public funding through national health insurance in most countries
+
+::: {.callout-note}
+**The puzzle.** Western Europe's settlement is *more restrictive* than *Casey*'s viability standard (~24 wk) but *less restrictive* than most US ban states. Both sides of the US debate routinely point to Europe to support their position — usually selectively.
+:::
+
+### Latin America's "Green Wave"
+
+For most of the 20th century, Latin America had some of the world's most restrictive abortion laws. That has changed remarkably fast.
+
+- **Argentina (2020):** Senate legalized abortion on request to 14 weeks, after years of mass green-bandana protests
+- **Mexico (2021, 2023):** Supreme Court decriminalized abortion, then extended ruling to all states
+- **Colombia (2022):** Constitutional Court legalized abortion on request to 24 weeks — among the most permissive standards anywhere
+- **Chile (2017, 2024 attempt):** narrowly legalized for three grounds; broader liberalization stalled
+
+### Two European Tipping Points
+
+::: {.columns}
+::: {.column width="48%"}
+**Ireland's Eighth Amendment repeal (2018)**
+
+For 35 years, Ireland's constitution treated the fetus as equal to the mother. The 2012 death of **Savita Halappanavar** from sepsis after being denied an abortion during a miscarriage at 17 weeks galvanized national reform. A 2018 referendum repealed the amendment by **66% to 34%**, ushering in legal abortion on request to 12 weeks.
+:::
+::: {.column width="4%"}
+:::
+::: {.column width="48%"}
+**Poland's tightening (2020)**
+
+Poland was already among Europe's most restrictive. In 2020 its constitutional tribunal — packed with allies of the ruling party — ruled that abortion for severe fetal anomaly was unconstitutional, eliminating the most common legal ground. Mass protests followed. The 2023 election change has so far not produced legislative reform.
+:::
+::::
+
+### Non-Coercive Pro-Natalism
+
+Many democracies face falling birth rates and have responded with **incentives** rather than bans:
+
+::: {.columns}
+::: {.column width="48%"}
+- **Hungary** (since 2019): tax exemptions for life for women with four+ children; subsidized housing loans forgiven on third child; ~5% of GDP on family policy
+- **South Korea**: cash payments per child; expanded parental leave; ~$280 billion spent over 16 years
+- **Singapore**: "Baby Bonus" cash plus subsidized childcare
+:::
+::: {.column width="4%"}
+:::
+::: {.column width="48%"}
+- **France**: longstanding family allowances; childcare guarantees; modest but real effect on fertility
+- **Nordic countries**: generous parental leave, near-universal childcare, gender-egalitarian leave-sharing
+
+These have resulted in modest stabilization at best. No incentive package has restored a country to replacement-rate fertility once it fell well below.
+:::
+::::
 
 ## Key Terms
 
@@ -700,7 +605,6 @@ Should a ban's medical exception list specific conditions, or leave the judgment
 - **Shield law** — a state law protecting in-state providers from out-of-state legal action.
 - **Comstock Act** — 1873 federal anti-obscenity statute that, on a literal reading, prohibits mailing abortion-related items.
 
-:::: {.content-hidden when-format="revealjs"}
 
 ## Further Reading
 
@@ -712,9 +616,9 @@ Should a ban's medical exception list specific conditions, or leave the judgment
 - Center for Reproductive Rights, *The World's Abortion Laws* (live map). [@crr_world_abortion_laws]
 - Council on Foreign Relations, *Abortion Law: Global Comparisons*. [@cfr_abortion_law]
 
-::::
+:::::
 
-## References
+## References {.small-refs}
 
 ::: {#refs}
 :::
