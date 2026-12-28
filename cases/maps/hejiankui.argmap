@@ -1,0 +1,11 @@
+C*: Editing the twins' genes was acceptable
+P1: The edit could protect them from HIV, a serious disease
+P2: The parents understood and agreed
+U (unstated): The parents' yes was enough
+O1: Greely: There was already a safe way to prevent that, and these edits had never been studied
+O2: Critics: The form called it an AIDS vaccine project
+O3: Critics: The twins and their children can't say no, and can't undo it
+P1 + P2 + U -> C
+O1 -x P1
+O2 -x P2
+O3 -x U

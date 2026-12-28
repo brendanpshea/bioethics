@@ -64,6 +64,9 @@ div.csl-indent {
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
 <link href="../site_libs/bootstrap/bootstrap-46941449b6866cdf6bbd6877005ab7e7.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script src="../site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
+<link href="../site_libs/quarto-contrib/glightbox/glightbox.min.css" rel="stylesheet">
+<link href="../site_libs/quarto-contrib/glightbox/lightbox.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -1016,6 +1019,7 @@ div.csl-indent {
   <li><a href="#the-reply-social-worth-measures-the-judges-not-the-judged" id="toc-the-reply-social-worth-measures-the-judges-not-the-judged" class="nav-link" data-scroll-target="#the-reply-social-worth-measures-the-judges-not-the-judged">The reply: “social worth” measures the judges, not the judged</a></li>
   <li><a href="#the-counter-reply-judge-coarsely-then-draw-lots" id="toc-the-counter-reply-judge-coarsely-then-draw-lots" class="nav-link" data-scroll-target="#the-counter-reply-judge-coarsely-then-draw-lots">The counter-reply: judge coarsely, then draw lots</a></li>
   <li><a href="#the-reframing-what-choosing-does-to-persons" id="toc-the-reframing-what-choosing-does-to-persons" class="nav-link" data-scroll-target="#the-reframing-what-choosing-does-to-persons">The reframing: what choosing does to persons</a></li>
+  <li><a href="#the-argument-so-far" id="toc-the-argument-so-far" class="nav-link" data-scroll-target="#the-argument-so-far">The argument so far</a></li>
   <li><a href="#the-move-that-hasnt-ended-scarcity-keeps-changing-costumes" id="toc-the-move-that-hasnt-ended-scarcity-keeps-changing-costumes" class="nav-link" data-scroll-target="#the-move-that-hasnt-ended-scarcity-keeps-changing-costumes">The move that hasn’t ended: scarcity keeps changing costumes</a></li>
   </ul></li>
   <li><a href="#discussion-questions" id="toc-discussion-questions" class="nav-link" data-scroll-target="#discussion-questions">Discussion Questions</a></li>
@@ -1207,6 +1211,21 @@ Table&nbsp;1: The selection factors in the committee’s candidate dossiers, as 
 </ol>
 </div>
 <p>Here the dispute comes full circle, because premise 1 is just the denial of the committee’s premise 3 — the two arguments meet head-on at a single point. And the Equal-Worth Argument has its own cost, which its defenders accepted openly: a lottery is serenely indifferent between the mother of four and the man with no one waiting at home. Childress’s answer was that this indifference <em>is</em> equality — that the discomfort we feel is the feeling of giving up a power we never should have had. Not everyone can swallow that. Which is why the argument did not end; it just changed venues.</p>
+</section>
+<section id="the-argument-so-far" class="level3">
+<h3 class="anchored" data-anchor-id="the-argument-so-far">The argument so far</h3>
+<p>Here is the exchange so far on one page. Start at the top. <strong>Green</strong> arrows are reasons for the claim above them. <strong>Red</strong> arrows push back on it. The boxes are short summaries, not quotations.</p>
+<div id="fig-map" class="lightbox quarto-float quarto-figure quarto-figure-center anchored" alt="Argument map. Main conclusion: scarce treatment should go to the patients who will do the most for others. Two reasons support it together: not everyone can be saved, so somebody has to choose; and it is fair to weigh what each life gives to others. Two law professors object to the second: nobody can measure that, and judges just pick people like themselves. Rescher replies: then sort only roughly, by public rules, and draw lots at the end. Childress also objects to the second reason: your claim to live doesn't depend on how useful you are.">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-map-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<a href="../images/argmap_godcommittee.png" class="lightbox" data-gallery="quarto-lightbox-gallery-1" title="Figure&nbsp;2: The committee’s argument. Both objections land on the same box: is it fair to weigh what each life gives to others?"><img src="../images/argmap_godcommittee.png" class="img-fluid figure-img" alt="Argument map. Main conclusion: scarce treatment should go to the patients who will do the most for others. Two reasons support it together: not everyone can be saved, so somebody has to choose; and it is fair to weigh what each life gives to others. Two law professors object to the second: nobody can measure that, and judges just pick people like themselves. Rescher replies: then sort only roughly, by public rules, and draw lots at the end. Childress also objects to the second reason: your claim to live doesn't depend on how useful you are." width="640"></a>
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-map-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;2: The committee’s argument. Both objections land on the same box: is it fair to weigh what each life gives to others?
+</figcaption>
+</figure>
+</div>
+<p>The two red paths are different. The law professors say that usefulness can’t be measured fairly. Childress says that it shouldn’t count even if it could. Rescher has an answer to the first. Does he have one to the second?</p>
 </section>
 <section id="the-move-that-hasnt-ended-scarcity-keeps-changing-costumes" class="level3">
 <h3 class="anchored" data-anchor-id="the-move-that-hasnt-ended-scarcity-keeps-changing-costumes">The move that hasn’t ended: scarcity keeps changing costumes</h3>
@@ -1732,6 +1751,38 @@ Sanders, David, and Jesse Dukeminier. 1968. <span>“Medical Advance and Legal L
 </div>
   </div>
 </footer>
+<script>var lightboxQuarto = GLightbox({"closeEffect":"zoom","descPosition":"bottom","loop":false,"openEffect":"zoom","selector":".lightbox"});
+(function() {
+  let previousOnload = window.onload;
+  window.onload = () => {
+    if (previousOnload) {
+      previousOnload();
+    }
+    lightboxQuarto.on('slide_before_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      const href = trigger.getAttribute('href');
+      if (href !== null) {
+        const imgEl = window.document.querySelector(`a[href="${href}"] img`);
+        if (imgEl !== null) {
+          const srcAttr = imgEl.getAttribute("src");
+          if (srcAttr && srcAttr.startsWith("data:")) {
+            slideConfig.href = srcAttr;
+          }
+        }
+      } 
+    });
+  
+    lightboxQuarto.on('slide_after_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      if (window.Quarto?.typesetMath) {
+        window.Quarto.typesetMath(slideNode);
+      }
+    });
+  
+  };
+  
+})();
+          </script>
 
 
 

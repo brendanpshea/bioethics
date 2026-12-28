@@ -1,0 +1,9 @@
+C*: Some Alzheimer's drug trials were not ethical
+P1: A trial is ethical only if experts honestly don't know whether the drug will help
+P2: That doubt has to rest on honest lab work
+P3: Some trials rested partly on lab work that can't be trusted
+O1: The field's defenders: What counts is all the evidence, not any one paper
+R1: Critics: The volunteers still agreed because of something that was partly false
+P1 + P2 + P3 -> C
+O1 -x P2
+R1 -x O1

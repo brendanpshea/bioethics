@@ -132,6 +132,14 @@ Benjamin's reframe moves the problem from engineering to governance. The lesson 
 
 So the exchange narrowed to a real question: is the fixable machine the *normal* case, or was it a lucky one? The years since 2019 have been running that experiment.
 
+### The argument so far
+
+Here is the argument about fairness on one page. Start at the top. **Green** arrows are reasons for the claim above them. **Red** arrows push back on it. The boxes are short summaries, not quotations.
+
+![The argument that the algorithm was fair. The two sides agree on what the tool did. The fight is over what "fair" means.](../images/argmap_optum.png){#fig-map .lightbox width="630px" fig-alt="Argument map. Main conclusion: the algorithm was fair. Two reasons support it together: a tool is fair if it ignores race and predicts its target equally well for everyone; and this tool did both. The auditors object to the first: it had the wrong target, because it predicted cost, and less is spent on Black patients who are just as sick. Defenders reply that the unfairness came from the world, and the tool only passed it along. Benjamin also objects to the first: ignoring race was a choice not to look."}
+
+Mullainathan's point is not on the map, because he agrees that the tool was unfair. His question comes next: is a machine's bias easier to fix than a person's?
+
 ### The move that hasn't ended: what the years since have shown
 
 The case did not close. It split into three live threads, and they pull in different directions.

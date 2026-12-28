@@ -1,0 +1,10 @@
+C*: Scarce treatment should go to the patients who will do the most for others
+P1: Not everyone can be saved, so somebody has to choose
+P2: It is fair to weigh what each life gives to others
+O1: Two law professors: Nobody can measure that. Judges just pick people like themselves
+R1: Rescher: Then sort only roughly, by public rules, and draw lots at the end
+O2: Childress: Your claim to live doesn't depend on how useful you are
+P1 + P2 -> C
+O1 -x P2
+R1 -x O1
+O2 -x P2

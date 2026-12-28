@@ -1,0 +1,10 @@
+C*: The algorithm was fair
+P1: A tool is fair if it ignores race and predicts its target equally well for everyone
+P2: This tool did both
+O1: The auditors: It had the wrong target. It predicted cost, and less is spent on Black patients who are just as sick
+R1: Defenders: The unfairness came from the world. The tool only passed it along
+O2: Benjamin: Ignoring race was a choice not to look
+P1 + P2 -> C
+O1 -x P1
+R1 -x O1
+O2 -x P1

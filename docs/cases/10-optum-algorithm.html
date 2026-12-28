@@ -64,6 +64,9 @@ div.csl-indent {
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
 <link href="../site_libs/bootstrap/bootstrap-46941449b6866cdf6bbd6877005ab7e7.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script src="../site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
+<link href="../site_libs/quarto-contrib/glightbox/glightbox.min.css" rel="stylesheet">
+<link href="../site_libs/quarto-contrib/glightbox/lightbox.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -1016,6 +1019,7 @@ div.csl-indent {
   <li><a href="#the-label-is-where-the-values-hide-the-auditors-reply" id="toc-the-label-is-where-the-values-hide-the-auditors-reply" class="nav-link" data-scroll-target="#the-label-is-where-the-values-hide-the-auditors-reply">“The label is where the values hide”: the auditors’ reply</a></li>
   <li><a href="#biased-algorithms-are-easier-to-fix-than-biased-people-the-optimists-counter" id="toc-biased-algorithms-are-easier-to-fix-than-biased-people-the-optimists-counter" class="nav-link" data-scroll-target="#biased-algorithms-are-easier-to-fix-than-biased-people-the-optimists-counter">“Biased algorithms are easier to fix than biased people”: the optimists’ counter</a></li>
   <li><a href="#the-bug-fix-is-not-the-lesson-benjamins-reframing" id="toc-the-bug-fix-is-not-the-lesson-benjamins-reframing" class="nav-link" data-scroll-target="#the-bug-fix-is-not-the-lesson-benjamins-reframing">“The bug-fix is not the lesson”: Benjamin’s reframing</a></li>
+  <li><a href="#the-argument-so-far" id="toc-the-argument-so-far" class="nav-link" data-scroll-target="#the-argument-so-far">The argument so far</a></li>
   <li><a href="#the-move-that-hasnt-ended-what-the-years-since-have-shown" id="toc-the-move-that-hasnt-ended-what-the-years-since-have-shown" class="nav-link" data-scroll-target="#the-move-that-hasnt-ended-what-the-years-since-have-shown">The move that hasn’t ended: what the years since have shown</a></li>
   </ul></li>
   <li><a href="#discussion-questions" id="toc-discussion-questions" class="nav-link" data-scroll-target="#discussion-questions">Discussion Questions</a></li>
@@ -1227,6 +1231,21 @@ div.csl-indent {
 <p>Ruha Benjamin, a Princeton sociologist, wrote the commentary that ran beside the study in the same issue of <em>Science</em> <span class="citation" data-cites="benjamin2019">(<a href="#ref-benjamin2019" role="doc-biblioref">Benjamin 2019</a>)</span>. She did not dispute the finding or oppose the fix. She challenged the frame around them. Treating the case as a bug that engineers patched, she argued, hides the questions that produced the bug in the first place. Who decided that <em>cost</em> was the objective? Who was in the room? Who was not? Colorblind design was not a neutral default that happened to fail — it was a choice to <em>not look</em>, and the harm it concealed fell exactly where American health care’s harms have always fallen.</p>
 <p>Benjamin’s reframe moves the problem from engineering to governance. The lesson of the case is not “pick better labels.” It is that label-picking is an exercise of power, and power needs structure: mandatory audits, impact assessments before deployment, regulators with authority, and seats at the design table for the communities the tool will score. On her view, Mullainathan’s optimism is true but conditional — machines are easier to fix <em>if</em> anyone with power is obliged to look for the flaw. The Optum case had volunteer auditors and a cooperative company. Justice should not have to depend on that kind of luck.</p>
 <p>So the exchange narrowed to a real question: is the fixable machine the <em>normal</em> case, or was it a lucky one? The years since 2019 have been running that experiment.</p>
+</section>
+<section id="the-argument-so-far" class="level3">
+<h3 class="anchored" data-anchor-id="the-argument-so-far">The argument so far</h3>
+<p>Here is the argument about fairness on one page. Start at the top. <strong>Green</strong> arrows are reasons for the claim above them. <strong>Red</strong> arrows push back on it. The boxes are short summaries, not quotations.</p>
+<div id="fig-map" class="lightbox quarto-float quarto-figure quarto-figure-center anchored" alt="Argument map. Main conclusion: the algorithm was fair. Two reasons support it together: a tool is fair if it ignores race and predicts its target equally well for everyone; and this tool did both. The auditors object to the first: it had the wrong target, because it predicted cost, and less is spent on Black patients who are just as sick. Defenders reply that the unfairness came from the world, and the tool only passed it along. Benjamin also objects to the first: ignoring race was a choice not to look.">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-map-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<a href="../images/argmap_optum.png" class="lightbox" data-gallery="quarto-lightbox-gallery-1" title="Figure&nbsp;1: The argument that the algorithm was fair. The two sides agree on what the tool did. The fight is over what “fair” means."><img src="../images/argmap_optum.png" class="img-fluid figure-img" alt="Argument map. Main conclusion: the algorithm was fair. Two reasons support it together: a tool is fair if it ignores race and predicts its target equally well for everyone; and this tool did both. The auditors object to the first: it had the wrong target, because it predicted cost, and less is spent on Black patients who are just as sick. Defenders reply that the unfairness came from the world, and the tool only passed it along. Benjamin also objects to the first: ignoring race was a choice not to look." width="630"></a>
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-map-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;1: The argument that the algorithm was fair. The two sides agree on what the tool did. The fight is over what “fair” means.
+</figcaption>
+</figure>
+</div>
+<p>Mullainathan’s point is not on the map, because he agrees that the tool was unfair. His question comes next: is a machine’s bias easier to fix than a person’s?</p>
 </section>
 <section id="the-move-that-hasnt-ended-what-the-years-since-have-shown" class="level3">
 <h3 class="anchored" data-anchor-id="the-move-that-hasnt-ended-what-the-years-since-have-shown">The move that hasn’t ended: what the years since have shown</h3>
@@ -1713,6 +1732,38 @@ Vyas, Darshali A., Leo G. Eisenstein, and David S. Jones. 2020. <span>“Hidden 
 </div>
   </div>
 </footer>
+<script>var lightboxQuarto = GLightbox({"closeEffect":"zoom","descPosition":"bottom","loop":false,"openEffect":"zoom","selector":".lightbox"});
+(function() {
+  let previousOnload = window.onload;
+  window.onload = () => {
+    if (previousOnload) {
+      previousOnload();
+    }
+    lightboxQuarto.on('slide_before_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      const href = trigger.getAttribute('href');
+      if (href !== null) {
+        const imgEl = window.document.querySelector(`a[href="${href}"] img`);
+        if (imgEl !== null) {
+          const srcAttr = imgEl.getAttribute("src");
+          if (srcAttr && srcAttr.startsWith("data:")) {
+            slideConfig.href = srcAttr;
+          }
+        }
+      } 
+    });
+  
+    lightboxQuarto.on('slide_after_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      if (window.Quarto?.typesetMath) {
+        window.Quarto.typesetMath(slideNode);
+      }
+    });
+  
+  };
+  
+})();
+          </script>
 
 
 

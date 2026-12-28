@@ -64,6 +64,9 @@ div.csl-indent {
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
 <link href="../site_libs/bootstrap/bootstrap-46941449b6866cdf6bbd6877005ab7e7.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script src="../site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
+<link href="../site_libs/quarto-contrib/glightbox/glightbox.min.css" rel="stylesheet">
+<link href="../site_libs/quarto-contrib/glightbox/lightbox.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -1015,6 +1018,7 @@ div.csl-indent {
   <li><a href="#his-defense" id="toc-his-defense" class="nav-link" data-scroll-target="#his-defense">His Defense</a></li>
   <li><a href="#the-risk-benefit-reply" id="toc-the-risk-benefit-reply" class="nav-link" data-scroll-target="#the-risk-benefit-reply">The Risk-Benefit Reply</a></li>
   <li><a href="#the-future-persons-consent" id="toc-the-future-persons-consent" class="nav-link" data-scroll-target="#the-future-persons-consent">The Future Person’s Consent</a></li>
+  <li><a href="#the-argument-so-far" id="toc-the-argument-so-far" class="nav-link" data-scroll-target="#the-argument-so-far">The argument so far</a></li>
   <li><a href="#the-limits-of-self-regulation" id="toc-the-limits-of-self-regulation" class="nav-link" data-scroll-target="#the-limits-of-self-regulation">The Limits of Self-Regulation</a></li>
   <li><a href="#what-has-and-has-not-followed" id="toc-what-has-and-has-not-followed" class="nav-link" data-scroll-target="#what-has-and-has-not-followed">What Has and Has Not Followed</a></li>
   </ul></li>
@@ -1134,6 +1138,21 @@ div.csl-indent {
 </ol>
 </div>
 <p>This is where Derek Parfit’s <span class="key-term">non-identity problem</span> earns its place in the case. Lulu and Nana cannot complain that they were harmed by the edits, because the only alternative was that they not exist. A different embryo would have meant a different person, or no person at all. The wrong does not sit cleanly in “harm to specific children.” It sits in something subtler: in the kind of relationship He set up between himself, the parents, and two future adults who were, in Habermas’s phrase, made into the project of someone else’s life.</p>
+</section>
+<section id="the-argument-so-far" class="level3">
+<h3 class="anchored" data-anchor-id="the-argument-so-far">The argument so far</h3>
+<p>Here is the exchange so far on one page. Start at the top. <strong>Green</strong> arrows are reasons for the claim above them. <strong>Red</strong> arrows push back on it. The box with a <strong>dashed</strong> border is something the argument takes for granted but never says. The boxes are short summaries, not quotations.</p>
+<div id="fig-map" class="lightbox quarto-float quarto-figure quarto-figure-center anchored" alt="Argument map. Main conclusion: editing the twins' genes was acceptable. Three reasons support it together: the edit could protect them from HIV, a serious disease; the parents understood and agreed; and, unstated, the parents' yes was enough. Greely objects to the first: there was already a safe way to prevent that, and these edits had never been studied. Critics object to the second: the form called it an AIDS vaccine project. Critics object to the third: the twins and their children can't say no, and can't undo it.">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-map-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<a href="../images/argmap_hejiankui.png" class="lightbox" data-gallery="quarto-lightbox-gallery-1" title="Figure&nbsp;1: He Jiankui’s defense. Each part of it meets a different objection."><img src="../images/argmap_hejiankui.png" class="img-fluid figure-img" alt="Argument map. Main conclusion: editing the twins' genes was acceptable. Three reasons support it together: the edit could protect them from HIV, a serious disease; the parents understood and agreed; and, unstated, the parents' yes was enough. Greely objects to the first: there was already a safe way to prevent that, and these edits had never been studied. Critics object to the second: the form called it an AIDS vaccine project. Critics object to the third: the twins and their children can't say no, and can't undo it." width="750"></a>
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-map-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;1: He Jiankui’s defense. Each part of it meets a different objection.
+</figcaption>
+</figure>
+</div>
+<p>Suppose that the edit had been safe and the form had been honest. Two of the red arrows would be gone. The one on the dashed box would still be there.</p>
 </section>
 <section id="the-limits-of-self-regulation" class="level3">
 <h3 class="anchored" data-anchor-id="the-limits-of-self-regulation">The Limits of Self-Regulation</h3>
@@ -1704,6 +1723,38 @@ National Academies of Sciences, Engineering, and Medicine. 2017. <em>Human Genom
 </div>
   </div>
 </footer>
+<script>var lightboxQuarto = GLightbox({"closeEffect":"zoom","descPosition":"bottom","loop":false,"openEffect":"zoom","selector":".lightbox"});
+(function() {
+  let previousOnload = window.onload;
+  window.onload = () => {
+    if (previousOnload) {
+      previousOnload();
+    }
+    lightboxQuarto.on('slide_before_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      const href = trigger.getAttribute('href');
+      if (href !== null) {
+        const imgEl = window.document.querySelector(`a[href="${href}"] img`);
+        if (imgEl !== null) {
+          const srcAttr = imgEl.getAttribute("src");
+          if (srcAttr && srcAttr.startsWith("data:")) {
+            slideConfig.href = srcAttr;
+          }
+        }
+      } 
+    });
+  
+    lightboxQuarto.on('slide_after_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      if (window.Quarto?.typesetMath) {
+        window.Quarto.typesetMath(slideNode);
+      }
+    });
+  
+  };
+  
+})();
+          </script>
 
 
 
