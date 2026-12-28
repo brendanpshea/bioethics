@@ -157,11 +157,15 @@ So the question the case leaves open has widened rather than settled. The Optum 
 
 ## Discussion Questions
 
-1. Reconstruct the Colorblind Accuracy Argument and the Warped Proxy Argument. The two sides agree on the facts. Identify the single premise they actually dispute, and say which side you find more convincing — and why.
-2. The developers excluded race from the algorithm *in order to be fair* — and that choice helped hide the bias for years. Is colorblindness in a decision system a moral virtue, a neutral default, or a refusal to look? Defend your answer using the specifics of this case.
-3. You are a nurse care-coordinator. Your daily call list comes from a risk score, and you notice it rarely includes the patients you know are struggling most. What do you do that week — and what would your hospital need to provide for your concern to actually be checkable?
-4. Mullainathan says biased algorithms are easier to fix than biased people. Benjamin says the fix depended on power and luck that the system does not guarantee. Whose position is better supported by what has happened *since* 2019? Use at least one documented development from the final section.
-5. A hospital's new chatbot gives clinically biased advice, but there is no risk score, no label, and no ground-truth file to audit. Design the 2026 version of the Obermeyer audit — what would you compare against what? — or argue that no such audit is possible and say what should replace it.
+1. **A number about you.** What numbers have people used to judge you: a test score, a credit score, a grade? What did the number miss? Did anyone give you a chance to explain?
+
+2. **Whose fault?** Nobody set out to hurt Black patients. The tool did just what it was built to do. Sicker people still went without help. Is anybody to blame? The designers, the hospital, the company, all of us, no one?
+
+3. **Should it have looked?** The designers left race out because they wanted to be fair. One classmate says, "Good. Treat everyone the same." Another says, "If you don't look, you'll never see the problem." Who is closer to right? Would you want a tool like this to know your race?
+
+4. **The call list.** You are a nurse who calls patients who need extra help. A computer makes your list. The patient you worry about most isn't on it. Do you call him anyway? What about the person on the list who now has to wait? What do you tell your manager?
+
+5. **A person or a program?** Who would you rather have decide if you get extra help: a program that experts can check, or a person who can hear your story? Now suppose that it's a chatbot, and nobody can say for sure how it reached its answer. Does that change your mind?
 
 ## Further Reading
 
