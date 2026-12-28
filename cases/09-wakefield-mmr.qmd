@@ -6,155 +6,128 @@ date: last-modified
 ---
 
 ::: {.case-at-a-glance}
-- **Who:** Andrew Wakefield (b. 1957), a British gastroenterologist; and the millions of parents who came to fear the MMR vaccine.
-- **What:** A 1998 study falsely linked the measles-mumps-rubella vaccine to autism. The claim was wrong, and later shown to be fraud. The fear it started has outlived every correction.
-- **Where / When:** London, 1998; then the US, Europe, and the world, up to today.
-- **Why it matters:** The science here is not in doubt. The vaccine does not cause autism. The live questions are about [vaccine hesitancy]{.key-term}, [manufactured doubt]{.key-term}, and public trust — and how a clinic or a government should respond when facts alone do not work.
+- **Who:** Andrew Wakefield (b. 1957), a British doctor, and the millions of parents who came to fear a vaccine.
+- **What:** In 1998, Wakefield published a small study that linked the measles-mumps-rubella (MMR) vaccine to autism. The link isn't real, and the study turned out to be a fraud. The fear is still here.
+- **Where / When:** London, 1998, and then the rest of the world, up to today.
+- **Why it matters:** The science is settled. The vaccine does not cause autism. What isn't settled is what to do about [vaccine hesitancy]{.key-term}: how do you help people who are afraid, when facts alone don't do it?
 - **Pair with:** Public Health Ethics — False Beliefs and the Ethics of Correction.
 :::
 
 ## The Case
 
-A pediatrician has fifteen minutes. Across the exam table sits a mother with a healthy toddler and a folder of printouts. She is kind, college-educated, and certain: she will not allow the MMR shot. She has read that it causes autism. She loves her child, and she is not careless. The doctor has met this conversation a hundred times. Where did it come from?
+A doctor has fifteen minutes. Across from her sits a mother with a healthy toddler and a folder of printouts. The mother is kind and well educated. She will not allow the MMR shot, because she has read that it causes autism. She isn't careless. She loves her child, and she is scared.
 
-It came from one paper. In February 1998, the British medical journal *The Lancet* published a study by Andrew Wakefield and twelve co-authors. It described **twelve children** with autism and bowel problems. It suggested their symptoms began soon after the MMR vaccine. The paper itself was cautious. At a press conference, Wakefield was not. He told reporters that parents should consider single shots instead of the combined vaccine. The story went around the world.
+The doctor has had this conversation a hundred times. Where did it come from?
 
-What the public did not learn for years was what sat behind it. The journalist **Brian Deer** spent years taking the study apart. He tracked down the families. He compared what the parents remembered to what the records said. The two did not match. Records had been altered to fit the story [@deer2011]. Some children had shown signs of autism *before* the shot. Some had no autism at all. One child described as healthy before the vaccine had, in fact, been delayed from birth.
+It came from one paper. In 1998, Andrew Wakefield and twelve other authors published a study in *The Lancet*, a famous medical journal. It described **twelve children** with autism and stomach problems. It suggested that the trouble had started soon after the MMR shot. Then Wakefield held a press conference and told parents to think about avoiding the combined shot. The story went around the world.
 
-Deer found the money, too. Wakefield had been paid more than **£435,000** by lawyers who were preparing to sue vaccine makers. The lawyers wanted a study that pointed at the vaccine. They got one. Wakefield had also filed a patent on a rival, single-measles vaccine — a product that could profit if the combined shot fell out of favor. None of this appeared in the paper. The study was not just wrong. It was, in Deer's word, a fraud.
+### What the paper didn't say
 
-The damage did not wait for the correction. In Britain, MMR vaccination fell from about 92% to below 80%. In some London boroughs it dropped further. Measles, once nearly gone, came back. In 2013, an outbreak in Swansea, Wales, infected more than 1,200 people and killed a young man. Outbreaks followed across Europe and the United States. Children who could not be vaccinated — newborns, kids with cancer — lost the shield that high vaccination had given them. The fear was abstract. The harm was not.
+A reporter named Brian Deer spent years checking the story. He found the families and compared their children's medical records with the paper. They didn't match [@deer2011]. Some of the children had shown signs of autism *before* the shot. Some didn't have autism at all.
 
-![The measles rash. Before the vaccine, nearly every American child caught measles; the disease still kills more than 100,000 people a year worldwide.](../images/measles_rash.jpg){#fig-measles width="55%" fig-alt="A young boy lying down, his face and torso covered in the blotchy red rash of measles."}
+Deer also found the money. Lawyers who wanted to sue the vaccine makers had paid Wakefield more than £435,000. He had applied for a patent on a measles vaccine of his own, too. The paper mentioned none of this.
+
+In 2010, *The Lancet* took the paper back, and Wakefield lost his right to practice medicine in Britain.
+
+Meanwhile, other researchers looked for the link again and again. One study in Denmark followed 537,303 children [@madsen2002]. Another followed 657,461 [@hviid2019]. Children who got the shot were no more likely to have autism than children who didn't.
+
+So why did the story *feel* true? Children get their first MMR shot at about twelve to fifteen months. That is also about the age when parents often notice the first signs of autism. One thing comes after the other, and it's natural to think that the first caused the second.
+
+### What the fear did
+
+Many parents in Britain stopped getting the shot. Measles came back. An outbreak in Wales in 2013 made more than 1,200 people sick, and a young man died.
+
+![The measles rash. Before the vaccine, nearly every American child caught measles. It still killed about 72,000 people around the world in 2025 [@un2026_measles].](../images/measles_rash.jpg){#fig-measles width="55%" fig-alt="A toddler seen from behind, with the blotchy red rash of measles on the face, back, and arm."}
 
 ::: {.attribution}
 US Centers for Disease Control and Prevention. Public domain.
 :::
 
-::: {.context-box}
-**Herd immunity and R₀**
+It is easy to forget what measles can do, because the vaccine worked so well. Roald Dahl, who wrote *Matilda*, never forgot. His daughter Olivia caught measles in 1962, when she was seven, the year before the first vaccine came out. She seemed to be getting better. He was sitting on her bed, showing her how to make little animals out of pipe cleaners, when he saw that her fingers weren't doing what she wanted.
 
-A disease's [basic reproduction number]{.key-term}, or **R₀**, is how many people one sick person infects in a group with no immunity. Measles is among the most contagious diseases known, with an R₀ near **12 to 18**. Because it spreads so easily, a community needs about **95%** of people vaccinated to stop it. That shared protection is called [herd immunity]{.key-term}. When vaccination dips even a little, measles is the first disease to return.
+> "Are you feeling all right?" I asked her.
+>
+> "I feel all sleepy," she said.
+>
+> In an hour, she was unconscious. In twelve hours she was dead.
+>
+> — Roald Dahl, writing to parents in 1986 [@dahl1986]
+
+::: {.context-box}
+**Why measles comes back first.** One person with measles can give it to twelve to eighteen others if nobody is protected. That number is called [R₀]{.key-term} ("R-naught"), and it is one of the highest of any disease. To stop measles, about 95 percent of people need to be vaccinated. This is called [herd immunity]{.key-term}. It protects babies who are too young for the shot and people who are too sick to have it.
 :::
 
-The official response came slowly but fully. In 2004, ten of Wakefield's co-authors withdrew their support for the paper's claims. In 2010, *The Lancet* retracted it. The same year, Britain's medical board found Wakefield guilty of dishonesty and struck him off the register. He could no longer practice medicine.
+## Why Aren't Facts Enough?
 
-He did not disappear. He moved to the United States. He became a leader of the anti-vaccine movement and directed a 2016 film, *Vaxxed*. He drew large, devoted crowds. The retraction had ended his career. It had not ended his influence. If anything, being cast out by the establishment made him, to his followers, more believable.
-
-Meanwhile the science only grew stronger. This is the part the printouts in the mother's folder leave out.
-
-- A Danish study in 2002 followed **537,303 children**. It found no link between MMR and autism [@madsen2002].
-- A larger Danish study in 2019 followed **657,461 children**, including those with autism risk factors. Again, no link [@hviid2019].
-- Dozens of studies on several continents agree. The combined evidence covers millions of children.
-
-There is also a simple reason the myth felt true. The MMR shot is given around **12 to 15 months**. The first clear signs of autism often appear around the same age. One follows the other in time, so the mind links them. But timing is not cause. When researchers compared vaccinated and unvaccinated children, autism rates were the same.
-
-So we reach a strange place. The evidence is overwhelming. The original study was retracted and exposed as fraud. And yet, more than twenty-five years later, the fear is stronger and broader than ever. The honest question is no longer *whether* the science is settled. It is. The question is why the belief grew anyway — and what a clinician or a government may rightly do about it.
-
-## The Argument Wakefield Started
-
-The science here was settled years ago: the study was retracted, the fraud exposed, the supposed link disproven many times over. The argument Wakefield left behind is the one that won't settle, and it sits one level below the facts. Scholars and clinicians who fully accept the science still split over two questions — why the false belief spread anyway, and what, if anything, can be said to undo it.
-
-### Just tell them the facts
-
-The first response is the natural one. People believe a falsehood because they lack the truth. So give them the truth — clearly, often, and from trusted experts. Correct the record. Label the lies. Teach the science in school. This is the instinct behind most fact-checking and public health messaging. It is also the instinct of the tired clinician who simply hands the mother a fact sheet. The logic feels airtight.
+Most people have the same first idea. If someone believes something false, tell them the truth.
 
 ::: {.argument}
 **The Correction Argument**
 
-1. People reject the MMR vaccine because they hold a false belief.
-2. False beliefs are caused by missing or wrong information.
-3. Giving people correct information removes the false belief, and the refusal goes with it.
-4. Therefore, the cure for vaccine fear is better facts, clearly delivered.
+1. Parents say no to the vaccine because they have the facts wrong.
+2. If you give them the right facts, they will say yes.
+3. Therefore, the cure for vaccine fear is better facts, clearly told.
 :::
 
-The weak link is premise 3. It assumes that facts, once delivered, do their work — first on the belief, then on the choice. On the belief, they usually do. But the past twenty-five years are a hard test of the rest of that premise, and it often fails. The retraction, the fraud finding, the millions of children studied — all of it was delivered. The fear grew anyway. So the next question is: why doesn't correction finish the job?
+Sometimes it works. Some parents just haven't heard, and a good answer is all they need. But look at the last twenty-five years. The paper was taken back. The fraud was in the news. Millions of children were studied. And the fear *grew*.
 
-### Why correction falls short
+### You can win the point and lose the shot
 
-The philosopher C. Thi Nguyen offers part of an answer. He separates two things that look alike. In an [epistemic bubble]{.key-term}, people simply miss the other side; show them the evidence and the bubble can pop. An [echo chamber]{.key-term} is different and far more stubborn. It is a place where members are actively taught that outside sources — doctors, the CDC, "the media" — are liars. The chamber does not hide the experts. It discredits them in advance [@nguyen2020].
+Corrections do work on beliefs, most of the time. One team tested them on more than 10,000 people. On the whole, people moved toward the truth [@wood2019].
 
-You might expect a fact-check to bounce off such a parent, or even to leave her more certain than before. On the facts, it usually doesn't. Across 52 issues and more than 10,000 people, corrections moved beliefs toward the truth, and none backfired [@wood2019]. The trouble comes one step later, at the choice. When researchers showed parents evidence debunking the autism link, fewer of them believed it — but among the most hesitant parents, intent to vaccinate *fell*, from 70% to 45% [@nyhan2014]. The fact was corrected. The refusal hardened.
+The trouble comes later. In another study, researchers gave parents good evidence that the shot doesn't cause autism, and fewer parents believed that it did. Then the researchers looked at the parents who had been the most doubtful to begin with. They were now *less* likely to say that they would vaccinate. The number fell from 70 percent to 45 percent [@nyhan2014].
 
-Force can make it worse. When a correction comes with a penalty — a post removed, a doctor punished — the chamber has its story ready: the establishment is closing ranks. Wakefield's own story feeds this. He was cast out by the medical board, so to his followers his exile is not disgrace. It is evidence that he was silenced for telling the truth. This is the suppression paradox: punishing a false claim can confirm the story that the truth is being hidden.
+How can that be? Maybe the fact was never the whole reason.
 
-::: {.argument}
-**The Backfire Reply**
+The philosopher C. Thi Nguyen offers one clue. Some people are in an [epistemic bubble]{.key-term}: they just haven't heard the other side. Tell them, and the bubble pops. Other people are in an [echo chamber]{.key-term}. They have heard the other side, and they've been taught not to trust it [@nguyen2020]. If you already believe that doctors are hiding something, then a doctor who corrects you sounds like part of the plan. When Wakefield lost his license, his followers didn't think that he'd been caught. They thought that he'd been silenced.
 
-1. Corrections usually fix the false fact, but a refusal often rests on more than the fact: on trust, and on what one's group believes.
-2. So a parent can accept the correction and still refuse the shot, and the most hesitant may refuse more firmly.
-3. And inside an echo chamber, a correction backed by force looks like more evidence of a cover-up.
-4. Therefore, premise 3 of the Correction Argument is false: facts can win the point and still lose the shot, and forced correction can make things worse.
-:::
+### Sometimes people have a reason
 
-This reply is strong, but it can sound smug. It risks treating every doubter as a brainwashed dupe. That picture is both unkind and, often, untrue. Many people who distrust the vaccine system are not trapped in a chamber. They are reading a real history. That history is the next move.
+It would be easy to stop there and feel superior. Heidi Larson, who studies vaccine trust around the world, thinks that this would be a mistake [@larson2020]. Trust isn't just something that people *have*. It's something that they were given reasons for, or weren't.
 
-### Sometimes the distrust is earned
-
-Heidi Larson, who studies vaccine confidence around the world, argues that we misread hesitancy when we treat it only as ignorance. Trust is not refused at random. It is withheld from institutions that have broken it [@larson2020]. A parent who distrusts the drug industry is not making a wild leap. She is generalizing from a record. And medicine has handed her that record, more than once.
-
-- Drug companies have hidden harms. Purdue Pharma marketed OxyContin as barely addictive and helped start the opioid crisis. Its makers paid billions in settlements.
-- The Tuskegee study let Black men go untreated for syphilis for forty years. Its memory still shapes trust in Black communities today.
-- During COVID, officials sometimes spoke with more certainty than the evidence allowed, then reversed course. Masks, school closures, and transmission all saw public flip-flops. Each reversal spent trust that was hard to earn back.
+- The company that made OxyContin told doctors that it wasn't very addictive. It was.
+- In the Tuskegee study, government doctors let Black men go without treatment for forty years.
+- During COVID, officials sometimes sounded surer than they were, and then changed their advice.
 
 ::: {.argument}
 **The Earned-Distrust Argument**
 
-1. People reasonably lower trust in institutions that have deceived them before.
-2. Medical and government institutions have, in real cases, deceived the public.
-3. So some vaccine distrust is a rational response to a real record, not mere ignorance.
-4. Therefore, the cure is not louder facts but more trustworthy institutions.
+1. It makes sense to trust someone less after they have misled you.
+2. Drug companies and health officials have sometimes misled people.
+3. Therefore, some distrust makes sense, and the cure is to be more trustworthy, not just louder.
 :::
 
-This reframes the whole problem. If distrust is partly earned, then "just trust the experts" repeats the insult. The work moves from the patient's head to the institution's conduct. But this raises a harder political question. What happens when the distrust is bundled with a broad movement — one that mixes fair complaints with false ones?
-
-### Health freedom, and the trouble with bundles
-
-By the 2020s, vaccine doubt had become more than a private worry. It had become an identity and a politics. The "Make America Healthy Again" (MAHA) movement is the clearest example. Its appeal is that it is not only about vaccines. It also raises concerns many experts share. Americans do eat too much ultra-processed food. Chronic disease is rising. Regulators and the companies they oversee are often too close. On these points, the movement is not crankery. It is closer to common sense.
-
-This is exactly what makes it hard to answer. Its true claims and its false ones travel in the same bag. A parent arrives worried about food dyes and added sugar — fair worries — and leaves doubting the measles vaccine. The good points open the door. The dangerous one walks in behind them. A movement that was only false would be easy to refute. One that is half right is not.
-
-Scholars who fully accept the vaccine science split sharply on what to do about this. The split is not about facts. It is about strategy, and about what counts as a clean hand.
-
-::: {.argument}
-**The Engagement Argument**
-
-1. A movement gains trust by being heard on the points where it is right.
-2. MAHA is right that chronic disease and processed food are neglected problems.
-3. Engaging those true concerns could rebuild the trust that moves people on vaccines.
-4. Therefore, public health should work with such movements where they are right, not just fight them.
-:::
-
-The vaccine scientists Paul Offit and Peter Hotez push back hard [@offit2011; @hotez2021]. To engage, they argue, is to lend your credibility to the false parts. Shaking hands on diet can legitimize a leader who also spreads vaccine lies. Stand next to such a figure on a stage, and you have endorsed the whole stage. Hotez goes further. He calls organized anti-vaccine activism a lethal force, one that has killed people who trusted it. You do not negotiate with that, he argues. You name it.
-
-The disputed premise is 3: that engagement builds trust rather than laundering falsehood. Larson's side answers that refusing to engage has its own cost. Treat every doubter as an enemy, and you push the merely worried into the arms of the truly committed. The clinician feels this directly. Lecture the mother, and she may never come back. Listen to her, and you keep the door open — but you may also seem to grant that her fears are reasonable. Which risk is worse is not a question of science. It is a question of strategy and ethics, and it is unresolved.
+None of this makes the vaccine unsafe. The mother in the office is wrong about autism. She may not be wrong to ask, "Why should I believe you?"
 
 ### The argument so far
 
-Here is the first part of the exchange on one page. Start at the top. **Green** arrows are reasons for the claim above them. **Red** arrows push back on it. The boxes are short summaries, not quotations.
+Here is this part of the exchange on one page. Start at the top. **Green** arrows are reasons for the claim above them. **Red** arrows push back on it. The boxes are short summaries, not quotations.
 
 ![The argument that better facts are enough. Nobody on this map doubts that the vaccine is safe. They disagree about how to help people who do.](../images/argmap_wakefield.png){#fig-map .lightbox width="510px" fig-alt="Argument map. Main conclusion: the cure for vaccine fear is better facts, clearly told. Two reasons support it together: parents say no because they have the facts wrong; and if you correct the facts, they will say yes. Larson objects to the first: some distrust is earned, because drug companies have hidden real harms. The studies count against the second: facts can change the belief and still not change the choice."}
 
-If either red box is right, facts alone won't be enough. That is where the next fight begins: Offit and Hotez say to hold the line, and Larson's side says to listen first.
+## Should You Share the Stage?
 
-### The move that hasn't ended
+Now it gets harder. Doubt about vaccines often comes packed together with other ideas, and some of them are *right*. The "Make America Healthy Again" movement says that Americans eat too much processed food, that too many of us have long-term illnesses, and that companies are too close to the agencies that are supposed to watch them. Plenty of doctors agree. Many people in the movement also doubt vaccines.
 
-The argument is no longer academic. It now runs the government. In 2025, **Robert F. Kennedy Jr.**, a long-time vaccine skeptic and a face of the MAHA movement, became US Secretary of Health and Human Services. Supporters saw a long-overdue challenge to a captured system. Critics saw the fox handed the keys to the henhouse. Both were watching the same appointment.
+So should doctors work with it on the parts where it's right? People who agree completely about the science split on this.
 
-What followed was not rhetoric but machinery:
+**Yes, work with them.** People listen to those who listen to them. If you stand with parents on school lunches, they may hear you out on measles. If you treat every worried parent as an enemy, you push them toward people who will welcome them.
 
-- **June 2025:** Kennedy dismissed every sitting member of the **ACIP** — the federal advisory committee that recommends vaccines — and reconstituted it with his own appointees, several with records of vaccine skepticism.
-- **November 2025:** the CDC changed its web page on autism. For years it had said that vaccines do not cause autism. It now said that this "is not an evidence-based claim" [@npr2025_cdc_autism]. The large studies had not changed. Autism researchers and doctors' groups objected.
-- **January 2026:** he directed the CDC to rewrite the **childhood immunization schedule**, cutting routine recommendations from 17 diseases to 11. Flu, rotavirus, hepatitis A, hepatitis B, RSV, and some meningococcal vaccines were moved off the routine schedule and recommended only for "high-risk" groups. Notably, the Secretary can direct this change without an ACIP vote [@crs2026_immunization_schedule].
-- **March 16, 2026:** a federal court in Massachusetts **stayed** the new schedule in a challenge led by the American Academy of Pediatrics, reverting it to the May 2025 version. The government appealed in April, and the appeal was still pending in December 2026. The legal fight continues.
+**No, hold the line.** The vaccine scientists Paul Offit and Peter Hotez have spent years fighting false claims [@offit2011; @hotez2021]. They worry about what happens when a doctor shakes hands with someone who spreads them. The crowd doesn't hear "I agree with him about sugar." It hears "The doctor trusts him." And children can die from what comes next.
 
-Meanwhile the disease came back. **2026 has been the worst US measles year since 1991** — **9,210 confirmed cases** by December 17 [@cdc2026_measles]. Three people died in 2025: two unvaccinated children in Texas and one adult in New Mexico. More deaths followed in 2026, though counts differ from source to source. The United States had held **measles elimination status** since 2000. Canada lost its status in November 2025. In **November 2026**, the Pan American Health Organization found that the United States had lost its status too.
+## Now It's Policy
 
-Sit with what that means. Elimination was one of the clearest public-health achievements of the past century, and it was reversed not by a new pathogen but by a change in belief. For the doubters, each outbreak is a tragedy to be explained away. For public health, it is the cost of the argument made real, in a way no study could be.
+This isn't just a talk in a doctor's office anymore. In 2025, Robert F. Kennedy Jr., who has criticized vaccines for years, became the head of the US health department. His supporters said that somebody was finally asking hard questions. His critics were horrified. Then:
 
-At the same time, one tool ended up in court. In *Murthy v. Missouri*, lower courts barred federal officials from pressuring social media platforms to remove "misinformation." In June 2024 the Supreme Court reversed, 6–3, because the challengers lacked standing to seek that order; it never decided whether the pressure violated the First Amendment [@murthy2024]. The case intensified a worry the Backfire Reply had already raised: when the government leans on speech it calls false, it can confirm the very story that officials are hiding the truth.
+- **June 2025:** He removed every member of the group of experts that advises the country on vaccines, and he picked new ones.
+- **November 2025:** The CDC changed its web page on autism. It had said that vaccines don't cause autism. Now it said that this "is not an evidence-based claim" [@npr2025_cdc_autism]. The big studies hadn't changed.
+- **January 2026:** The number of diseases on the routine vaccine list for children was cut from 17 to 11 [@crs2026_immunization_schedule]. MMR stayed on it. In March, a federal court put the change on hold. At the end of the year, the case was still going.
 
-So the clinician's fifteen minutes have become a national problem, and every move in the dialogue is now policy. Offit and Hotez would hold the line and refuse to legitimize the doubt. Larson would rebuild trust and engage the fair complaints. Nguyen would warn that the wrong response feeds the chamber. None of them disputes the science. They dispute the cure. And here the honest case must stop, not on an answer, but on the open question: when the facts are settled and the fear still spreads, what does a free society owe the people it is trying to protect — and what may it never do to them?
+Meanwhile, 2026 was the worst year for measles in the United States since 1991, with 9,210 cases by the middle of December [@cdc2026_measles]. In 2000, the country had been declared free of measles that spreads here at home. In November 2026, it lost that status [@un2026_measles].
+
+Back in the office, the doctor has about twelve minutes left. She knows the facts. She knows that the facts may not be enough. The mother is waiting, with her folder in her lap.
+
+What should the doctor say first?
 
 ## Discussion Questions
 

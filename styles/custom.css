@@ -58,7 +58,8 @@ a:hover {
   border-bottom-color: var(--accent);
 }
 
-blockquote {
+blockquote,
+blockquote.blockquote {
   border-left: 4px solid var(--accent);
   background: var(--soft);
   padding: 0.75em 1.2em;
