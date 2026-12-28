@@ -23568,7 +23568,7 @@
     "href": "chapters/10a-medical-ai-slides.html#door-3-the-world-moves-on",
     "title": "Lecture 10 — AI in Medicine",
     "section": "Door 3: The World Moves On",
-    "text": "Door 3: The World Moves On\n\n\nOnce it’s trained, a program is like a photograph. The world keeps moving.\n\nNew place. Some chest X-ray programs learned to spot which hospital a picture came from. One hospital had far more pneumonia, so that was a good way to guess (Zech et al. 2018). At a new hospital, the trick fails. That’s distribution shift.\nNew time. A program trained in 2019 had never seen COVID. That’s drift.\n\n\n\n\nMikael Häggström, via Wikimedia Commons. CC0."
+    "text": "Door 3: The World Moves On\n\n\nOnce it’s trained, a program is like a photograph. The world keeps moving.\n\nNew place. Some chest X-ray programs learned to spot which hospital a picture came from. One hospital had far more pneumonia, so that was a good way to guess (Zech et al. 2018). At a new hospital, the trick fails. That’s distribution shift.\nNew time. A program trained in 2019 had never seen COVID. That’s drift.\n\n\n\n\nPhoto: Mikael Häggström. CC0."
   },
   {
     "objectID": "chapters/10a-medical-ai-slides.html#how-a-chatbot-writes",
@@ -23860,7 +23860,7 @@
     "href": "chapters/10a-medical-ai.html#door-3-the-world-moves-on",
     "title": "Lecture 10 — AI in Medicine",
     "section": "1.7 Door 3: The World Moves On",
-    "text": "1.7 Door 3: The World Moves On\n\n\nOnce it’s trained, a program is like a photograph. The world keeps moving.\n\nNew place. Some chest X-ray programs learned to spot which hospital a picture came from. One hospital had far more pneumonia, so that was a good way to guess (Zech et al. 2018). At a new hospital, the trick fails. That’s distribution shift.\nNew time. A program trained in 2019 had never seen COVID. That’s drift.\n\n\n\n\nMikael Häggström, via Wikimedia Commons. CC0.",
+    "text": "1.7 Door 3: The World Moves On\n\n\nOnce it’s trained, a program is like a photograph. The world keeps moving.\n\nNew place. Some chest X-ray programs learned to spot which hospital a picture came from. One hospital had far more pneumonia, so that was a good way to guess (Zech et al. 2018). At a new hospital, the trick fails. That’s distribution shift.\nNew time. A program trained in 2019 had never seen COVID. That’s drift.\n\n\n\n\nPhoto: Mikael Häggström. CC0.",
     "crumbs": [
       "Home",
       "10. AI in Medicine",
