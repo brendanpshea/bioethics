@@ -1,109 +1,107 @@
 ---
 title: "The Tuskegee and Guatemala Syphilis Studies: Research Ethics, Whistleblowing, and Medical Distrust"
-subtitle: "Deception and the Long Half-Life of Distrust — a bioethics case study"
+subtitle: "“They never did say what it was” — a bioethics case study"
 author: "Brendan Shea, PhD"
 date: last-modified
 ---
 
 ::: {.case-at-a-glance}
-- **Who:** About 600 Black men of Macon County, Alabama — 399 with latent syphilis, 201 uninfected controls — and, later, more than 1,300 Guatemalans deliberately infected by the same U.S. agency.
-- **What:** The U.S. Public Health Service watched untreated syphilis progress to autopsy for **40 years (1932–1972)**. The agency withheld penicillin and deceived the men into believing they were being treated. A parallel PHS project in Guatemala (1946–1948) infected prisoners, soldiers, and psychiatric patients on purpose.
-- **Where / When:** Tuskegee/Macon County, Alabama, 1932–1972; Guatemala, 1946–1948. Exposed by a whistleblower and the press in 1972. The Guatemala records were found in 2003.
-- **Why it matters:** Tuskegee is widely called the single most important event in the rise of American [bioethics]{.key-term}. It produced the modern rules — [informed consent]{.key-term}, the [IRB]{.key-term}, the Belmont principles — and a debate, still unsettled, about whether rules were ever the thing that was missing, and about the medical distrust the study left behind.
+- **Who:** About 600 Black men in Macon County, Alabama. Among them were Herman Shaw and Charlie Pollard, both farmers. Later, more than 1,300 people in Guatemala.
+- **What:** The U.S. Public Health Service watched untreated syphilis damage the men for **40 years**. It lied to them about what they had, and it kept the cure from them. In Guatemala, the same agency infected people on purpose.
+- **Where / When:** Macon County, Alabama, 1932–1972. Guatemala, 1946–1948.
+- **Why it matters:** Tuskegee gave us many of today's rules for research, including [informed consent]{.key-term} rules and the [IRB]{.key-term}. People still disagree about what went wrong: missing rules, missing courage, or something deeper.
 - **Pair with:** History & the Making of Research Ethics
 :::
 
 ## The Case
 
-In 1932, the United States Public Health Service (PHS) — the federal agency that would become the CDC — began what its own scientists titled the *Tuskegee Study of Untreated Syphilis in the Negro Male*. The premise was simple. To its designers, it was scientifically attractive: find people with untreated [syphilis]{.key-term} and observe what the disease does to a human body if nothing is done, all the way to autopsy.
+In 1932, a cotton farmer named Herman Shaw saw a flyer offering free medical care. He was about thirty. It was the middle of the Great Depression, and most Black families in Macon County, Alabama, had never had a regular doctor. Shaw signed up [@baltsun1997; @stanford2016shaw].
 
-They chose Macon County, Alabama. Most residents were Black. Most were poor. Almost none had access to a doctor. That was the point. The men recruited — about 600 in all — were sharecroppers working white-owned land in a system of debt peonage. Of the 600:
+About 600 men did the same. Most were poor. Many farmed land owned by white families and could never quite pay off what they owed. Government doctors told them that they had "**bad blood**," a local phrase that could mean almost anything. They said that they were there to treat it.
 
-- 399 had latent syphilis.
-- 201 served as healthy controls.
-
-The PHS enlisted the respected Tuskegee Institute and a trusted Black public-health nurse, Eunice Rivers, whose constancy kept the men coming back for decades. The men were never told they had syphilis. They were told they had "**bad blood**," a vague local phrase, and that the government doctors were treating them for it.
+They were not. The United States Public Health Service (PHS) had come to watch. Of the 600 men, 399 had [syphilis]{.key-term} that had gone quiet. The other 201 did not have it and were there for comparison. The plan was to see what the disease does to a body when nobody stops it, all the way to the autopsy.
 
 ::: {.context-box}
-**What untreated syphilis does.** Syphilis is a bacterial infection. After an early stage it can go *latent* — silent for years — and then, in roughly a third of untreated cases, attack the heart, blood vessels, brain, and spinal cord. The consequences the PHS's own venereal-disease workers printed on a matchbook to scare people into testing were blunt and accurate: "Blindness, heart injury, insanity, death." None of that was named to the Tuskegee men.
+**What untreated syphilis does.** Syphilis is a bacterial infection. After the early stage it can go *latent*, or silent, for years. In roughly a third of untreated people it then attacks the heart, the blood vessels, the brain, or the spinal cord. The PHS knew this well. To scare people into getting tested, its own workers printed the results on matchbooks: "Blindness, heart injury, insanity, death."
 :::
 
-The deception was not passive. To collect the data they wanted, investigators did several specific things:
+### Keeping the men in
 
-- They performed painful diagnostic spinal taps and called them a free "spinal shot" — a *treatment*.
-- One PHS officer wrote that the men might refuse the procedure if they understood it was only diagnostic. Its real purpose, he said, should "be kept from them as far as possible."
-- Because the study's final data point was the autopsy, the PHS offered burial insurance. This was a powerful inducement in a poor rural community where a proper funeral mattered. Families would surrender the bodies in return.
-- One investigator wrote that the team had "no further interest in these patients until they die."
-- When a mobile treatment unit later swept the county offering free penicillin to everyone, PHS staff quietly flagged their enrollees to local doctors with the instruction that the man was under study and *not to be treated*.
+The study needed the men to keep coming back, so the doctors gave them reasons. A local nurse, Eunice Rivers, drove them to their exams and checked on their families. They trusted her. The PHS offered to pay for burials, which mattered a great deal to people who had little money. In return, the family had to allow an autopsy.
 
-![A Public Health Service worker draws blood from a study participant during an annual "roundup," Milstead, Macon County, 1953. Nurse Eunice Rivers stands at left.](../images/tuskegee_blood_draw_1953.jpg){#fig-blood width="78%" fig-alt="A smiling white PHS worker draws blood from the arm of an older Black man at an outdoor gathering; a Black nurse and two other Black men stand nearby."}
+The doctors also wanted fluid from the men's spines. A spinal tap hurts, and it did nothing to help the men. So the letter inviting them called it a "spinal shot," as if it were a treatment. One officer wrote that the real purpose should "be kept from them as far as possible" [@jones1981].
+
+Years later, a senator asked Charlie Pollard, another farmer in the study, what he had thought the doctors were doing. "No, they never did say what it was," Pollard said [@sjsj2013].
+
+![A Public Health Service worker draws blood from a man in the study, Macon County, 1953. Nurse Eunice Rivers stands at left.](../images/tuskegee_blood_draw_1953.jpg){#fig-blood width="78%" fig-alt="A smiling white PHS worker draws blood from the arm of an older Black man at an outdoor gathering; a Black nurse and two other Black men stand nearby."}
 
 ::: {.attribution}
 National Archives and Records Administration. Public domain. Reproduced in [@tobin2022].
 :::
 
-Penicillin became the standard cure for syphilis in the mid-1940s. The men were not given it. PHS scientists argued that the arrival of a cure made the study *more* valuable, not less. It was a never-to-be-repeated chance to see the full natural course of a disease that would soon no longer run its course anywhere else. The study generated about fifteen papers in reputable medical journals over thirty-seven years. The titles alone announced what it was — one 1964 article was called "The Tuskegee Study of Untreated Syphilis; the 30th Year of Observation." A 1955 paper reported that more than thirty percent of the autopsied men had died directly of syphilis. No physician, anywhere, published a letter of objection.
+### The cure arrives
 
-It ended only because one PHS employee would not let it go. By the most-cited later reckonings:
+By the late 1940s, penicillin could cure syphilis. This was the moment to end the study. Instead, the researchers decided that it was now *more* valuable. Soon there would be no untreated syphilis left to watch.
 
-- Dozens of the men had died of syphilis or its complications.
-- Dozens of their wives had been infected.
-- Children had been born with congenital syphilis.
+So they kept the cure away. When a mobile clinic came through the county offering penicillin, local doctors were told which men were not to be treated. Shaw remembered taking a bus to a clinic in Birmingham, where he might have been cured. Staff from the study found him first, he said, and he went home without treatment [@baltsun1997]. (Accounts of that trip differ on the details. He did get penicillin years later, while he was in the hospital for something else.)
 
-In 1973, after the story broke, a class-action suit produced an out-of-court settlement. The government eventually provided lifetime medical care to survivors and affected families. In 1997 — a quarter century after the study stopped — President Clinton apologized: what the government did "was shameful," a study "so clearly racist." No scientist was ever prosecuted.
+"The thing that disturbs me now," Shaw said near the end of his life, "is that they found a cure" [@stanford2016shaw].
 
-The case is usually taught as a failure of consent. The questions it actually raises are harder than that, and they are still open.
+None of this was secret. The researchers published about fifteen papers in medical journals. One, in 1964, had "the 30th Year of Observation" in its title. Doctors across the country could read it. As far as the PHS files show, one of them complained. Irwin Schatz was a young heart specialist who had trained at the Mayo Clinic. In 1965 he wrote that he was "utterly astounded" that doctors would let people go untreated for a deadly disease. A researcher clipped a note to his letter: "This is the first letter of this type we have received. I do not plan to answer this letter" [@schatz2015].
 
-## The Argument Tuskegee Started
+### The man who would not drop it
 
-Few cases have produced as much agreement *that* something monstrous happened and as much disagreement about *what the monstrous thing was*. That second question is not academic. Nearly every reform that followed — federal consent rules, the Belmont Report, the very existence of review boards — rests on some answer to it, and the answers do not all point the same way.
+Peter Buxtun was born in Prague in 1937. His family got out of Czechoslovakia as the Nazis took over. In 1965 the PHS hired him in San Francisco to interview people with sexually transmitted infections. One day he overheard coworkers talking about a study in Alabama. He sent for the reports, and he read them against what he knew of the Nazi doctors' trial.
 
-### "We were missing rules"
+He filed a formal complaint in 1966. The agency flew him to Atlanta, where a senior official scolded him. He quit, went to law school, and complained again in 1968. This time the agency called a meeting of experts. "You will never have another study like this; take advantage of it," one of them said. Only one doctor on the panel, Gene Stollerman, argued that the men should be treated as patients. The study went on [@elliott2018].
 
-The official lesson is institutional. Tuskegee, on this view, happened because the United States had no system requiring that subjects consent and no body to review research before it ran. So the country built one:
+So Buxtun gave his papers to a friend who worked for the Associated Press. She passed them to another reporter, Jean Heller. On July 25, 1972, Heller's story ran, and the next day it was on the front page of *The New York Times* [@heller1972]. Within months, the study was over.
 
-- The 1974 National Research Act.
-- [Institutional review boards]{.key-term} (IRBs) to approve and monitor studies.
-- Federal informed-consent regulations.
-- In 1979, the Belmont Report's three principles — respect for persons, beneficence, and justice.
+![Peter Buxtun, whose complaints were turned away inside the agency for years before he went to the press.](../images/peter_buxtun.jpg){#fig-buxtun width="48%" fig-alt="A bearded man in a jacket sits at a desk beside a microphone, looking to one side, apparently testifying."}
+
+::: {.attribution}
+Public domain. Reproduced in [@tobin2022].
+:::
+
+By then, dozens of the men had died of syphilis or its effects. Wives had been infected. Children had been born with the disease. After forty years, many of the men learned the truth from the news.
+
+Pollard went to see a civil-rights lawyer named Fred Gray, and he became the first name on the lawsuit. In 1974 the government settled for about \$10 million and agreed to pay for the men's medical care. No one was ever prosecuted. In 1997, Herman Shaw, then ninety-four, stood in the White House and introduced President Clinton, who called what the government had done "shameful" and "clearly racist."
+
+Nobody today defends the study. But ask *what went wrong*, and you will get at least three different answers. Each one points to a different fix.
+
+## Three Answers to "What Went Wrong?"
+
+### Answer 1: There were no rules
+
+The first answer is the official one. In 1932, no American law said that a person had to agree to be studied. No committee had to approve a study before it began. So, after 1972, the country wrote the rules. Congress passed the National Research Act in 1974. The *Belmont Report* followed in 1979.
 
 ::: {.context-box}
-**Informed consent, the IRB, and Belmont.** [Informed consent]{.key-term} means a competent person is told the truth about a study's risks, benefits, and purpose and freely agrees to take part. An [IRB]{.key-term} is a committee that must approve human research before it begins and can stop it. The **Belmont Report** distilled the post-Tuskegee consensus into three duties:
-
-1. Respect persons as autonomous agents.
-2. Do not harm and maximize benefit.
-3. Distribute research's burdens and benefits fairly.
-
-These are the spine of every research-ethics rulebook in use today [@belmont1979].
+**The rules we got.** [Informed consent]{.key-term} means that a person is told the truth about a study and freely agrees to join. An [IRB]{.key-term} (institutional review board) is a committee that must approve research on people before it starts, and it can stop a study. The *Belmont Report* gave three principles: respect people's choices, protect them from harm, and share the risks and benefits of research fairly [@belmont1979].
 :::
 
 ::: {.argument}
-**The Regulatory-Gap Argument**
+**The Missing-Rules Argument**
 
-1. Research abuses like Tuskegee happen only when a system lacks independent review and consent regulations.
-2. Modern research systems now have independent review and consent regulations.
-3. Therefore, research abuses like Tuskegee are no longer possible in modern research systems.
+1. Abuses like Tuskegee happen when nobody has to ask for consent and no outsider checks the research.
+2. Today, researchers must get consent, and an outside committee must check.
+3. Therefore, today's rules would stop another Tuskegee.
 :::
 
-Premise 1 is where this breaks. It assumes the gap was the *absence* of rules. The next move denies that.
+There is a lot to like here. The rules are real, and they protect people every day. But look at premise 1. Were there really no rules?
 
-### "The rules existed — and were ignored"
+### Answer 2: There were rules, and nobody thought they counted
 
-The Nuremberg Code was written in 1947 after Nazi doctors were tried for experimenting on prisoners. It opens with the sentence "The voluntary consent of the human subject is absolutely essential." It existed for the last twenty-five years of Tuskegee. American researchers of the era reportedly dismissed it as "a good code for barbarians" — something for Nazis, not for them. Rules were not missing. They were not felt to apply.
+In 1947, American judges in Germany convicted Nazi doctors for experiments on prisoners. The judges wrote down what doctors must never do again. The *Nuremberg Code* begins: "The voluntary consent of the human subject is absolutely essential."
 
-Then there is Guatemala. While researching Surgeon General Thomas Parran's papers in 2003, the historian Susan Reverby opened the donated files of a PHS doctor named John Cutler and found something worse than Tuskegee [@reverby2011]. Between 1946 and 1948, the same Public Health Service had **deliberately infected** more than 1,300 Guatemalans — prisoners, soldiers, and patients in a psychiatric hospital — with syphilis, gonorrhea, and chancroid, to test prevention. When infection through arranged contact proved unreliable, investigators inoculated subjects directly. At least eighty-three deaths were recorded. One psychiatric patient, after months of induced disease, was dying when a researcher infected her further. She died days later.
+That sentence existed for the last twenty-five years of Tuskegee. Many American doctors knew about it. They thought of it as a code for Nazis, not for people like them.
 
-The decisive fact about Guatemala is not its cruelty but its respectability. Consider the chain of approval:
+Outside review existed too, at least once. In 2003 the historian Susan Reverby was reading the old papers of John Cutler, a PHS doctor who later worked on Tuskegee. She found a study that nobody had told the public about [@reverby2011]. From 1946 to 1948, Cutler's team in Guatemala had **infected people on purpose** with syphilis and other diseases, to test ways of preventing them. The people were prisoners, soldiers, and patients in a psychiatric hospital. More than 1,300 were exposed. At least 83 died during the study, though the records do not show how many of those deaths it caused [@pcsbi2011].
 
-- The principal investigator, John Mahoney, was arguably the most honored American physician-scientist of his day. He won a Lasker Award the year the experiments began.
-- The proposal was reviewed and funded by an NIH study section staffed by physicians from the country's leading medical schools.
-- The Surgeon General was kept informed and enthusiastic. He is recorded remarking that "we couldn't do such an experiment in this country."
-
-Nothing failed in the chain of command. Everyone with authority approved.
+Experts at the National Institutes of Health had reviewed the Guatemala project and paid for it. The Surgeon General knew. "We couldn't do such an experiment in this country," he reportedly said.
 
 ```{dot}
 //| label: fig-chain
-//| fig-cap: "The PHS chain of command in the Tuskegee and Guatemala studies. The point of the diagram is what it does *not* contain: a broken link. Approval and knowledge flowed through every legitimate level of authority — the Surgeon General, the funding review, the senior investigators, the trusted on-site nurse — down to instructing local doctors that enrolled men were 'not to be treated.' The one person who finally stopped Tuskegee, Peter Buxtun, sits *outside* this structure entirely (dashed). A rule is enforced by the people inside the boxes; that is why 'add a rule' did not, by itself, answer the problem."
+//| fig-cap: "Who knew. Every level of authority approved these studies or helped them along. Peter Buxtun (dashed box) worked for the same agency, but he had no power over the study."
 //| fig-width: 6.5
 //| fig-height: 3.5
 digraph G {
@@ -131,103 +129,72 @@ digraph G {
 ::: {.argument}
 **The Conscience Argument**
 
-1. Rules only prevent abuse if researchers believe the rules apply to them and their subjects.
-2. The PHS researchers did not believe existing ethical rules applied to their subjects.
-3. Therefore, the failure was a failure of institutional and individual conscience, not a lack of rules.
+1. Rules only protect people if researchers believe that the rules apply to them, and to the people they study.
+2. These researchers did not believe that.
+3. Therefore, what failed was conscience, not the rulebook.
 :::
 
-That individual was Peter Buxtun. The PHS hired him in 1965 as a venereal-disease interviewer in San Francisco. He was a social worker, born in Prague in 1937, whose family had left Nazi-occupied Czechoslovakia for the United States in 1939. He learned of the study from a coworker, obtained a folder of internal "roundup" reports, and recognized the shape of what he was reading. He had read the Nuremberg trial record. His path inside the agency went like this:
+If that is right, why did so few people speak up? The psychologist Stanley Milgram ran famous experiments on this question. He found that most ordinary people will go along with an authority, even when they think that someone is being hurt. But he also found something hopeful. When *one other person* in the room refused, most people refused too.
 
-1. He filed formal objections in 1966 and again in 1968.
-2. The CDC summoned him to Atlanta, and a senior official berated him.
-3. A blue-ribbon panel was convened in 1969. Its dominant voice argued, "You will never have another study like this; take advantage of it." Only one member, Gene Stollerman, urged that the men be treated as patients rather than as a data set.
-4. The panel voted to continue. Buxtun asked the CDC, in writing, "What is the ethical thing to do?" He received no answer.
-5. He took the documents to the press. The story broke in July 1972.
-
-![Peter Buxtun, the PHS social worker whose complaints, ignored inside the agency for years, finally reached the press in 1972.](../images/peter_buxtun.jpg){#fig-buxtun width="48%" fig-alt="A bearded man in a jacket sits at a desk beside a microphone, looking to one side, apparently testifying."}
-
-::: {.attribution}
-Public domain. Reproduced in [@tobin2022].
-:::
-
-Why did it take one outsider seven years, when no insider acted in forty? Buxtun's own answer was wry: "It's tough being a whistleblower when you don't even know you're a whistleblower." Social psychology offers part of an answer. Stanley Milgram's obedience experiments — and a later study modeled on them, in which university students were asked to recruit others into an obviously dangerous sham experiment — found that most people, given a legitimate-seeming authority, comply and look away. They do this even when dissent is safe, anonymous, and easy [@elliott2018]. Milgram called this surrender the "agentic state": we recast ourselves as instruments of the authority and let our conscience go quiet. The Tuskegee physicians were not monsters by Milgram's lights. They were ordinary people inside a structure that made silence feel normal.
-
-### "But heroes are not a policy"
-
-If the Conscience Argument is right, it leaves a problem. You cannot run a research system on the hope that each abuse will produce its own Buxtun — especially since the system punishes the ones it gets.
+That is a clue about what to do. We can't run a system on the hope that a Peter Buxtun will turn up. He is rare, and the agency did its best to wear him out.
 
 ::: {.argument}
-**The Institutional-Design Reply**
+**The Safer-to-Speak-Up Argument**
 
-1. Relying on individual conscience only works if whistleblowers can safely come forward.
-2. Under current institutional designs, whistleblowers who come forward are routinely punished.
-3. Therefore, preventing future research abuses requires structural institutional reform, not just appeals to personal courage.
+1. Counting on conscience only works if people who speak up are safe and are heard.
+2. Whistleblowers are often ignored or punished.
+3. Therefore, we need to build places where it is easier to object, not just hope for brave people.
 :::
 
-The constructive half of this comes, again, from Milgram. Obedience dropped sharply under three specific conditions:
+What would that look like? It might mean teams in which a nurse can question a professor. It might mean a way to find out whether anyone else is worried. The writer Carl Elliott, who interviewed Buxtun, notes that whistleblowers do better when they act together than when they stand alone [@elliott2018].
 
-- When the authority figure was made less imposing.
-- When the victim was made more present.
-- And — most powerfully — when *even one* other person in the room dissented.
+### Answer 3: Look at who was chosen
 
-The design implication is concrete:
+The first two answers leave something out. They would fit a study of anybody. This was not a study of anybody.
 
-1. Deflate the prestige of the lead researcher.
-2. Make subjects visible rather than abstract.
-3. Protect real (not cosmetic) channels for objection.
-4. Make it possible for objectors to find each other.
-
-The recurring real-world successes — the New Zealand "unfortunate experiment," for instance — came from *teams* of clinicians acting together, not solitary martyrs. An anonymous "ethics hotline," the usual institutional answer, is the thing the evidence trusts least.
-
-### Who was chosen, and why
-
-There is a wrong here that none of the moves above quite names. The Tuskegee men were not random. They were selected *because* they were poor, Black, unschooled, and without doctors. They were chosen for the very powerlessness that made them easy to deceive and unlikely to be believed. A PHS internal phrasing reduced them to a single compound label, a string of demographic adjectives ending in "men." That is not a consent failure or an oversight failure. It is a [justice]{.key-term} failure: a vulnerable group made to carry a burden for a science that would never have been done to the powerful.
+The men were picked *because* they were poor and Black and had no doctor. That made them easy to find, easy to fool, and unlikely to be believed. In Guatemala, the people were locked up or in uniform. Nobody ran these studies on bankers.
 
 ::: {.context-box}
-**Vulnerability and fair subject selection.** Kenneth Kipnis argued that "vulnerable" is not a list of groups but a set of *pressures* a participant is under — economic, social, deferential, institutional — that compromise a genuinely free choice [@kipnis2001]. The Belmont principle of **justice** demands *fair subject selection*. Research must not load its risks onto those least able to refuse, nor (the mirror error) exclude groups from research's benefits. Tuskegee is the textbook case of wrongful **exploitation** of the vulnerable. Modern ethics also watches for wrongful **exclusion**.
+**Vulnerable people in research.** It is tempting to think of "vulnerable" as a list of groups. The philosopher Kenneth Kipnis says to look for *pressures* instead [@kipnis2001]. Does this person badly need the money? Are they used to obeying the person asking? Are they in a place that they can't leave? Anyone can be vulnerable in one situation and not in another.
 :::
 
 ::: {.argument}
-**The Justice Reframing**
+**The Justice Argument**
 
-1. In Tuskegee, subjects were selected specifically because their poverty and race made them unable to refuse or complain.
-2. Selecting subjects because of their vulnerability is a form of exploitation that violates the principle of justice.
-3. Therefore, the deepest wrong of Tuskegee was a violation of justice, which cannot be fixed merely by improving consent procedures.
+1. These men were chosen because their poverty and race left them unable to protect themselves.
+2. It is unjust to put the risks of research on people because they can't protect themselves.
+3. Therefore, the deepest wrong was injustice, and a better consent form would not have fixed it.
 :::
 
-This is not safely historical. Research today still gravitates toward people under exactly Kipnis's pressures:
+The three answers do not cancel each other out. But they send us in different directions.
 
-- The institutionalized.
-- The incarcerated.
-- The cognitively impaired.
-- The poor.
+| If the problem was… | …then the fix is… | …but this could still go wrong |
+|---------------------|-------------------|--------------------------------|
+| Missing rules | Consent forms and review boards | A board can approve a terrible study. One did. |
+| Missing courage | Protect people who object | It still takes somebody to notice. |
+| Injustice | Ask who carries the risks, and why them | A study can get honest consent from people who are desperate. |
 
-That is why "fair subject selection" remains an active demand and not a settled box to check.
+: Three answers, three fixes. {#tbl-answers}
 
-### The argument that hasn't ended
+## "I Know What They Did"
 
-There is a final move, and it is the one with the most current stakes. The standard account says: Tuskegee is *why* many Black Americans distrust medicine and research, so the remedy is outreach, apology, and education to repair the trust the study broke. After 1972, the empirical legacy is, in fact, measurable. Marcella Alsan and Marianne Wanamaker found that disclosure of the study was followed by reduced medical contact among older Black men and worse health outcomes — a real and lasting cost [@alsan2018].
+A nurse offers a patient a vaccine. The patient, a Black woman in her fifties, shakes her head. "I know what they did at Tuskegee," she says.
 
-But Vanessa Northington Gamble and Susan Reverby press a sharp objection to the standard account. Black medical distrust did not begin with Tuskegee and is not exhausted by it. It tracks a long history and, more importantly, *present* mistreatment — documented disparities in pain treatment and outcomes, structural barriers in care now [@gamble1997]. To explain today's distrust by pointing only to a study that ended in 1972 can become a way of locating the problem safely in the past. It can cast Black patients as irrationally haunted rather than accurately observant. (Reverby also notes a precise irony: the Tuskegee men were not distrustful refusers. They *trusted* the government doctors, which is exactly how they were used.) The COVID-19 vaccination gap became the live test of this dispute: was the right response to recite Tuskegee and reassure, or to address the present-day inequities that make wariness a reasonable inference?
+One way to hear her is as someone stuck in the past. Then the job is to reassure her: that was long ago, and we have rules now. History does matter here. After the story broke in 1972, older Black men saw doctors less often, and their health got worse, most of all near Macon County [@alsan2018].
 
-What actually moved the gap is instructive. Early 2021 messaging that leaned on history-and-reassurance — *that was then, the rules are different now, the vaccine is safe* — tended to land poorly. It answered a question many Black patients were not asking. A review of equity strategies found that the interventions that raised uptake were structural and relational rather than rhetorical:
-
-- Vaccine sites placed inside trusted Black churches and barbershops.
-- Outreach delivered by community health workers, clergy, and Black clinicians rather than by the institutions themselves [@dada2022].
-
-The recurring mechanism is *concordance* — patients are more likely to accept advice, including vaccination, from clinicians who share their background or have earned standing in their community. A randomized field experiment in Oakland found that Black men assigned to a Black physician agreed to substantially more preventive services, including invasive screening, than those assigned to a non-Black physician — a gap that no recitation of history opens or closes [@alsanGarrick2019]. The lesson tracks Reverby's point precisely: the operative variable was not how vividly the past was explained but how much present trustworthiness the patient could actually observe in the room.
-
-That gives a clinician something to do rather than something to recite. It does not, however, settle the argument. It arguably concedes the critique's premise — trust follows present conditions, not historical correction — while leaving the standard view's strongest reply intact: history is *part* of why those present conditions are read the way they are, and a patient who invokes Tuskegee is often naming a pattern, not a date — distrust as a response to everyday racism, not only to one archived study [@bajaj2021]. The dispute is which description should drive the response.
+But the historian and physician Vanessa Northington Gamble says that this misses the point. Black Americans had good reasons to distrust medicine long before 1972, and they have reasons that are much more recent [@gamble1997]. Black patients still get less treatment for pain. When a patient says "Tuskegee," she may be naming something that happened to her last year [@bajaj2021].
 
 ::: {.argument}
-**The Distrust Dispute**
+**The Distrust Argument**
 
-1. A remedy for medical distrust will work only if it addresses the main cause of that distrust.
-2. The main cause of medical distrust is ongoing, present-day racism and unequal care in medicine, not past events like Tuskegee.
-3. Therefore, a remedy for medical distrust will work only if it changes present-day medical practice. Explaining the past is not enough.
+1. A cure for distrust has to deal with its main cause.
+2. The main cause is how Black patients are treated now, not only what happened in 1932.
+3. Therefore, explaining that Tuskegee is over will not be enough. Care has to change.
 :::
 
-Fifty years on, that is where the argument rests — not at a verdict, but at a question that a nurse, a researcher, and a public-health officer each have to answer the next time someone says, reasonably, that they are not sure they trust the people offering to help them.
+There is some evidence for this. In Oakland, California, researchers offered Black men free checkups and assigned each one a doctor by chance. Men who saw a Black doctor agreed to more tests, especially the ones that involved a needle [@alsanGarrick2019]. Nobody had given them a history lesson. During COVID-19, vaccine programs did better when they worked through churches, barbershops, and neighbors whom people already knew [@dada2022].
+
+It is easy to forget one last thing. The men of Macon County were not distrustful. They came back year after year because they trusted Nurse Rivers and the government doctors. Trust was how they were caught. So perhaps the question for a hospital is not "How do we get people to trust us?" It is "What would we have to do to deserve it?"
 
 ## Discussion Questions
 

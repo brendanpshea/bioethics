@@ -1,212 +1,144 @@
 ---
 title: "Sylvain Lesné and the Aβ*56 Affair: Image Manipulation, Replication, and the Amyloid Hypothesis"
-subtitle: "\"Blots on a field\" — a bioethics case study"
+subtitle: "“Blots on a field” — a bioethics case study"
 author: "Brendan Shea, PhD"
 date: last-modified
 ---
 
 ::: {.case-at-a-glance}
-- **Who:** Sylvain Lesné (b. 1974), neuroscientist at the University of Minnesota; Matthew Schrag (b. ~1984), Vanderbilt neurologist and image sleuth; Karen Ashe, Lesné's senior collaborator and a founding figure in mouse models of Alzheimer's disease.
-- **What:** A 2006 paper in *Nature* claimed to have isolated a form of amyloid-beta — "Aβ*56" — that caused memory loss in rats. The paper anchored the leading theory of Alzheimer's for sixteen years. In 2022, a whistleblower published evidence that dozens of Western blot images in Lesné's papers showed signs of digital manipulation. *Nature* retracted the paper in 2024.
-- **Where / When:** University of Minnesota; Vanderbilt University; published in *Science* July 2022; retraction June 2024; Lesné's resignation took effect in March 2025.
-- **Why it matters:** The case sits at the crossroads of [research misconduct]{.key-term}, the [replication crisis]{.key-term}, and [subject protection]{.key-term}. If a basic preclinical result cannot be trusted, every drug trial built on it may enroll human volunteers under false [clinical equipoise]{.key-term} — and public money may be chasing a mirage.
+- **Who:** Matthew Schrag, a neurologist at Vanderbilt who checks scientific images for signs of tampering. Sylvain Lesné and Karen Ashe, Alzheimer's researchers at the University of Minnesota.
+- **What:** A famous 2006 paper said that one form of a protein, called Aβ\*56, causes memory loss. In 2022, *Science* reported signs that its images had been altered. The paper was retracted in 2024.
+- **Where / When:** Minnesota and Tennessee, 2006–2025.
+- **Why it matters:** Lab work comes first, and tests on people come later. If the lab work can't be trusted, what do we owe the people who volunteered? And who is supposed to be checking?
 - **Pair with:** Research Ethics (Protecting Research Subjects)
 :::
 
 ## The Case
 
-In August 2021, Matthew Schrag got a phone call. He was a junior neurologist at Vanderbilt, thirty-seven years old, soft-spoken, with a small sign on his desk reading "Everything is figureoutable." A colleague wanted to connect him with an attorney. The attorney represented two short-sellers — investors betting that a small biotech, Cassava Sciences, would lose value. Cassava was developing an Alzheimer's drug called Simufilam. The short-sellers thought the underlying research was fake. Would Schrag, who had already criticized the FDA's approval of another anti-amyloid drug, agree to examine the published images? He said yes. Over the next months, the attorney paid him about $18,000 [@piller2022].
+In August 2021, Matthew Schrag got a phone call. He was a young neurologist at Vanderbilt University. A sign on his desk read, "Everything is figureoutable."
 
-What began as a paid side job became something larger. Schrag's method was unglamorous. He downloaded published figures, zoomed in, and looked for telltale signs that an image had been built in Photoshop rather than captured from a real experiment:
+The offer was an odd one. A lawyer was working for two investors who had bet that the stock of a small drug company would fall. The investors thought that the science behind the company's Alzheimer's drug was fake. Would Schrag look at the pictures in the published papers? He said yes, and over the next few months he was paid about \$18,000 [@piller2022].
 
-- Patches of pixels repeated in places they should not be.
-- Bands that looked identical when they should be unique.
-- Edges too clean to come from a working gel.
-
-His targets were [Western blots]{.key-term}. A Western blot uses electricity to drag protein samples through a gel, separating them by size into stacked bands that are stained and photographed. Two blots from the same true experiment can never look pixel-identical. If they do, someone copied and pasted.
+The work was slow and simple. He zoomed in on each picture and looked for things that should not be there: a patch of gray that appeared twice, two marks with exactly the same shape, an edge that was too clean.
 
 ::: {.context-box}
-**Western blot.** A Western blot detects a specific protein in a tissue or fluid sample. The sample runs through a gel that separates proteins by size. The proteins are then moved to a membrane and tagged with antibodies that bind only to the target protein. The result is a photograph of dark bands at certain positions — a visual fingerprint. The exact pattern of background noise and band shape is random, so two real blots should never match.
+**What he was looking at.** A [Western blot]{.key-term} is a test that shows whether a certain protein is in a sample. The result is a picture of dark bands on a pale background. It is a little like a fingerprint. The smudges and shapes come out differently every time, so two real blots should never match exactly. If they do, somebody may have copied and pasted.
 :::
 
-While studying Cassava, Schrag noticed something far bigger. The same patterns of image trouble appeared in an older and much more famous paper: a 2006 article in *Nature*, first-authored by Sylvain Lesné. Lesné was then a postdoc at the University of Minnesota, working with the well-known Alzheimer's scientist Karen Ashe [@lesne2006]. The paper reported the isolation of a specific form of amyloid-beta. The authors called it Aβ*56 (pronounced "A-beta star fifty-six"). They claimed that injecting purified Aβ*56 into young rats made them fail memory tests they had passed before. In the language of biomedical research, this was a smoking gun. It was a direct claim that a particular amyloid species *causes* dementia, not merely tracks it.
+Then he followed the trail to other papers. One of them was much bigger than the job that he had been hired for.
+
+### The star protein
+
+In 2006, the journal *Nature* published a paper from the University of Minnesota. The first author was Sylvain Lesné, a young researcher in the lab of a respected Alzheimer's scientist, Karen Ashe. The team said that they had found a special form of a protein, which they named Aβ\*56 ("A-beta star fifty-six"). When they put it into healthy young rats, the rats began to forget [@lesne2006].
+
+It was an exciting claim. Here, it seemed, was something that did not just show up alongside memory loss. It *caused* it.
 
 ::: {.context-box}
-**The amyloid hypothesis.** Since the early 1990s, the leading theory of Alzheimer's has held that sticky protein deposits called amyloid-beta plaques in the brain are a main cause of memory loss. The hypothesis has shaped drug development for thirty years. Hundreds of clinical trials have tested antibodies and small molecules meant to prevent, dissolve, or clear amyloid. Most have failed. The few approved drugs — aducanumab (Aduhelm), lecanemab, donanemab — produce small, disputed benefits and can cause brain swelling or bleeding.
+**The amyloid hypothesis.** People with Alzheimer's have sticky clumps of a protein called amyloid in their brains. Since the 1990s, the leading idea has been that amyloid starts the disease, so clearing it away should help. Drug companies have spent billions of dollars on that idea. Most of the drugs have failed.
 :::
 
-The 2006 paper was cited more than 2,300 times. It launched a generation of follow-up studies. It helped Lesné win his own NIH-funded lab at Minnesota in 2009. And, according to Schrag, dozens of the Western blots in it and in Lesné's later papers showed signs of digital editing: bands repeated where they should be unique, backgrounds spliced together, edges that looked drawn rather than photographed [@piller2022].
+Other scientists cited the paper more than 2,300 times. Lesné got his own lab. But when Schrag zoomed in, he saw the same warning signs again, in this paper and in others by Lesné. He was careful about what he said. "I focus on what we can see in the published images," he told the journalist Charles Piller, "and describe them as red flags, not final conclusions."
 
-Schrag was careful. He refused to use the word "fraud" in his public critiques. He could not prove intent. He could not see the original, unedited image files. "I focus on what we can see in the published images, and describe them as red flags, not final conclusions," he told the journalist Charles Piller. "The data should speak for itself." But when *Science* sent his findings to top independent image analysts and senior Alzheimer's researchers, they agreed with him. The reviewers included:
+Piller took the images to other experts for the journal *Science*. They agreed with Schrag. One called some of the images "shockingly blatant." Another, Elisabeth Bik, may be the best-known image checker in the world. She said that the authors seemed to have pieced together parts of photos from different experiments. The story ran in July 2022, under the title "Blots on a Field?" [@piller2022].
 
-- **Elisabeth Bik**, a microbiologist and the world's best-known forensic image consultant.
-- **Donna Wilcock**, an Alzheimer's researcher at the University of Kentucky, who called some of the images "shockingly blatant."
-- **Thomas Südhof**, a Nobel laureate at Stanford.
+### What we know, and what we don't
 
-Bik concluded that the authors "appeared to have composed figures by piecing together parts of photos from different experiments… The obtained experimental results might not have been the desired results, and that data might have been changed to better fit a hypothesis" [@piller2022].
+In 2024, *Nature* retracted the paper. That means that the journal formally withdrew it. Karen Ashe agreed that images had been manipulated. She said that she took responsibility as the senior author, but that the main finding was still true. Lesné disagreed with the retraction [@lesne2024retraction]. He resigned in 2025, after the university reported problems with the data in four of his other papers.
 
-Piller's investigation appeared in *Science* in July 2022 under the title "Blots on a Field?". It named Schrag publicly for the first time. The fallout came in stages:
+Stop and notice what is missing from that story. The university closed its review of the 2006 paper without a finding of misconduct. No public report says *who* changed the images, or why. Lesné has not explained it in public. So keep two claims apart:
 
-1. *Nature* issued an expression of concern within days of the article.
-2. In 2023, the University of Minnesota said it had closed its review of the 2006 paper without a finding of research misconduct. It kept looking at his other papers.
-3. In June 2024, *Nature* retracted the 2006 paper. Every author agreed except Lesné. Karen Ashe, the senior author, accepted that images had been manipulated but said the paper's main findings still held.
-4. In early 2025, the university reported "data integrity concerns" in four of Lesné's other papers and recommended retraction where appropriate. Lesné resigned, effective March 1, 2025.
+- "This paper can't be trusted." The evidence for this is strong.
+- "This person committed fraud." This has not been shown.
 
-Notice what this record does and does not show. The images were manipulated, and the paper is gone. But no public finding says who altered the images or why. Lesné has not publicly explained them. Keep "the data cannot be trusted" separate from "this person committed fraud." The first is well supported. The second has not been established.
+It is still fair to ask what harm was done. That turns out to be harder than it looks.
 
-The deeper damage is harder to count. The U.S. National Institutes of Health spent roughly $1.6 billion on amyloid-related Alzheimer's research in fiscal year 2022 alone — about half the federal Alzheimer's budget. Südhof's verdict was blunt: "The immediate, obvious damage is wasted NIH funding and wasted thinking in the field because people are using these results as a starting point for their own experiments" [@piller2022].
+## Did It Matter?
 
-The Aβ*56 affair turned out not to be alone. Over the next three years, Piller and his collaborators documented apparent image manipulation in the work of several other senior figures:
+The first news stories made it sound as if one bad paper had sent a whole field the wrong way for sixteen years. Two leading Alzheimer's scientists wrote to *Science* to say no. The idea that amyloid causes Alzheimer's is older than this paper, they said, and it rests on other evidence. Some families carry a gene that raises amyloid, and they get the disease young. People with Down syndrome carry an extra copy of a key amyloid gene, and they often get it too. And none of the drugs being tested was aimed at Aβ\*56 [@selkoe2022].
 
-- **Eliezer Masliah**, hired in 2016 to lead the National Institute on Aging's expanded Alzheimer's program.
-- **Berislav Zlokovic**, a stroke researcher at USC whose work supported a federally funded trial that was later suspended.
-- **Marc Tessier-Lavigne**, the president of Stanford University, who resigned in 2023 after a student journalist found altered images in papers from his lab.
+::: {.argument}
+**The Separate-Evidence Reply**
 
-Across forty-six leading Alzheimer's researchers, imaging experts flagged nearly six hundred suspect papers. Those papers had collectively been cited some 80,000 times [@piller2025].
+1. A big scientific idea rests on many separate pieces of evidence.
+2. The amyloid idea has strong support that has nothing to do with this paper.
+3. Therefore, losing this paper does not sink the idea, or the drug trials that are based on it.
+:::
 
-The question the Aβ*56 affair raises is not only who altered the images. The public record may never settle that. The harder question is what it means for a field, and for the human volunteers downstream of it, when a basic result turns out to be one nobody can rely on.
+That is a serious point, and it means that we should not say more than we know. Patients in the big amyloid trials were not taking a drug that was built on Aβ\*56.
 
-## The Argument Aβ*56 Started
+But the editors at *Science* were not fully convinced. Scientists were still citing the paper about ninety times a year, they noted [@science2022note]. Someone reads each of those papers. Someone spends a year in a lab chasing a protein that may not be there. The Nobel Prize winner Thomas Südhof called it "wasted NIH funding and wasted thinking" [@piller2022].
 
-Long before Lesné, two quarrels were already running in Alzheimer's research: whether the amyloid hypothesis had become a paradigm too dominant to question, and whether fraud that fakes no patient data can still harm patients. The Lesné affair forced the two together. The argument it reignited is about what counts as harm, what counts as evidence, and what a research enterprise owes the people who enroll in its trials.
+There is a second worry. Science is supposed to fix its own mistakes. Other labs repeat the experiment, and if it doesn't work, the word gets out. This is called [replication]{.key-term}. Some labs did look for Aβ\*56 and could not find it. Yet the paper stayed in *Nature*, with its pictures, for eighteen years. The person who finally looked closely had started looking because investors paid him.
 
-### Schrag's argument: fraud in preclinical research is a research-ethics violation
+So the 2006 paper may not have hurt any patients directly. Could something like it?
 
-Schrag's public framing is careful, but it contains a sharper ethical claim than his prose makes obvious. He worried from the start that volunteers in Cassava's Simufilam trials "faced risks of side effects with no chance of benefit." That worry generalizes. If the preclinical foundation of a drug-development program is faked, he can be read as saying, the trials built on it cannot meet [clinical equipoise]{.key-term}. Equipoise is the rule that a community of skilled clinicians must be in honest, good-faith doubt about whether the experimental treatment beats the alternative. Equipoise is what makes it acceptable to expose trial subjects to risk. Without it, the trial is not research. It is human experimentation in the older, condemned sense. (Simufilam later failed both of its large Phase 3 trials, and Cassava ended its Alzheimer's program in 2025.)
+## When the Next Step Is a Person
 
-The argument below is our reconstruction of where Schrag's worry leads. He has not put it in these words.
+Consider a different scientist and a different disease. Berislav Zlokovic was a star brain researcher at the University of Southern California. His lab reported that a drug helped mice that had had strokes. The drug moved on to people. In an early trial, 66 stroke patients got the drug and 44 got a placebo, which is a treatment with no active drug in it. The National Institutes of Health (NIH) planned to spend \$30 million on a much larger trial.
+
+In late 2023, a group that included Schrag gave the NIH a long report. It pointed to pictures that seemed to have been altered in dozens of papers from the lab. It also pointed to the early trial. In the first week, six of the 66 patients on the drug had died. In the placebo group, one of 44 had died [@piller2023].
+
+Those numbers need care. The groups were small. After a month, the difference had mostly gone away. The drug's supporters said that it could have been chance, and that the larger trial would settle the question. The NIH paused that trial instead, and in 2024 the company called it off [@purtill2024]. Zlokovic went on leave. As of December 2026, we have not found any public ruling on whether there was misconduct.
+
+Now the question is about people. Nobody in the early trial could have known that there were doubts about the lab work. Were they wronged?
+
+::: {.context-box}
+**When is it fair to test a drug on someone?** Only when experts honestly don't know whether it will help. This is called [clinical equipoise]{.key-term} [@freedman1987]. If they already knew that it worked, it would be wrong to give half the patients a placebo. If they had no good reason to think that it might work, it would be wrong to give it to anybody.
+:::
+
+Schrag had raised a worry like this from the start. He worried that volunteers in the Alzheimer's drug trial that he was first hired to look into "faced risks of side effects with no chance of benefit" [@piller2022]. Here is one way to turn his worry into an argument. The wording is ours, not his.
 
 ::: {.argument}
 **Schrag's Argument**
 
-1. A clinical trial is ethically permissible only if there is genuine community equipoise about whether the experimental intervention will benefit participants.
-2. Equipoise requires that the preclinical evidence supporting the intervention be honestly produced.
-3. Some Alzheimer's drug trials rest, at least in part, on preclinical results that were not honestly produced.
-4. Therefore, those trials enroll participants under a false equipoise and violate the conditions for ethical research.
+1. It is fair to put volunteers at risk only if there is honest evidence that the drug might help.
+2. If the lab work was false, then part of that evidence was not honest.
+3. Therefore, if the lab work was false, the trial wronged its volunteers, even if every doctor who ran it was honest.
 :::
 
-Premise 3 is a factual claim, and it needs evidence program by program. The most disputed premise is the second one. Does equipoise depend on the honesty of the preclinical evidence in particular, or on the honesty of the broader scientific community at any given moment? If the field still has other good reasons to believe amyloid matters, perhaps a single bad study does not poison the well. That is where the main reply starts.
+The person who disagrees will go after premise 2. Lab work in mice is only one part of the case for a drug. If the other parts are good, the trial may still be fair. That is the same reply that the amyloid scientists gave, and sometimes it will be right.
 
-### The principal reply: science is robust to individual fraud
+But there is another way to see it, and it has nothing to do with whether the drug works. The volunteers said yes because they were told that good science stood behind the drug. If that wasn't true, then their yes was based on something false. Kant would say that they were *used*: treated as a tool for someone else's project, and not told enough to choose for themselves. Volunteers are easy to mislead even when everyone is honest, because many of them believe that a study was designed to help *them*. Researchers call this the [therapeutic misconception]{.key-term} [@appelbaum1982tm].
 
-A defender of the amyloid hypothesis can grant most of Schrag's facts and still resist his conclusion. The hypothesis does not stand or fall with Aβ*56. The link between amyloid and Alzheimer's was established long before 2006. Three independent lines of evidence pointed at it:
+The doctors who ran the trial could answer that they told the volunteers what they believed. Is that enough?
 
-- **Pathology.** Amyloid plaques were identified in Alois Alzheimer's original 1906 case.
-- **Genetics.** The amyloid-precursor-protein gene was tied to inherited Alzheimer's in 1991.
-- **Down syndrome.** People with an extra copy of that gene develop early Alzheimer's pathology with striking reliability.
+![The argument about the volunteers. It begins with "if," because no public finding says that the lab work was false.](../images/argmap_lesne.png){#fig-map .lightbox width="750px" fig-alt="Argument map. Main conclusion: if the lab work was false, the trial wronged its volunteers. There are two separate lines of support. First, two reasons work together: it is fair to put people at risk only with honest evidence that a drug might help; and if the lab work was false, that evidence was not honest. Defenders object to the second reason: one bad piece doesn't spoil all the evidence. Second, a separate reason: people can't really say yes to a risk if what they were told isn't true. The trial's doctors object: we told them what we honestly believed."}
 
-Aβ*56 was one proposed mechanism among many. Losing it does not collapse the hypothesis.
+*How to read the map: start at the top. **Green** arrows are reasons for the claim above them. **Red** arrows push back. The two green arrows are separate, so if one fails, the other might still hold. The boxes are short summaries, not quotations.*
 
-::: {.argument}
-**The "Robustness" Reply**
+## What If Nobody Cheats?
 
-1. The ethics of a clinical trial depends on the *overall* state of evidence supporting the intervention, not the integrity of any single paper.
-2. The amyloid hypothesis is supported by multiple independent lines of evidence (genetics, pathology, imaging) that do not depend on Lesné's work.
-3. Therefore, even if the 2006 findings cannot be trusted, current anti-amyloid trials need not violate equipoise.
-:::
-
-The reply's soft spot is empirical. How much of the field's confidence in amyloid actually traveled — by citation and by influence on grant decisions — through the Aβ*56 result and the broader network of suspect papers? If the answer is "most of it," the reply is weak. If "very little," it is strong. Piller's team estimates that roughly six hundred questionable Alzheimer's papers have been cited around 80,000 times [@piller2025]. That is not noise. It also does not, on its own, prove that the field has been bent.
-
-### The counter-reply: structural harm and the therapeutic misconception
-
-The counter-reply does not argue that the field has been bent. It argues that the *participants* have been wronged regardless. Trial volunteers — especially in early-stage Alzheimer's, where cognitive decline is the condition being treated — are vulnerable subjects. They suffer from what the bioethicist Paul Appelbaum named the [therapeutic misconception]{.key-term}. This is the tendency of seriously ill research participants to believe that what is being done to them is being chosen for their personal benefit, the way a doctor's prescription would be.
-
-::: {.context-box}
-**Therapeutic misconception.** The therapeutic misconception is the false but natural belief that a research protocol is a form of personalized care. Patients in trials commonly do three things at once:
-
-- They underestimate the chance of being randomized to placebo.
-- They overestimate the chance of personal benefit.
-- They fail to register that the trial's main purpose is general knowledge, not their own treatment.
-
-The misconception is strongest in conditions like Alzheimer's, where standard care offers little hope.
-:::
-
-The structural harm, in this telling, is not that the trials produced bad medical outcomes. Many anti-amyloid trials are honestly run by investigators who had no idea anything was wrong with the preclinical literature. The harm is that the *consent* the participants gave was undermined upstream. They were told, in effect, that skilled independent researchers had reason to believe the drug might help. That claim turned out, in part, to be false. The wrong is a wrong of disclosure and of respect for persons. It is not erased by the fact that the trialists were themselves deceived. Here is where Kant's idea of treating persons as ends, never merely as means, earns its keep. A research subject used to test a drug whose preclinical basis was dishonest has been used.
-
-### A reframing move: Stegenga and medical nihilism
-
-A different kind of critic accepts most of the exchange and then shifts the frame. The philosopher of medicine Jacob Stegenga argues, in his book *Medical Nihilism*, that we should "have low confidence in the effectiveness of medical interventions" in general [@stegenga2018]. The reason is not that researchers cheat. It is that even honest clinical evidence is shaped by structural problems:
-
-- Small effect sizes.
-- Selective publication of positive results.
-- *p*-hacking — running analyses until something looks significant.
-- Surrogate endpoints that may not track real benefit.
-- Conflicts of interest from industry funding.
-- Career pressure to find positive results.
-
-On Stegenga's view, the Lesné case is not an outlier in an otherwise healthy science. It is a dramatic version of the field's normal pathology.
+The philosopher Jacob Stegenga would say that we are worrying about the wrong thing. He argues that the bigger problem is honest research that promises too much. Good results get published, and bad ones stay in a drawer. Companies pay for studies of their own drugs. A small effect gets called a breakthrough [@stegenga2018].
 
 ::: {.argument}
 **The Medical Nihilism Argument**
 
-1. The honest evidence base for most medical interventions is distorted by small effect sizes, surrogate endpoints, selective publication, industry funding, and pressure to find positive results.
-2. Once those distortions are properly discounted, the residual evidence shows that most medical interventions deliver small benefits relative to their harms and costs.
-3. Therefore, we should have low confidence in the effectiveness of most medical interventions.
+1. Even honest medical research leans toward good news.
+2. Once you correct for that, most treatments help less than we think.
+3. Therefore, we should have less confidence in most treatments than we do.
 :::
 
-The disputed premise is the second. Skeptics of Stegenga grant that the distortions are real but deny that discounting for them leaves most interventions looking marginal.
-
-The two anti-amyloid drugs to reach the U.S. market are a test case. The first was Biogen's aducanumab, sold as Aduhelm. The FDA approved it in June 2021 over the near-unanimous objection of its own advisory committee. Three committee members resigned in protest. Key facts:
-
-- The approval used the [accelerated approval]{.key-term} pathway. This pathway lets a drug reach patients based on a [surrogate endpoint]{.key-term} — here, the clearance of amyloid plaques from PET scans — rather than direct evidence that patients live longer or think more clearly.
-- The two pivotal trials had been stopped early for futility.
-- A post hoc re-analysis of a subset of patients given the highest dose produced a slim positive signal. The FDA accepted it.
-- Biogen priced the drug at $56,000 per patient per year. The Medicare program raised Part B premiums for every beneficiary in the country to cover the projected cost.
-- By early 2024, Biogen had withdrawn Aduhelm from the market for commercial failure.
+Alzheimer's drugs are a good test. In 2021 the Food and Drug Administration (FDA) approved a drug called Aduhelm. Its own expert advisers had voted against it, and three of them quit. The drug did clear amyloid from the brain. Nobody had shown that patients thought or remembered better.
 
 ::: {.context-box}
-**Accelerated approval and surrogate endpoints.** Accelerated approval is an FDA pathway that lets a drug for a serious illness reach patients based on a *surrogate endpoint* — a measurable proxy (a blood test, a scan finding, a biomarker) "reasonably likely" to predict real clinical benefit. The maker must complete confirmatory trials after approval. The pathway speeds access in conditions like cancer and HIV. Its risk is that the surrogate sometimes fails to track what patients actually care about: surviving longer, thinking more clearly, walking without help.
+**Surrogate endpoints.** What patients care about is a [clinical endpoint]{.key-term}: remembering a grandchild's name, or living at home for longer. A [surrogate endpoint]{.key-term} is something that is easier to measure, such as the amyloid on a brain scan. Doctors hope that one stands in for the other. Sometimes it doesn't.
 :::
 
-Lecanemab (sold as Leqembi) and donanemab (Kisunla) are the successors. The FDA approved lecanemab in January 2023 and donanemab in July 2024. Their trials were not stopped early. Their data are real. The headline numbers:
+Aduhelm was taken off the market in 2024. Two newer drugs, Leqembi and Kisunla, did better. In honest trials, they slowed memory loss by about half a point on an 18-point scale over a year and a half. They also cause swelling or small bleeds in the brain, in about one in five patients on Leqembi and more than one in three on Kisunla. A few people have died. Leqembi's list price is about \$26,500 a year.
 
-- They slow cognitive decline by about half a point on the eighteen-point Clinical Dementia Rating Sum of Boxes scale over eighteen months. Many neurologists openly doubt whether that difference matters in daily life.
-- They cause [amyloid-related imaging abnormalities]{.key-term} (ARIA) — brain swelling or small bleeds visible on MRI — in roughly one in five patients on lecanemab and more than one in three on donanemab, with rare but documented deaths.
-- Annual list price runs to roughly $26,500 per patient. That figure does not include infusion, monitoring MRI, or clinic fees. Medicare Part B now covers the drug for patients meeting its criteria, leaving a 20% coinsurance of about $5,300 a year for anyone without supplemental coverage — a reminder that "covered" and "affordable" are different claims.
+Is half a point worth it? Some doctors say that a patient would never notice. Others say that a few more good months matter a great deal to a family. Nobody cheated here, and we still don't agree about what the evidence means. Critics of Stegenga say that he goes too far. Vaccines, antibiotics, and insulin work, and doing nothing can hurt people too.
 
-If Stegenga is right, the bioethical question is not only "how do we catch the next Lesné?" It is "what should we do when even our non-fraudulent medicine routinely overpromises?" The amyloid program looks, on this view, like a field that absorbed unreliable data so smoothly because the rest of its evidence base was, even at its best, weaker than its advocates claimed. Aduhelm did not require fraud. It required an honest field willing to count amyloid clearance as good enough.
+## So Who Checks?
 
-Stegenga's prescription is what he calls **gentle medicine**. The default should lean toward less intervention. Aggressive treatment should be reserved for cases where the evidence base clears a high bar:
+Go back to that phone call. Schrag's search began because investors wanted to make money when a company failed. Elisabeth Bik left a paid job so that she could check images. Some of the biggest problems of the past few years were caught by outsiders. One student reporter's stories led the president of Stanford University to resign.
 
-::: {.argument}
-**The Gentle Medicine Argument**
+It isn't only junior people who come under suspicion. In 2024, the NIH found that Eliezer Masliah had committed research misconduct. He had been in charge of the agency's own Alzheimer's research [@piller2025].
 
-1. When confidence in an intervention's benefit is low and its harms are non-trivial, prescribing it does more to violate non-maleficence than withholding it does to violate beneficence.
-2. For most medical interventions in their current evidence base, confidence in benefit is low and harms are non-trivial.
-3. Therefore, medicine should default to less intervention, reserving aggressive treatment for cases where the evidence is unusually strong.
-:::
+There are real reasons why nobody checks. Journals want exciting results. Universities want grants. A young scientist who spends a year repeating someone else's experiment may have nothing to show for it. And the job is getting harder, because AI tools can now make a fake blot that never existed, with no copied patches to find.
 
-A defender of standard practice will press on the second premise. "Most" is doing a great deal of work. And the alternative to prescribing a marginal drug is sometimes prescribing nothing — itself a choice with costs. Some patients would have benefited. Family caregivers carry a heavy burden the drug was meant, however slightly, to ease. The argument does not, on its own, tell a memory-clinic nurse what to say to a frightened sixty-eight-year-old. It does suggest the conversation should start somewhere other than the brochure.
+There are ideas on the table: make every lab post its original images, pay people to repeat important experiments, or check the lab work again before the first volunteer signs up. All of them cost time and money. Some would slow down drugs that people are waiting for.
 
-This is not a comforting frame. It implies that better misconduct policing — sharper image-forensics software, mandatory raw-data deposits, stronger journal retraction rules — addresses a real problem but not the deepest one. The deepest problem is the gap between what biomedical research can reliably deliver and what patients, regulators, and journalists are induced to expect from it.
-
-### The argument so far
-
-Here is the main exchange on one page. Start at the top. **Green** arrows are reasons for the claim above them. **Red** arrows push back on it. The boxes are short summaries, not quotations.
-
-![The argument that bad lab work made some drug trials unethical. It is about the trials. It does not say who altered the images.](../images/argmap_lesne.png){#fig-map .lightbox width="750px" fig-alt="Argument map. Main conclusion: some Alzheimer's drug trials were not ethical. Three reasons support it together: a trial is ethical only if experts honestly don't know whether the drug will help; that doubt has to rest on honest lab work; and some trials rested partly on lab work that can't be trusted. The field's defenders object to the second: what counts is all the evidence, not any one paper. Critics reply that the volunteers still agreed because of something that was partly false."}
-
-Stegenga is not on the map, because he asks a bigger question: how far should we trust medical evidence even when nobody cheats? The box about which trials rested on bad work has no red arrow, but it still needs proof, one drug at a time.
-
-### The move that hasn't ended
-
-The institutional fallout has been steady:
-
-1. **June 2024.** *Nature* retracted the Aβ*56 paper. All of its authors but Lesné agreed.
-2. **September 2024.** The NIH found that Eliezer Masliah — until that month the leader of the agency's Alzheimer's program — had committed research misconduct. He was removed from his post [@piller2025].
-3. **March 2025.** Lesné left the University of Minnesota, which had reported data integrity concerns in four of his other papers.
-
-None of these moves answers the live question.
-
-The live question is what biomedical research should do now that the tools of image faking and the tools of image forensics are both becoming much more powerful. Generative AI can produce Western blots that look real to the eye. Forensic AI can scan an entire journal's back catalog for duplications in minutes — Elisabeth Bik did her early work by hand. The arms race is real. It is being run on top of an incentive structure — publish-or-perish, novelty-or-irrelevance, single-laboratory secrecy — that the field has not seriously revised since the 1970s.
-
-The parallel to Tuskegee is instructive but limited. Tuskegee produced direct, identifiable victims and a clear set of failures: no consent, no treatment, no public oversight. The Aβ*56 affair produces diffuse, statistical victims:
-
-- Alzheimer's patients who enrolled in trials that should have been redesigned.
-- Families who paid out of pocket for drugs that should have been studied differently.
-- A generation of postdocs whose careers were built on a hypothesis that was overinvested in.
-
-There is no single wronged person to apologize to. There is, instead, a field-level question about what the public is owed when it funds science. Not perfect results, but a system honest enough that its mistakes are recoverable. The question is whether we now have one.
+Imagine that you are the volunteer. Someone hands you a form that says that the science behind this drug is promising. Who would you want to have checked?
 
 ## Discussion Questions
 

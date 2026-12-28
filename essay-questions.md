@@ -83,12 +83,11 @@ Tuskegee ran for forty years. Doctors and nurses watched it happen. Some of them
 - **¶2 — The case.** The conflict is between two explanations of the failure: missing *rules* versus
   missing *courage*. Include **one specific detail** — how long it ran, what subjects were told, or
   what happened when penicillin became available.
-- **¶3 — The class material.** Use **The Regulatory-Gap Argument** and **The Conscience Argument**.
-  One says the system lacked safeguards; the other says people who knew better did not refuse. Which
-  better explains forty years?
+- **¶3 — The class material.** One answer says that the system lacked safeguards. Another says that people who knew
+  better did not refuse. Which better explains forty years?
   - 🔍 **Explain like I'm 12:** *informed consent*, *IRB (institutional review board)*.
-- **¶4 — The other side.** The strongest objection is **The Institutional-Design Reply** — that
-  relying on individual conscience is exactly what failed, and rules are what fixed it.
+- **¶4 — The other side.** The strongest objection to trusting conscience is that people who spoke
+  up were ignored or punished. Counting on brave individuals is exactly what failed.
 - **¶5 — You.** Think of a time you saw something wrong where you worked, studied, or volunteered.
   Did you say something? What made that easy or hard — the rules, the people, or what it would have
   cost you? Connect it to whether rules or conscience is the better safeguard.
@@ -112,12 +111,11 @@ funding followed the amyloid hypothesis.
 - **¶2 — The case.** The conflict is between image manipulation as one person's wrong and as a symptom of
   how the field was already working. Include **one specific detail** — the manipulated images, the
   citation count, or the cost of the drugs that followed.
-- **¶3 — The class material.** Use **Schrag's Argument** and **The "Robustness" Reply** — the claim
-  that the field's conclusions never really rested on the manipulated images. Name the premise they
-  disagree about.
+- **¶3 — The class material.** One side says that volunteers are wronged if the lab work behind a trial was
+  false. The other says that a big idea like amyloid rests on many separate pieces of evidence, not on
+  one paper. What exactly do they disagree about?
   - 🔍 **Explain like I'm 12:** *replication*, *peer review*, *the amyloid hypothesis*.
-- **¶4 — The other side.** Bring in **The Medical Nihilism Argument** or **The Gentle Medicine
-  Argument**. If a field absorbed bad data that smoothly, what does that say about the rest of its
+- **¶4 — The other side.** Bring in Stegenga's worry that even honest research promises too much. If a field absorbed bad data that smoothly, what does that say about the rest of its
   evidence — and is that a reason to trust medicine less, or to expect less of it?
 - **¶5 — You.** Think of a time you trusted an expert, a doctor, or an official source and later had
   reason to doubt it. What would it have taken to restore your trust? Tie that to what you said in ¶1
