@@ -6,51 +6,49 @@ date: last-modified
 ---
 
 ::: {.case-at-a-glance}
-- **Who:** Ziad Obermeyer, an emergency physician turned researcher, and his colleagues — plus the roughly 200 million Americans scored each year by tools like the one they audited.
-- **What:** A widely used health algorithm ranked patients for extra care using predicted *cost* as its measure of *need*. At the same risk score, Black patients were far sicker than white patients. The tool routed help away from the people who needed it most.
-- **Where / When:** A large U.S. academic hospital; published in *Science*, October 2019; the repair and the argument continue today.
-- **Why it matters:** The case is the clearest example on record of [algorithmic bias]{.key-term} — a system that harms one group without anyone intending it to. It shows how a [proxy variable]{.key-term} (a stand-in measure for the thing you really want) can carry decades of inequality into a brand-new machine. And it forces a hard question: can a tool be *accurate* and *unjust* at the same time?
+- **Who:** Ziad Obermeyer, an emergency doctor who became a researcher, and his team. Also about 200 million Americans, who are scored each year by tools like the one they tested.
+- **What:** A computer program picked patients for extra help. It used *cost* to guess who was *sick*. Black patients had to be much sicker than white patients to get the same score.
+- **Where / When:** A large American hospital. The study came out in the journal *Science* in October 2019.
+- **Why it matters:** This is one of the clearest examples of [algorithmic bias]{.key-term}: a system that harms one group even though nobody meant it to. It comes from a [proxy variable]{.key-term}, a stand-in for the thing that you really want to know. Can a tool be *accurate* and *unfair* at the same time?
 - **Pair with:** AI in Medicine
 :::
 
 ## The Case
 
-Start with a number in a chart. At hospitals and insurers across the United States, every patient in certain health plans gets a [risk score]{.key-term} — a number from 1 to 100, recalculated as claims roll in. The score predicts how much trouble a patient's health will bring next year. Patients above the 97th percentile are flagged for automatic enrollment in a care-management program. Patients above the 55th get a closer look.
-
-Nobody in the building picks the number. Nobody in the building can quite say how it is picked. The score arrives with the software.
+Many American hospitals give their patients a number. It comes from a computer program, and it is called a [risk score]{.key-term}. Most patients never hear about it. At the hospital in this story, if your score was in the top three percent, you were signed up for extra help.
 
 ::: {.context-box}
-**What care management is.** Some patients are far sicker than others, and a small share of patients account for most health spending. *Care-management programs* give those patients extra support: a nurse who calls to check in, help juggling many prescriptions, fast access when something goes wrong. The programs work — they keep fragile patients out of the emergency room. But the slots are scarce and expensive. So the whole system turns on one question: *which patients should get them?*
+**What the extra help is.** Some patients are much sicker than others. *Care-management programs* give them a nurse who calls to check in, help with their medicines, and quick appointments when something goes wrong. The programs can keep people out of the emergency room. But there aren't enough spots for everybody, so somebody, or something, has to choose.
 :::
 
-That question — who gets the extra help — is what the algorithm was built to answer. Tools of this kind are applied to roughly 200 million Americans every year [@obermeyer2019]. The one in this story was among the most widely used in the country.
+Ziad Obermeyer had worked for years as an emergency doctor. He had seen how often medical judgments turn out to be wrong, and he wanted to know how good the computer's judgments were. He worked with Sendhil Mullainathan, an economist who studied human bias, and with two other doctors, Brian Powers and Christine Vogeli.
 
-The people who finally checked the number came at it from two directions. Ziad Obermeyer was an emergency physician before he was a researcher. Years of ER shifts had left him with a working obsession: medicine's judgments — human or machine — are tested against messy reality, and they fail more often than anyone records. By the late 2010s he was a professor at Berkeley, studying what algorithms in medicine actually do. Sendhil Mullainathan, his longtime collaborator, was an economist — a MacArthur "genius" award winner who had spent a career studying human bias, and who saw algorithms as a new kind of evidence about it. With them were the physicians Brian Powers and Christine Vogeli.
+They got something that outsiders almost never get. They could see the scores, *and* they could see the patients' medical records. So they could ask a simple question. Take a Black patient and a white patient with the same score. The computer says that they need the same amount of help. Are they equally sick?
 
-What the team got, at one large academic hospital, was a dataset that almost never exists. Companies guard their algorithms' scores as trade secrets. Hospitals hold the medical records. The two are almost never in the same room — which is why claims about algorithmic bias usually end in a shrug, with no way to check. Here, for once, both halves sat side by side: the machine's ranking, *and* the truth it was supposed to track.
+They were not. At the same score, Black patients had about **26 percent more** chronic illnesses. Their blood pressure was higher. Their diabetes was worse. Their kidneys were in worse shape [@obermeyer2019].
 
-So they asked a simple question. Take a Black patient and a white patient with the *same* risk score. The algorithm says they have the same level of need. Are they, in fact, equally sick?
+Then the team asked what would happen if you picked patients by how sick they really were. The share of Black patients getting extra help would go from **17.7 percent to 46.5 percent**.
 
-They were not. At the same score, Black patients were carrying about **26 percent more chronic conditions** than white patients [@obermeyer2019]. And the gap was not just a count of diagnoses. It showed up in the lab values themselves: at the same score, Black patients had higher blood sugar, higher blood pressure, worse kidney function, more severe anemia. These were not borderline cases sorted slightly differently. These were sicker bodies, scored as if they were healthier ones. The algorithm was telling care managers the two groups were equally needy. The blood work said otherwise.
+### How a computer does that
 
-The team then ran the repair as a thought experiment. Keep the program the same size. Rank patients by *actual sickness* instead of by the algorithm's score. The share of Black patients selected for extra help would jump from **17.7 percent to 46.5 percent**. Nearly two-thirds of the Black patients who should have been getting help were not getting it.
+The first guess that most people make is wrong. The program did not use race. The designers had left it out on purpose, because they wanted to be fair.
 
-How does a machine do that? Not the way most people first guess. The developers had not fed the algorithm race at all. They had excluded it on purpose, in the belief that leaving race out made the tool fair. The problem was hiding somewhere else — in a single design choice that had seemed purely technical.
-
-The algorithm needed a target: a number, in the data, meaning "how much will this patient's health need next year?" No such number exists in any database. *Sickness* is not a field you can sort by. So the designers chose something close by that *is* in the data, down to the penny: **next year's health-care costs**. Predict the spending, the logic ran, and you have found the need.
+The problem was something else. They wanted the computer to find people who would need a lot of care next year. But there is no box in a medical record that says "need." So they picked something that was easy to count, down to the penny: how much money would be spent on each patient next year. Sick people cost more. It seemed reasonable.
 
 ::: {.context-box}
-**What a proxy variable is.** A *proxy variable* is a stand-in: something you can measure, used in place of something you actually care about but cannot measure directly. Proxies are everywhere and often harmless — a thermometer reading is a proxy for how feverish you feel. The danger comes when the proxy and the real target drift apart for *some* people more than others. Then a system built on the proxy will be quietly wrong in a patterned way.
+**A stand-in.** A *proxy variable* is something you can measure that stands in for something you can't. Your grade in a class is a proxy for how much you learned. Proxies are everywhere, and many are fine. The trouble starts when a proxy works well for some people and badly for others.
 :::
 
-Cost is a proxy for sickness — and it is a warped one. On average, sicker patients do cost more. But cost does not measure sickness alone. It measures sickness *times* everything that stands between a patient and care. Less money is spent on Black patients who are exactly as sick as white patients — the study measured the gap directly. The reasons are layered. Some are practical: distance from clinics, jobs without sick leave, thinner insurance. Some live inside the exam room, where research has long shown that Black patients' pain and symptoms are taken less seriously, and fewer tests and referrals follow. And some of it is earned distrust. A community that remembers Tuskegee comes to the doctor later, and less often.
+Cost is a bad stand-in for some people. Less money is spent on Black patients than on white patients *who are just as sick*. There are many reasons. The clinic may be far away. The job may not give time off. Some doctors take Black patients' pain less seriously and order fewer tests. And some patients stay away, because they have good reasons not to trust the system.
 
-Every one of those forces leaves the same fingerprint in the data: **lower spending**. The algorithm read that fingerprint exactly as designed. Less money spent meant a lower predicted cost. A lower predicted cost meant a lower score. A lower score meant no care manager, no extra support — and another year in which less was spent. The bias did not just persist. It looped.
+The computer saw none of that. It saw low spending, and it said "not very sick."
 
 ```{dot}
-//| fig-cap: "The proxy feedback loop. Each step follows from the last — and the loop closes on itself. No step requires anyone to intend harm."
+//| fig-width: 4
+//| fig-height: 4.6
+//| fig-cap: "How the bias feeds itself. Nobody in this loop has to mean any harm."
 digraph loop {
-  rankdir=LR;
+  rankdir=TB; nodesep=0.3; ranksep=0.3;
   node [shape=box, style="rounded,filled", fillcolor="#eef3fa", fontname="Helvetica", fontsize=12];
   a [label="Barriers and distrust\nlimit access to care"];
   b [label="Less is spent on\nequally sick Black patients"];
@@ -62,75 +60,37 @@ digraph loop {
 }
 ```
 
-The study appeared in *Science* on October 25, 2019 [@obermeyer2019]. The response was unusually fast for a research paper. Within days, New York's financial-services and health regulators sent a joint letter to the algorithm's corporate parent, demanding proof that the tool did not discriminate — "These discriminatory results, whether intentional or not, are unacceptable and are unlawful in New York," it warned. Newspapers around the world covered the finding.
+The study made news around the world. New York State wrote to the company behind the tool and demanded proof that it did not discriminate. The study didn't name the tool, but reporters soon did. It was sold by Optum, which is part of UnitedHealth Group. The company disagreed with some of the coverage.
 
-::: {.context-box}
-**A note on the name.** The *Science* paper never names the product — that was part of the deal that got the researchers access. Reporters quickly identified it as Impact Pro, sold by Optum, a subsidiary of UnitedHealth Group. The company disputed parts of the coverage but engaged with the researchers on a fix. Because the underlying design choice — cost as the label — was industry-standard, the authors stressed that the problem was bigger than any one product.
-:::
+Then something unusual happened. The researchers worked with the company to fix it. They had the program predict a mix of health and cost, instead of cost alone. That one change removed about **84 percent** of the bias.
 
-Then came the part that makes this case unusual among scandals: a third act. The researchers did not stop at exposure. Working with the manufacturer, they rebuilt the target — predicting a measure closer to actual health instead of cost alone. That one change removed about **84 percent** of the measured bias [@obermeyer2019]. The fix was that close at hand, once someone could see the problem.
+So it's a story with a happy ending. Or is it?
 
-And that is what makes the case hard, not easy. The algorithm had done exactly what it was built to do, and done it well. The result was unjust anyway. So where, exactly, did the wrong live — in the math, in the label, or in the world the data described? The argument over that question outlived the algorithm, and it is not finished.
+## Was the Tool Unfair?
 
-## The Argument the Audit Started
-
-Algorithmic fairness already had a central puzzle before Optum: a model can use no forbidden variable — not race, nor anything close to it — and still reproduce the bias of the world it learned from. The Optum audit turned that abstraction into a measured number, for a class of tools applied to roughly 200 million patients a year. What the people who studied it then disagreed about was *where the wrong actually lived*: in the data, the proxy, the way the score was used, or the assumption that a clean fix was available at all.
-
-### "Accurate and colorblind": the designers' defense
-
-Begin with the position the developers — and much of the industry — actually held. It deserves its strongest form, because most of us walk in believing some version of it. The algorithm used no race data. And at its assigned task, it was *accurate*: it predicted future costs about equally well for Black and white patients alike. By the standard tests the field used, the tool passed.
+The company could make a good case for itself. The program never saw race. And it did its job well. It predicted costs about as well for Black patients as for white ones.
 
 ::: {.argument}
-**The Colorblind Accuracy Argument**
+**The Accuracy Argument**
 
-1. A prediction tool is fair if it ignores race and predicts its target equally well for every group.
-2. This algorithm excluded race and predicted costs equally well for Black and white patients.
-3. Therefore, the algorithm was fair.
+1. A tool is fair if it ignores race and predicts its target equally well for everyone.
+2. This tool did both.
+3. Therefore, it was fair.
 :::
 
-Premise 2 is true — the study itself confirmed it. The whole dispute lives in premise 1, and specifically in two words: *its target*. The premise assumes that hitting the target is what fairness means. It never asks whether the target was the right one. That is exactly where the study's authors aimed their reply.
-
-### "The label is where the values hide": the auditors' reply
-
-Obermeyer's team answered that fairness is not a property of the math. It is a property of the match between the math and the *job*. The job was to route scarce help to the sickest patients. The tool was never asked to do that job. It was asked to predict spending — and spending, in America, tracks race for reasons that have nothing to do with health.
+Obermeyer's team agreed with premise 2. They had checked it themselves. Their problem was with premise 1. A tool can hit its target perfectly and still be aimed at the wrong thing.
 
 ::: {.argument}
-**The Warped Proxy Argument**
+**The Wrong-Target Reply**
 
-1. A tool that allocates care is fair only if it serves the allocation's real goal: helping the sickest.
-2. The tool predicted cost, and cost understates sickness for Black patients, because less is spent on them at every level of illness.
-3. A tool that accurately predicts a warped proxy reproduces the warp in every decision built on it.
-4. Therefore, the algorithm was unfair — *because* it was accurate, not in spite of it.
+1. The point of the program was to help the sickest people.
+2. The tool was aimed at cost, and cost makes Black patients look healthier than they are.
+3. Therefore, the tool was unfair, even though it was accurate.
 :::
 
-On this view, choosing the label was never a technical decision. It was an ethical decision wearing technical clothes, made in a room where no one thought ethics was on the agenda. The most chilling detail is how the bias survived inspection: every internal quality check compared predictions to *cost*. The yardstick and the flaw were the same object. You cannot audit your way out of a proxy problem with the proxy.
+Look at how the mistake stayed hidden. When people tested the tool, they checked whether it was good at predicting cost. It was! They were using the same bad ruler to check the work that they had used to do it.
 
-But the reply has a soft spot, and the defenders of algorithms pressed on it at once. The warp in the proxy came from the world, not from the code. If the data record an unequal system, is the *algorithm* really the thing to blame — or is it just the messenger that finally got caught carrying the message?
-
-### "Biased algorithms are easier to fix than biased people": the optimists' counter
-
-The most forceful version of that counter came from inside the study itself. Two months after the paper, Sendhil Mullainathan — one of its authors — published an essay whose title carried the whole argument: "Biased Algorithms Are Easier to Fix Than Biased People" [@mullainathan2019]. Yes, the algorithm absorbed the world's bias. But notice what happened next. The bias was *found*, because an algorithm's behavior can be tested on thousands of cases. It was *measured*, down to the percentage point. And it was mostly *repaired*, by changing one label — within months.
-
-::: {.argument}
-**The Fixable Machine Argument**
-
-1. Bias in human judgment is diffuse, deniable, and very hard to change.
-2. Bias in an algorithm lives in specific, inspectable choices — above all, the label.
-3. This algorithm's bias was found, measured, and 84 percent repaired by changing the label.
-4. Therefore, audited and regulated algorithms can *reduce* injustice, compared with the human status quo.
-:::
-
-Consider the human baseline honestly. Decades of studies show clinicians undertreating Black patients' pain. No one has ever cut that bias by 84 percent with any intervention, let alone in one quarter. The machine, on this view, did medicine a favor: it gathered a thousand scattered human biases into one place where they could finally be seen and operated on.
-
-The soft spot here is the word *audited*. The fix happened because outside researchers got something the industry almost never grants: access to the scores and the truth, side by side. Premise 3 quietly assumes someone gets to look. That assumption is where the next speaker took the argument.
-
-### "The bug-fix is not the lesson": Benjamin's reframing
-
-Ruha Benjamin, a Princeton sociologist, wrote the commentary that ran beside the study in the same issue of *Science* [@benjamin2019]. She did not dispute the finding or oppose the fix. She challenged the frame around them. Treating the case as a bug that engineers patched, she argued, hides the questions that produced the bug in the first place. Who decided that *cost* was the objective? Who was in the room? Who was not? Colorblind design was not a neutral default that happened to fail — it was a choice to *not look*, and the harm it concealed fell exactly where American health care's harms have always fallen.
-
-Benjamin's reframe moves the problem from engineering to governance. The lesson of the case is not "pick better labels." It is that label-picking is an exercise of power, and power needs structure: mandatory audits, impact assessments before deployment, regulators with authority, and seats at the design table for the communities the tool will score. On her view, Mullainathan's optimism is true but conditional — machines are easier to fix *if* anyone with power is obliged to look for the flaw. The Optum case had volunteer auditors and a cooperative company. Justice should not have to depend on that kind of luck.
-
-So the exchange narrowed to a real question: is the fixable machine the *normal* case, or was it a lucky one? The years since 2019 have been running that experiment.
+Ruha Benjamin, who studies race and technology at Princeton, went further. Leaving out race sounds fair. But it was also a decision *not to look* [@benjamin2019]. Nobody asked, "Will this work for Black patients?" She wanted to know who was in the room when cost was chosen, and who wasn't.
 
 ### The argument so far
 
@@ -138,30 +98,31 @@ Here is the argument about fairness on one page. Start at the top. **Green** arr
 
 ![The argument that the algorithm was fair. The two sides agree on what the tool did. The fight is over what "fair" means.](../images/argmap_optum.png){#fig-map .lightbox width="630px" fig-alt="Argument map. Main conclusion: the algorithm was fair. Two reasons support it together: a tool is fair if it ignores race and predicts its target equally well for everyone; and this tool did both. The auditors object to the first: it had the wrong target, because it predicted cost, and less is spent on Black patients who are just as sick. Defenders reply that the unfairness came from the world, and the tool only passed it along. Benjamin also objects to the first: ignoring race was a choice not to look."}
 
-Mullainathan's point is not on the map, because he agrees that the tool was unfair. His question comes next: is a machine's bias easier to fix than a person's?
+## Would a Person Have Done Better?
 
-### The move that hasn't ended: what the years since have shown
-
-The case did not close. It split into three live threads, and they pull in different directions.
-
-**The lesson spread — into medicine's oldest tools.** The audit taught a generation to ask what a number actually measures, and the question escaped AI entirely. In 2020, physicians writing in the *New England Journal of Medicine* catalogued the "race corrections" built into everyday clinical formulas — kidney function, lung capacity, birth risk — adjustments that quietly moved Black patients away from treatment [@vyas2020]. The kidney equation was rebuilt without race in 2021. Federal rules followed: in 2024, health regulators made hospitals responsible for discrimination risk in the decision-support tools they use, effective mid-2025. Score one for the optimists: visibility produced repair, at scale, beyond anything the authors predicted.
-
-**But the technology changed underneath the debate.** The audit method that caught Optum needs two things: one label to inspect, and ground truth to compare it against. The generative AI now entering medicine has neither. When Stanford researchers tested large language models in 2023, the chatbots repeated debunked race-based medicine — false claims about Black patients' kidneys, skin, and pain thresholds — woven into fluent clinical answers [@omiye2023]. There is no label to relabel. The bias is not *in* a column of the spreadsheet; it is dissolved into the model's whole way of talking.
+Two months after the study, Mullainathan wrote an essay with a surprising title: "Biased Algorithms Are Easier to Fix Than Biased People" [@mullainathan2019].
 
 ::: {.argument}
-**The Vanishing Label Argument**
+**The Fixable Machine Argument**
 
-1. The Optum bias was findable and fixable because one label could be checked against the truth and replaced.
-2. Generative models have no single label, and often no ground truth to check their answers against.
-3. An injustice that cannot be *located* cannot be repaired by relabeling.
-4. Therefore, the "easier to fix" defense weakens just as medicine adopts the technology it fits least.
+1. Bias in people is hard to find, hard to prove, and hard to change.
+2. Bias in a computer program can be found, measured, and fixed, as it was here.
+3. Therefore, computers that are carefully checked can make medicine fairer than it is now.
 :::
 
-**And the politics moved — backwards.** The governance Benjamin called for advanced, then collapsed. Colorado passed the country's most ambitious algorithmic-discrimination law in 2024, covering health care by name. It never took effect. Lawmakers delayed it from February to June 2026, and then, in **May 2026**, repealed and replaced it outright (SB 26-189) [@skadden2026_colorado_ai]. The replacement drops the three provisions that gave the original its teeth: risk-management programs, impact assessments, and — most pointedly for this case — **the duty to use reasonable care to prevent algorithmic discrimination**. What remains is a transparency law: tell people an automated system was used, disclose adverse outcomes within thirty days, correct bad data, offer human review. Compliance begins January 1, 2027.
+He has a point. Doctors have undertreated Black patients' pain for generations. You can't open up a doctor and change one line.
 
-Read that against the Optum facts. A pure disclosure regime would have required UnitedHealth to say *an algorithm helped decide this*. It would not have required anyone to notice that the algorithm's target variable was cost rather than illness — the very thing Obermeyer's team had to obtain proprietary data to discover. Meanwhile federal oversight of clinical AI loosened through 2025–26 in the name of innovation, and the original sore spot remains untouched: no law yet guarantees the next Obermeyer the data access that made the first audit possible. The fix was real. The system that produced the flaw — and the luck the fix required — look much the same.
+But look at the words "carefully checked." Who does the checking? This time, a few researchers were curious, and they got data that companies almost never share. Benjamin's answer to the happy ending is that we were lucky. If fairness depends on luck, we need rules: somebody has to be *required* to look.
 
-So the question the case leaves open has widened rather than settled. The Optum story had an address for its injustice: one label, one fix, 84 percent. If the same injustice now lives everywhere and nowhere in a model no one can relabel — was the 2019 case the *model* for governing medical AI, or merely the last one easy enough to solve?
+What has happened since then gives something to both sides.
+
+**Good news for the optimists.** The study made people ask what other numbers were hiding. In 2020, doctors listed common medical formulas that changed a patient's result because of race [@vyas2020]. One of them made Black patients' kidneys look healthier than they were. By 2021, experts had replaced it.
+
+**Bad news about newer AI.** The Optum tool had one target, so there was one thing to fix. A chatbot has no single target. When researchers asked several chatbots medical questions in 2023, some repeated old, false ideas about Black patients' bodies [@omiye2023]. Which line do you change to fix that?
+
+**The rules are still up for grabs.** In 2024, Colorado passed a law that would have made companies try to prevent this kind of bias. It never took effect. In 2026, lawmakers replaced it with a weaker one [@skadden2026_colorado_ai]. Starting in 2027, companies in Colorado will have to tell you that a computer helped to decide, and you can ask for a person to review it. They won't have the same duty to look for bias in the first place.
+
+Think about what that would have meant here. You get a letter that says, "A computer helped to make this decision." You ask for a review. Would you, or the person reviewing it, ever have guessed that the trouble was the word "cost"?
 
 ## Discussion Questions
 
@@ -177,7 +138,7 @@ So the question the case leaves open has widened rather than settled. The Optum 
 
 ## Further Reading
 
-- Benjamin, Ruha. *Race After Technology: Abolitionist Tools for the New Jim Code.* Polity, 2019. (The book-length version of the reframing move.)
+- Benjamin, Ruha. *Race After Technology: Abolitionist Tools for the New Jim Code.* Polity, 2019. (Her book on race and technology.)
 - Mullainathan, Sendhil. "Biased Algorithms Are Easier to Fix Than Biased People." *The New York Times*, December 6, 2019.
 - Obermeyer, Ziad, et al. *Algorithmic Bias Playbook.* Chicago Booth Center for Applied Artificial Intelligence, 2021. (The audit, turned into a how-to guide for health systems.)
 
