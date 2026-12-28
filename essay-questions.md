@@ -56,13 +56,12 @@ rest of his life that his refusal should have been honored.
 - **¶2 — The case.** The conflict is between his right to refuse treatment on his own body and the
   team's duty to save a patient they could save. Include **one specific detail** — how long he
   refused, what the treatments involved, or something he said.
-- **¶3 — The class material.** Use **The Autonomy Argument** and **The Retrospective-Endorsement
-  Objection**. The objection is about whether a *right* depends on how things *turn out*. Say whether
-  you think it does, and why.
+- **¶3 — The class material.** A competent adult has a right to refuse treatment. Does that *right*
+  depend on how things *turn out*? If he had stayed miserable, would that have proved him right? Say
+  what you think, and why.
   - 🔍 **Explain like I'm 12:** *autonomy*, *competent / capacity*.
-- **¶4 — The other side.** The strongest objection is **The Beneficence / Temporary-Incapacity
-  Reply** — that pain that severe undermines a person's capacity to refuse. Make it sound reasonable
-  before you answer it.
+- **¶4 — The other side.** The strongest objection is that pain that severe can take away a person's
+  capacity to decide. Make it sound reasonable before you answer it.
 - **¶5 — You.** Think of a time you, or someone close to you, made a decision about their own body or
   health that other people thought was wrong. Did being right or wrong *later* change who should have
   made the call at the time? (Or use option 5 and put yourself in his room.)
@@ -169,9 +168,9 @@ objection. The state Attorney General said the law did not require it. The hospi
 - **¶2 — The case.** The conflict is between a family's authority over a dead relative's body and an
   institution's reading of a fetal-personhood law. Include **one specific detail** — the four months,
   what her mother said, or the Attorney General's statement.
-- **¶3 — The class material.** Use **The "Not an Abortion" Argument** and **The Experimentation
-  Argument (Caplan)**. Caplan's claim is that this fit *none* of medicine's existing categories —
-  not treatment, not organ donation, not research. Is he right?
+- **¶3 — The class material.** The Attorney General said that turning off the machines would not have
+  been an abortion. The bioethicist Arthur Caplan said that keeping them on was an experiment that
+  nobody had agreed to. Is either of them right? Say why.
   - 🔍 **Explain like I'm 12:** *brain death*, *fetal personhood*.
 - **¶4 — The other side.** Answer the strongest objection to your ¶1. If you said the hospital acted
   wrongly, the objection is that a fetus with a real chance of life was at stake and caution was
@@ -197,12 +196,13 @@ for three years.
 - **¶2 — The case.** The conflict is between a scientist's judgment that a benefit justified an
   experiment and the fact that the subjects could never agree to it. Include **one specific detail** —
   what the parents were told, the secrecy, or what happened to the third child.
-- **¶3 — The class material.** Use **He Jiankui's Defense** and **The Risk-Benefit Reply**. Be fair to
-  the defense — he did believe he was preventing a real disease.
+- **¶3 — The class material.** He Jiankui said that he was protecting children from a serious disease,
+  with their parents' permission. His critics said that there was already a safe way to do that. Be
+  fair to his side, and then say who has the better case.
   - 🔍 **Explain like I'm 12:** *CRISPR*, *germline vs. somatic editing*.
-- **¶4 — The other side.** Bring in **The Future Person's Consent Reply**. Nobody can consent for a
-  person who does not yet exist. Does that make germline editing uniquely wrong — or is it true of
-  every reproductive decision any parent has ever made?
+- **¶4 — The other side.** Nobody can consent for a person who does not yet exist. Does that make
+  editing embryos uniquely wrong — or is it true of every decision any parent has ever made about
+  having a child?
 - **¶5 — You.** Think of a significant decision someone made *for* you before you were old enough to
   object — medical, religious, educational, where you lived. How do you feel about it now, and does
   that change what you said in ¶1 about consent?
@@ -226,13 +226,15 @@ keep her alive — for 601 days.
 - **¶2 — The case.** The conflict is between a patient the courts repeatedly found competent and a
   father who believed her illness was making the decision for her. Include **one specific detail** —
   the 601 days, the courts that ruled, or something she said in her final interview.
-- **¶3 — The class material.** Use **The Autonomy Argument** and **The Capacity Challenge**. Explain
-  what *capacity* means in this course — and why it is the hinge the whole dispute turns on.
+- **¶3 — The class material.** One side says that a competent adult decides about her own life. The
+  other asks whether her wish to die was really her own, or a symptom of her illness. Explain what
+  *capacity* means in this course — and why so much depends on it.
   - 🔍 **Explain like I'm 12:** *capacity*, *euthanasia vs. assisted death*, *borderline personality
     disorder*.
-- **¶4 — The other side.** Bring in whichever cuts against your ¶1 — **The Vulnerability / Disability
-  Argument** or **The Anti–Double-Standard Reply**. Remember her father was not a stranger, and he
-  could have been right.
+- **¶4 — The other side.** Bring in whichever cuts against your ¶1. One worry is that she chose death
+  because she never got the help that could have made life bearable. The other is that we would honor
+  the same request from someone whose suffering was physical. Remember her father was not a stranger,
+  and he could have been right.
 - **¶5 — You.** Have you ever seen someone's judgment discounted because of a mental-health
   diagnosis — at work, in a family, or in your own life? What would it take to convince you that a
   person in serious distress was still deciding for themselves? *This case involves suicide and
@@ -286,12 +288,12 @@ belief spread anyway — and measles came back.
 - **¶2 — The case.** The conflict is between protecting a population and respecting people who do not
   believe you. Include **one specific detail** — the retraction, the fall in vaccination rates, or a
   recent outbreak.
-- **¶3 — The class material.** Use **The Correction Argument** and **The Backfire Reply**. Does telling
-  people they are wrong make things better or worse?
+- **¶3 — The class material.** Some people say that the cure for false beliefs is better facts. Others
+  say that a parent can accept the facts and still refuse the shot. Does telling people they are wrong
+  make things better or worse?
   - 🔍 **Explain like I'm 12:** *herd immunity*, *retraction*, *vaccine hesitancy*.
-- **¶4 — The other side.** Bring in **The Earned-Distrust Argument** or **The Engagement Argument**.
-  The hardest version of the other side is that some distrust of medicine was *earned* — and Case 2 is
-  the receipt.
+- **¶4 — The other side.** The hardest version of the other side is that some distrust of medicine was
+  *earned* — think of Case 2. If that is true, does your rule in ¶1 still work?
 - **¶5 — You.** Think of a time you, or someone close to you, believed something about health that
   turned out to be false. What changed it — or what stopped it from changing? Be honest about whether
   being corrected by an authority would have worked.
@@ -314,12 +316,12 @@ Black patients, it judged them healthier than they were — and sent care elsewh
 - **¶2 — The case.** The conflict is that no one involved intended to discriminate and the system
   discriminated anyway. Include **one specific detail** — the target variable, or the size of the
   disparity the audit found.
-- **¶3 — The class material.** Use **The Colorblind Accuracy Argument** and **The Warped Proxy
-  Argument**. The algorithm never saw race. Explain, in plain words, how it discriminated anyway.
+- **¶3 — The class material.** The company could say that its tool was fair: it never saw race, and it
+  predicted costs equally well for everyone. Explain, in plain words, how it discriminated anyway.
   - 🔍 **Explain like I'm 12:** *algorithm*, *proxy variable*, *bias*.
-- **¶4 — The other side.** Bring in **The Fixable Machine Argument** — the optimistic view that this
-  bias was found and corrected, which is more than we can say for bias inside a human head. Then
-  answer it, using **The Vanishing Label Argument** if it helps.
+- **¶4 — The other side.** An optimist would say that this bias was found and mostly fixed, which is
+  more than we can say for bias inside a human head. State that view fairly. Then answer it. (It may
+  help to ask whether newer AI tools would be as easy to check.)
 - **¶5 — You.** Think of a time a score, a form, or an automated system made a decision about you — a
   credit check, an insurance rate, a job screening, a triage tool. Could you find out why? Could you
   argue with it? Connect that to who you blamed in ¶1.
@@ -341,8 +343,10 @@ The same drug is legal for one purpose and illegal for another. Whether that is 
 - **¶2 — The case.** The conflict is that both sides agree on what the statute says and disagree about
   what kind of line it draws. Include **one specific detail** — the precocious-puberty comparison, or
   what the majority said about legislatures.
-- **¶3 — The class material.** Use **The Sex-Classification Argument** and **The Medical-Purpose
-  Reply**. Name precisely what they disagree about — it is narrower than it first looks.
+- **¶3 — The class material.** One side says that if changing only the patient's sex changes the
+  answer, the law is about sex. The other says that the law treats boys and girls the same, and limits
+  only what the drugs are used for. Say exactly what they disagree about — it is narrower than it
+  first looks.
   - 🔍 **Explain like I'm 12:** *equal protection*, *levels of scrutiny*, *gender dysphoria*.
 - **¶4 — The other side.** The majority held that where medical evidence is contested, *legislatures*
   rather than courts should decide. Answer that — or, if it is your position, answer the objection
@@ -367,12 +371,12 @@ Bennett was dying and out of options. He consented to an organ no human being ha
 - **¶2 — The case.** The conflict is between respecting a dying man's choice and admitting he had no
   real alternative to choose from. Include **one specific detail** — his condition, how long he lived,
   or what he was told about the risks.
-- **¶3 — The class material.** Use **The Rule-of-Rescue Argument** and **The Therapeutic-Misconception
-  Reply**. When someone has no alternative, is agreement a choice or the absence of one?
+- **¶3 — The class material.** One side says that a dying man may take a long shot. The other says that
+  he may have thought he was getting a treatment when he was really part of an experiment. When someone
+  has no alternative, is agreement a choice or the absence of one?
   - 🔍 **Explain like I'm 12:** *xenotransplantation*, *therapeutic misconception*.
-- **¶4 — The other side.** Bring in **The Public-Risk Argument**. The infection risk of a
-  cross-species transplant falls on people who were never in the consent conversation. Can any
-  individual's consent settle that?
+- **¶4 — The other side.** The infection risk of a cross-species transplant falls on people who were
+  never in the consent conversation. Can any individual's consent settle that?
 - **¶5 — You.** Think of a time you agreed to something because you had no real alternative — a job, a
   lease, a treatment, a form you had to sign. Was that consent? Connect your answer to what you said
   about Bennett in ¶1.
@@ -390,8 +394,9 @@ pre-written answer to the wrong question earns nothing.
 
 For each case on the list for your next essay, work through this once:
 
-1. Find the case's named arguments. Every case has them.
-2. Work out **what premise the two sides actually disagree about**. That one sentence is your ¶3.
+1. Find the two sides. What reasons does each one give? You don't need to memorize what the
+   arguments are called.
+2. Work out **what the two sides actually disagree about**. That one sentence is your ¶3.
 3. Decide which side you are on, then write down the best objection to your own view. That is ¶4.
 4. Practice defining the "explain like I'm 12" terms out loud, in plain words, without notes.
 5. Decide which rung of the ladder you would use for ¶5, and why it fits your position.

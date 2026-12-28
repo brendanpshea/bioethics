@@ -25,7 +25,7 @@ Keep an eye on the clock. An essay that stops mid-sentence at 75 minutes loses f
 
 Read the question before you read the case. The question tells you what it wants covered — use its bullets as your outline.
 
-Then look for the **disagreement**. Every case in this course hands you two arguments that clash, and they usually agree about most things. Find the one premise they actually split on. That sentence is the spine of your essay.
+Then look for the **disagreement**. Every case in this course has at least two sides, and they usually agree about most things. Find the one point they actually split on. That sentence is the spine of your essay.
 
 Here is what fifteen minutes of planning looks like for the Dax Cowart case:
 
@@ -35,12 +35,12 @@ POSITION: Yes, stop treatment. He was competent.
 CONFLICT: his right to refuse  VS  the team's duty to save a survivable patient
   detail: refused for over a YEAR, same answer every time, could explain why
 
-THE SPLIT: Autonomy Argument - competent adults may refuse anything
-           Beneficence Reply - extreme pain undermines capacity
+THE SPLIT: one side   - competent adults may refuse anything
+           other side - extreme pain undermines capacity
   >> they disagree about: was he competent while in that much pain?
   >> my side: yes. Consistent for a year. Pain =/= confusion.
 
-BEST OBJECTION: Relational Counter - "let me die" is a cry for connection,
+BEST OBJECTION: "let me die" is a cry for connection,
   so honoring it fast = abandonment
   why it's serious: it's not cruel, it's caring. And he WAS isolated.
   my answer: explains a demand made once in week one. Not one held for a
@@ -61,7 +61,7 @@ Five paragraphs is the natural shape for 500 words, but nothing hangs on the num
 
 **Set out the conflict** in your own words, anchored by at least one specific detail from the case. You are not summarizing the case. You are showing you know what the fight is about.
 
-**Make your argument.** Name the arguments the case gives you, say plainly which premise they disagree about, and defend your side of it. Naming the arguments is half the work; identifying the disputed premise is the other half.
+**Make your argument.** Give the main reasons on each side in your own words, say plainly what they disagree about, and defend your side of it. You don't need to remember what the case calls an argument. You do need to explain it so that someone who hasn't read the case would understand.
 
 **Answer the strongest objection.** This is where most points are won and lost. A weak essay builds a cartoon version of the other side and knocks it over — *"some people think doctors should always save lives, but this is wrong because autonomy matters."* Nobody holds that view in that form, so you have refuted nothing. A strong essay makes the objection sound genuinely tempting first, then explains why it still fails.
 
@@ -87,7 +87,7 @@ Some of you have worked in health care for twenty years and some of you finished
 
 Writing practice essays is not the best use of your time. Getting fast at the planning step is.
 
-For each case in the range your essay covers, spend ten minutes on a plan like the one above: find the named arguments, name the premise they disagree about, pick your side, and write down the strongest objection to your own view. You will not know which case you are getting until the session starts, so work through all of them.
+For each case in the range your essay covers, spend ten minutes on a plan like the one above: find the reasons on each side, say what they disagree about, pick your side, and write down the strongest objection to your own view. You will not know which case you are getting until the session starts, so work through all of them.
 
 **Essay 1** draws on Cases 1–4. **Essay 2** draws on Cases 5–11.
 
@@ -97,7 +97,7 @@ For each case in the range your essay covers, spend ten minutes on a plan like t
 
 - Is my position in the first sentence?
 - Did I use a specific detail from the case?
-- Did I say which premise the two arguments actually disagree about?
+- Did I say what the two sides actually disagree about?
 - Would someone who disagrees say I stated their view fairly?
 - Does my last paragraph follow from my first sentence?
 - Did I define every technical term the first time I used it?
