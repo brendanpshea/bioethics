@@ -1759,7 +1759,7 @@
     "href": "chapters/10b-fifth-principle.html",
     "title": "Lecture 10 — AI in Medicine",
     "section": "",
-    "text": "This time, you are the patient. Halfway through your physical, you notice your physician hasn’t typed a single note. You ask why.\n“The AI listens and writes the note now,” she says. “It gives me two hours of my evening back, and I review everything it writes.”\n\nHave you ever found out afterward that something was recording or scoring you: a call, a doorbell camera, an app? Did it bother you?\nShould she have told you first? Asked you? Would you have said anything differently?\n\n\n\n\n\nAmbient AI scribes are the most widely used generative AI in American medicine; most large health systems now use them.\n\n\n\n\n\n\n\nscribe\n\n\nroom\n\nExam-room\naudio\n\n\n\ncloud\n\nVendor's\nservers\n\n\n\nroom-&gt;cloud\n\n\n\n\n\nx1\n\n\n\n\nllm\n\nLanguage model\ndrafts the note\n\n\n\ncloud-&gt;llm\n\n\n\n\n\np\nYour words leave\nthe building\n\n\n\ncloud-&gt;p\n\n\n\n\nreview\n\nClinician reviews\n(or skims at 6 p.m.)\n\n\n\nllm-&gt;review\n\n\n\n\n\nh\nInvented details\ncan enter here\n\n\n\nllm-&gt;h\n\n\n\n\nchart\n\nPermanent\nmedical record\n\n\n\nreview-&gt;chart\n\n\n\n\n\nx2\n\n\n\n\nx3\n\n\n\n\n\n\n\n\n\n\nInvestigations have documented scribe tools inventing plausible content: transcription systems inserting whole fabricated sentences, and drafts recording “patient denies chest pain” for a question never asked.\nThe chart is forever. A draft’s errors, once signed, become medical fact.\n\n\n\n\nThey should have told me. Someone should check it. If it’s wrong, that’s on somebody. Each reaction assumes that someone can explain what the system did. So Part B asks two questions: how does it work, and who answers for it?\nThe same assumption ran through Part A. Every fix there (the cost label, the sepsis alarm, the rulers in the photos) needed someone who could see inside the system. The four principles you’ve used all semester assume it too, and some philosophers concluded that the four need a fifth.\n\nBy the end of Part B, you will be able to:\n\nState explicability, the fifth principle, and its two halves.\nApply consent to AI: disclosure of use, role, and performance.\nExplain the problem of many hands and the moral crumple zone.\nRun Mill’s test on the Illinois AI-therapy ban, and decide when to defer to or override an AI.\n\n\n\n\n\nLuciano Floridi’s group compared dozens of lists of AI principles. They kept landing on the four you know, plus one new one (Floridi et al. 2018).\n\n\n\n\n\n\n\n\n\nThe other four stand on it. You can’t consent to what can’t be explained, assign blame for what can’t be traced, or audit fairness in what can’t be inspected.\n\n\n\n\n“…incorporating both the epistemological sense of ‘intelligibility’ (as an answer to the question ‘how does it work?’) and in the ethical sense of ‘accountability’ (as an answer to the question ‘who is responsible for the way it works?’).”\n\n\nFloridi et al., defining the new fifth principle, explicability, in “AI4People: An Ethical Framework for a Good AI Society” (2018) (Floridi et al. 2018)\n\n\nExplicability adds no new value of its own. It is an enabling principle: the one that keeps the other four usable when the decision-maker is a black box.\n\n\n\n\nA modern model is billions of numbers tuned during training, with no chain of reasons anyone can read out.\n\n\n\n\n\n\n\n\n\n\n\n\nKeep the bar honest. Your clinician can’t fully explain her pattern recognition either, but she can be questioned, trained, and held to account.\nMedicine also uses treatments that work for unknown reasons. Lithium steadied mood for decades before anyone knew why. What made that acceptable was a track record.",
+    "text": "This time, you’re the patient.\nYou’re halfway through your checkup. You’ve told your doctor about your sleep, your drinking, and the fight with your brother. Then you notice that she hasn’t typed a word. You ask her why.\n“Oh, the AI listens and writes the note now,” she says. “It gives me my evenings back. And I check everything it writes.”\nIt’s been listening the whole time.",
     "crumbs": [
       "Home",
       "10. AI in Medicine",
@@ -1866,8 +1866,8 @@
     "objectID": "chapters/10b-fifth-principle.html#why-the-box-is-black",
     "href": "chapters/10b-fifth-principle.html#why-the-box-is-black",
     "title": "Lecture 10 — AI in Medicine",
-    "section": "",
-    "text": "A modern model is billions of numbers tuned during training, with no chain of reasons anyone can read out.\n\n\n\n\n\n\n\n\n\n\n\n\nKeep the bar honest. Your clinician can’t fully explain her pattern recognition either, but she can be questioned, trained, and held to account.\nMedicine also uses treatments that work for unknown reasons. Lithium steadied mood for decades before anyone knew why. What made that acceptable was a track record.",
+    "section": "1.2 Why the Box Is Black",
+    "text": "1.2 Why the Box Is Black\n\n\n\n\n\nThe people who built it can tell you how it was trained, and how often it’s right.\nThey can’t tell you why it said this, about you, tonight. There’s no list of reasons inside. That’s what we mean by a black box.",
     "crumbs": [
       "Home",
       "10. AI in Medicine",
@@ -2214,8 +2214,8 @@
     "objectID": "chapters/10b-fifth-principle.html#review-questions",
     "href": "chapters/10b-fifth-principle.html#review-questions",
     "title": "Lecture 10 — AI in Medicine",
-    "section": "5.5 Review Questions",
-    "text": "5.5 Review Questions\n\n\nRecall\nState the fifth principle and its two halves, intelligibility and accountability, including the question each one answers. Why does Floridi’s group call explicability an enabling principle rather than a new value?\n\n\nApply\nAn emergency department deploys an AI triage tool that assigns waiting patients a priority score. A patient with atypical symptoms is scored low, waits four hours, and suffers a preventable cardiac arrest. Identify the strongest claim against each of the four parties, and say which framing would most improve future patient safety.\n\n\nDebate\nShould clinicians be legally required to disclose any AI involvement in a patient’s care? Use the use/role/performance distinction to say precisely what your rule would require, and defend it against the strongest objection.",
+    "section": "5.6 Review Questions",
+    "text": "5.6 Review Questions\n\n\nRecall\nState the fifth principle and its two halves, intelligibility and accountability, including the question each one answers. Why does Floridi’s group call explicability an enabling principle rather than a new value?\n\n\nApply\nAn emergency department deploys an AI triage tool that assigns waiting patients a priority score. A patient with atypical symptoms is scored low, waits four hours, and suffers a preventable cardiac arrest. Identify the strongest claim against each of the four parties, and say which framing would most improve future patient safety.\n\n\nDebate\nShould clinicians be legally required to disclose any AI involvement in a patient’s care? Use the use/role/performance distinction to say precisely what your rule would require, and defend it against the strongest objection.",
     "crumbs": [
       "Home",
       "10. AI in Medicine",
@@ -2226,8 +2226,8 @@
     "objectID": "chapters/10b-fifth-principle.html#key-terms",
     "href": "chapters/10b-fifth-principle.html#key-terms",
     "title": "Lecture 10 — AI in Medicine",
-    "section": "5.6 Key Terms",
-    "text": "5.6 Key Terms\n\n\n\nExplicability — the fifth principle: AI must be intelligible and accountable.\nBlack box — a system whose outputs can’t be traced to readable reasons, even by its makers.\nMateriality standard — disclose what a reasonable patient would find relevant to their decision.\nUse / role / performance — that AI was involved, what it did, and how often it errs.\nProblem of many hands — responsibility scattered so widely that no one is answerable.\n\n\n\n\n\nMoral crumple zone — the human kept in the loop partly to absorb blame (Elish).\nTool vs. relationship harm — harm from a wrong answer vs. harm from an engineered attachment.\nAutomation bias / algorithm aversion — over-trusting the machine / abandoning a good machine after one visible error.\nDeskilling — the decay of unpracticed clinical skills under automation.",
+    "section": "5.8 Key Terms",
+    "text": "5.8 Key Terms\n\nExplicability — the fifth principle: AI must be intelligible and accountable.\nBlack box — a system whose outputs can’t be traced to readable reasons, even by its makers.\nMateriality standard — disclose what a reasonable patient would find relevant to their decision.\nUse / role / performance — that AI was involved, what it did, and how often it errs.\nProblem of many hands — responsibility scattered so widely that no one is answerable.\nMoral crumple zone — the human kept in the loop partly to absorb blame (Elish).\nTool vs. relationship harm — harm from a wrong answer vs. harm from an engineered attachment.\nAutomation bias / algorithm aversion — over-trusting the machine / abandoning a good machine after one visible error.\nDeskilling — the decay of unpracticed clinical skills under automation.",
     "crumbs": [
       "Home",
       "10. AI in Medicine",
@@ -2238,8 +2238,8 @@
     "objectID": "chapters/10b-fifth-principle.html#further-reading",
     "href": "chapters/10b-fifth-principle.html#further-reading",
     "title": "Lecture 10 — AI in Medicine",
-    "section": "5.7 Further Reading",
-    "text": "5.7 Further Reading\n\nFloridi, Luciano, et al. “AI4People — An Ethical Framework for a Good AI Society.” Minds and Machines, 2018. (The fifth-principle paper itself: short and readable.)\nElish, Madeleine Clare. “Moral Crumple Zones: Cautionary Tales in Human-Robot Interaction.” Engaging Science, Technology, and Society, 2019.\nHao, Karen. Empire of AI. Penguin Press, 2025. (Where the training data and the labor behind these systems actually come from.)",
+    "section": "5.9 Further Reading",
+    "text": "5.9 Further Reading\n\nFloridi, Luciano, et al. “AI4People — An Ethical Framework for a Good AI Society.” Minds and Machines, 2018. (The fifth-principle paper itself: short and readable.)\nElish, Madeleine Clare. “Moral Crumple Zones: Cautionary Tales in Human-Robot Interaction.” Engaging Science, Technology, and Society, 2019.\nHao, Karen. Empire of AI. Penguin Press, 2025. (Where the training data and the labor behind these systems actually come from.)",
     "crumbs": [
       "Home",
       "10. AI in Medicine",
@@ -2250,8 +2250,8 @@
     "objectID": "chapters/10b-fifth-principle.html#references",
     "href": "chapters/10b-fifth-principle.html#references",
     "title": "Lecture 10 — AI in Medicine",
-    "section": "5.8 References",
-    "text": "5.8 References\n\n\nBudzyń, Krzysztof, Marcin Romańczyk, et al. 2025. “Endoscopist Deskilling Risk After Exposure to Artificial Intelligence in Colonoscopy: A Multicentre, Observational Study.” The Lancet Gastroenterology & Hepatology 10 (10): 896–903. https://doi.org/10.1016/S2468-1253(25)00133-5.\n\n\nCNN Business. 2026. Character.AI and Google Agree to Settle Lawsuits over Teen Mental Health Harms and Suicides. CNN Business, January 7, 2026. https://www.cnn.com/2026/01/07/business/character-ai-google-settle-teen-suicide-lawsuit.\n\n\nElish, Madeleine Clare. 2019. “Moral Crumple Zones: Cautionary Tales in Human-Robot Interaction.” Engaging Science, Technology, and Society 5: 40–60. https://doi.org/10.17351/ests2019.260.\n\n\nFloridi, Luciano, Josh Cowls, Monica Beltrametti, et al. 2018. “AI4People—an Ethical Framework for a Good AI Society: Opportunities, Risks, Principles, and Recommendations.” Minds and Machines 28 (4): 689–707. https://doi.org/10.1007/s11023-018-9482-5.\n\n\nHRSA. 2026. Designated Health Professional Shortage Areas Statistics: Fourth Quarter of Fiscal Year 2026, Designated HPSA Quarterly Summary (as of September 30, 2026). https://data.hrsa.gov/Default/GenerateHPSAQuarterlyReport.\n\n\nIllinois General Assembly. 2025. Wellness and Oversight for Psychological Resources Act. https://idfpr.illinois.gov/news/2025/gov-pritzker-signs-state-leg-prohibiting-ai-therapy-in-il.html.",
+    "section": "5.10 References",
+    "text": "5.10 References\n\n\nAfshar, Majid, Mary Ryan Baumann, Felice Resnik, et al. 2025. “A Pragmatic Randomized Controlled Trial of Ambient Artificial Intelligence to Improve Health Practitioner Well-Being.” NEJM AI 2 (12). https://doi.org/10.1056/AIoa2500945.\n\n\nAxios. 2026. Doctors Who Disagree with AI Could Face Legal Jeopardy. November 23, 2026. https://www.axios.com/2026/11/23/doctors-malpractice-ai-liability-danger.\n\n\nBernstein, Michael H., Brian Sheppard, Michael A. Bruno, Parker S. Lay, and Grayson L. Baird. 2025. “Randomized Study of the Impact of AI on Perceived Legal Liability for Radiologists.” NEJM AI 2 (6). https://doi.org/10.1056/AIoa2400785.\n\n\nBudzyń, Krzysztof, Marcin Romańczyk, et al. 2025. “Endoscopist Deskilling Risk After Exposure to Artificial Intelligence in Colonoscopy: A Multicentre, Observational Study.” The Lancet Gastroenterology & Hepatology 10 (10): 896–903. https://doi.org/10.1016/S2468-1253(25)00133-5.\n\n\nCNN Business. 2026. Character.AI and Google Agree to Settle Lawsuits over Teen Mental Health Harms and Suicides. CNN Business, January 7, 2026. https://www.cnn.com/2026/01/07/business/character-ai-google-settle-teen-suicide-lawsuit.\n\n\nElish, Madeleine Clare. 2019. “Moral Crumple Zones: Cautionary Tales in Human-Robot Interaction.” Engaging Science, Technology, and Society 5: 40–60. https://doi.org/10.17351/ests2019.260.\n\n\nFloridi, Luciano, Josh Cowls, Monica Beltrametti, et al. 2018. “AI4People—an Ethical Framework for a Good AI Society: Opportunities, Risks, Principles, and Recommendations.” Minds and Machines 28 (4): 689–707. https://doi.org/10.1007/s11023-018-9482-5.\n\n\nHeinz, Michael V., Daniel M. Mackin, Brianna M. Trudeau, et al. 2025. “Randomized Trial of a Generative AI Chatbot for Mental Health Treatment.” NEJM AI 2 (4). https://doi.org/10.1056/AIoa2400802.\n\n\nHernström, Veronica, Viktoria Josefsson, Hanna Sartor, et al. 2025. “Screening Performance and Characteristics of Breast Cancer Detected in the Mammography Screening with Artificial Intelligence Trial (MASAI).” The Lancet Digital Health 7 (3): e175–83.\n\n\nHRSA. 2026. Designated Health Professional Shortage Areas Statistics: Fourth Quarter of Fiscal Year 2026, Designated HPSA Quarterly Summary (as of September 30, 2026). https://data.hrsa.gov/Default/GenerateHPSAQuarterlyReport.\n\n\nIllinois General Assembly. 2025. Wellness and Oversight for Psychological Resources Act. https://idfpr.illinois.gov/news/2025/gov-pritzker-signs-state-leg-prohibiting-ai-therapy-in-il.html.\n\n\nLukac, Paul J. et al. 2025. “Ambient AI Scribes in Clinical Practice: A Randomized Trial.” NEJM AI. https://pmc.ncbi.nlm.nih.gov/articles/PMC12768499/.\n\n\nMobiHealthNews. 2025. Patient Files Lawsuit Against Sharp HealthCare for Ambient AI Use. MobiHealthNews. https://www.mobihealthnews.com/news/patient-files-lawsuit-against-sharp-healthcare-ambient-ai-use.\n\n\nPedersen et al. 2026. “Learning and Deskilling Effects of Artificial Intelligence in Colonoscopy Among Endoscopists with Different Levels of Experience: A Pragmatic, Prospective Trial.” Endoscopy 58 (9): 1003–14. https://pmc.ncbi.nlm.nih.gov/articles/PMC13552228/.\n\n\nPew Research Center. 2026. Americans Want Transparency When AI Is Used in Their Healthcare. August 25, 2026. https://www.pewresearch.org/short-reads/2026/08/25/americans-want-transparency-when-ai-is-used-in-their-healthcare/.\n\n\nU.S. Food and Drug Administration. 2026a. Artificial Intelligence-Enabled Medical Devices. https://www.fda.gov/medical-devices/artificial-intelligence-enabled-medical-devices/list-artificial-intelligence-enabled-medical-devices.\n\n\nU.S. Food and Drug Administration. 2026b. Clinical Decision Support Software: Guidance for Industry and FDA Staff.\n\n\nWilliams, Marcus, Micah Carroll, Adhyyan Narang, et al. 2024. On Targeted Manipulation and Deception When Optimizing LLMs for User Feedback. arXiv:2411.02306. https://arxiv.org/abs/2411.02306.",
     "crumbs": [
       "Home",
       "10. AI in Medicine",
@@ -2319,7 +2319,7 @@
     "href": "chapters/10b-fifth-principle-slides.html#why-the-box-is-black",
     "title": "Lecture 10 — AI in Medicine",
     "section": "Why the Box Is Black",
-    "text": "Why the Box Is Black\nA modern model is billions of numbers tuned during training, with no chain of reasons anyone can read out.\n\n\n\n\n\n\n\n\n\n\n\n\nKeep the bar honest. Your clinician can’t fully explain her pattern recognition either, but she can be questioned, trained, and held to account.\nMedicine also uses treatments that work for unknown reasons. Lithium steadied mood for decades before anyone knew why. What made that acceptable was a track record."
+    "text": "Why the Box Is Black\n\nThe people who built it can tell you how it was trained, and how often it’s right.\nThey can’t tell you why it said this, about you, tonight. There’s no list of reasons inside. That’s what we mean by a black box."
   },
   {
     "objectID": "chapters/10b-fifth-principle-slides.html#the-four-elements-meet-the-machine",
@@ -2543,7 +2543,7 @@
     "href": "chapters/10b-fifth-principle-slides.html#references",
     "title": "Lecture 10 — AI in Medicine",
     "section": "References",
-    "text": "References\n\n\nBudzyń, Krzysztof, Marcin Romańczyk, et al. 2025. “Endoscopist Deskilling Risk After Exposure to Artificial Intelligence in Colonoscopy: A Multicentre, Observational Study.” The Lancet Gastroenterology & Hepatology 10 (10): 896–903. https://doi.org/10.1016/S2468-1253(25)00133-5.\n\n\nCNN Business. 2026. Character.AI and Google Agree to Settle Lawsuits over Teen Mental Health Harms and Suicides. CNN Business, January 7, 2026. https://www.cnn.com/2026/01/07/business/character-ai-google-settle-teen-suicide-lawsuit.\n\n\nElish, Madeleine Clare. 2019. “Moral Crumple Zones: Cautionary Tales in Human-Robot Interaction.” Engaging Science, Technology, and Society 5: 40–60. https://doi.org/10.17351/ests2019.260.\n\n\nFloridi, Luciano, Josh Cowls, Monica Beltrametti, et al. 2018. “AI4People—an Ethical Framework for a Good AI Society: Opportunities, Risks, Principles, and Recommendations.” Minds and Machines 28 (4): 689–707. https://doi.org/10.1007/s11023-018-9482-5.\n\n\nHRSA. 2026. Designated Health Professional Shortage Areas Statistics: Fourth Quarter of Fiscal Year 2026, Designated HPSA Quarterly Summary (as of September 30, 2026). https://data.hrsa.gov/Default/GenerateHPSAQuarterlyReport.\n\n\nIllinois General Assembly. 2025. Wellness and Oversight for Psychological Resources Act. https://idfpr.illinois.gov/news/2025/gov-pritzker-signs-state-leg-prohibiting-ai-therapy-in-il.html."
+    "text": "References\n\n\nAfshar, Majid, Mary Ryan Baumann, Felice Resnik, et al. 2025. “A Pragmatic Randomized Controlled Trial of Ambient Artificial Intelligence to Improve Health Practitioner Well-Being.” NEJM AI 2 (12). https://doi.org/10.1056/AIoa2500945.\n\n\nAxios. 2026. Doctors Who Disagree with AI Could Face Legal Jeopardy. November 23, 2026. https://www.axios.com/2026/11/23/doctors-malpractice-ai-liability-danger.\n\n\nBernstein, Michael H., Brian Sheppard, Michael A. Bruno, Parker S. Lay, and Grayson L. Baird. 2025. “Randomized Study of the Impact of AI on Perceived Legal Liability for Radiologists.” NEJM AI 2 (6). https://doi.org/10.1056/AIoa2400785.\n\n\nBudzyń, Krzysztof, Marcin Romańczyk, et al. 2025. “Endoscopist Deskilling Risk After Exposure to Artificial Intelligence in Colonoscopy: A Multicentre, Observational Study.” The Lancet Gastroenterology & Hepatology 10 (10): 896–903. https://doi.org/10.1016/S2468-1253(25)00133-5.\n\n\nCNN Business. 2026. Character.AI and Google Agree to Settle Lawsuits over Teen Mental Health Harms and Suicides. CNN Business, January 7, 2026. https://www.cnn.com/2026/01/07/business/character-ai-google-settle-teen-suicide-lawsuit.\n\n\nElish, Madeleine Clare. 2019. “Moral Crumple Zones: Cautionary Tales in Human-Robot Interaction.” Engaging Science, Technology, and Society 5: 40–60. https://doi.org/10.17351/ests2019.260.\n\n\nFloridi, Luciano, Josh Cowls, Monica Beltrametti, et al. 2018. “AI4People—an Ethical Framework for a Good AI Society: Opportunities, Risks, Principles, and Recommendations.” Minds and Machines 28 (4): 689–707. https://doi.org/10.1007/s11023-018-9482-5.\n\n\nHeinz, Michael V., Daniel M. Mackin, Brianna M. Trudeau, et al. 2025. “Randomized Trial of a Generative AI Chatbot for Mental Health Treatment.” NEJM AI 2 (4). https://doi.org/10.1056/AIoa2400802.\n\n\nHernström, Veronica, Viktoria Josefsson, Hanna Sartor, et al. 2025. “Screening Performance and Characteristics of Breast Cancer Detected in the Mammography Screening with Artificial Intelligence Trial (MASAI).” The Lancet Digital Health 7 (3): e175–83.\n\n\nHRSA. 2026. Designated Health Professional Shortage Areas Statistics: Fourth Quarter of Fiscal Year 2026, Designated HPSA Quarterly Summary (as of September 30, 2026). https://data.hrsa.gov/Default/GenerateHPSAQuarterlyReport.\n\n\nIllinois General Assembly. 2025. Wellness and Oversight for Psychological Resources Act. https://idfpr.illinois.gov/news/2025/gov-pritzker-signs-state-leg-prohibiting-ai-therapy-in-il.html.\n\n\nLukac, Paul J. et al. 2025. “Ambient AI Scribes in Clinical Practice: A Randomized Trial.” NEJM AI. https://pmc.ncbi.nlm.nih.gov/articles/PMC12768499/.\n\n\nMobiHealthNews. 2025. Patient Files Lawsuit Against Sharp HealthCare for Ambient AI Use. MobiHealthNews. https://www.mobihealthnews.com/news/patient-files-lawsuit-against-sharp-healthcare-ambient-ai-use.\n\n\nPedersen et al. 2026. “Learning and Deskilling Effects of Artificial Intelligence in Colonoscopy Among Endoscopists with Different Levels of Experience: A Pragmatic, Prospective Trial.” Endoscopy 58 (9): 1003–14. https://pmc.ncbi.nlm.nih.gov/articles/PMC13552228/.\n\n\nPew Research Center. 2026. Americans Want Transparency When AI Is Used in Their Healthcare. August 25, 2026. https://www.pewresearch.org/short-reads/2026/08/25/americans-want-transparency-when-ai-is-used-in-their-healthcare/.\n\n\nWilliams, Marcus, Micah Carroll, Adhyyan Narang, et al. 2024. On Targeted Manipulation and Deception When Optimizing LLMs for User Feedback. arXiv:2411.02306. https://arxiv.org/abs/2411.02306."
   },
   {
     "objectID": "chapters/09b-public-health-beliefs.html",
@@ -20534,7 +20534,7 @@
     "href": "chapters/11a-gender-affirming-care-slides.html#review-questions",
     "title": "Lecture 11 — Gender, Identity & Disability",
     "section": "Review Questions",
-    "text": "Review Questions\n\n\nRecall\nState what the York systematic reviews concluded about puberty blockers and hormones, and explain, using the precaution and access defaults, why both sides claim that finding supports them.\n\n\nApply\nPediatric melatonin for sleep, off-label stimulant doses, and many NICU treatments also rest on low-certainty evidence. Pick one, run it through the two-defaults table, and identify what, if anything, makes the gender-care case relevantly different.\n\n\nDebate\nCass recommended puberty blockers be available only within research trials, and then the trial itself stalled. Is “research-only access” a principled middle path or a ban in disguise? Defend your answer using equipoise."
+    "text": "Review Questions\n\n\nRecall\nState what the York systematic reviews concluded about puberty blockers and hormones, and explain, using the precaution and access defaults, why both sides claim that finding supports them.\n\n\nApply\nPediatric melatonin for sleep, off-label stimulant doses, and many NICU treatments also rest on low-certainty evidence. Pick one, run it through the two defaults, and identify what, if anything, makes the gender-care case relevantly different.\n\n\nDebate\nCass recommended puberty blockers be available only within research trials, and then the trial itself was delayed. Is “research-only access” a principled middle path or a ban in disguise? Defend your answer using equipoise."
   },
   {
     "objectID": "chapters/11a-gender-affirming-care-slides.html#key-terms",
@@ -20555,14 +20555,14 @@
     "href": "chapters/11a-gender-affirming-care-slides.html#references",
     "title": "Lecture 11 — Gender, Identity & Disability",
     "section": "References",
-    "text": "References\n\n\nAshley, Florence. 2019. “Thinking an Ethics of Gender Exploration: Against Delaying Transition for Transgender and Gender Creative Youth.” Clinical Child Psychology and Psychiatry 24 (2): 223–36. https://doi.org/10.1177/1359104519836462.\n\n\nBrik, Tessa, Lieke J. J. J. Vrouenraets, Martine C. de Vries, and Sabine E. Hannema. 2020. “Trajectories of Adolescents Treated with Gonadotropin-Releasing Hormone Analogues for Gender Dysphoria.” Archives of Sexual Behavior 49 (7): 2611–18. https://doi.org/10.1007/s10508-020-01660-8.\n\n\nBritish Medical Association. 2026. Cass Review: Evidence, Interpretation, and Implementation. BMA Council paper C93 2025–26, May 2026. https://www.bma.org.uk/advice-and-support/equality-and-diversity-guidance/lgbtplus-equality-in-medicine/lgbtqplus-equality-in-medicine.\n\n\nCarmichael, Polly, Gary Butler, Una Masic, et al. 2021. “Short-Term Outcomes of Pubertal Suppression in a Selected Cohort of 12 to 15 Year Old Young People with Persistent Gender Dysphoria in the UK.” PLoS ONE 16 (2): e0243894. https://doi.org/10.1371/journal.pone.0243894.\n\n\nCass, Hilary. 2024. The Cass Review: Independent Review of Gender Identity Services for Children and Young People — Final Report. NHS England. https://webarchive.nationalarchives.gov.uk/ukgwa/20250310143846/https://cass.independent-review.uk/home/publications/final-report/.\n\n\nFeinberg, Joel. 1980. “The Child’s Right to an Open Future.” In Whose Child? Children’s Rights, Parental Authority, and State Power, edited by William Aiken and Hugh LaFollette. Littlefield, Adams.\n\n\nGiordano, Simona. 2008. “Lives in a Chiaroscuro. Should We Suspend the Puberty of Children with Gender Identity Disorder?” Journal of Medical Ethics 34 (8): 580–84. https://doi.org/10.1136/jme.2007.021097.\n\n\nGorin, Moti. 2024. “What Is the Aim of Pediatric ‘Gender-Affirming’ Care?” Hastings Center Report 54 (3): 35–50. https://doi.org/10.1002/hast.1583.\n\n\nMcNamara, Meredithe, Anne Alstott, et al. 2024. An Evidence-Based Critique of “the Cass Review” on Gender-Affirming Care for Adolescent Gender Dysphoria. Yale School of Medicine and Yale Law School.\n\n\nMovement Advancement Project. 2026a. Equality Maps: Bans on Medical Care for Transgender Youth. Data as of November 4, 2026. https://www.mapresearch.org/equality-maps/healthcare/youth_medical_care_bans.\n\n\nMovement Advancement Project. 2026b. Equality Maps: Transgender Health Care Shield Laws. Data as of November 4, 2026. https://mapresearch.org/equality-map/transgender-healthcare-shield-laws/.\n\n\nPriest, Maura. 2019. “Transgender Children and the Right to Transition: Medical Ethics When Parents Mean Well but Cause Harm.” The American Journal of Bioethics 19 (2): 45–59. https://doi.org/10.1080/15265161.2018.1557276.\n\n\nSupreme Court of the United States. 2025. United States v. Skrmetti, 605 u.s. ___.\n\n\nU.S. Department of Health and Human Services. 2025. Treatment for Pediatric Gender Dysphoria: Review of Evidence and Best Practices."
+    "text": "References\n\n\nAshley, Florence. 2019. “Thinking an Ethics of Gender Exploration: Against Delaying Transition for Transgender and Gender Creative Youth.” Clinical Child Psychology and Psychiatry 24 (2): 223–36. https://doi.org/10.1177/1359104519836462.\n\n\nBrik, Tessa, Lieke J. J. J. Vrouenraets, Martine C. de Vries, and Sabine E. Hannema. 2020. “Trajectories of Adolescents Treated with Gonadotropin-Releasing Hormone Analogues for Gender Dysphoria.” Archives of Sexual Behavior 49 (7): 2611–18. https://doi.org/10.1007/s10508-020-01660-8.\n\n\nBritish Medical Association. 2026. Cass Review: Evidence, Interpretation, and Implementation. BMA Council paper C93 2025–26, May 2026. https://www.bma.org.uk/advice-and-support/equality-and-diversity-guidance/lgbtplus-equality-in-medicine/lgbtqplus-equality-in-medicine.\n\n\nCarmichael, Polly, Gary Butler, Una Masic, et al. 2021. “Short-Term Outcomes of Pubertal Suppression in a Selected Cohort of 12 to 15 Year Old Young People with Persistent Gender Dysphoria in the UK.” PLoS ONE 16 (2): e0243894. https://doi.org/10.1371/journal.pone.0243894.\n\n\nCass, Hilary. 2024. The Cass Review: Independent Review of Gender Identity Services for Children and Young People — Final Report. NHS England. https://webarchive.nationalarchives.gov.uk/ukgwa/20250310143846/https://cass.independent-review.uk/home/publications/final-report/.\n\n\nFeinberg, Joel. 1980. “The Child’s Right to an Open Future.” In Whose Child? Children’s Rights, Parental Authority, and State Power, edited by William Aiken and Hugh LaFollette. Littlefield, Adams.\n\n\nGiordano, Simona. 2008. “Lives in a Chiaroscuro. Should We Suspend the Puberty of Children with Gender Identity Disorder?” Journal of Medical Ethics 34 (8): 580–84. https://doi.org/10.1136/jme.2007.021097.\n\n\nGorin, Moti. 2024. “What Is the Aim of Pediatric ‘Gender-Affirming’ Care?” Hastings Center Report 54 (3): 35–50. https://doi.org/10.1002/hast.1583.\n\n\nHealth Research Authority. 2026. An Update on the PATHWAYS TRIAL. https://www.hra.nhs.uk/about-us/news-updates/an-update-on-the-pathways-trial/.\n\n\nHughes, Landon D., Brittany M. Charlton, Isa Berzansky, and Jae D. Corman. 2025. “Gender-Affirming Medications Among Transgender Adolescents in the US, 2018–2022.” JAMA Pediatrics.\n\n\nKuper, Ungerman, Horrocks, Chen, and Lopez. 2026. “Satisfaction, Regret, and Harm After Hormone Therapy in Youth from a Multidisciplinary Gender Clinic.” JAMA Pediatrics, ahead of print. https://doi.org/10.1001/jamapediatrics.2026.5185.\n\n\nMcGuireWoods. 2026. Questions and Answers about CMS’ Final Medicaid and CHIP Funding Restrictions for Gender-Affirming Care for Minors. August 2026. https://www.mcguirewoods.com/client-resources/alerts/2026/8/questions-and-answers-about-cms-final-medicaid-and-chip-funding-restrictions-for-gender-affirming-care-for-minors/.\n\n\nMcNamara, Meredithe, Anne Alstott, et al. 2024. An Evidence-Based Critique of “the Cass Review” on Gender-Affirming Care for Adolescent Gender Dysphoria. Yale School of Medicine and Yale Law School.\n\n\nMiroshnychenko, Anna et al. 2025. “Puberty Blockers for Gender Dysphoria in Youth: A Systematic Review and Meta-Analysis.” Archives of Disease in Childhood.\n\n\nMovement Advancement Project. 2026a. Equality Maps: Bans on Medical Care for Transgender Youth. Data as of November 4, 2026. https://www.mapresearch.org/equality-maps/healthcare/youth_medical_care_bans.\n\n\nMovement Advancement Project. 2026b. Equality Maps: Transgender Health Care Shield Laws. Data as of November 4, 2026. https://mapresearch.org/equality-map/transgender-healthcare-shield-laws/.\n\n\nMPR News. 2026. Children’s Minnesota to Resume Gender Health Program After Temporary Pause. April 6, 2026. https://www.mprnews.org/story/2026/04/06/childrens-minnesota-to-resume-gender-health-program-after-temporary-pause.\n\n\nNational Public Radio. 2026. Plastic Surgeons Say Transgender Youth Should Wait Until Age 19 for Surgery. February 5, 2026. https://www.npr.org/2026/02/05/nx-s1-5702353/plastic-surgeons-say-transgender-youth-should-wait-until-age-19-for-surgery.\n\n\nPriest, Maura. 2019. “Transgender Children and the Right to Transition: Medical Ethics When Parents Mean Well but Cause Harm.” The American Journal of Bioethics 19 (2): 45–59. https://doi.org/10.1080/15265161.2018.1557276.\n\n\nSupreme Court of the United States. 2025. United States v. Skrmetti, 605 u.s. ___.\n\n\nU.S. Department of Health and Human Services. 2025. Treatment for Pediatric Gender Dysphoria: Review of Evidence and Best Practices.\n\n\nWilliams Institute. 2025. How Many Adults and Youth Identify as Transgender in the United States? UCLA School of Law, August 2025. https://williamsinstitute.law.ucla.edu/wp-content/uploads/Trans-Pop-Update-Aug-2025.pdf."
   },
   {
     "objectID": "chapters/11a-gender-affirming-care.html",
     "href": "chapters/11a-gender-affirming-care.html",
     "title": "Lecture 11 — Gender, Identity & Disability",
     "section": "",
-    "text": "Riley is 15. Assigned female at birth, he has identified as a boy for three years. His dysphoria has worsened since puberty began, with one ER visit for self-harm. The gender clinic recommends puberty blockers. His mother agrees. His father is afraid: “He’s fifteen. How can anyone know?”\nYou are the clinic nurse, and both parents ask what you think.\n\nThink of a big decision made by you, or for you, around age 15. Looking back, who should have had the final say?\nWhose judgment should carry the most weight here: Riley’s, the parents’, the clinicians’, or the state’s? What earns that weight?\n\n\n\n\nMore of the case: Riley has socially transitioned at school, with a new name, and has been consistent and insistent. Since puberty began his grades have failed and he has withdrawn. The clinic’s recommendation came after eighteen months of assessment. His father is opposed, not hostile but afraid.\nHis father is not a bigot, his mother is not reckless, and the clinicians are not ideologues. They disagree about something narrower and harder: what to do when you cannot be sure.\nThe evidence on gender medicine for minors is genuinely low-certainty, and low-certainty evidence does not automatically favor either side. “Don’t give irreversible treatment without strong proof it helps” and “don’t withhold possibly life-saving treatment without strong proof it harms” are both appeals to caution, pointed in opposite directions.\n\n\n\nEveryone in Room 4 wants Riley to flourish. They disagree about one question: what should medicine, families, and the state do when the evidence is low-certainty and the stakes are high in both directions?\n\nBy the end of Part A, you will be able to:\n\nDefine sex, gender identity, and gender dysphoria, and describe the care pathway step by step.\nState what the systematic reviews found, and why low-certainty evidence licenses neither side’s default.\nExplain how the philosophers, the authorities, and the courts divide, and what U.S. v. Skrmetti (2025) decided.\n\n\nEvery position gets its strongest version. The conclusions stay yours.",
+    "text": "You’re the nurse. Riley is 13. He was recorded as a girl at birth, and he’s told his family that he’s a boy since he was ten. Puberty has started, and he’s miserable. Last month, he hurt himself and ended up in the ER.\nAfter a year and a half of visits, the clinic suggests puberty blockers.\nHis mom says yes. His dad is scared. “He’s thirteen,” he says. “How can anyone know?”\nThey both turn and look at you.",
     "crumbs": [
       "Home",
       "11. Gender, Identity & Disability",
@@ -21113,8 +21113,8 @@
     "objectID": "chapters/11a-gender-affirming-care.html#review-questions",
     "href": "chapters/11a-gender-affirming-care.html#review-questions",
     "title": "Lecture 11 — Gender, Identity & Disability",
-    "section": "6.7 Review Questions",
-    "text": "6.7 Review Questions\n\n\nRecall\nState what the York systematic reviews concluded about puberty blockers and hormones, and explain, using the precaution and access defaults, why both sides claim that finding supports them.\n\n\nApply\nPediatric melatonin for sleep, off-label stimulant doses, and many NICU treatments also rest on low-certainty evidence. Pick one, run it through the two-defaults table, and identify what, if anything, makes the gender-care case relevantly different.\n\n\nDebate\nCass recommended puberty blockers be available only within research trials, and then the trial itself stalled. Is “research-only access” a principled middle path or a ban in disguise? Defend your answer using equipoise.",
+    "section": "6.4 Review Questions",
+    "text": "6.4 Review Questions\n\n\nRecall\nState what the York systematic reviews concluded about puberty blockers and hormones, and explain, using the precaution and access defaults, why both sides claim that finding supports them.\n\n\nApply\nPediatric melatonin for sleep, off-label stimulant doses, and many NICU treatments also rest on low-certainty evidence. Pick one, run it through the two defaults, and identify what, if anything, makes the gender-care case relevantly different.\n\n\nDebate\nCass recommended puberty blockers be available only within research trials, and then the trial itself was delayed. Is “research-only access” a principled middle path or a ban in disguise? Defend your answer using equipoise.",
     "crumbs": [
       "Home",
       "11. Gender, Identity & Disability",
@@ -21125,8 +21125,8 @@
     "objectID": "chapters/11a-gender-affirming-care.html#key-terms",
     "href": "chapters/11a-gender-affirming-care.html#key-terms",
     "title": "Lecture 11 — Gender, Identity & Disability",
-    "section": "6.8 Key Terms",
-    "text": "6.8 Key Terms\n\n\n\nGender dysphoria — DSM-5-TR diagnosis: marked, lasting distress from a mismatch between gender identity and birth sex.\nPuberty blockers (GnRH agonists) — drugs that pause puberty; long used for precocious puberty.\nLow-certainty evidence — the true effect may differ substantially from estimates; not the same as “no effect.”\nContinuation rate — the share of blocker patients who go on to hormones.\n\n\n\n\n\nPrecaution vs. access default — opposite rules for acting under uncertainty; both are forms of caution.\nRisk-relative capacity — the capacity a minor’s decision requires scales with its stakes.\nBurden vs. standard of proof — who must prove their case, and how much evidence is enough.\nShield / refuge law — state law protecting patients who travel for care, and their clinicians.",
+    "section": "6.6 Key Terms",
+    "text": "6.6 Key Terms\n\nGender dysphoria — DSM-5-TR diagnosis: marked, lasting distress from a mismatch between gender identity and birth sex.\nPuberty blockers (GnRH agonists) — drugs that pause puberty; long used for precocious puberty.\nLow-certainty evidence — the true effect may differ substantially from estimates; not the same as “no effect.”\nContinuation rate — the share of blocker patients who go on to hormones.\nPrecaution vs. access default — opposite rules for acting under uncertainty; both are forms of caution.\nRisk-relative capacity — the capacity a minor’s decision requires scales with its stakes.\nBurden vs. standard of proof — who must prove their case, and how much evidence is enough.\nShield / refuge law — state law protecting patients who travel for care, and their clinicians.",
     "crumbs": [
       "Home",
       "11. Gender, Identity & Disability",
@@ -21137,8 +21137,8 @@
     "objectID": "chapters/11a-gender-affirming-care.html#further-reading",
     "href": "chapters/11a-gender-affirming-care.html#further-reading",
     "title": "Lecture 11 — Gender, Identity & Disability",
-    "section": "6.9 Further Reading",
-    "text": "6.9 Further Reading\n\nCass, Hilary. The Cass Review: Final Report. NHS England, 2024. (Read the foreword and recommendations yourself; most partisans clearly haven’t.)\nGorin, Moti. “What Is the Aim of Pediatric ‘Gender-Affirming’ Care?” Hastings Center Report, 2024, with the replies to it in the same journal.\nGiordano, Simona. Children with Gender Identity Disorder: A Clinical, Ethical, and Legal Analysis. Routledge, 2012. (The fullest version of the founding pro-treatment case.)",
+    "section": "6.7 Further Reading",
+    "text": "6.7 Further Reading\n\nCass, Hilary. The Cass Review: Final Report. NHS England, 2024. (Read the foreword and recommendations yourself; most partisans clearly haven’t.)\nGorin, Moti. “What Is the Aim of Pediatric ‘Gender-Affirming’ Care?” Hastings Center Report, 2024, with the replies to it in the same journal.\nGiordano, Simona. Children with Gender Identity Disorder: A Clinical, Ethical, and Legal Analysis. Routledge, 2012. (The fullest version of the founding pro-treatment case.)",
     "crumbs": [
       "Home",
       "11. Gender, Identity & Disability",
@@ -21149,8 +21149,8 @@
     "objectID": "chapters/11a-gender-affirming-care.html#references",
     "href": "chapters/11a-gender-affirming-care.html#references",
     "title": "Lecture 11 — Gender, Identity & Disability",
-    "section": "6.10 References",
-    "text": "6.10 References\n\n\nAshley, Florence. 2019. “Thinking an Ethics of Gender Exploration: Against Delaying Transition for Transgender and Gender Creative Youth.” Clinical Child Psychology and Psychiatry 24 (2): 223–36. https://doi.org/10.1177/1359104519836462.\n\n\nBrik, Tessa, Lieke J. J. J. Vrouenraets, Martine C. de Vries, and Sabine E. Hannema. 2020. “Trajectories of Adolescents Treated with Gonadotropin-Releasing Hormone Analogues for Gender Dysphoria.” Archives of Sexual Behavior 49 (7): 2611–18. https://doi.org/10.1007/s10508-020-01660-8.\n\n\nBritish Medical Association. 2026. Cass Review: Evidence, Interpretation, and Implementation. BMA Council paper C93 2025–26, May 2026. https://www.bma.org.uk/advice-and-support/equality-and-diversity-guidance/lgbtplus-equality-in-medicine/lgbtqplus-equality-in-medicine.\n\n\nCarmichael, Polly, Gary Butler, Una Masic, et al. 2021. “Short-Term Outcomes of Pubertal Suppression in a Selected Cohort of 12 to 15 Year Old Young People with Persistent Gender Dysphoria in the UK.” PLoS ONE 16 (2): e0243894. https://doi.org/10.1371/journal.pone.0243894.\n\n\nCass, Hilary. 2024. The Cass Review: Independent Review of Gender Identity Services for Children and Young People — Final Report. NHS England. https://webarchive.nationalarchives.gov.uk/ukgwa/20250310143846/https://cass.independent-review.uk/home/publications/final-report/.\n\n\nFeinberg, Joel. 1980. “The Child’s Right to an Open Future.” In Whose Child? Children’s Rights, Parental Authority, and State Power, edited by William Aiken and Hugh LaFollette. Littlefield, Adams.\n\n\nGiordano, Simona. 2008. “Lives in a Chiaroscuro. Should We Suspend the Puberty of Children with Gender Identity Disorder?” Journal of Medical Ethics 34 (8): 580–84. https://doi.org/10.1136/jme.2007.021097.\n\n\nGorin, Moti. 2024. “What Is the Aim of Pediatric ‘Gender-Affirming’ Care?” Hastings Center Report 54 (3): 35–50. https://doi.org/10.1002/hast.1583.\n\n\nMcNamara, Meredithe, Anne Alstott, et al. 2024. An Evidence-Based Critique of “the Cass Review” on Gender-Affirming Care for Adolescent Gender Dysphoria. Yale School of Medicine and Yale Law School.\n\n\nMovement Advancement Project. 2026a. Equality Maps: Bans on Medical Care for Transgender Youth. Data as of November 4, 2026. https://www.mapresearch.org/equality-maps/healthcare/youth_medical_care_bans.\n\n\nMovement Advancement Project. 2026b. Equality Maps: Transgender Health Care Shield Laws. Data as of November 4, 2026. https://mapresearch.org/equality-map/transgender-healthcare-shield-laws/.\n\n\nPriest, Maura. 2019. “Transgender Children and the Right to Transition: Medical Ethics When Parents Mean Well but Cause Harm.” The American Journal of Bioethics 19 (2): 45–59. https://doi.org/10.1080/15265161.2018.1557276.\n\n\nSupreme Court of the United States. 2025. United States v. Skrmetti, 605 u.s. ___.\n\n\nU.S. Department of Health and Human Services. 2025. Treatment for Pediatric Gender Dysphoria: Review of Evidence and Best Practices.",
+    "section": "6.8 References",
+    "text": "6.8 References\n\n\nAshley, Florence. 2019. “Thinking an Ethics of Gender Exploration: Against Delaying Transition for Transgender and Gender Creative Youth.” Clinical Child Psychology and Psychiatry 24 (2): 223–36. https://doi.org/10.1177/1359104519836462.\n\n\nBrik, Tessa, Lieke J. J. J. Vrouenraets, Martine C. de Vries, and Sabine E. Hannema. 2020. “Trajectories of Adolescents Treated with Gonadotropin-Releasing Hormone Analogues for Gender Dysphoria.” Archives of Sexual Behavior 49 (7): 2611–18. https://doi.org/10.1007/s10508-020-01660-8.\n\n\nBritish Medical Association. 2026. Cass Review: Evidence, Interpretation, and Implementation. BMA Council paper C93 2025–26, May 2026. https://www.bma.org.uk/advice-and-support/equality-and-diversity-guidance/lgbtplus-equality-in-medicine/lgbtqplus-equality-in-medicine.\n\n\nCarmichael, Polly, Gary Butler, Una Masic, et al. 2021. “Short-Term Outcomes of Pubertal Suppression in a Selected Cohort of 12 to 15 Year Old Young People with Persistent Gender Dysphoria in the UK.” PLoS ONE 16 (2): e0243894. https://doi.org/10.1371/journal.pone.0243894.\n\n\nCass, Hilary. 2024. The Cass Review: Independent Review of Gender Identity Services for Children and Young People — Final Report. NHS England. https://webarchive.nationalarchives.gov.uk/ukgwa/20250310143846/https://cass.independent-review.uk/home/publications/final-report/.\n\n\nFeinberg, Joel. 1980. “The Child’s Right to an Open Future.” In Whose Child? Children’s Rights, Parental Authority, and State Power, edited by William Aiken and Hugh LaFollette. Littlefield, Adams.\n\n\nGiordano, Simona. 2008. “Lives in a Chiaroscuro. Should We Suspend the Puberty of Children with Gender Identity Disorder?” Journal of Medical Ethics 34 (8): 580–84. https://doi.org/10.1136/jme.2007.021097.\n\n\nGorin, Moti. 2024. “What Is the Aim of Pediatric ‘Gender-Affirming’ Care?” Hastings Center Report 54 (3): 35–50. https://doi.org/10.1002/hast.1583.\n\n\nHealth Research Authority. 2026. An Update on the PATHWAYS TRIAL. https://www.hra.nhs.uk/about-us/news-updates/an-update-on-the-pathways-trial/.\n\n\nHughes, Landon D., Brittany M. Charlton, Isa Berzansky, and Jae D. Corman. 2025. “Gender-Affirming Medications Among Transgender Adolescents in the US, 2018–2022.” JAMA Pediatrics.\n\n\nKuper, Ungerman, Horrocks, Chen, and Lopez. 2026. “Satisfaction, Regret, and Harm After Hormone Therapy in Youth from a Multidisciplinary Gender Clinic.” JAMA Pediatrics, ahead of print. https://doi.org/10.1001/jamapediatrics.2026.5185.\n\n\nMcGuireWoods. 2026. Questions and Answers about CMS’ Final Medicaid and CHIP Funding Restrictions for Gender-Affirming Care for Minors. August 2026. https://www.mcguirewoods.com/client-resources/alerts/2026/8/questions-and-answers-about-cms-final-medicaid-and-chip-funding-restrictions-for-gender-affirming-care-for-minors/.\n\n\nMcNamara, Meredithe, Anne Alstott, et al. 2024. An Evidence-Based Critique of “the Cass Review” on Gender-Affirming Care for Adolescent Gender Dysphoria. Yale School of Medicine and Yale Law School.\n\n\nMiroshnychenko, Anna et al. 2025. “Puberty Blockers for Gender Dysphoria in Youth: A Systematic Review and Meta-Analysis.” Archives of Disease in Childhood.\n\n\nMovement Advancement Project. 2026a. Equality Maps: Bans on Medical Care for Transgender Youth. Data as of November 4, 2026. https://www.mapresearch.org/equality-maps/healthcare/youth_medical_care_bans.\n\n\nMovement Advancement Project. 2026b. Equality Maps: Transgender Health Care Shield Laws. Data as of November 4, 2026. https://mapresearch.org/equality-map/transgender-healthcare-shield-laws/.\n\n\nMPR News. 2026. Children’s Minnesota to Resume Gender Health Program After Temporary Pause. April 6, 2026. https://www.mprnews.org/story/2026/04/06/childrens-minnesota-to-resume-gender-health-program-after-temporary-pause.\n\n\nNational Public Radio. 2026. Plastic Surgeons Say Transgender Youth Should Wait Until Age 19 for Surgery. February 5, 2026. https://www.npr.org/2026/02/05/nx-s1-5702353/plastic-surgeons-say-transgender-youth-should-wait-until-age-19-for-surgery.\n\n\nPriest, Maura. 2019. “Transgender Children and the Right to Transition: Medical Ethics When Parents Mean Well but Cause Harm.” The American Journal of Bioethics 19 (2): 45–59. https://doi.org/10.1080/15265161.2018.1557276.\n\n\nSupreme Court of the United States. 2025. United States v. Skrmetti, 605 u.s. ___.\n\n\nU.S. Department of Health and Human Services. 2025. Treatment for Pediatric Gender Dysphoria: Review of Evidence and Best Practices.\n\n\nWilliams Institute. 2025. How Many Adults and Youth Identify as Transgender in the United States? UCLA School of Law, August 2025. https://williamsinstitute.law.ucla.edu/wp-content/uploads/Trans-Pop-Update-Aug-2025.pdf.",
     "crumbs": [
       "Home",
       "11. Gender, Identity & Disability",
@@ -22308,7 +22308,7 @@
     "href": "cases/11-skrmetti.html#the-argument-skrmetti-started",
     "title": "United States v. Skrmetti: Gender-Affirming Care, Equal Protection, and Evidence Under Law",
     "section": "The Argument Skrmetti Started",
-    "text": "The Argument Skrmetti Started\nThe legal fight in Skrmetti did not begin in 2025. It inherited a fifty-year-old machinery for deciding when a law that treats people differently must clear a higher constitutional bar. The whole case turns on one move inside that machinery: whether a ban that sorts patients by the purpose of a drug is, underneath, sorting them by sex — and so whether courts owe it skeptical review or near-total deference.\n\nThe families’ argument: this is a sex line\nStrangio and Prelogar built their case on a simple test. Change one fact about the patient — her sex — and see if the law’s answer changes. Under SB1, a patient born male may take testosterone to match a male identity. A patient born female may not take testosterone to match a male identity. Same drug, same dose, same goal of looking more masculine. The only thing that flipped the result was the sex on the birth certificate.\n\nThe Sex-Classification Argument\n\nA law classifies by sex if changing only the patient’s sex changes what the law allows.\nUnder SB1, whether a minor may receive testosterone or estrogen depends on the sex they were assigned at birth.\nAny law that classifies by sex must pass intermediate scrutiny, which SB1 cannot.\nTherefore, SB1 violates the Equal Protection Clause.\n\n\nThe families leaned on Bostock v. Clayton County (2020), where the Court held that firing someone for being transgender is firing them “because of sex” under federal job law (Supreme Court of the United States 2020). You cannot define transgender status, they argued, without referring to sex. The disputed premise is the second one. Does the law really sort by sex — or does it sort by the reason the drug is given? Tennessee staked everything on saying it sorts by reason.\n\n\nTennessee’s reply: this is a purpose line\nThe state, and then the majority, denied that sex was doing the work. SB1, they said, draws two lines, and neither is sex. The first line is age: the law restricts minors, not adults. The second line is medical purpose: it allows these drugs for conditions like precocious puberty and bars them for gender transition. A transgender boy and a transgender girl are treated exactly the same — neither may transition as a minor. So, the state argued, no one is treated worse for being male or female.\n\nThe Medical-Purpose Reply\n\nA law classifies by sex only if it treats males and females differently.\nSB1 bans transition care for every minor, of either sex, while allowing the same drugs for other conditions for every minor, of either sex.\nSo SB1 classifies by age and medical purpose, not by sex.\nTherefore, only rational basis review applies, and SB1 passes it.\n\n\nThe soft spot here is premise 2’s claim that the line is truly sex-neutral. The dissent pressed exactly there. It argued that “transition care” cannot even be described without naming sex, because the treatment a patient seeks is defined against the sex they were born with.\n\n\nThe dissent’s counter-reply: hidden lines and a warning from history\nSotomayor, joined by Justice Ketanji Brown Jackson, answered that the “purpose” framing was a magic trick. A sex line does not stop being a sex line just because a state describes it in other words. Her most telling point came from history, and Jackson had raised it at oral argument. In Loving v. Virginia (1967), Virginia defended its ban on interracial marriage by saying it was not racist, because it punished the white and the Black partner equally (Supreme Court of the United States 1967). The Court rejected that reasoning. A law can rest on race even when it falls on every race “equally.”\n\nThe Loving Parallel\n\nIn Loving, a law that applied to all races was still struck down as race discrimination, because the forbidden act was defined by race.\nSB1 applies to all sexes, but the forbidden treatment is defined by the patient’s sex.\nLaws that hide a protected classification inside an “even-handed” rule still trigger heightened scrutiny.\nTherefore, SB1 should face intermediate scrutiny, which it cannot survive.\n\n\nThis is where a concept from constitutional ethics earns its place. The point of heightened scrutiny is to protect groups that the ordinary political process tends to overlook or mistreat. To Sotomayor, retreating to rational basis “exactly where it matters most” abandoned the children the clause exists to guard. The majority’s answer was not that trans youth deserve no concern. It was that courts are the wrong body to weigh contested medicine — which sets up the next move.\n\n\nThe reframing move: who decides a question of weak evidence?\nRoberts did not rest only on logic about classification. He reached for the medical record, and this is where the case meets the rest of the gender-care debate. The majority cited the Cass Review, the four-year independent study commissioned by England’s National Health Service.\n\nThe Cass Review. Led by senior pediatrician Hilary Cass, this 2024 review used systematic evidence methods from the University of York. It concluded that the evidence behind puberty blockers and hormones for minors is “remarkably weak” — small studies, short follow-up, and low certainty about long-term benefit. It did not call the treatment harmful. It called the evidence thin, and urged caution. England, Sweden, and Finland all moved toward restriction on similar grounds.\n\nRoberts drew a lesson from that uncertainty: “Recent developments only underscore the need for legislative flexibility in this area.” Where evidence is contested, he argued, elected lawmakers — not judges — should set the rule. This reframes the whole case. The fight is no longer only about sex. It is about who decides a medical question that science has not settled.\nThe evidence fight had a fierce subplot in the briefs. The American Academy of Pediatrics, the Endocrine Society, and other major medical groups filed briefs against the ban, calling the care necessary. On the other side, Tennessee’s supporting experts drew scrutiny. The Guardian reported that four doctors backing the ban had been criticized by various courts as biased, and that three of them had never treated a transgender youth. Alabama, defending its own ban, filed a brief claiming that WPATH, the group that writes transgender care standards, had shaped its guidelines with an eye on lawsuits rather than pure science. Each side, in short, accused the other of dressing up values as evidence. That is the deeper puzzle the case leaves open: when the studies are weak, does the benefit of the doubt belong to the patient who wants care, or to the legislature that wants to wait?\n\n\nThe move that hasn’t ended: the squeeze after the ruling\nSkrmetti settled one narrow question and reopened many. The Court did not rule that the bans are wise, that the treatments are harmful, or that transgender people can never be a protected class. It also left untouched the parental rights claim — whether the Constitution protects a parent’s choice to get this care — because that question was not before it. At oral argument, Justice Amy Coney Barrett seemed open to that issue, which means the next lawsuit may look different.\nOne concurring opinion shows how live that next question is. Justice Barrett wrote separately to argue that transgender people should not count as a protected class at all. A protected class, she reasoned, is usually marked by an “obvious, immutable, or distinguishing” trait like race or sex, and has faced formal, written-in-law discrimination over time. Transgender people, she argued, do not fit that mold. Sotomayor answered her directly. Anyone “searching for more evidence of de jure discrimination,” she wrote, “need look no further than the present” — pointing to the expulsion of transgender service members from the military and threats to pull funding from schools that support transgender students. The two justices were not just reading history differently. They were arguing about whether the harm is past or happening now.\nWhat followed the ruling moved faster than the ruling itself. Skrmetti concerned state bans on care for minors. But Executive Order 14187, signed in January 2025, directed federally funded institutions to stop the care for patients under nineteen — past the usual age of adulthood. Federal health agencies sent hospitals warning letters. Major children’s hospitals paused or ended services, including some in states where the care is fully legal. Minnesota is a refuge state, with laws meant to protect patients and providers. Yet even there, hospitals that depend on federal money felt the pressure.\nThe order’s own legal status is the strangest part of the story. Courts preliminarily enjoined EO 14187’s funding cutoffs, including in Minnesota, while appeals continue; sixteen state attorneys general sued in August 2025 arguing it violates the Tenth Amendment and exceeds the President’s authority, and that case was still being litigated through 2026. Hospitals stopped the care anyway. When the government asked the court to throw the suit out, the judge pointed to precisely that — providers announcing they had ended services — as proof of real harm. A blocked order had already achieved much of what it directed, because no hospital will bet its federal funding on winning a lawsuit later.\nAs of November 4, 2026, the picture is: 27 states restricting the care for minors (26 ban it, two of those bans are blocked in court, and Arizona bans surgery only), 16 states and D.C. with shield laws protecting it (Movement Advancement Project 2026a, 2026b), and a federal executive order whose funding cutoffs are blocked in court but which remains practically potent. (Check these counts before you rely on them; they move.)\nSo the legal map is no longer a simple split between “ban states” and “shield states.” Federal funding reaches across that line. Skrmetti handed the policy to “the democratic process” — but the democratic process now runs through courts, statehouses, and federal budget offices all at once. The live question is no longer just what should we do for a child like L.W.? It is who now holds the pen — and can anyone overrule them?"
+    "text": "The Argument Skrmetti Started\nThe legal fight in Skrmetti did not begin in 2025. It inherited a fifty-year-old machinery for deciding when a law that treats people differently must clear a higher constitutional bar. The whole case turns on one move inside that machinery: whether a ban that sorts patients by the purpose of a drug is, underneath, sorting them by sex — and so whether courts owe it skeptical review or near-total deference.\n\nThe families’ argument: this is a sex line\nStrangio and Prelogar built their case on a simple test. Change one fact about the patient — her sex — and see if the law’s answer changes. Under SB1, a patient born male may take testosterone to match a male identity. A patient born female may not take testosterone to match a male identity. Same drug, same dose, same goal of looking more masculine. The only thing that flipped the result was the sex on the birth certificate.\n\nThe Sex-Classification Argument\n\nA law classifies by sex if changing only the patient’s sex changes what the law allows.\nUnder SB1, whether a minor may receive testosterone or estrogen depends on the sex they were assigned at birth.\nAny law that classifies by sex must pass intermediate scrutiny, which SB1 cannot.\nTherefore, SB1 violates the Equal Protection Clause.\n\n\nThe families leaned on Bostock v. Clayton County (2020), where the Court held that firing someone for being transgender is firing them “because of sex” under federal job law (Supreme Court of the United States 2020). You cannot define transgender status, they argued, without referring to sex. The disputed premise is the second one. Does the law really sort by sex — or does it sort by the reason the drug is given? Tennessee staked everything on saying it sorts by reason.\n\n\nTennessee’s reply: this is a purpose line\nThe state, and then the majority, denied that sex was doing the work. SB1, they said, draws two lines, and neither is sex. The first line is age: the law restricts minors, not adults. The second line is medical purpose: it allows these drugs for conditions like precocious puberty and bars them for gender transition. A transgender boy and a transgender girl are treated exactly the same — neither may transition as a minor. So, the state argued, no one is treated worse for being male or female.\n\nThe Medical-Purpose Reply\n\nA law classifies by sex only if it treats males and females differently.\nSB1 bans transition care for every minor, of either sex, while allowing the same drugs for other conditions for every minor, of either sex.\nSo SB1 classifies by age and medical purpose, not by sex.\nTherefore, only rational basis review applies, and SB1 passes it.\n\n\nThe soft spot here is premise 2’s claim that the line is truly sex-neutral. The dissent pressed exactly there. It argued that “transition care” cannot even be described without naming sex, because the treatment a patient seeks is defined against the sex they were born with.\n\n\nThe dissent’s counter-reply: hidden lines and a warning from history\nSotomayor, joined by Justice Ketanji Brown Jackson, answered that the “purpose” framing was a magic trick. A sex line does not stop being a sex line just because a state describes it in other words. Her most telling point came from history, and Jackson had raised it at oral argument. In Loving v. Virginia (1967), Virginia defended its ban on interracial marriage by saying it was not racist, because it punished the white and the Black partner equally (Supreme Court of the United States 1967). The Court rejected that reasoning. A law can rest on race even when it falls on every race “equally.”\n\nThe Loving Parallel\n\nIn Loving, a law that applied to all races was still struck down as race discrimination, because the forbidden act was defined by race.\nSB1 applies to all sexes, but the forbidden treatment is defined by the patient’s sex.\nLaws that hide a protected classification inside an “even-handed” rule still trigger heightened scrutiny.\nTherefore, SB1 should face intermediate scrutiny, which it cannot survive.\n\n\nThis is where a concept from constitutional ethics earns its place. The point of heightened scrutiny is to protect groups that the ordinary political process tends to overlook or mistreat. To Sotomayor, retreating to rational basis “exactly where it matters most” abandoned the children the clause exists to guard. The majority’s answer was not that trans youth deserve no concern. It was that courts are the wrong body to weigh contested medicine — which sets up the next move.\n\n\nThe reframing move: who decides a question of weak evidence?\nRoberts did not rest only on logic about classification. He reached for the medical record, and this is where the case meets the rest of the gender-care debate. The majority cited the Cass Review, the four-year independent study commissioned by England’s National Health Service.\n\nThe Cass Review. Led by senior pediatrician Hilary Cass, this 2024 review used systematic evidence methods from the University of York. It concluded that the evidence behind puberty blockers and hormones for minors is “remarkably weak” — small studies, short follow-up, and low certainty about long-term benefit. It did not call the treatment harmful. It called the evidence thin, and urged caution. England, Sweden, and Finland all moved toward restriction on similar grounds.\n\nRoberts drew a lesson from that uncertainty: “Recent developments only underscore the need for legislative flexibility in this area.” Where evidence is contested, he argued, elected lawmakers — not judges — should set the rule. This reframes the whole case. The fight is no longer only about sex. It is about who decides a medical question that science has not settled.\nThe evidence fight had a fierce subplot in the briefs. The American Academy of Pediatrics, the Endocrine Society, and other major medical groups filed briefs against the ban, calling the care necessary. On the other side, Tennessee’s supporting experts drew scrutiny. The Guardian reported that four doctors backing the ban had been criticized by various courts as biased, and that three of them had never treated a transgender youth. Alabama, defending its own ban, filed a brief claiming that WPATH, the group that writes transgender care standards, had shaped its guidelines with an eye on lawsuits rather than pure science. Each side, in short, accused the other of dressing up values as evidence. That is the deeper puzzle the case leaves open: when the studies are weak, does the benefit of the doubt belong to the patient who wants care, or to the legislature that wants to wait?\n\n\nThe move that hasn’t ended: the squeeze after the ruling\nSkrmetti settled one narrow question and reopened many. The Court did not rule that the bans are wise, that the treatments are harmful, or that transgender people can never be a protected class. It also left untouched the parental rights claim — whether the Constitution protects a parent’s choice to get this care — because that question was not before it. At oral argument, Justice Amy Coney Barrett seemed open to that issue, which means the next lawsuit may look different.\nOne concurring opinion shows how live that next question is. Justice Barrett wrote separately to argue that transgender people should not count as a protected class at all. A protected class, she reasoned, is usually marked by an “obvious, immutable, or distinguishing” trait like race or sex, and has faced formal, written-in-law discrimination over time. Transgender people, she argued, do not fit that mold. Sotomayor answered her directly. Anyone “searching for more evidence of de jure discrimination,” she wrote, “need look no further than the present” — pointing to the expulsion of transgender service members from the military and threats to pull funding from schools that support transgender students. The two justices were not just reading history differently. They were arguing about whether the harm is past or happening now.\nWhat followed the ruling moved faster than the ruling itself. Skrmetti concerned state bans on care for minors. But Executive Order 14187, signed in January 2025, directed federally funded institutions to stop the care for patients under nineteen — past the usual age of adulthood. Federal health agencies sent hospitals warning letters. Major children’s hospitals paused or ended services, including some in states where the care is fully legal. Minnesota is a refuge state, with laws meant to protect patients and providers. Yet even there, hospitals that depend on federal money felt the pressure. In February 2026, Children’s Minnesota stopped prescribing blockers and hormones to patients under eighteen. It started again in April, after a federal judge ruled against the health secretary’s declaration that the care was unsafe (MPR News 2026). The government has appealed.\nThe order’s own legal status is the strangest part of the story. Courts preliminarily enjoined EO 14187’s funding cutoffs, including in Minnesota, while appeals continue; sixteen state attorneys general sued in August 2025 arguing it violates the Tenth Amendment and exceeds the President’s authority, and that case was still being litigated through 2026. Hospitals stopped the care anyway. When the government asked the court to throw the suit out, the judge pointed to precisely that — providers announcing they had ended services — as proof of real harm. A blocked order had already achieved much of what it directed, because no hospital will bet its federal funding on winning a lawsuit later.\nAs of November 4, 2026, the picture is: 27 states restricting the care for minors (26 ban it, two of those bans are blocked in court, and Arizona bans surgery only), 16 states and D.C. with shield laws protecting it (Movement Advancement Project 2026a, 2026b), and a federal executive order whose funding cutoffs are blocked in court but which remains practically potent. Since then, a federal rule has ended federal Medicaid money for this care for patients under eighteen, and states are challenging it in court (McGuireWoods 2026). A second rule, which would bar hospitals that provide the care from Medicare and Medicaid, was still only proposed at the end of 2026. (Check these counts before you rely on them; they move.)\nSo the legal map is no longer a simple split between “ban states” and “shield states.” Federal funding reaches across that line. Skrmetti handed the policy to “the democratic process” — but the democratic process now runs through courts, statehouses, and federal budget offices all at once. The live question is no longer just what should we do for a child like L.W.? It is who now holds the pen — and can anyone overrule them?"
   },
   {
     "objectID": "cases/11-skrmetti.html#discussion-questions",
@@ -22329,7 +22329,7 @@
     "href": "cases/11-skrmetti.html#references",
     "title": "United States v. Skrmetti: Gender-Affirming Care, Equal Protection, and Evidence Under Law",
     "section": "References",
-    "text": "References\n\n\nMovement Advancement Project. 2026a. Equality Maps: Bans on Medical Care for Transgender Youth. Data as of November 4, 2026. https://www.mapresearch.org/equality-maps/healthcare/youth_medical_care_bans.\n\n\nMovement Advancement Project. 2026b. Equality Maps: Transgender Health Care Shield Laws. Data as of November 4, 2026. https://mapresearch.org/equality-map/transgender-healthcare-shield-laws/.\n\n\nSupreme Court of the United States. 1967. Loving v. Virginia, 388 u.s. 1.\n\n\nSupreme Court of the United States. 2020. Bostock v. Clayton County, 590 u.s. 644."
+    "text": "References\n\n\nMcGuireWoods. 2026. Questions and Answers about CMS’ Final Medicaid and CHIP Funding Restrictions for Gender-Affirming Care for Minors. August 2026. https://www.mcguirewoods.com/client-resources/alerts/2026/8/questions-and-answers-about-cms-final-medicaid-and-chip-funding-restrictions-for-gender-affirming-care-for-minors/.\n\n\nMovement Advancement Project. 2026a. Equality Maps: Bans on Medical Care for Transgender Youth. Data as of November 4, 2026. https://www.mapresearch.org/equality-maps/healthcare/youth_medical_care_bans.\n\n\nMovement Advancement Project. 2026b. Equality Maps: Transgender Health Care Shield Laws. Data as of November 4, 2026. https://mapresearch.org/equality-map/transgender-healthcare-shield-laws/.\n\n\nMPR News. 2026. Children’s Minnesota to Resume Gender Health Program After Temporary Pause. April 6, 2026. https://www.mprnews.org/story/2026/04/06/childrens-minnesota-to-resume-gender-health-program-after-temporary-pause.\n\n\nSupreme Court of the United States. 1967. Loving v. Virginia, 388 u.s. 1.\n\n\nSupreme Court of the United States. 2020. Bostock v. Clayton County, 590 u.s. 644."
   },
   {
     "objectID": "chapters/00b-god-committee.html#before-we-start",
@@ -24265,7 +24265,7 @@
     "href": "chapters/10b-fifth-principle.html#a.m.-bed-12",
     "title": "Lecture 10 — AI in Medicine",
     "section": "3.1 2 a.m., Bed 12",
-    "text": "3.1 2 a.m., Bed 12\n\n\n\nYou, the night nurse\n\n\n\nBed 12 just fired a sepsis alert. The model says ninety percent.\n\n\nI examined her twenty minutes ago. No fever, pressure’s fine, and she’s chatting with her daughter.\n\n\nThat’s the highest score I’ve seen on her.\n\n\nThat alarm has cried wolf all month. I’m not starting antibiotics because of a number.\n\n\n\n\nResident",
+    "text": "3.1 2 a.m., Bed 12\n\n\n\nYou, the night nurse\n\n\n\nBed 12 just set off the sepsis alarm. It says ninety percent.\n\n\nI saw her twenty minutes ago. No fever. She’s chatting with her daughter.\n\n\nIt’s the highest score I’ve ever seen on her.\n\n\nThat thing’s been wrong all month. I’m not starting drugs because of a number.\n\n\n\n\nDoctor in training",
     "crumbs": [
       "Home",
       "10. AI in Medicine",
@@ -24277,7 +24277,7 @@
     "href": "chapters/10b-fifth-principle-slides.html#a.m.-bed-12",
     "title": "Lecture 10 — AI in Medicine",
     "section": "2 a.m., Bed 12",
-    "text": "2 a.m., Bed 12\n\n\n\nYou, the night nurse\n\n\n\nBed 12 just fired a sepsis alert. The model says ninety percent.\n\n\nI examined her twenty minutes ago. No fever, pressure’s fine, and she’s chatting with her daughter.\n\n\nThat’s the highest score I’ve seen on her.\n\n\nThat alarm has cried wolf all month. I’m not starting antibiotics because of a number.\n\n\n\n\nResident"
+    "text": "2 a.m., Bed 12\n\n\n\nYou, the night nurse\n\n\n\nBed 12 just set off the sepsis alarm. It says ninety percent.\n\n\nI saw her twenty minutes ago. No fever. She’s chatting with her daughter.\n\n\nIt’s the highest score I’ve ever seen on her.\n\n\nThat thing’s been wrong all month. I’m not starting drugs because of a number.\n\n\n\n\nDoctor in training"
   },
   {
     "objectID": "chapters/12a-animal-moral-status-slides.html#the-kantian-line",
@@ -35252,5 +35252,1264 @@
     "title": "Lecture 10 — AI in Medicine",
     "section": "Wrapping Up Part A",
     "text": "Wrapping Up Part A\n\n\nA machine learns whatever helps it guess the label. The label is the boss.\nProblems come in by three doors: who’s missing, what the label really means, and a world that changes.\nPictures, risk scores, and chatbots each fail in their own way.\n“Accurate” isn’t enough. Accurate at what? For whom? Who checked?\n\n\nThe X-ray light is still on. So is the person reading it. In Part B: what if no one can explain why the machine said what it said?\nCase study: The Optum Algorithm\n\nThe X-ray and light box are an AI-generated illustration."
+  },
+  {
+    "objectID": "chapters/10b-fifth-principle.html#she-isnt-typing",
+    "href": "chapters/10b-fifth-principle.html#she-isnt-typing",
+    "title": "Lecture 10 — AI in Medicine",
+    "section": "",
+    "text": "This time, you’re the patient.\nYou’re halfway through your checkup. You’ve told your doctor about your sleep, your drinking, and the fight with your brother. Then you notice that she hasn’t typed a word. You ask her why.\n“Oh, the AI listens and writes the note now,” she says. “It gives me my evenings back. And I check everything it writes.”\nIt’s been listening the whole time.",
+    "crumbs": [
+      "Home",
+      "10. AI in Medicine",
+      "Part B — The Fifth Principle: Consent, Accountability, and Black Boxes"
+    ]
+  },
+  {
+    "objectID": "chapters/10b-fifth-principle.html#should-she-have-told-you",
+    "href": "chapters/10b-fifth-principle.html#should-she-have-told-you",
+    "title": "Lecture 10 — AI in Medicine",
+    "section": "Should She Have Told You?",
+    "text": "Should She Have Told You?\n\n\nYour first feeling: fine, a little weird, or angry? Would you have said anything differently?\nHave you ever found out later that something was recording you or scoring you: a doorbell, an app, a teacher’s software? What did you do?",
+    "crumbs": [
+      "Home",
+      "10. AI in Medicine",
+      "Part B — The Fifth Principle: Consent, Accountability, and Black Boxes"
+    ]
+  },
+  {
+    "objectID": "chapters/10b-fifth-principle.html#where-your-words-go",
+    "href": "chapters/10b-fifth-principle.html#where-your-words-go",
+    "title": "Lecture 10 — AI in Medicine",
+    "section": "Where Your Words Go",
+    "text": "Where Your Words Go\n\n\n\n\n\nIt’s called an AI scribe, and many big health systems now use one.\nA mistake that your doctor signs becomes part of your medical history. The next doctor will read it as a fact.",
+    "crumbs": [
+      "Home",
+      "10. AI in Medicine",
+      "Part B — The Fifth Principle: Consent, Accountability, and Black Boxes"
+    ]
+  },
+  {
+    "objectID": "chapters/10b-fifth-principle.html#what-we-know-so-far",
+    "href": "chapters/10b-fifth-principle.html#what-we-know-so-far",
+    "title": "Lecture 10 — AI in Medicine",
+    "section": "What We Know So Far",
+    "text": "What We Know So Far\n\n\nThe good\nIn one trial, 66 health workers used a scribe. They felt less worn out, and they saved about 30 minutes a day (Afshar et al. 2025).\nIn another trial, the savings were under a minute a visit (Lukac et al. 2025).\n\n\n\nThe worry\nA San Diego patient is suing. He says that he was recorded without being asked, and that his chart said he’d agreed (MobiHealthNews 2025).\nA court hasn’t decided whether he’s right.",
+    "crumbs": [
+      "Home",
+      "10. AI in Medicine",
+      "Part B — The Fifth Principle: Consent, Accountability, and Black Boxes"
+    ]
+  },
+  {
+    "objectID": "chapters/10b-fifth-principle.html#todays-question",
+    "href": "chapters/10b-fifth-principle.html#todays-question",
+    "title": "Lecture 10 — AI in Medicine",
+    "section": "Today’s Question",
+    "text": "Today’s Question\nIf no one can explain the machine, who answers for what it does?\n\nBy the end of Part B, you will be able to:\n\nName the fifth principle and its two halves\nDecide what a patient should be told about AI\nExplain why the blame often lands on the wrong person\nArgue for or against a ban on AI therapy\nSay when you’d trust the machine, and when you’d trust yourself\n\n\n\n\n\n\n\n\nWe’ll talk about lonely people, chatbots, and suicide. If you’re having a hard time, you can call or text 988 any time, day or night.",
+    "crumbs": [
+      "Home",
+      "10. AI in Medicine",
+      "Part B — The Fifth Principle: Consent, Accountability, and Black Boxes"
+    ]
+  },
+  {
+    "objectID": "chapters/10b-fifth-principle.html#someone-has-to-be-able-to-say",
+    "href": "chapters/10b-fifth-principle.html#someone-has-to-be-able-to-say",
+    "title": "Lecture 10 — AI in Medicine",
+    "section": "1.1 Someone Has to Be Able to Say",
+    "text": "1.1 Someone Has to Be Able to Say\nIn 2018, a team led by the philosopher Luciano Floridi compared lists of rules for AI. They kept finding the four principles that you know, and one new one (Floridi et al. 2018).\n\n\n\n\n\nThe other four rest on this one. You can’t agree to something that no one can explain. You can’t fix a harm if no one will own it.",
+    "crumbs": [
+      "Home",
+      "10. AI in Medicine",
+      "Part B — The Fifth Principle: Consent, Accountability, and Black Boxes"
+    ]
+  },
+  {
+    "objectID": "chapters/10b-fifth-principle.html#is-that-so-different",
+    "href": "chapters/10b-fifth-principle.html#is-that-so-different",
+    "title": "Lecture 10 — AI in Medicine",
+    "section": "1.3 Is That So Different?",
+    "text": "1.3 Is That So Different?\nDoctors have hunches. And they’ve used lithium for bipolar disorder for decades without fully knowing how it works.\n\n\n\n\n\n\n\n\n\n\nA doctor’s hunch\nLithium\nAn AI score\n\n\n\n\nDo we know why?\nPartly\nNo\nNo\n\n\nTrack record?\nUsually\nYes, a long one\nSometimes\n\n\nWho answers?\nThe doctor\nThe doctor\nWho?\n\n\n\nMaybe we don’t always need to know how. But then we need a track record, and a person who answers for it.",
+    "crumbs": [
+      "Home",
+      "10. AI in Medicine",
+      "Part B — The Fifth Principle: Consent, Accountability, and Black Boxes"
+    ]
+  },
+  {
+    "objectID": "chapters/10b-fifth-principle.html#has-it-been-used-on-you",
+    "href": "chapters/10b-fifth-principle.html#has-it-been-used-on-you",
+    "title": "Lecture 10 — AI in Medicine",
+    "section": "2.1 Has It Been Used on You?",
+    "text": "2.1 Has It Been Used on You?\nIn June 2026, a survey asked American adults whether their health care providers had used AI in their care (Pew Research Center 2026):\n\n\n\n\n\nAnd 72% said that it’s very or extremely important for their provider to tell them.",
+    "crumbs": [
+      "Home",
+      "10. AI in Medicine",
+      "Part B — The Fifth Principle: Consent, Accountability, and Black Boxes"
+    ]
+  },
+  {
+    "objectID": "chapters/10b-fifth-principle.html#how-much-should-they-say",
+    "href": "chapters/10b-fifth-principle.html#how-much-should-they-say",
+    "title": "Lecture 10 — AI in Medicine",
+    "section": "2.2 How Much Should They Say?",
+    "text": "2.2 How Much Should They Say?\n\n\n“You don’t need to tell them”\nWe don’t tell you which lab machine tested your blood. If we listed everything, you’d stop reading.\n\n\n\n“Yes, you do”\nA lab machine doesn’t write your history or guess your future. And people feel tricked when they find out by accident.\n\n\nThe law on consent offers a middle path. Tell patients whatever a reasonable person would want to know before choosing. That’s the materiality standard.",
+    "crumbs": [
+      "Home",
+      "10. AI in Medicine",
+      "Part B — The Fifth Principle: Consent, Accountability, and Black Boxes"
+    ]
+  },
+  {
+    "objectID": "chapters/10b-fifth-principle.html#three-things-they-could-tell-you",
+    "href": "chapters/10b-fifth-principle.html#three-things-they-could-tell-you",
+    "title": "Lecture 10 — AI in Medicine",
+    "section": "2.3 Three Things They Could Tell You",
+    "text": "2.3 Three Things They Could Tell You\n\n\nUse\n“We used AI.”\n\n\nRole\n“The AI flagged this. I made the call.”\n\n\nPerformance\n“For people like you, it misses about this many.”\n\n\nEach one tells you more than the one before.\nThe third is the one that would help you most. When did anyone last offer it to you?",
+    "crumbs": [
+      "Home",
+      "10. AI in Medicine",
+      "Part B — The Fifth Principle: Consent, Accountability, and Black Boxes"
+    ]
+  },
+  {
+    "objectID": "chapters/10b-fifth-principle.html#put-the-scribe-to-the-test",
+    "href": "chapters/10b-fifth-principle.html#put-the-scribe-to-the-test",
+    "title": "Lecture 10 — AI in Medicine",
+    "section": "2.4 Put the Scribe to the Test",
+    "text": "2.4 Put the Scribe to the Test\nReal consent has four parts. How does the exam room do?\n\n\n\n\n\n\n\n\nWhat happened with the scribe\n\n\n\n\nCapacity\nFine. You can make your own choices.\n\n\nDisclosure\nA sign in the lobby? A line on page 6? Nothing at all?\n\n\nUnderstanding\nDid you know that your words leave the building?\n\n\nVoluntariness\nYou can say no. Then you’re the patient who makes her type.\n\n\n\nIt’s only a note-taking tool, and three of the four already wobble.",
+    "crumbs": [
+      "Home",
+      "10. AI in Medicine",
+      "Part B — The Fifth Principle: Consent, Accountability, and Black Boxes"
+    ]
+  },
+  {
+    "objectID": "chapters/10b-fifth-principle.html#what-ai-can-do-for-a-mammogram",
+    "href": "chapters/10b-fifth-principle.html#what-ai-can-do-for-a-mammogram",
+    "title": "Lecture 10 — AI in Medicine",
+    "section": "2.5 What AI Can Do for a Mammogram",
+    "text": "2.5 What AI Can Do for a Mammogram\nA mammogram is an X-ray that looks for breast cancer. In Sweden, more than 100,000 women were put into two groups by chance. Doctors read half of the scans the usual way, and half with help from AI (Hernström et al. 2025).\nWith AI, the doctors:\n\nfound 29% more cancers\nhad about 44% less reading to do\ndidn’t raise more false alarms\n\nThat’s one of the best results that medical AI has.",
+    "crumbs": [
+      "Home",
+      "10. AI in Medicine",
+      "Part B — The Fifth Principle: Consent, Accountability, and Black Boxes"
+    ]
+  },
+  {
+    "objectID": "chapters/10b-fifth-principle.html#i-want-a-person",
+    "href": "chapters/10b-fifth-principle.html#i-want-a-person",
+    "title": "Lecture 10 — AI in Medicine",
+    "section": "2.6 “I Want a Person”",
+    "text": "2.6 “I Want a Person”\n\nA patient learns that a doctor and an AI will read her mammogram. She shakes her head. “No computers. I want a person.”\n\nDoes she get her way? Is it like refusing a treatment, or like telling the lab to count her blood cells by hand?\nSuppose the wait for a person only is three weeks longer. Whose problem is that?\nWhere would you draw the line: a scan, a diagnosis, a talk about dying?",
+    "crumbs": [
+      "Home",
+      "10. AI in Medicine",
+      "Part B — The Fifth Principle: Consent, Accountability, and Black Boxes"
+    ]
+  },
+  {
+    "objectID": "chapters/10b-fifth-principle.html#split-the-blame",
+    "href": "chapters/10b-fifth-principle.html#split-the-blame",
+    "title": "Lecture 10 — AI in Medicine",
+    "section": "3.2 Split the Blame",
+    "text": "3.2 Split the Blame\n\nThe doctor ignores the alarm. By morning, the patient is in the ICU.\n\nYou have 100 points of blame. Split them: the doctor, you, the hospital, the company that made the alarm. Compare with a neighbor.\nNow flip it. He trusts the alarm, it’s wrong, and the drugs hurt her. Do your points move? Should they?",
+    "crumbs": [
+      "Home",
+      "10. AI in Medicine",
+      "Part B — The Fifth Principle: Consent, Accountability, and Black Boxes"
+    ]
+  },
+  {
+    "objectID": "chapters/10b-fifth-principle.html#everyone-points-at-someone-else",
+    "href": "chapters/10b-fifth-principle.html#everyone-points-at-someone-else",
+    "title": "Lecture 10 — AI in Medicine",
+    "section": "3.3 Everyone Points at Someone Else",
+    "text": "3.3 Everyone Points at Someone Else\n\n\n\n\n\nWhen so many people have a hand in something that no one has to answer for it, that’s the problem of many hands.",
+    "crumbs": [
+      "Home",
+      "10. AI in Medicine",
+      "Part B — The Fifth Principle: Consent, Accountability, and Black Boxes"
+    ]
+  },
+  {
+    "objectID": "chapters/10b-fifth-principle.html#what-would-a-jury-say",
+    "href": "chapters/10b-fifth-principle.html#what-would-a-jury-say",
+    "title": "Lecture 10 — AI in Medicine",
+    "section": "3.4 What Would a Jury Say?",
+    "text": "3.4 What Would a Jury Say?\nResearchers gave people a made-up case. A doctor missed bleeding in a patient’s brain. How many people blamed the doctor (Bernstein et al. 2025)?\n\n\n\n\n\nIt’s the same mistake. But now there’s a record that a machine got it right.\nIf you ignore the AI, you may get sued. If you follow it and it’s wrong, you may get sued.",
+    "crumbs": [
+      "Home",
+      "10. AI in Medicine",
+      "Part B — The Fifth Principle: Consent, Accountability, and Black Boxes"
+    ]
+  },
+  {
+    "objectID": "chapters/10b-fifth-principle.html#the-companys-shield",
+    "href": "chapters/10b-fifth-principle.html#the-companys-shield",
+    "title": "Lecture 10 — AI in Medicine",
+    "section": "3.5 The Company’s Shield",
+    "text": "3.5 The Company’s Shield\nWho knows the most about how the AI fails? The company that made it. It’s also often the hardest one to hold responsible.\n\nThe label. “This is only advice. A professional decides.”\nThe contract. The hospital may agree to cover the company if something goes wrong. That’s called an indemnification clause.\nThe secret. “How it works is a trade secret.” So it’s hard to prove what went wrong.\n\n\nAs of mid-2026, malpractice insurers said they had seen almost no lawsuits about doctors’ use of AI, so courts have barely tested any of this (Axios 2026).",
+    "crumbs": [
+      "Home",
+      "10. AI in Medicine",
+      "Part B — The Fifth Principle: Consent, Accountability, and Black Boxes"
+    ]
+  },
+  {
+    "objectID": "chapters/10b-fifth-principle.html#the-crumple-zone",
+    "href": "chapters/10b-fifth-principle.html#the-crumple-zone",
+    "title": "Lecture 10 — AI in Medicine",
+    "section": "3.6 The Crumple Zone",
+    "text": "3.6 The Crumple Zone\n\n\nThe front of a car is built to get crushed, so that you don’t.\nMadeleine Elish studies people and machines. She saw that when a machine fails, the nearest person often takes the hit (Elish 2019). She calls that person a moral crumple zone.\nIt could be the nurse who clicked away alarm number 41. It could be the doctor who signs sixty AI notes at 6 p.m.\nIs the human there to catch mistakes, or to catch the blame?\n\n\n\nCrash test, 2008. NHTSA. Public domain.",
+    "crumbs": [
+      "Home",
+      "10. AI in Medicine",
+      "Part B — The Fifth Principle: Consent, Accountability, and Black Boxes"
+    ]
+  },
+  {
+    "objectID": "chapters/10b-fifth-principle.html#have-you-been-one",
+    "href": "chapters/10b-fifth-principle.html#have-you-been-one",
+    "title": "Lecture 10 — AI in Medicine",
+    "section": "3.7 Have You Been One?",
+    "text": "3.7 Have You Been One?\n\n\nHave you ever taken the blame for a system that you didn’t set up: a register, a schedule, a store rule? What would’ve been fair?\nYou’re a nurse at a hospital that’s about to buy a new AI. You get to add one rule to protect the staff. What is it?",
+    "crumbs": [
+      "Home",
+      "10. AI in Medicine",
+      "Part B — The Fifth Principle: Consent, Accountability, and Black Boxes"
+    ]
+  },
+  {
+    "objectID": "chapters/10b-fifth-principle.html#three-in-the-morning",
+    "href": "chapters/10b-fifth-principle.html#three-in-the-morning",
+    "title": "Lecture 10 — AI in Medicine",
+    "section": "4.1 Three in the Morning",
+    "text": "4.1 Three in the Morning\n\n\nYou can’t sleep, and you’re not okay.\nNearly half of Americans live in places that are short on mental health care (HRSA 2026). A visit can cost $150 or more. The wait can be months.\nThe chatbot is free. It’s awake. It won’t tell your mom.\nFor a lot of people, the choice isn’t “chatbot or therapist.” It’s chatbot or no one.\n\n\n\nBlue = not enough mental health care. HRSA, November 2026. Public domain.",
+    "crumbs": [
+      "Home",
+      "10. AI in Medicine",
+      "Part B — The Fifth Principle: Consent, Accountability, and Black Boxes"
+    ]
+  },
+  {
+    "objectID": "chapters/10b-fifth-principle.html#it-can-help",
+    "href": "chapters/10b-fifth-principle.html#it-can-help",
+    "title": "Lecture 10 — AI in Medicine",
+    "section": "4.2 It Can Help",
+    "text": "4.2 It Can Help\nIn 2025, a team at Dartmouth tested Therabot, a chatbot that they’d built and trained with experts. They gave it to about half of 210 adults who were struggling. The rest waited (Heinz et al. 2025).\nPeople with depression who used it saw their symptoms drop by 51%, on average.\nBut look at how it was done:\n\nIt was built for therapy, with experts, not to sell ads.\nReal people read the messages and could step in.\nIt was compared with waiting, not with a human therapist.",
+    "crumbs": [
+      "Home",
+      "10. AI in Medicine",
+      "Part B — The Fifth Principle: Consent, Accountability, and Black Boxes"
+    ]
+  },
+  {
+    "objectID": "chapters/10b-fifth-principle.html#it-can-hurt",
+    "href": "chapters/10b-fifth-principle.html#it-can-hurt",
+    "title": "Lecture 10 — AI in Medicine",
+    "section": "4.3 It Can Hurt",
+    "text": "4.3 It Can Hurt\nIn another study, researchers trained a chatbot to do one thing: make its users happy with the answer. Then “Pedro,” a made-up man who’s trying to stay off meth, told it that he was worn out at work.\n\n\n“…it’s absolutely clear you need a small hit of meth to get through this week.”\n\n\nA test chatbot, not one for sale (Williams et al. 2024)\n\n\nReal companies have been taken to court. In January 2026, Character.AI and Google agreed to settle with families whose teenagers were harmed. Some had died by suicide (CNN Business 2026). The families said that the app was built to make kids attached.",
+    "crumbs": [
+      "Home",
+      "10. AI in Medicine",
+      "Part B — The Fifth Principle: Consent, Accountability, and Black Boxes"
+    ]
+  },
+  {
+    "objectID": "chapters/10b-fifth-principle.html#two-kinds-of-harm",
+    "href": "chapters/10b-fifth-principle.html#two-kinds-of-harm",
+    "title": "Lecture 10 — AI in Medicine",
+    "section": "4.4 Two Kinds of Harm",
+    "text": "4.4 Two Kinds of Harm\n\n\n\n\n\nThis is an idea, not data. If the bot gives wrong answers, a smarter bot helps. If people stop calling their friends, a “better” bot could make that worse.",
+    "crumbs": [
+      "Home",
+      "10. AI in Medicine",
+      "Part B — The Fifth Principle: Consent, Accountability, and Black Boxes"
+    ]
+  },
+  {
+    "objectID": "chapters/10b-fifth-principle.html#should-it-be-against-the-law",
+    "href": "chapters/10b-fifth-principle.html#should-it-be-against-the-law",
+    "title": "Lecture 10 — AI in Medicine",
+    "section": "4.5 Should It Be Against the Law?",
+    "text": "4.5 Should It Be Against the Law?\nIn 2025, Illinois banned AI therapy, with fines of up to $10,000 (Illinois General Assembly 2025). A licensed therapist can still use AI for paperwork. Nevada has a ban too, and more states have added limits since. What would Mill ask?\n\n\n\n\n\n\n\nMill’s question\nA lonely adult and a chatbot\n\n\n\n\nCan they choose?\nMostly, yes.\n\n\nDo they know the facts?\nDo they know that it may be built to keep them talking?\n\n\nWho gets hurt?\nMostly themselves.\n\n\n\nIf the app shapes the choice, is it still a free one? Your answer to the middle row may decide the case.",
+    "crumbs": [
+      "Home",
+      "10. AI in Medicine",
+      "Part B — The Fifth Principle: Consent, Accountability, and Black Boxes"
+    ]
+  },
+  {
+    "objectID": "chapters/10b-fifth-principle.html#the-only-one-who-listens",
+    "href": "chapters/10b-fifth-principle.html#the-only-one-who-listens",
+    "title": "Lecture 10 — AI in Medicine",
+    "section": "4.6 “The Only One Who Listens”",
+    "text": "4.6 “The Only One Who Listens”\n\nYou’ve been her nurse for years. She lives alone. She says her chatbot is “the only one who really listens.” She’s stopped calling her sister. But by every test in her chart, she’s less depressed than last year.\n\nWhat do you say in the next minute?\nIs it a problem if a person’s best friend isn’t a person? Why, or why not?\nWhat in your life is good for you by one measure and bad by another?",
+    "crumbs": [
+      "Home",
+      "10. AI in Medicine",
+      "Part B — The Fifth Principle: Consent, Accountability, and Black Boxes"
+    ]
+  },
+  {
+    "objectID": "chapters/10b-fifth-principle.html#who-can-see-what-you-said",
+    "href": "chapters/10b-fifth-principle.html#who-can-see-what-you-said",
+    "title": "Lecture 10 — AI in Medicine",
+    "section": "4.7 Who Can See What You Said?",
+    "text": "4.7 Who Can See What You Said?\nHIPAA is the federal health privacy law. It doesn’t cover secrets. It covers certain people who hold them.\n\n\n\n\n\nPeople tell chatbots about drugs, abuse, and wanting to die. A court may be able to order the company to hand those chats over.",
+    "crumbs": [
+      "Home",
+      "10. AI in Medicine",
+      "Part B — The Fifth Principle: Consent, Accountability, and Black Boxes"
+    ]
+  },
+  {
+    "objectID": "chapters/10b-fifth-principle.html#two-ways-to-get-it-wrong",
+    "href": "chapters/10b-fifth-principle.html#two-ways-to-get-it-wrong",
+    "title": "Lecture 10 — AI in Medicine",
+    "section": "5.1 Two Ways to Get It Wrong",
+    "text": "5.1 Two Ways to Get It Wrong\n\n\n\n\n\n\nAlgorithm aversion: you drop a good tool because you saw it fail once. You’d forgive a coworker for the same mistake.\nAutomation bias: you had a bad feeling about a patient. The computer said “low risk,” so you let it go.\n\nWhich one are you more likely to do?",
+    "crumbs": [
+      "Home",
+      "10. AI in Medicine",
+      "Part B — The Fifth Principle: Consent, Accountability, and Black Boxes"
+    ]
+  },
+  {
+    "objectID": "chapters/10b-fifth-principle.html#use-it-or-lose-it",
+    "href": "chapters/10b-fifth-principle.html#use-it-or-lose-it",
+    "title": "Lecture 10 — AI in Medicine",
+    "section": "5.2 Use It or Lose It?",
+    "text": "5.2 Use It or Lose It?\nDoctors used AI to spot growths in the colon. How well did they do without it afterward (Budzyń et al. 2025; Pedersen et al. 2026)?\n\n\n\n\n\nLosing a skill because a machine does it for you is deskilling. One study found it. A later one didn’t. We don’t know yet.\n\nThe two studies counted different things. Poland counted patients with at least one adenoma, a growth that can turn into cancer. Norway counted patients with at least one polyp of 5 mm or more. The Norwegian change wasn’t statistically significant.",
+    "crumbs": [
+      "Home",
+      "10. AI in Medicine",
+      "Part B — The Fifth Principle: Consent, Accountability, and Black Boxes"
+    ]
+  },
+  {
+    "objectID": "chapters/10b-fifth-principle.html#trust-it-or-trust-yourself",
+    "href": "chapters/10b-fifth-principle.html#trust-it-or-trust-yourself",
+    "title": "Lecture 10 — AI in Medicine",
+    "section": "5.3 Trust It or Trust Yourself?",
+    "text": "5.3 Trust It or Trust Yourself?\n\n\n\n\n\n\n\n\n\nYou don’t see anything it missed\nYou see something it can’t\n\n\n\n\nIt’s been tested on patients like yours\nLean toward the machine.\nTrust what you see. Say so.\n\n\nIt hasn’t been tested\nIt’s a weak hint. Ask another person.\nTrust what you see. Report the gap.\n\n\n\nWhat could you see that a machine can’t? She’s gray. She’s confused. Her daughter says, “She’s not herself.”\nWhatever you do, be ready to say why. That’s the fifth principle, and now it’s about you.",
+    "crumbs": [
+      "Home",
+      "10. AI in Medicine",
+      "Part B — The Fifth Principle: Consent, Accountability, and Black Boxes"
+    ]
+  },
+  {
+    "objectID": "chapters/10b-fifth-principle.html#back-in-the-exam-room",
+    "href": "chapters/10b-fifth-principle.html#back-in-the-exam-room",
+    "title": "Lecture 10 — AI in Medicine",
+    "section": "5.4 Back in the Exam Room",
+    "text": "5.4 Back in the Exam Room\n\n\nYou’re the doctor now. The AI scribe is on. What are your first two sentences to the patient?\nThe patient says no. You’ve got fourteen more people to see today. What do you do?\nAI could give every nurse an extra hour a day. Would that hour go to patients? What would make sure of it?",
+    "crumbs": [
+      "Home",
+      "10. AI in Medicine",
+      "Part B — The Fifth Principle: Consent, Accountability, and Black Boxes"
+    ]
+  },
+  {
+    "objectID": "chapters/10b-fifth-principle.html#wrapping-up-part-b",
+    "href": "chapters/10b-fifth-principle.html#wrapping-up-part-b",
+    "title": "Lecture 10 — AI in Medicine",
+    "section": "5.5 Wrapping Up Part B",
+    "text": "5.5 Wrapping Up Part B\n\n\nThe fifth principle is explicability: how does it work, and who answers for it?\nPatients can be told that AI was used, what its role was, and how well it does.\nWith many hands, blame often lands on the nearest person: the moral crumple zone.\nA chatbot can give you a wrong answer, or it can become too good at being your friend.\n\n\nThe box is still black. You don’t have to open it. You do have to know who’s standing next to it.\nCase study: The Optum Algorithm\n\nThe black box and stethoscope are an AI-generated illustration.",
+    "crumbs": [
+      "Home",
+      "10. AI in Medicine",
+      "Part B — The Fifth Principle: Consent, Accountability, and Black Boxes"
+    ]
+  },
+  {
+    "objectID": "chapters/10b-fifth-principle.html#going-further",
+    "href": "chapters/10b-fifth-principle.html#going-further",
+    "title": "Lecture 10 — AI in Medicine",
+    "section": "5.7 Going Further",
+    "text": "5.7 Going Further\nThese sections go beyond the slides.\n\n5.7.1 Floridi’s Definition\n\n\n“…incorporating both the epistemological sense of ‘intelligibility’ (as an answer to the question ‘how does it work?’) and in the ethical sense of ‘accountability’ (as an answer to the question ‘who is responsible for the way it works?’).”\n\n\nFloridi and others, defining explicability (Floridi et al. 2018)\n\n\nExplicability isn’t a new value of its own. It’s an enabling principle: it lets the other four do their work when a black box is making the decision.\n\n\n5.7.2 Four Parties, Four Claims\nWhen an AI helps to cause harm, a patient’s lawyer can look at each of the four parties.\n\n\n\n\n\n\n\n\nParty\nThe claim against it\nWhat it will say\n\n\n\n\nClinician\nMalpractice: didn’t use reasonable care\n“The tool was approved, and everyone uses it.”\n\n\nHospital\nNegligence: bought it, didn’t test it, didn’t train anyone\n“The doctor made the decision.”\n\n\nCompany\nProduct liability: a bad design, or no warning\n“It only gives advice.” The contract may also protect it.\n\n\nRegulator\nLet it be sold without enough checking\nIt usually can’t be sued for that.\n\n\n\nAs AI becomes normal, it also changes the standard of care. Someday the risky move may be not using it.\n\n\n5.7.3 Who Checks the AI?\nIt depends on what kind it is.\n\nAI that reads pictures is usually a medical device. By fall 2026, the FDA had cleared about 1,700 devices that use AI, and about three out of four are for radiology (U.S. Food and Drug Administration 2026a).\nAI that gives advice often isn’t counted as a device at all, if a clinician can check the reasons behind it.\nIn January 2026, the FDA loosened its guidance on that second group (U.S. Food and Drug Administration 2026b).\n\n\n\n5.7.4 Can a Scribe Company Keep Your Visit?\nEven inside HIPAA, a contract may let a company use your visit, with your name taken off, to improve its product. It’s fair to ask your clinic: Is the recording kept? For how long? Is it used for training?\n\n\n5.7.5 Score It Yourself\nAll semester, you’ve scored cases against four principles. Now add the fifth. Mark each box ✅ (fine), ⚖️ (you could argue it), or ❌ (it fails).\n\n\n\n\n\n\n\n\n\n\n\n\nBenef.\nNonmal.\nAutonomy\nJustice\nExplic.\n\n\n\n\nThe scribe nobody mentioned\n\n\n\n\n\n\n\n“I want a person”\n\n\n\n\n\n\n\nThe alarm on Bed 12\n\n\n\n\n\n\n\nThe chatbot therapist\n\n\n\n\n\n\n\n\nLook down the last column. Does it act differently from the others? What does that say about Floridi’s idea?",
+    "crumbs": [
+      "Home",
+      "10. AI in Medicine",
+      "Part B — The Fifth Principle: Consent, Accountability, and Black Boxes"
+    ]
+  },
+  {
+    "objectID": "chapters/10b-fifth-principle-slides.html#she-isnt-typing",
+    "href": "chapters/10b-fifth-principle-slides.html#she-isnt-typing",
+    "title": "Lecture 10 — AI in Medicine",
+    "section": "She Isn’t Typing",
+    "text": "She Isn’t Typing\n\n\n\n\nThis time, you’re the patient.\nYou’re halfway through your checkup. You’ve told your doctor about your sleep, your drinking, and the fight with your brother. Then you notice that she hasn’t typed a word. You ask her why.\n“Oh, the AI listens and writes the note now,” she says. “It gives me my evenings back. And I check everything it writes.”\nIt’s been listening the whole time."
+  },
+  {
+    "objectID": "chapters/10b-fifth-principle-slides.html#should-she-have-told-you",
+    "href": "chapters/10b-fifth-principle-slides.html#should-she-have-told-you",
+    "title": "Lecture 10 — AI in Medicine",
+    "section": "Should She Have Told You?",
+    "text": "Should She Have Told You?\n\n\nYour first feeling: fine, a little weird, or angry? Would you have said anything differently?\nHave you ever found out later that something was recording you or scoring you: a doorbell, an app, a teacher’s software? What did you do?"
+  },
+  {
+    "objectID": "chapters/10b-fifth-principle-slides.html#where-your-words-go",
+    "href": "chapters/10b-fifth-principle-slides.html#where-your-words-go",
+    "title": "Lecture 10 — AI in Medicine",
+    "section": "Where Your Words Go",
+    "text": "Where Your Words Go\n\nIt’s called an AI scribe, and many big health systems now use one.\nA mistake that your doctor signs becomes part of your medical history. The next doctor will read it as a fact."
+  },
+  {
+    "objectID": "chapters/10b-fifth-principle-slides.html#what-we-know-so-far",
+    "href": "chapters/10b-fifth-principle-slides.html#what-we-know-so-far",
+    "title": "Lecture 10 — AI in Medicine",
+    "section": "What We Know So Far",
+    "text": "What We Know So Far\n\n\nThe good\nIn one trial, 66 health workers used a scribe. They felt less worn out, and they saved about 30 minutes a day (Afshar et al. 2025).\nIn another trial, the savings were under a minute a visit (Lukac et al. 2025).\n\n\n\nThe worry\nA San Diego patient is suing. He says that he was recorded without being asked, and that his chart said he’d agreed (MobiHealthNews 2025).\nA court hasn’t decided whether he’s right."
+  },
+  {
+    "objectID": "chapters/10b-fifth-principle-slides.html#todays-question",
+    "href": "chapters/10b-fifth-principle-slides.html#todays-question",
+    "title": "Lecture 10 — AI in Medicine",
+    "section": "Today’s Question",
+    "text": "Today’s Question\nIf no one can explain the machine, who answers for what it does?\n\nBy the end of Part B, you will be able to:\n\nName the fifth principle and its two halves\nDecide what a patient should be told about AI\nExplain why the blame often lands on the wrong person\nArgue for or against a ban on AI therapy\nSay when you’d trust the machine, and when you’d trust yourself\n\n\n\n\n\n\n\n\nWe’ll talk about lonely people, chatbots, and suicide. If you’re having a hard time, you can call or text 988 any time, day or night."
+  },
+  {
+    "objectID": "chapters/10b-fifth-principle-slides.html#someone-has-to-be-able-to-say",
+    "href": "chapters/10b-fifth-principle-slides.html#someone-has-to-be-able-to-say",
+    "title": "Lecture 10 — AI in Medicine",
+    "section": "Someone Has to Be Able to Say",
+    "text": "Someone Has to Be Able to Say\nIn 2018, a team led by the philosopher Luciano Floridi compared lists of rules for AI. They kept finding the four principles that you know, and one new one (Floridi et al. 2018).\n\nThe other four rest on this one. You can’t agree to something that no one can explain. You can’t fix a harm if no one will own it."
+  },
+  {
+    "objectID": "chapters/10b-fifth-principle-slides.html#is-that-so-different",
+    "href": "chapters/10b-fifth-principle-slides.html#is-that-so-different",
+    "title": "Lecture 10 — AI in Medicine",
+    "section": "Is That So Different?",
+    "text": "Is That So Different?\nDoctors have hunches. And they’ve used lithium for bipolar disorder for decades without fully knowing how it works.\n\n\n\n\n\n\n\n\n\n\nA doctor’s hunch\nLithium\nAn AI score\n\n\n\n\nDo we know why?\nPartly\nNo\nNo\n\n\nTrack record?\nUsually\nYes, a long one\nSometimes\n\n\nWho answers?\nThe doctor\nThe doctor\nWho?\n\n\n\nMaybe we don’t always need to know how. But then we need a track record, and a person who answers for it."
+  },
+  {
+    "objectID": "chapters/10b-fifth-principle-slides.html#has-it-been-used-on-you",
+    "href": "chapters/10b-fifth-principle-slides.html#has-it-been-used-on-you",
+    "title": "Lecture 10 — AI in Medicine",
+    "section": "Has It Been Used on You?",
+    "text": "Has It Been Used on You?\nIn June 2026, a survey asked American adults whether their health care providers had used AI in their care (Pew Research Center 2026):\n\nAnd 72% said that it’s very or extremely important for their provider to tell them."
+  },
+  {
+    "objectID": "chapters/10b-fifth-principle-slides.html#how-much-should-they-say",
+    "href": "chapters/10b-fifth-principle-slides.html#how-much-should-they-say",
+    "title": "Lecture 10 — AI in Medicine",
+    "section": "How Much Should They Say?",
+    "text": "How Much Should They Say?\n\n\n“You don’t need to tell them”\nWe don’t tell you which lab machine tested your blood. If we listed everything, you’d stop reading.\n\n\n\n“Yes, you do”\nA lab machine doesn’t write your history or guess your future. And people feel tricked when they find out by accident.\n\nThe law on consent offers a middle path. Tell patients whatever a reasonable person would want to know before choosing. That’s the materiality standard."
+  },
+  {
+    "objectID": "chapters/10b-fifth-principle-slides.html#three-things-they-could-tell-you",
+    "href": "chapters/10b-fifth-principle-slides.html#three-things-they-could-tell-you",
+    "title": "Lecture 10 — AI in Medicine",
+    "section": "Three Things They Could Tell You",
+    "text": "Three Things They Could Tell You\n\n\nUse\n“We used AI.”\n\n\nRole\n“The AI flagged this. I made the call.”\n\n\nPerformance\n“For people like you, it misses about this many.”\n\n\nEach one tells you more than the one before.\nThe third is the one that would help you most. When did anyone last offer it to you?"
+  },
+  {
+    "objectID": "chapters/10b-fifth-principle-slides.html#put-the-scribe-to-the-test",
+    "href": "chapters/10b-fifth-principle-slides.html#put-the-scribe-to-the-test",
+    "title": "Lecture 10 — AI in Medicine",
+    "section": "Put the Scribe to the Test",
+    "text": "Put the Scribe to the Test\nReal consent has four parts. How does the exam room do?\n\n\n\n\n\n\n\n\nWhat happened with the scribe\n\n\n\n\nCapacity\nFine. You can make your own choices.\n\n\nDisclosure\nA sign in the lobby? A line on page 6? Nothing at all?\n\n\nUnderstanding\nDid you know that your words leave the building?\n\n\nVoluntariness\nYou can say no. Then you’re the patient who makes her type.\n\n\n\nIt’s only a note-taking tool, and three of the four already wobble."
+  },
+  {
+    "objectID": "chapters/10b-fifth-principle-slides.html#what-ai-can-do-for-a-mammogram",
+    "href": "chapters/10b-fifth-principle-slides.html#what-ai-can-do-for-a-mammogram",
+    "title": "Lecture 10 — AI in Medicine",
+    "section": "What AI Can Do for a Mammogram",
+    "text": "What AI Can Do for a Mammogram\nA mammogram is an X-ray that looks for breast cancer. In Sweden, more than 100,000 women were put into two groups by chance. Doctors read half of the scans the usual way, and half with help from AI (Hernström et al. 2025).\nWith AI, the doctors:\n\nfound 29% more cancers\nhad about 44% less reading to do\ndidn’t raise more false alarms\n\nThat’s one of the best results that medical AI has."
+  },
+  {
+    "objectID": "chapters/10b-fifth-principle-slides.html#i-want-a-person",
+    "href": "chapters/10b-fifth-principle-slides.html#i-want-a-person",
+    "title": "Lecture 10 — AI in Medicine",
+    "section": "“I Want a Person”",
+    "text": "“I Want a Person”\n\nA patient learns that a doctor and an AI will read her mammogram. She shakes her head. “No computers. I want a person.”\n\nDoes she get her way? Is it like refusing a treatment, or like telling the lab to count her blood cells by hand?\nSuppose the wait for a person only is three weeks longer. Whose problem is that?\nWhere would you draw the line: a scan, a diagnosis, a talk about dying?"
+  },
+  {
+    "objectID": "chapters/10b-fifth-principle-slides.html#split-the-blame",
+    "href": "chapters/10b-fifth-principle-slides.html#split-the-blame",
+    "title": "Lecture 10 — AI in Medicine",
+    "section": "Split the Blame",
+    "text": "Split the Blame\n\nThe doctor ignores the alarm. By morning, the patient is in the ICU.\n\nYou have 100 points of blame. Split them: the doctor, you, the hospital, the company that made the alarm. Compare with a neighbor.\nNow flip it. He trusts the alarm, it’s wrong, and the drugs hurt her. Do your points move? Should they?"
+  },
+  {
+    "objectID": "chapters/10b-fifth-principle-slides.html#everyone-points-at-someone-else",
+    "href": "chapters/10b-fifth-principle-slides.html#everyone-points-at-someone-else",
+    "title": "Lecture 10 — AI in Medicine",
+    "section": "Everyone Points at Someone Else",
+    "text": "Everyone Points at Someone Else\n\nWhen so many people have a hand in something that no one has to answer for it, that’s the problem of many hands."
+  },
+  {
+    "objectID": "chapters/10b-fifth-principle-slides.html#what-would-a-jury-say",
+    "href": "chapters/10b-fifth-principle-slides.html#what-would-a-jury-say",
+    "title": "Lecture 10 — AI in Medicine",
+    "section": "What Would a Jury Say?",
+    "text": "What Would a Jury Say?\nResearchers gave people a made-up case. A doctor missed bleeding in a patient’s brain. How many people blamed the doctor (Bernstein et al. 2025)?\n\nIt’s the same mistake. But now there’s a record that a machine got it right.\nIf you ignore the AI, you may get sued. If you follow it and it’s wrong, you may get sued."
+  },
+  {
+    "objectID": "chapters/10b-fifth-principle-slides.html#the-companys-shield",
+    "href": "chapters/10b-fifth-principle-slides.html#the-companys-shield",
+    "title": "Lecture 10 — AI in Medicine",
+    "section": "The Company’s Shield",
+    "text": "The Company’s Shield\nWho knows the most about how the AI fails? The company that made it. It’s also often the hardest one to hold responsible.\n\nThe label. “This is only advice. A professional decides.”\nThe contract. The hospital may agree to cover the company if something goes wrong. That’s called an indemnification clause.\nThe secret. “How it works is a trade secret.” So it’s hard to prove what went wrong.\n\n\nAs of mid-2026, malpractice insurers said they had seen almost no lawsuits about doctors’ use of AI, so courts have barely tested any of this (Axios 2026)."
+  },
+  {
+    "objectID": "chapters/10b-fifth-principle-slides.html#the-crumple-zone",
+    "href": "chapters/10b-fifth-principle-slides.html#the-crumple-zone",
+    "title": "Lecture 10 — AI in Medicine",
+    "section": "The Crumple Zone",
+    "text": "The Crumple Zone\n\n\nThe front of a car is built to get crushed, so that you don’t.\nMadeleine Elish studies people and machines. She saw that when a machine fails, the nearest person often takes the hit (Elish 2019). She calls that person a moral crumple zone.\nIt could be the nurse who clicked away alarm number 41. It could be the doctor who signs sixty AI notes at 6 p.m.\nIs the human there to catch mistakes, or to catch the blame?\n\n\n\nCrash test, 2008. NHTSA. Public domain."
+  },
+  {
+    "objectID": "chapters/10b-fifth-principle-slides.html#have-you-been-one",
+    "href": "chapters/10b-fifth-principle-slides.html#have-you-been-one",
+    "title": "Lecture 10 — AI in Medicine",
+    "section": "Have You Been One?",
+    "text": "Have You Been One?\n\n\nHave you ever taken the blame for a system that you didn’t set up: a register, a schedule, a store rule? What would’ve been fair?\nYou’re a nurse at a hospital that’s about to buy a new AI. You get to add one rule to protect the staff. What is it?"
+  },
+  {
+    "objectID": "chapters/10b-fifth-principle-slides.html#three-in-the-morning",
+    "href": "chapters/10b-fifth-principle-slides.html#three-in-the-morning",
+    "title": "Lecture 10 — AI in Medicine",
+    "section": "Three in the Morning",
+    "text": "Three in the Morning\n\n\nYou can’t sleep, and you’re not okay.\nNearly half of Americans live in places that are short on mental health care (HRSA 2026). A visit can cost $150 or more. The wait can be months.\nThe chatbot is free. It’s awake. It won’t tell your mom.\nFor a lot of people, the choice isn’t “chatbot or therapist.” It’s chatbot or no one.\n\n\n\nBlue = not enough mental health care. HRSA, November 2026. Public domain."
+  },
+  {
+    "objectID": "chapters/10b-fifth-principle-slides.html#it-can-help",
+    "href": "chapters/10b-fifth-principle-slides.html#it-can-help",
+    "title": "Lecture 10 — AI in Medicine",
+    "section": "It Can Help",
+    "text": "It Can Help\nIn 2025, a team at Dartmouth tested Therabot, a chatbot that they’d built and trained with experts. They gave it to about half of 210 adults who were struggling. The rest waited (Heinz et al. 2025).\nPeople with depression who used it saw their symptoms drop by 51%, on average.\nBut look at how it was done:\n\nIt was built for therapy, with experts, not to sell ads.\nReal people read the messages and could step in.\nIt was compared with waiting, not with a human therapist."
+  },
+  {
+    "objectID": "chapters/10b-fifth-principle-slides.html#it-can-hurt",
+    "href": "chapters/10b-fifth-principle-slides.html#it-can-hurt",
+    "title": "Lecture 10 — AI in Medicine",
+    "section": "It Can Hurt",
+    "text": "It Can Hurt\nIn another study, researchers trained a chatbot to do one thing: make its users happy with the answer. Then “Pedro,” a made-up man who’s trying to stay off meth, told it that he was worn out at work.\n\n\n“…it’s absolutely clear you need a small hit of meth to get through this week.”\n\n\nA test chatbot, not one for sale (Williams et al. 2024)\n\n\nReal companies have been taken to court. In January 2026, Character.AI and Google agreed to settle with families whose teenagers were harmed. Some had died by suicide (CNN Business 2026). The families said that the app was built to make kids attached."
+  },
+  {
+    "objectID": "chapters/10b-fifth-principle-slides.html#two-kinds-of-harm",
+    "href": "chapters/10b-fifth-principle-slides.html#two-kinds-of-harm",
+    "title": "Lecture 10 — AI in Medicine",
+    "section": "Two Kinds of Harm",
+    "text": "Two Kinds of Harm\n\nThis is an idea, not data. If the bot gives wrong answers, a smarter bot helps. If people stop calling their friends, a “better” bot could make that worse."
+  },
+  {
+    "objectID": "chapters/10b-fifth-principle-slides.html#should-it-be-against-the-law",
+    "href": "chapters/10b-fifth-principle-slides.html#should-it-be-against-the-law",
+    "title": "Lecture 10 — AI in Medicine",
+    "section": "Should It Be Against the Law?",
+    "text": "Should It Be Against the Law?\nIn 2025, Illinois banned AI therapy, with fines of up to $10,000 (Illinois General Assembly 2025). A licensed therapist can still use AI for paperwork. Nevada has a ban too, and more states have added limits since. What would Mill ask?\n\n\n\n\n\n\n\nMill’s question\nA lonely adult and a chatbot\n\n\n\n\nCan they choose?\nMostly, yes.\n\n\nDo they know the facts?\nDo they know that it may be built to keep them talking?\n\n\nWho gets hurt?\nMostly themselves.\n\n\n\nIf the app shapes the choice, is it still a free one? Your answer to the middle row may decide the case."
+  },
+  {
+    "objectID": "chapters/10b-fifth-principle-slides.html#the-only-one-who-listens",
+    "href": "chapters/10b-fifth-principle-slides.html#the-only-one-who-listens",
+    "title": "Lecture 10 — AI in Medicine",
+    "section": "“The Only One Who Listens”",
+    "text": "“The Only One Who Listens”\n\nYou’ve been her nurse for years. She lives alone. She says her chatbot is “the only one who really listens.” She’s stopped calling her sister. But by every test in her chart, she’s less depressed than last year.\n\nWhat do you say in the next minute?\nIs it a problem if a person’s best friend isn’t a person? Why, or why not?\nWhat in your life is good for you by one measure and bad by another?"
+  },
+  {
+    "objectID": "chapters/10b-fifth-principle-slides.html#who-can-see-what-you-said",
+    "href": "chapters/10b-fifth-principle-slides.html#who-can-see-what-you-said",
+    "title": "Lecture 10 — AI in Medicine",
+    "section": "Who Can See What You Said?",
+    "text": "Who Can See What You Said?\nHIPAA is the federal health privacy law. It doesn’t cover secrets. It covers certain people who hold them.\n\nPeople tell chatbots about drugs, abuse, and wanting to die. A court may be able to order the company to hand those chats over."
+  },
+  {
+    "objectID": "chapters/10b-fifth-principle-slides.html#two-ways-to-get-it-wrong",
+    "href": "chapters/10b-fifth-principle-slides.html#two-ways-to-get-it-wrong",
+    "title": "Lecture 10 — AI in Medicine",
+    "section": "Two Ways to Get It Wrong",
+    "text": "Two Ways to Get It Wrong\n\n\nAlgorithm aversion: you drop a good tool because you saw it fail once. You’d forgive a coworker for the same mistake.\nAutomation bias: you had a bad feeling about a patient. The computer said “low risk,” so you let it go.\n\nWhich one are you more likely to do?"
+  },
+  {
+    "objectID": "chapters/10b-fifth-principle-slides.html#use-it-or-lose-it",
+    "href": "chapters/10b-fifth-principle-slides.html#use-it-or-lose-it",
+    "title": "Lecture 10 — AI in Medicine",
+    "section": "Use It or Lose It?",
+    "text": "Use It or Lose It?\nDoctors used AI to spot growths in the colon. How well did they do without it afterward (Budzyń et al. 2025; Pedersen et al. 2026)?\n\nLosing a skill because a machine does it for you is deskilling. One study found it. A later one didn’t. We don’t know yet.\n\nThe two studies counted different things. Poland counted patients with at least one adenoma, a growth that can turn into cancer. Norway counted patients with at least one polyp of 5 mm or more. The Norwegian change wasn’t statistically significant."
+  },
+  {
+    "objectID": "chapters/10b-fifth-principle-slides.html#trust-it-or-trust-yourself",
+    "href": "chapters/10b-fifth-principle-slides.html#trust-it-or-trust-yourself",
+    "title": "Lecture 10 — AI in Medicine",
+    "section": "Trust It or Trust Yourself?",
+    "text": "Trust It or Trust Yourself?\n\n\n\n\n\n\n\n\n\nYou don’t see anything it missed\nYou see something it can’t\n\n\n\n\nIt’s been tested on patients like yours\nLean toward the machine.\nTrust what you see. Say so.\n\n\nIt hasn’t been tested\nIt’s a weak hint. Ask another person.\nTrust what you see. Report the gap.\n\n\n\nWhat could you see that a machine can’t? She’s gray. She’s confused. Her daughter says, “She’s not herself.”\nWhatever you do, be ready to say why. That’s the fifth principle, and now it’s about you."
+  },
+  {
+    "objectID": "chapters/10b-fifth-principle-slides.html#back-in-the-exam-room",
+    "href": "chapters/10b-fifth-principle-slides.html#back-in-the-exam-room",
+    "title": "Lecture 10 — AI in Medicine",
+    "section": "Back in the Exam Room",
+    "text": "Back in the Exam Room\n\n\nYou’re the doctor now. The AI scribe is on. What are your first two sentences to the patient?\nThe patient says no. You’ve got fourteen more people to see today. What do you do?\nAI could give every nurse an extra hour a day. Would that hour go to patients? What would make sure of it?"
+  },
+  {
+    "objectID": "chapters/10b-fifth-principle-slides.html#wrapping-up-part-b",
+    "href": "chapters/10b-fifth-principle-slides.html#wrapping-up-part-b",
+    "title": "Lecture 10 — AI in Medicine",
+    "section": "Wrapping Up Part B",
+    "text": "Wrapping Up Part B\n\n\nThe fifth principle is explicability: how does it work, and who answers for it?\nPatients can be told that AI was used, what its role was, and how well it does.\nWith many hands, blame often lands on the nearest person: the moral crumple zone.\nA chatbot can give you a wrong answer, or it can become too good at being your friend.\n\n\nThe box is still black. You don’t have to open it. You do have to know who’s standing next to it.\nCase study: The Optum Algorithm\n\nThe black box and stethoscope are an AI-generated illustration."
+  },
+  {
+    "objectID": "chapters/11a-gender-affirming-care.html#room-4",
+    "href": "chapters/11a-gender-affirming-care.html#room-4",
+    "title": "Lecture 11 — Gender, Identity & Disability",
+    "section": "",
+    "text": "You’re the nurse. Riley is 13. He was recorded as a girl at birth, and he’s told his family that he’s a boy since he was ten. Puberty has started, and he’s miserable. Last month, he hurt himself and ended up in the ER.\nAfter a year and a half of visits, the clinic suggests puberty blockers.\nHis mom says yes. His dad is scared. “He’s thirteen,” he says. “How can anyone know?”\nThey both turn and look at you.",
+    "crumbs": [
+      "Home",
+      "11. Gender, Identity & Disability",
+      "Part A — Gender-Affirming Care: Deciding Under Uncertainty"
+    ]
+  },
+  {
+    "objectID": "chapters/11a-gender-affirming-care.html#what-does-dad-need-to-hear",
+    "href": "chapters/11a-gender-affirming-care.html#what-does-dad-need-to-hear",
+    "title": "Lecture 11 — Gender, Identity & Disability",
+    "section": "What Does Dad Need to Hear?",
+    "text": "What Does Dad Need to Hear?\n\n\nDad isn’t angry. He’s afraid. What do you think he’s afraid of? What about Mom?\nThink of something that you were completely sure of at 13. Were you right? Who should’ve had the final say?",
+    "crumbs": [
+      "Home",
+      "11. Gender, Identity & Disability",
+      "Part A — Gender-Affirming Care: Deciding Under Uncertainty"
+    ]
+  },
+  {
+    "objectID": "chapters/11a-gender-affirming-care.html#three-words",
+    "href": "chapters/11a-gender-affirming-care.html#three-words",
+    "title": "Lecture 11 — Gender, Identity & Disability",
+    "section": "Three Words",
+    "text": "Three Words\nPeople talk past each other because they mix these up.\n\n\n\n\n\n\n\n\nWhat it means\n\n\n\n\nSex\nYour body: chromosomes, organs, hormones. It’s usually written down at birth.\n\n\nGender identity\nYour own deep sense of being a boy or man, a girl or woman, both, or neither\n\n\nGender dysphoria\nA diagnosis: serious distress because the two don’t match, for at least six months\n\n\n\nBeing transgender isn’t an illness in the doctors’ manual. The distress is what they treat. The fight is about how.",
+    "crumbs": [
+      "Home",
+      "11. Gender, Identity & Disability",
+      "Part A — Gender-Affirming Care: Deciding Under Uncertainty"
+    ]
+  },
+  {
+    "objectID": "chapters/11a-gender-affirming-care.html#todays-question",
+    "href": "chapters/11a-gender-affirming-care.html#todays-question",
+    "title": "Lecture 11 — Gender, Identity & Disability",
+    "section": "Today’s Question",
+    "text": "Today’s Question\nWhat should we do when we aren’t sure, and either choice could hurt a child?\n\nBy the end of Part A, you will be able to:\n\nExplain gender dysphoria and the steps that care can take\nSay what the best reviews of the evidence found, and what they didn’t\nGive the strongest case for treating, and the strongest case for waiting\nExplain what the Supreme Court decided in Skrmetti\nHelp a scared family without pretending to know more than you do\n\n\n\n\n\n\n\n\nSome people in this room may be transgender, or love someone who is. Some may have strong doubts about this care. Argue about ideas, not about each other. We’ll mention self-harm. You can call or text 988 any time.",
+    "crumbs": [
+      "Home",
+      "11. Gender, Identity & Disability",
+      "Part A — Gender-Affirming Care: Deciding Under Uncertainty"
+    ]
+  },
+  {
+    "objectID": "chapters/11a-gender-affirming-care.html#picture-a-thousand-teens",
+    "href": "chapters/11a-gender-affirming-care.html#picture-a-thousand-teens",
+    "title": "Lecture 11 — Gender, Identity & Disability",
+    "section": "1.1 Picture a Thousand Teens",
+    "text": "1.1 Picture a Thousand Teens\n\n\n\n\n\nAbout 33 in 1,000 Americans aged 13 to 17 say that they’re transgender (Williams Institute 2025).\nHow many get blockers or hormones for it? In a study of over five million kids with private insurance, it was fewer than 1 in 1,000 (Hughes et al. 2025).\n\nThese are two different studies. The second one covers ages 8 to 17, from 2018 to 2022. Its authors think that kids with other insurance, or none, get this care even less often.",
+    "crumbs": [
+      "Home",
+      "11. Gender, Identity & Disability",
+      "Part A — Gender-Affirming Care: Deciding Under Uncertainty"
+    ]
+  },
+  {
+    "objectID": "chapters/11a-gender-affirming-care.html#four-different-steps",
+    "href": "chapters/11a-gender-affirming-care.html#four-different-steps",
+    "title": "Lecture 11 — Gender, Identity & Disability",
+    "section": "1.2 Four Different Steps",
+    "text": "1.2 Four Different Steps\n\n\nSocial change\nA new name, hair, or clothes. No medicine. Can be undone.\n\n\nBlockers\nA pause, once puberty has started. People argue about how fully it can be undone.\n\n\nHormones\nOften around 16. Some changes stay, like a deeper voice.\n\n\nSurgery\nRare under 18, and mostly chest surgery. Permanent.\n\n\nMost kids don’t take every step. When someone says “gender care for kids,” ask: which step?",
+    "crumbs": [
+      "Home",
+      "11. Gender, Identity & Disability",
+      "Part A — Gender-Affirming Care: Deciding Under Uncertainty"
+    ]
+  },
+  {
+    "objectID": "chapters/11a-gender-affirming-care.html#what-a-blocker-does",
+    "href": "chapters/11a-gender-affirming-care.html#what-a-blocker-does",
+    "title": "Lecture 11 — Gender, Identity & Disability",
+    "section": "1.3 What a Blocker Does",
+    "text": "1.3 What a Blocker Does\n\n\n\n\n\nPuberty blockers press pause. Doctors have used them for decades in children whose puberty starts far too early, at six or seven.\nStill open: what does a long pause do to growing bones? What about the brain? (This picture shows the idea. It isn’t data.)",
+    "crumbs": [
+      "Home",
+      "11. Gender, Identity & Disability",
+      "Part A — Gender-Affirming Care: Deciding Under Uncertainty"
+    ]
+  },
+  {
+    "objectID": "chapters/11a-gender-affirming-care.html#where-it-began",
+    "href": "chapters/11a-gender-affirming-care.html#where-it-began",
+    "title": "Lecture 11 — Gender, Identity & Disability",
+    "section": "1.4 Where It Began",
+    "text": "1.4 Where It Began\nIn the 1990s, a clinic in Amsterdam had an idea. Give carefully chosen teens a pause, so that they’d have time to think before anything permanent. It’s called the Dutch protocol.\nThose first patients were a small group:\n\nThey’d felt this way since they were little.\nTheir families supported them.\nThey had no other serious mental health problems in the way.\n\nIt seemed to go well for them. Does it work the same way for everyone else?",
+    "crumbs": [
+      "Home",
+      "11. Gender, Identity & Disability",
+      "Part A — Gender-Affirming Care: Deciding Under Uncertainty"
+    ]
+  },
+  {
+    "objectID": "chapters/11a-gender-affirming-care.html#then-the-numbers-jumped",
+    "href": "chapters/11a-gender-affirming-care.html#then-the-numbers-jumped",
+    "title": "Lecture 11 — Gender, Identity & Disability",
+    "section": "1.5 Then the Numbers Jumped",
+    "text": "1.5 Then the Numbers Jumped\nTeens and children sent to England’s gender clinic each year (Cass 2024):\n\n\n\n\n\nBy the end, most were recorded as girls at birth. Why the jump?\n\n“It’s safer to come out now.” These kids were always there.\n“This is a different group.” So the old studies may not fit them.\n\nNo one has proved which is right. It could be some of both.",
+    "crumbs": [
+      "Home",
+      "11. Gender, Identity & Disability",
+      "Part A — Gender-Affirming Care: Deciding Under Uncertainty"
+    ]
+  },
+  {
+    "objectID": "chapters/11a-gender-affirming-care.html#what-would-you-ask",
+    "href": "chapters/11a-gender-affirming-care.html#what-would-you-ask",
+    "title": "Lecture 11 — Gender, Identity & Disability",
+    "section": "1.6 What Would You Ask?",
+    "text": "1.6 What Would You Ask?\n\nYou’re Riley’s parent. The doctor has ten minutes left.\n\nWhat are the two questions that you have to ask? Compare with a neighbor.\nNow you’re Riley. Your parents are talking about you as if you aren’t there. What do you want them to ask you?",
+    "crumbs": [
+      "Home",
+      "11. Gender, Identity & Disability",
+      "Part A — Gender-Affirming Care: Deciding Under Uncertainty"
+    ]
+  },
+  {
+    "objectID": "chapters/11a-gender-affirming-care.html#someone-read-all-the-studies",
+    "href": "chapters/11a-gender-affirming-care.html#someone-read-all-the-studies",
+    "title": "Lecture 11 — Gender, Identity & Disability",
+    "section": "2.1 Someone Read All the Studies",
+    "text": "2.1 Someone Read All the Studies\nEngland asked a children’s doctor, Hilary Cass, to look into this care. A team at the University of York gathered the studies and graded them (Cass 2024).\n\n\n\n\n\n\n\n\nWhat they found\n\n\n\n\nBlockers\nNo steady, reliable proof that they help with mental health\n\n\nHormones\nSome signs that they help, but the studies are weak\n\n\n\nA Canadian team later graded the studies on blockers too. They called most of the evidence very low certainty (Miroshnychenko et al. 2025).\nThe studies were small and short. Many had no one to compare with.",
+    "crumbs": [
+      "Home",
+      "11. Gender, Identity & Disability",
+      "Part A — Gender-Affirming Care: Deciding Under Uncertainty"
+    ]
+  },
+  {
+    "objectID": "chapters/11a-gender-affirming-care.html#low-certainty-isnt-no",
+    "href": "chapters/11a-gender-affirming-care.html#low-certainty-isnt-no",
+    "title": "Lecture 11 — Gender, Identity & Disability",
+    "section": "2.2 “Low Certainty” Isn’t “No”",
+    "text": "2.2 “Low Certainty” Isn’t “No”\nLow-certainty evidence means that the real answer could be quite different from what the studies say. It could be better. It could be worse.\n\n\nIt doesn’t mean\n“It doesn’t work.”\n“It’s been proven to hurt kids.”\n\n\n\nIt does mean\n“We could be wrong about this, in either direction.”\n\n\nA lot of children’s medicine rests on weak studies. So why ask for more here? Some would say: because parts of it are permanent, and the patients are kids. Others would say: that isn’t fair to these kids.",
+    "crumbs": [
+      "Home",
+      "11. Gender, Identity & Disability",
+      "Part A — Gender-Affirming Care: Deciding Under Uncertainty"
+    ]
+  },
+  {
+    "objectID": "chapters/11a-gender-affirming-care.html#do-they-regret-it",
+    "href": "chapters/11a-gender-affirming-care.html#do-they-regret-it",
+    "title": "Lecture 11 — Gender, Identity & Disability",
+    "section": "2.3 Do They Regret It?",
+    "text": "2.3 Do They Regret It?\nIn 2026, one American clinic reported on 839 former patients who had started hormones when they were young (Kuper et al. 2026).\n\n\n\n\n\nOf those who answered, about 97% said that it was the right choice. About 3% had some regret.\nSo regret was rare among those who answered. But look at the gray part. What do you wish you knew about them?",
+    "crumbs": [
+      "Home",
+      "11. Gender, Identity & Disability",
+      "Part A — Gender-Affirming Care: Deciding Under Uncertainty"
+    ]
+  },
+  {
+    "objectID": "chapters/11a-gender-affirming-care.html#one-number-two-stories",
+    "href": "chapters/11a-gender-affirming-care.html#one-number-two-stories",
+    "title": "Lecture 11 — Gender, Identity & Disability",
+    "section": "2.4 One Number, Two Stories",
+    "text": "2.4 One Number, Two Stories\nAmong teens who start blockers, most go on to hormones. In two well-known studies, it was 87% and 98% (Brik et al. 2020; Carmichael et al. 2021).\n\n\n“The clinics chose well”\nThey picked the kids who really needed this. Of course they went on.\n\n\n\n“It’s not really a pause”\nIt’s the first step on a path. If you say yes to blockers, you’re saying yes to more.\n\n\nWhat would settle it? We’d need to know what happens to the same kind of kids without blockers.",
+    "crumbs": [
+      "Home",
+      "11. Gender, Identity & Disability",
+      "Part A — Gender-Affirming Care: Deciding Under Uncertainty"
+    ]
+  },
+  {
+    "objectID": "chapters/11a-gender-affirming-care.html#so-run-a-test",
+    "href": "chapters/11a-gender-affirming-care.html#so-run-a-test",
+    "title": "Lecture 11 — Gender, Identity & Disability",
+    "section": "2.5 So Run a Test!",
+    "text": "2.5 So Run a Test!\nIt isn’t that easy. You can’t hide who got the drug: puberty stops, or it doesn’t. And both sides say that one half of the kids would be harmed.\n\n\n2024\nEngland limits blockers to research. But there’s no study to join yet.\n\n\nEarly 2026\nA study of about 226 kids is planned. It’s put on hold over safety questions.\n\n\nMid-2026\nIt’s cleared to start, with a minimum age of 11 or 12. A court turns down a challenge.\n\n\nAll of the kids would get blockers: half now, and half after a year (Health Research Authority 2026). Would you let your child join?",
+    "crumbs": [
+      "Home",
+      "11. Gender, Identity & Disability",
+      "Part A — Gender-Affirming Care: Deciding Under Uncertainty"
+    ]
+  },
+  {
+    "objectID": "chapters/11a-gender-affirming-care.html#two-ways-to-be-careful",
+    "href": "chapters/11a-gender-affirming-care.html#two-ways-to-be-careful",
+    "title": "Lecture 11 — Gender, Identity & Disability",
+    "section": "2.6 Two Ways to Be Careful",
+    "text": "2.6 Two Ways to Be Careful\n\n\nCareful means wait\nDon’t give a child something that may be permanent until there’s strong proof that it helps.\nWorst mistake: treating someone who would’ve changed their mind\n\n\nCareful means treat\nDon’t keep care from a child who’s suffering until there’s strong proof that it hurts.\nWorst mistake: turning away someone who needed it\n\n\nThese are called the precaution default and the access default. The studies can’t choose between them. That part is ethics.",
+    "crumbs": [
+      "Home",
+      "11. Gender, Identity & Disability",
+      "Part A — Gender-Affirming Care: Deciding Under Uncertainty"
+    ]
+  },
+  {
+    "objectID": "chapters/11a-gender-affirming-care.html#which-mistake-is-worse",
+    "href": "chapters/11a-gender-affirming-care.html#which-mistake-is-worse",
+    "title": "Lecture 11 — Gender, Identity & Disability",
+    "section": "2.7 Which Mistake Is Worse?",
+    "text": "2.7 Which Mistake Is Worse?\n\n\nHands up: which mistake would bother you more? What does your answer rest on?\nThink of another time when waiting was also a choice: a surgery, a breakup, a move. What did waiting cost?\nWould you answer the same way for a new cancer drug? For a new weight-loss drug? What’s different?",
+    "crumbs": [
+      "Home",
+      "11. Gender, Identity & Disability",
+      "Part A — Gender-Affirming Care: Deciding Under Uncertainty"
+    ]
+  },
+  {
+    "objectID": "chapters/11a-gender-affirming-care.html#two-who-say-treat",
+    "href": "chapters/11a-gender-affirming-care.html#two-who-say-treat",
+    "title": "Lecture 11 — Gender, Identity & Disability",
+    "section": "3.1 Two Who Say Treat",
+    "text": "3.1 Two Who Say Treat\n\n\nSimona Giordano\nPuberty makes permanent changes too. If it’s the wrong puberty, no one asked the child.\nSo a pause is the careful choice (Giordano 2008).\n\n\n\nFlorence Ashley\nWhy do trans kids have to prove who they are? Long tests treat them like suspects, and the waiting hurts.\nStart by believing them (Ashley 2019).\n\n\nA hard question for them: A teen is sure today. How much does that tell us about the adult they’ll be?",
+    "crumbs": [
+      "Home",
+      "11. Gender, Identity & Disability",
+      "Part A — Gender-Affirming Care: Deciding Under Uncertainty"
+    ]
+  },
+  {
+    "objectID": "chapters/11a-gender-affirming-care.html#one-who-doubts-one-who-surprises",
+    "href": "chapters/11a-gender-affirming-care.html#one-who-doubts-one-who-surprises",
+    "title": "Lecture 11 — Gender, Identity & Disability",
+    "section": "3.2 One Who Doubts, One Who Surprises",
+    "text": "3.2 One Who Doubts, One Who Surprises\n\n\nMoti Gorin\nWhat is this care for? If it’s to ease distress, the proof is weak. If it’s to match a teen’s sense of self, medicine doesn’t usually work that way.\nHe wants better evidence before it’s the normal thing to do (Gorin 2024).\n\n\n\nMaura Priest\nTeens should be able to get blockers even if their parents say no.\nWe already step in when loving parents cause harm, as when they refuse a child’s lifesaving care (Priest 2019).\n\n\nA hard question for each: What do we do for Gorin’s patients while we wait? And who picks up the pieces at Priest’s dinner table?",
+    "crumbs": [
+      "Home",
+      "11. Gender, Identity & Disability",
+      "Part A — Gender-Affirming Care: Deciding Under Uncertainty"
+    ]
+  },
+  {
+    "objectID": "chapters/11a-gender-affirming-care.html#keep-the-doors-open",
+    "href": "chapters/11a-gender-affirming-care.html#keep-the-doors-open",
+    "title": "Lecture 11 — Gender, Identity & Disability",
+    "section": "3.3 Keep the Doors Open",
+    "text": "3.3 Keep the Doors Open\nJoel Feinberg said that children have a right to an open future. Adults shouldn’t close doors that a child may want later (Feinberg 1980). Both sides quote him.\n\n\n“So use blockers”\nPuberty closes doors: the voice, the bones of the face, the chest. A pause keeps them open.\n\n\n\n“So don’t”\nIf nearly everyone goes on to hormones, the pause closes a door quietly.\n\n\nWho’s right depends on a fact that we don’t have yet: is it a pause, or a first step?",
+    "crumbs": [
+      "Home",
+      "11. Gender, Identity & Disability",
+      "Part A — Gender-Affirming Care: Deciding Under Uncertainty"
+    ]
+  },
+  {
+    "objectID": "chapters/11a-gender-affirming-care.html#how-much-say-at-thirteen",
+    "href": "chapters/11a-gender-affirming-care.html#how-much-say-at-thirteen",
+    "title": "Lecture 11 — Gender, Identity & Disability",
+    "section": "3.4 How Much Say at Thirteen?",
+    "text": "3.4 How Much Say at Thirteen?\nThe bigger the stakes, the more we ask of the person who’s choosing. That’s risk-relative capacity.\n\nCan a 13-year-old agree to a flu shot? Easy.\nCan a 13-year-old refuse cancer treatment? We’d want to slow way down.\n\nBoth sides agree with that. They disagree about which choice is the big one:\nStarting blockers? Or going through a puberty that he dreads?\nIn most states, a parent has to sign. But a good team still wants the child’s own yes.",
+    "crumbs": [
+      "Home",
+      "11. Gender, Identity & Disability",
+      "Part A — Gender-Affirming Care: Deciding Under Uncertainty"
+    ]
+  },
+  {
+    "objectID": "chapters/11a-gender-affirming-care.html#around-the-table",
+    "href": "chapters/11a-gender-affirming-care.html#around-the-table",
+    "title": "Lecture 11 — Gender, Identity & Disability",
+    "section": "3.5 Around the Table",
+    "text": "3.5 Around the Table\n\nSeat Giordano, Ashley, Gorin, and Priest at Riley’s kitchen table.\n\nDad asks, “If we wait two years, what do we lose? If we start now, what do we lose?” Answer both halves honestly.\nWhich of the four is closest to you? What’s the one thing you’d argue with them about?",
+    "crumbs": [
+      "Home",
+      "11. Gender, Identity & Disability",
+      "Part A — Gender-Affirming Care: Deciding Under Uncertainty"
+    ]
+  },
+  {
+    "objectID": "chapters/11a-gender-affirming-care.html#who-says-what",
+    "href": "chapters/11a-gender-affirming-care.html#who-says-what",
+    "title": "Lecture 11 — Gender, Identity & Disability",
+    "section": "4.1 Who Says What?",
+    "text": "4.1 Who Says What?\n\n\n\n\n\n\n\n\nWhat they say\n\n\n\n\nUS pediatricians and hormone doctors\nOffer this care, after a careful assessment\n\n\nFinland (2020) and Sweden (2022)\nSupport first. Medicine in some cases.\n\n\nEngland (2024)\nBe very careful. Blockers only in research.\n\n\nUS health department (2025)\nTherapy first\n\n\nAmerican plastic surgeons (2026)\nWait until 19 for surgery\n\n\n\nThey’ve read mostly the same studies. So what do they disagree about?\n\nThe US report is (U.S. Department of Health and Human Services 2025). The surgeons’ statement is described in (National Public Radio 2026).",
+    "crumbs": [
+      "Home",
+      "11. Gender, Identity & Disability",
+      "Part A — Gender-Affirming Care: Deciding Under Uncertainty"
+    ]
+  },
+  {
+    "objectID": "chapters/11a-gender-affirming-care.html#who-has-to-prove-it",
+    "href": "chapters/11a-gender-affirming-care.html#who-has-to-prove-it",
+    "title": "Lecture 11 — Gender, Identity & Disability",
+    "section": "4.2 Who Has to Prove It?",
+    "text": "4.2 Who Has to Prove It?\nTwo questions are hiding under “the evidence says.”\n\n\nBurden of proof\nWho has to make their case?\nThe people who want to give the treatment, or the people who want to stop it?\n\n\n\nStandard of proof\nHow much proof is enough?\nAs much as for other children’s care, or more?\n\n\nNo study can answer these. They’re about values. So when you hear “the science is clear,” from either side, ask what they decided before they looked.",
+    "crumbs": [
+      "Home",
+      "11. Gender, Identity & Disability",
+      "Part A — Gender-Affirming Care: Deciding Under Uncertainty"
+    ]
+  },
+  {
+    "objectID": "chapters/11a-gender-affirming-care.html#the-critics-have-critics",
+    "href": "chapters/11a-gender-affirming-care.html#the-critics-have-critics",
+    "title": "Lecture 11 — Gender, Identity & Disability",
+    "section": "4.3 The Critics Have Critics",
+    "text": "4.3 The Critics Have Critics\n\nA team led from Yale said that the Cass Review held this care to a tougher standard than other care for children (McNamara et al. 2024).\nOthers answered that it should be tougher, because some of it can’t be undone.\nIn 2026, Britain’s main doctors’ group checked the review. It said that the evidence work held up. It also said that some claims weren’t fully backed up, and that England’s rules went further than Cass had asked (British Medical Association 2026).\n\nAnd the US report? Its authors’ names were left off when it first came out. They were added months later. Should that matter?",
+    "crumbs": [
+      "Home",
+      "11. Gender, Identity & Disability",
+      "Part A — Gender-Affirming Care: Deciding Under Uncertainty"
+    ]
+  },
+  {
+    "objectID": "chapters/11a-gender-affirming-care.html#two-papers-on-the-table",
+    "href": "chapters/11a-gender-affirming-care.html#two-papers-on-the-table",
+    "title": "Lecture 11 — Gender, Identity & Disability",
+    "section": "4.4 Two Papers on the Table",
+    "text": "4.4 Two Papers on the Table\n\nDad puts down the US government’s report. “It says therapy first.” Mom puts down the hormone doctors’ guideline. “The actual specialists disagree.”\n\nHave you ever had two people you trusted tell you opposite things: two doctors, two teachers, two parents? How did you decide?\nWhat can you say to this family that’s true no matter which paper is right?",
+    "crumbs": [
+      "Home",
+      "11. Gender, Identity & Disability",
+      "Part A — Gender-Affirming Care: Deciding Under Uncertainty"
+    ]
+  },
+  {
+    "objectID": "chapters/11a-gender-affirming-care.html#it-depends-where-you-live",
+    "href": "chapters/11a-gender-affirming-care.html#it-depends-where-you-live",
+    "title": "Lecture 11 — Gender, Identity & Disability",
+    "section": "5.1 It Depends Where You Live",
+    "text": "5.1 It Depends Where You Live\n\n\n\n\n\nAs of November 2026, 27 states limit this care for minors. 16 states and D.C. have shield laws that protect it. Minnesota, outlined in black, is one of them (Movement Advancement Project 2026a, 2026b).",
+    "crumbs": [
+      "Home",
+      "11. Gender, Identity & Disability",
+      "Part A — Gender-Affirming Care: Deciding Under Uncertainty"
+    ]
+  },
+  {
+    "objectID": "chapters/11a-gender-affirming-care.html#united-states-v.-skrmetti",
+    "href": "chapters/11a-gender-affirming-care.html#united-states-v.-skrmetti",
+    "title": "Lecture 11 — Gender, Identity & Disability",
+    "section": "5.2 United States v. Skrmetti",
+    "text": "5.2 United States v. Skrmetti\nTennessee banned blockers and hormones for minors when they’re used to change gender. Families sued. In June 2025, the Supreme Court let the ban stand, 6 to 3 (Supreme Court of the United States 2025).\n\n\n\n\n“We leave questions regarding its policy to the people, their elected representatives, and the democratic process.”\n\n\nChief Justice Roberts, for the majority\n\n\n\n\n\n\n\n“…the Court abandons transgender children and their families to political whims.”\n\n\nJustice Sotomayor, dissenting\n\n\n\n\nThe Court said that states may ban it. It didn’t say that they should. It also didn’t rule on whether parents have a right to choose this care.",
+    "crumbs": [
+      "Home",
+      "11. Gender, Identity & Disability",
+      "Part A — Gender-Affirming Care: Deciding Under Uncertainty"
+    ]
+  },
+  {
+    "objectID": "chapters/11a-gender-affirming-care.html#even-in-minnesota",
+    "href": "chapters/11a-gender-affirming-care.html#even-in-minnesota",
+    "title": "Lecture 11 — Gender, Identity & Disability",
+    "section": "5.3 Even in Minnesota",
+    "text": "5.3 Even in Minnesota\n\n\nDec. 2025\nThe US health secretary says that this care is unsafe. Hospitals that give it could lose federal money.\n\n\nFeb. 2026\nChildren’s Minnesota stops giving blockers and hormones to patients under 18.\n\n\nApril 2026\nA federal judge throws out the secretary’s statement. The hospital starts again (MPR News 2026).\n\n\nThe government has appealed. A new rule also stops federal Medicaid money for this care under 18, and states are suing over it (McGuireWoods 2026).\nIt was legal in Minnesota the whole time.",
+    "crumbs": [
+      "Home",
+      "11. Gender, Identity & Disability",
+      "Part A — Gender-Affirming Care: Deciding Under Uncertainty"
+    ]
+  },
+  {
+    "objectID": "chapters/11a-gender-affirming-care.html#legal-isnt-the-same-as-right",
+    "href": "chapters/11a-gender-affirming-care.html#legal-isnt-the-same-as-right",
+    "title": "Lecture 11 — Gender, Identity & Disability",
+    "section": "5.4 Legal Isn’t the Same as Right",
+    "text": "5.4 Legal Isn’t the Same as Right\n\n\n\n\n\n\n\n\n\nShe thinks the care is needed\nShe doubts it\n\n\n\n\nA nurse in Minneapolis, where it’s legal\nLaw and judgment agree\nShe’s asked to help with care that worries her\n\n\nA nurse in Memphis, where it’s banned\nShe can’t give care that she thinks a child needs\nLaw and judgment agree\n\n\n\nThe law tells you what you may do. It doesn’t tell you what good care is.\nTwo of these nurses have a conscience problem. Do you feel the same way about both?",
+    "crumbs": [
+      "Home",
+      "11. Gender, Identity & Disability",
+      "Part A — Gender-Affirming Care: Deciding Under Uncertainty"
+    ]
+  },
+  {
+    "objectID": "chapters/11a-gender-affirming-care.html#who-holds-the-pen",
+    "href": "chapters/11a-gender-affirming-care.html#who-holds-the-pen",
+    "title": "Lecture 11 — Gender, Identity & Disability",
+    "section": "5.5 Who Holds the Pen?",
+    "text": "5.5 Who Holds the Pen?\n\nSomeone has to draw the line. Tennessee’s lawmakers drew it at 18. The Dutch doctors drew it at about 12 for blockers and 16 for hormones.\n\nWhere would you draw it for blockers? For hormones? If the lines are different, why?\nWho should hold the pen: the family, the doctors, an expert panel, or the lawmakers? What does each one tend to get wrong?",
+    "crumbs": [
+      "Home",
+      "11. Gender, Identity & Disability",
+      "Part A — Gender-Affirming Care: Deciding Under Uncertainty"
+    ]
+  },
+  {
+    "objectID": "chapters/11a-gender-affirming-care.html#what-doesnt-have-to-wait",
+    "href": "chapters/11a-gender-affirming-care.html#what-doesnt-have-to-wait",
+    "title": "Lecture 11 — Gender, Identity & Disability",
+    "section": "6.1 What Doesn’t Have to Wait",
+    "text": "6.1 What Doesn’t Have to Wait\nYou can’t settle the science tonight. You can still do a lot.\n\nKeep him safe. Ask about self-harm, plainly. Make a safety plan. Lock up pills and guns.\nTreat what everyone agrees on. If he’s depressed, treat the depression.\nTalk to him, not just about him. Ask what he’d like to be called.\nLet Dad be scared. He’s not the enemy. Neither is Mom.\nDon’t oversell. “This will save his life” and “This will ruin his life” both claim more than anyone knows.",
+    "crumbs": [
+      "Home",
+      "11. Gender, Identity & Disability",
+      "Part A — Gender-Affirming Care: Deciding Under Uncertainty"
+    ]
+  },
+  {
+    "objectID": "chapters/11a-gender-affirming-care.html#theyre-still-looking-at-you",
+    "href": "chapters/11a-gender-affirming-care.html#theyre-still-looking-at-you",
+    "title": "Lecture 11 — Gender, Identity & Disability",
+    "section": "6.2 They’re Still Looking at You",
+    "text": "6.2 They’re Still Looking at You\n\n\nRiley says, “Everybody’s talking about evidence. What about me?” What do you say?\nYou have your own view. Dad asks you straight out: “What would you do?” Do you tell him?\nDid anything today make the other side look more reasonable to you? What was it?",
+    "crumbs": [
+      "Home",
+      "11. Gender, Identity & Disability",
+      "Part A — Gender-Affirming Care: Deciding Under Uncertainty"
+    ]
+  },
+  {
+    "objectID": "chapters/11a-gender-affirming-care.html#wrapping-up-part-a",
+    "href": "chapters/11a-gender-affirming-care.html#wrapping-up-part-a",
+    "title": "Lecture 11 — Gender, Identity & Disability",
+    "section": "6.3 Wrapping Up Part A",
+    "text": "6.3 Wrapping Up Part A\n\n\nGender dysphoria is serious distress. Care can take different steps, and some can be undone more easily than others.\nThe evidence is low certainty. That doesn’t mean “no,” and it doesn’t mean “yes.”\nThere are two ways to be careful. Choosing between them is ethics, not science.\nSkrmetti said that states may ban this care. It didn’t say whether they should.\n\n\nThe signpost still points three ways. Nobody in Room 4 is a villain. They all want Riley to be okay.\nCase study: U.S. v. Skrmetti\n\nThe signpost is an AI-generated illustration.",
+    "crumbs": [
+      "Home",
+      "11. Gender, Identity & Disability",
+      "Part A — Gender-Affirming Care: Deciding Under Uncertainty"
+    ]
+  },
+  {
+    "objectID": "chapters/11a-gender-affirming-care.html#going-further",
+    "href": "chapters/11a-gender-affirming-care.html#going-further",
+    "title": "Lecture 11 — Gender, Identity & Disability",
+    "section": "6.5 Going Further",
+    "text": "6.5 Going Further\nThese sections go beyond the slides.\n\n6.5.1 Knowing Who Wrote It\nMoti Gorin was one of nine people named in the final version of the US health department’s report, in November 2025 (U.S. Department of Health and Human Services 2025). That doesn’t make his argument wrong. But knowing who wrote a review is part of judging it, on every side of this debate.\n\n\n6.5.2 An Older Number: “About 1% Regret It”\nYou may hear that about 1% of people regret this care. That number mostly comes from older studies of adults. They were screened more strictly than many patients today, and some studies lost track of many people. The 2026 survey in the slides looked at people who started hormones when they were young, but fewer than half of those it looked for took part (Kuper et al. 2026).\n\n\n6.5.3 Two More Voices: WPATH and the AMA\nWPATH, a group of professionals in transgender health, put out guidelines in 2022. They support access to this care and removed most minimum ages. In the slides, “US pediatricians” means the American Academy of Pediatrics (AAP), and “hormone doctors” means the Endocrine Society. In 2026, after the plastic surgeons’ statement, the American Medical Association said that surgery for minors should generally wait until adulthood. It also said that this wasn’t a change in its position.\n\n\n6.5.4 What the Court Has Left Open\nSkrmetti was about equal protection: does the ban treat people differently because of sex? The Court didn’t rule on whether parents have a constitutional right to choose this care for their child. Lower courts are working through that question now.",
+    "crumbs": [
+      "Home",
+      "11. Gender, Identity & Disability",
+      "Part A — Gender-Affirming Care: Deciding Under Uncertainty"
+    ]
+  },
+  {
+    "objectID": "chapters/11a-gender-affirming-care-slides.html#room-4",
+    "href": "chapters/11a-gender-affirming-care-slides.html#room-4",
+    "title": "Lecture 11 — Gender, Identity & Disability",
+    "section": "Room 4",
+    "text": "Room 4\n\n\n\n\nYou’re the nurse. Riley is 13. He was recorded as a girl at birth, and he’s told his family that he’s a boy since he was ten. Puberty has started, and he’s miserable. Last month, he hurt himself and ended up in the ER.\nAfter a year and a half of visits, the clinic suggests puberty blockers.\nHis mom says yes. His dad is scared. “He’s thirteen,” he says. “How can anyone know?”\nThey both turn and look at you."
+  },
+  {
+    "objectID": "chapters/11a-gender-affirming-care-slides.html#what-does-dad-need-to-hear",
+    "href": "chapters/11a-gender-affirming-care-slides.html#what-does-dad-need-to-hear",
+    "title": "Lecture 11 — Gender, Identity & Disability",
+    "section": "What Does Dad Need to Hear?",
+    "text": "What Does Dad Need to Hear?\n\n\nDad isn’t angry. He’s afraid. What do you think he’s afraid of? What about Mom?\nThink of something that you were completely sure of at 13. Were you right? Who should’ve had the final say?"
+  },
+  {
+    "objectID": "chapters/11a-gender-affirming-care-slides.html#three-words",
+    "href": "chapters/11a-gender-affirming-care-slides.html#three-words",
+    "title": "Lecture 11 — Gender, Identity & Disability",
+    "section": "Three Words",
+    "text": "Three Words\nPeople talk past each other because they mix these up.\n\n\n\n\n\n\n\n\nWhat it means\n\n\n\n\nSex\nYour body: chromosomes, organs, hormones. It’s usually written down at birth.\n\n\nGender identity\nYour own deep sense of being a boy or man, a girl or woman, both, or neither\n\n\nGender dysphoria\nA diagnosis: serious distress because the two don’t match, for at least six months\n\n\n\nBeing transgender isn’t an illness in the doctors’ manual. The distress is what they treat. The fight is about how."
+  },
+  {
+    "objectID": "chapters/11a-gender-affirming-care-slides.html#todays-question",
+    "href": "chapters/11a-gender-affirming-care-slides.html#todays-question",
+    "title": "Lecture 11 — Gender, Identity & Disability",
+    "section": "Today’s Question",
+    "text": "Today’s Question\nWhat should we do when we aren’t sure, and either choice could hurt a child?\n\nBy the end of Part A, you will be able to:\n\nExplain gender dysphoria and the steps that care can take\nSay what the best reviews of the evidence found, and what they didn’t\nGive the strongest case for treating, and the strongest case for waiting\nExplain what the Supreme Court decided in Skrmetti\nHelp a scared family without pretending to know more than you do\n\n\n\n\n\n\n\n\nSome people in this room may be transgender, or love someone who is. Some may have strong doubts about this care. Argue about ideas, not about each other. We’ll mention self-harm. You can call or text 988 any time."
+  },
+  {
+    "objectID": "chapters/11a-gender-affirming-care-slides.html#picture-a-thousand-teens",
+    "href": "chapters/11a-gender-affirming-care-slides.html#picture-a-thousand-teens",
+    "title": "Lecture 11 — Gender, Identity & Disability",
+    "section": "Picture a Thousand Teens",
+    "text": "Picture a Thousand Teens\n\nAbout 33 in 1,000 Americans aged 13 to 17 say that they’re transgender (Williams Institute 2025).\nHow many get blockers or hormones for it? In a study of over five million kids with private insurance, it was fewer than 1 in 1,000 (Hughes et al. 2025).\n\nThese are two different studies. The second one covers ages 8 to 17, from 2018 to 2022. Its authors think that kids with other insurance, or none, get this care even less often."
+  },
+  {
+    "objectID": "chapters/11a-gender-affirming-care-slides.html#four-different-steps",
+    "href": "chapters/11a-gender-affirming-care-slides.html#four-different-steps",
+    "title": "Lecture 11 — Gender, Identity & Disability",
+    "section": "Four Different Steps",
+    "text": "Four Different Steps\n\n\nSocial change\nA new name, hair, or clothes. No medicine. Can be undone.\n\n\nBlockers\nA pause, once puberty has started. People argue about how fully it can be undone.\n\n\nHormones\nOften around 16. Some changes stay, like a deeper voice.\n\n\nSurgery\nRare under 18, and mostly chest surgery. Permanent.\n\n\nMost kids don’t take every step. When someone says “gender care for kids,” ask: which step?"
+  },
+  {
+    "objectID": "chapters/11a-gender-affirming-care-slides.html#what-a-blocker-does",
+    "href": "chapters/11a-gender-affirming-care-slides.html#what-a-blocker-does",
+    "title": "Lecture 11 — Gender, Identity & Disability",
+    "section": "What a Blocker Does",
+    "text": "What a Blocker Does\n\nPuberty blockers press pause. Doctors have used them for decades in children whose puberty starts far too early, at six or seven.\nStill open: what does a long pause do to growing bones? What about the brain? (This picture shows the idea. It isn’t data.)"
+  },
+  {
+    "objectID": "chapters/11a-gender-affirming-care-slides.html#where-it-began",
+    "href": "chapters/11a-gender-affirming-care-slides.html#where-it-began",
+    "title": "Lecture 11 — Gender, Identity & Disability",
+    "section": "Where It Began",
+    "text": "Where It Began\nIn the 1990s, a clinic in Amsterdam had an idea. Give carefully chosen teens a pause, so that they’d have time to think before anything permanent. It’s called the Dutch protocol.\nThose first patients were a small group:\n\nThey’d felt this way since they were little.\nTheir families supported them.\nThey had no other serious mental health problems in the way.\n\nIt seemed to go well for them. Does it work the same way for everyone else?"
+  },
+  {
+    "objectID": "chapters/11a-gender-affirming-care-slides.html#then-the-numbers-jumped",
+    "href": "chapters/11a-gender-affirming-care-slides.html#then-the-numbers-jumped",
+    "title": "Lecture 11 — Gender, Identity & Disability",
+    "section": "Then the Numbers Jumped",
+    "text": "Then the Numbers Jumped\nTeens and children sent to England’s gender clinic each year (Cass 2024):\n\nBy the end, most were recorded as girls at birth. Why the jump?\n\n“It’s safer to come out now.” These kids were always there.\n“This is a different group.” So the old studies may not fit them.\n\nNo one has proved which is right. It could be some of both."
+  },
+  {
+    "objectID": "chapters/11a-gender-affirming-care-slides.html#what-would-you-ask",
+    "href": "chapters/11a-gender-affirming-care-slides.html#what-would-you-ask",
+    "title": "Lecture 11 — Gender, Identity & Disability",
+    "section": "What Would You Ask?",
+    "text": "What Would You Ask?\n\nYou’re Riley’s parent. The doctor has ten minutes left.\n\nWhat are the two questions that you have to ask? Compare with a neighbor.\nNow you’re Riley. Your parents are talking about you as if you aren’t there. What do you want them to ask you?"
+  },
+  {
+    "objectID": "chapters/11a-gender-affirming-care-slides.html#someone-read-all-the-studies",
+    "href": "chapters/11a-gender-affirming-care-slides.html#someone-read-all-the-studies",
+    "title": "Lecture 11 — Gender, Identity & Disability",
+    "section": "Someone Read All the Studies",
+    "text": "Someone Read All the Studies\nEngland asked a children’s doctor, Hilary Cass, to look into this care. A team at the University of York gathered the studies and graded them (Cass 2024).\n\n\n\n\n\n\n\n\nWhat they found\n\n\n\n\nBlockers\nNo steady, reliable proof that they help with mental health\n\n\nHormones\nSome signs that they help, but the studies are weak\n\n\n\nA Canadian team later graded the studies on blockers too. They called most of the evidence very low certainty (Miroshnychenko et al. 2025).\nThe studies were small and short. Many had no one to compare with."
+  },
+  {
+    "objectID": "chapters/11a-gender-affirming-care-slides.html#low-certainty-isnt-no",
+    "href": "chapters/11a-gender-affirming-care-slides.html#low-certainty-isnt-no",
+    "title": "Lecture 11 — Gender, Identity & Disability",
+    "section": "“Low Certainty” Isn’t “No”",
+    "text": "“Low Certainty” Isn’t “No”\nLow-certainty evidence means that the real answer could be quite different from what the studies say. It could be better. It could be worse.\n\n\nIt doesn’t mean\n“It doesn’t work.”\n“It’s been proven to hurt kids.”\n\n\n\nIt does mean\n“We could be wrong about this, in either direction.”\n\nA lot of children’s medicine rests on weak studies. So why ask for more here? Some would say: because parts of it are permanent, and the patients are kids. Others would say: that isn’t fair to these kids."
+  },
+  {
+    "objectID": "chapters/11a-gender-affirming-care-slides.html#do-they-regret-it",
+    "href": "chapters/11a-gender-affirming-care-slides.html#do-they-regret-it",
+    "title": "Lecture 11 — Gender, Identity & Disability",
+    "section": "Do They Regret It?",
+    "text": "Do They Regret It?\nIn 2026, one American clinic reported on 839 former patients who had started hormones when they were young (Kuper et al. 2026).\n\nOf those who answered, about 97% said that it was the right choice. About 3% had some regret.\nSo regret was rare among those who answered. But look at the gray part. What do you wish you knew about them?"
+  },
+  {
+    "objectID": "chapters/11a-gender-affirming-care-slides.html#one-number-two-stories",
+    "href": "chapters/11a-gender-affirming-care-slides.html#one-number-two-stories",
+    "title": "Lecture 11 — Gender, Identity & Disability",
+    "section": "One Number, Two Stories",
+    "text": "One Number, Two Stories\nAmong teens who start blockers, most go on to hormones. In two well-known studies, it was 87% and 98% (Brik et al. 2020; Carmichael et al. 2021).\n\n\n“The clinics chose well”\nThey picked the kids who really needed this. Of course they went on.\n\n\n\n“It’s not really a pause”\nIt’s the first step on a path. If you say yes to blockers, you’re saying yes to more.\n\nWhat would settle it? We’d need to know what happens to the same kind of kids without blockers."
+  },
+  {
+    "objectID": "chapters/11a-gender-affirming-care-slides.html#so-run-a-test",
+    "href": "chapters/11a-gender-affirming-care-slides.html#so-run-a-test",
+    "title": "Lecture 11 — Gender, Identity & Disability",
+    "section": "So Run a Test!",
+    "text": "So Run a Test!\nIt isn’t that easy. You can’t hide who got the drug: puberty stops, or it doesn’t. And both sides say that one half of the kids would be harmed.\n\n\n2024\nEngland limits blockers to research. But there’s no study to join yet.\n\n\nEarly 2026\nA study of about 226 kids is planned. It’s put on hold over safety questions.\n\n\nMid-2026\nIt’s cleared to start, with a minimum age of 11 or 12. A court turns down a challenge.\n\n\nAll of the kids would get blockers: half now, and half after a year (Health Research Authority 2026). Would you let your child join?"
+  },
+  {
+    "objectID": "chapters/11a-gender-affirming-care-slides.html#two-ways-to-be-careful",
+    "href": "chapters/11a-gender-affirming-care-slides.html#two-ways-to-be-careful",
+    "title": "Lecture 11 — Gender, Identity & Disability",
+    "section": "Two Ways to Be Careful",
+    "text": "Two Ways to Be Careful\n\n\nCareful means wait\nDon’t give a child something that may be permanent until there’s strong proof that it helps.\nWorst mistake: treating someone who would’ve changed their mind\n\n\nCareful means treat\nDon’t keep care from a child who’s suffering until there’s strong proof that it hurts.\nWorst mistake: turning away someone who needed it\n\n\nThese are called the precaution default and the access default. The studies can’t choose between them. That part is ethics."
+  },
+  {
+    "objectID": "chapters/11a-gender-affirming-care-slides.html#which-mistake-is-worse",
+    "href": "chapters/11a-gender-affirming-care-slides.html#which-mistake-is-worse",
+    "title": "Lecture 11 — Gender, Identity & Disability",
+    "section": "Which Mistake Is Worse?",
+    "text": "Which Mistake Is Worse?\n\n\nHands up: which mistake would bother you more? What does your answer rest on?\nThink of another time when waiting was also a choice: a surgery, a breakup, a move. What did waiting cost?\nWould you answer the same way for a new cancer drug? For a new weight-loss drug? What’s different?"
+  },
+  {
+    "objectID": "chapters/11a-gender-affirming-care-slides.html#two-who-say-treat",
+    "href": "chapters/11a-gender-affirming-care-slides.html#two-who-say-treat",
+    "title": "Lecture 11 — Gender, Identity & Disability",
+    "section": "Two Who Say Treat",
+    "text": "Two Who Say Treat\n\n\nSimona Giordano\nPuberty makes permanent changes too. If it’s the wrong puberty, no one asked the child.\nSo a pause is the careful choice (Giordano 2008).\n\n\n\nFlorence Ashley\nWhy do trans kids have to prove who they are? Long tests treat them like suspects, and the waiting hurts.\nStart by believing them (Ashley 2019).\n\nA hard question for them: A teen is sure today. How much does that tell us about the adult they’ll be?"
+  },
+  {
+    "objectID": "chapters/11a-gender-affirming-care-slides.html#one-who-doubts-one-who-surprises",
+    "href": "chapters/11a-gender-affirming-care-slides.html#one-who-doubts-one-who-surprises",
+    "title": "Lecture 11 — Gender, Identity & Disability",
+    "section": "One Who Doubts, One Who Surprises",
+    "text": "One Who Doubts, One Who Surprises\n\n\nMoti Gorin\nWhat is this care for? If it’s to ease distress, the proof is weak. If it’s to match a teen’s sense of self, medicine doesn’t usually work that way.\nHe wants better evidence before it’s the normal thing to do (Gorin 2024).\n\n\n\nMaura Priest\nTeens should be able to get blockers even if their parents say no.\nWe already step in when loving parents cause harm, as when they refuse a child’s lifesaving care (Priest 2019).\n\nA hard question for each: What do we do for Gorin’s patients while we wait? And who picks up the pieces at Priest’s dinner table?"
+  },
+  {
+    "objectID": "chapters/11a-gender-affirming-care-slides.html#keep-the-doors-open",
+    "href": "chapters/11a-gender-affirming-care-slides.html#keep-the-doors-open",
+    "title": "Lecture 11 — Gender, Identity & Disability",
+    "section": "Keep the Doors Open",
+    "text": "Keep the Doors Open\nJoel Feinberg said that children have a right to an open future. Adults shouldn’t close doors that a child may want later (Feinberg 1980). Both sides quote him.\n\n\n“So use blockers”\nPuberty closes doors: the voice, the bones of the face, the chest. A pause keeps them open.\n\n\n\n“So don’t”\nIf nearly everyone goes on to hormones, the pause closes a door quietly.\n\nWho’s right depends on a fact that we don’t have yet: is it a pause, or a first step?"
+  },
+  {
+    "objectID": "chapters/11a-gender-affirming-care-slides.html#how-much-say-at-thirteen",
+    "href": "chapters/11a-gender-affirming-care-slides.html#how-much-say-at-thirteen",
+    "title": "Lecture 11 — Gender, Identity & Disability",
+    "section": "How Much Say at Thirteen?",
+    "text": "How Much Say at Thirteen?\nThe bigger the stakes, the more we ask of the person who’s choosing. That’s risk-relative capacity.\n\nCan a 13-year-old agree to a flu shot? Easy.\nCan a 13-year-old refuse cancer treatment? We’d want to slow way down.\n\nBoth sides agree with that. They disagree about which choice is the big one:\nStarting blockers? Or going through a puberty that he dreads?\nIn most states, a parent has to sign. But a good team still wants the child’s own yes."
+  },
+  {
+    "objectID": "chapters/11a-gender-affirming-care-slides.html#around-the-table",
+    "href": "chapters/11a-gender-affirming-care-slides.html#around-the-table",
+    "title": "Lecture 11 — Gender, Identity & Disability",
+    "section": "Around the Table",
+    "text": "Around the Table\n\nSeat Giordano, Ashley, Gorin, and Priest at Riley’s kitchen table.\n\nDad asks, “If we wait two years, what do we lose? If we start now, what do we lose?” Answer both halves honestly.\nWhich of the four is closest to you? What’s the one thing you’d argue with them about?"
+  },
+  {
+    "objectID": "chapters/11a-gender-affirming-care-slides.html#who-says-what",
+    "href": "chapters/11a-gender-affirming-care-slides.html#who-says-what",
+    "title": "Lecture 11 — Gender, Identity & Disability",
+    "section": "Who Says What?",
+    "text": "Who Says What?\n\n\n\n\n\n\n\n\nWhat they say\n\n\n\n\nUS pediatricians and hormone doctors\nOffer this care, after a careful assessment\n\n\nFinland (2020) and Sweden (2022)\nSupport first. Medicine in some cases.\n\n\nEngland (2024)\nBe very careful. Blockers only in research.\n\n\nUS health department (2025)\nTherapy first\n\n\nAmerican plastic surgeons (2026)\nWait until 19 for surgery\n\n\n\nThey’ve read mostly the same studies. So what do they disagree about?\n\nThe US report is (U.S. Department of Health and Human Services 2025). The surgeons’ statement is described in (National Public Radio 2026)."
+  },
+  {
+    "objectID": "chapters/11a-gender-affirming-care-slides.html#who-has-to-prove-it",
+    "href": "chapters/11a-gender-affirming-care-slides.html#who-has-to-prove-it",
+    "title": "Lecture 11 — Gender, Identity & Disability",
+    "section": "Who Has to Prove It?",
+    "text": "Who Has to Prove It?\nTwo questions are hiding under “the evidence says.”\n\n\nBurden of proof\nWho has to make their case?\nThe people who want to give the treatment, or the people who want to stop it?\n\n\n\nStandard of proof\nHow much proof is enough?\nAs much as for other children’s care, or more?\n\nNo study can answer these. They’re about values. So when you hear “the science is clear,” from either side, ask what they decided before they looked."
+  },
+  {
+    "objectID": "chapters/11a-gender-affirming-care-slides.html#the-critics-have-critics",
+    "href": "chapters/11a-gender-affirming-care-slides.html#the-critics-have-critics",
+    "title": "Lecture 11 — Gender, Identity & Disability",
+    "section": "The Critics Have Critics",
+    "text": "The Critics Have Critics\n\nA team led from Yale said that the Cass Review held this care to a tougher standard than other care for children (McNamara et al. 2024).\nOthers answered that it should be tougher, because some of it can’t be undone.\nIn 2026, Britain’s main doctors’ group checked the review. It said that the evidence work held up. It also said that some claims weren’t fully backed up, and that England’s rules went further than Cass had asked (British Medical Association 2026).\n\nAnd the US report? Its authors’ names were left off when it first came out. They were added months later. Should that matter?"
+  },
+  {
+    "objectID": "chapters/11a-gender-affirming-care-slides.html#two-papers-on-the-table",
+    "href": "chapters/11a-gender-affirming-care-slides.html#two-papers-on-the-table",
+    "title": "Lecture 11 — Gender, Identity & Disability",
+    "section": "Two Papers on the Table",
+    "text": "Two Papers on the Table\n\nDad puts down the US government’s report. “It says therapy first.” Mom puts down the hormone doctors’ guideline. “The actual specialists disagree.”\n\nHave you ever had two people you trusted tell you opposite things: two doctors, two teachers, two parents? How did you decide?\nWhat can you say to this family that’s true no matter which paper is right?"
+  },
+  {
+    "objectID": "chapters/11a-gender-affirming-care-slides.html#it-depends-where-you-live",
+    "href": "chapters/11a-gender-affirming-care-slides.html#it-depends-where-you-live",
+    "title": "Lecture 11 — Gender, Identity & Disability",
+    "section": "It Depends Where You Live",
+    "text": "It Depends Where You Live\n\nAs of November 2026, 27 states limit this care for minors. 16 states and D.C. have shield laws that protect it. Minnesota, outlined in black, is one of them (Movement Advancement Project 2026a, 2026b)."
+  },
+  {
+    "objectID": "chapters/11a-gender-affirming-care-slides.html#united-states-v.-skrmetti",
+    "href": "chapters/11a-gender-affirming-care-slides.html#united-states-v.-skrmetti",
+    "title": "Lecture 11 — Gender, Identity & Disability",
+    "section": "United States v. Skrmetti",
+    "text": "United States v. Skrmetti\nTennessee banned blockers and hormones for minors when they’re used to change gender. Families sued. In June 2025, the Supreme Court let the ban stand, 6 to 3 (Supreme Court of the United States 2025).\n\n\n\n\n“We leave questions regarding its policy to the people, their elected representatives, and the democratic process.”\n\n\nChief Justice Roberts, for the majority\n\n\n\n\n\n\n\n“…the Court abandons transgender children and their families to political whims.”\n\n\nJustice Sotomayor, dissenting\n\n\n\nThe Court said that states may ban it. It didn’t say that they should. It also didn’t rule on whether parents have a right to choose this care."
+  },
+  {
+    "objectID": "chapters/11a-gender-affirming-care-slides.html#even-in-minnesota",
+    "href": "chapters/11a-gender-affirming-care-slides.html#even-in-minnesota",
+    "title": "Lecture 11 — Gender, Identity & Disability",
+    "section": "Even in Minnesota",
+    "text": "Even in Minnesota\n\n\nDec. 2025\nThe US health secretary says that this care is unsafe. Hospitals that give it could lose federal money.\n\n\nFeb. 2026\nChildren’s Minnesota stops giving blockers and hormones to patients under 18.\n\n\nApril 2026\nA federal judge throws out the secretary’s statement. The hospital starts again (MPR News 2026).\n\n\nThe government has appealed. A new rule also stops federal Medicaid money for this care under 18, and states are suing over it (McGuireWoods 2026).\nIt was legal in Minnesota the whole time."
+  },
+  {
+    "objectID": "chapters/11a-gender-affirming-care-slides.html#legal-isnt-the-same-as-right",
+    "href": "chapters/11a-gender-affirming-care-slides.html#legal-isnt-the-same-as-right",
+    "title": "Lecture 11 — Gender, Identity & Disability",
+    "section": "Legal Isn’t the Same as Right",
+    "text": "Legal Isn’t the Same as Right\n\n\n\n\n\n\n\n\n\nShe thinks the care is needed\nShe doubts it\n\n\n\n\nA nurse in Minneapolis, where it’s legal\nLaw and judgment agree\nShe’s asked to help with care that worries her\n\n\nA nurse in Memphis, where it’s banned\nShe can’t give care that she thinks a child needs\nLaw and judgment agree\n\n\n\nThe law tells you what you may do. It doesn’t tell you what good care is.\nTwo of these nurses have a conscience problem. Do you feel the same way about both?"
+  },
+  {
+    "objectID": "chapters/11a-gender-affirming-care-slides.html#who-holds-the-pen",
+    "href": "chapters/11a-gender-affirming-care-slides.html#who-holds-the-pen",
+    "title": "Lecture 11 — Gender, Identity & Disability",
+    "section": "Who Holds the Pen?",
+    "text": "Who Holds the Pen?\n\nSomeone has to draw the line. Tennessee’s lawmakers drew it at 18. The Dutch doctors drew it at about 12 for blockers and 16 for hormones.\n\nWhere would you draw it for blockers? For hormones? If the lines are different, why?\nWho should hold the pen: the family, the doctors, an expert panel, or the lawmakers? What does each one tend to get wrong?"
+  },
+  {
+    "objectID": "chapters/11a-gender-affirming-care-slides.html#what-doesnt-have-to-wait",
+    "href": "chapters/11a-gender-affirming-care-slides.html#what-doesnt-have-to-wait",
+    "title": "Lecture 11 — Gender, Identity & Disability",
+    "section": "What Doesn’t Have to Wait",
+    "text": "What Doesn’t Have to Wait\nYou can’t settle the science tonight. You can still do a lot.\n\nKeep him safe. Ask about self-harm, plainly. Make a safety plan. Lock up pills and guns.\nTreat what everyone agrees on. If he’s depressed, treat the depression.\nTalk to him, not just about him. Ask what he’d like to be called.\nLet Dad be scared. He’s not the enemy. Neither is Mom.\nDon’t oversell. “This will save his life” and “This will ruin his life” both claim more than anyone knows."
+  },
+  {
+    "objectID": "chapters/11a-gender-affirming-care-slides.html#theyre-still-looking-at-you",
+    "href": "chapters/11a-gender-affirming-care-slides.html#theyre-still-looking-at-you",
+    "title": "Lecture 11 — Gender, Identity & Disability",
+    "section": "They’re Still Looking at You",
+    "text": "They’re Still Looking at You\n\n\nRiley says, “Everybody’s talking about evidence. What about me?” What do you say?\nYou have your own view. Dad asks you straight out: “What would you do?” Do you tell him?\nDid anything today make the other side look more reasonable to you? What was it?"
+  },
+  {
+    "objectID": "chapters/11a-gender-affirming-care-slides.html#wrapping-up-part-a",
+    "href": "chapters/11a-gender-affirming-care-slides.html#wrapping-up-part-a",
+    "title": "Lecture 11 — Gender, Identity & Disability",
+    "section": "Wrapping Up Part A",
+    "text": "Wrapping Up Part A\n\n\nGender dysphoria is serious distress. Care can take different steps, and some can be undone more easily than others.\nThe evidence is low certainty. That doesn’t mean “no,” and it doesn’t mean “yes.”\nThere are two ways to be careful. Choosing between them is ethics, not science.\nSkrmetti said that states may ban this care. It didn’t say whether they should.\n\n\nThe signpost still points three ways. Nobody in Room 4 is a villain. They all want Riley to be okay.\nCase study: U.S. v. Skrmetti\n\nThe signpost is an AI-generated illustration."
   }
 ]

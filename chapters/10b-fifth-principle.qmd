@@ -13,258 +13,196 @@ format:
     output-file: 10b-fifth-principle-slides.html
 ---
 
-```{python}
-#| include: false
-import matplotlib.pyplot as plt
-import numpy as np
-from matplotlib.patches import FancyBboxPatch, FancyArrowPatch, Rectangle
-from matplotlib.colors import LinearSegmentedColormap
+## She Isn't Typing {.unnumbered}
 
-TEAL, RED, SLATE, INK = "#0e7c86", "#c0392b", "#334155", "#0f172a"
-TEAL_T, RED_T, GREY_T = "#e6f1f2", "#fad7d2", "#eef2f6"
+:::: {.columns}
+::: {.column width="38%"}
+![](../images/objects/black-box.png){.nostretch width="330px" fig-alt="A sealed black box with a stethoscope plugged into its side"}
+:::
+::: {.column width="62%"}
+This time, **you're the patient**.
 
-def box(ax, x, y, w, h, fc, ec, lw=1.6):
-    ax.add_patch(FancyBboxPatch((x, y), w, h, boxstyle="round,pad=0.02,rounding_size=0.15",
-                                fc=fc, ec=ec, lw=lw))
+You're halfway through your checkup. You've told your doctor about your sleep, your drinking, and the fight with your brother. Then you notice that she hasn't typed a word. You ask her why.
 
-def arrow(ax, a, b, color="#6b7280", rad=0.0, lw=1.8):
-    ax.add_patch(FancyArrowPatch(a, b, arrowstyle="-|>", mutation_scale=16, color=color,
-                                 lw=lw, connectionstyle=f"arc3,rad={rad}"))
-```
+"Oh, the AI listens and writes the note now," she says. "It gives me my evenings back. And I check everything it writes."
 
-# The Machine in the Room {.section-divider}
+It's been listening the **whole time**.
+:::
+::::
 
-## A Case to Sit With
+## Should She Have Told You? {.ask .unnumbered}
 
 ::: {.thought-question}
-This time, *you* are the patient. Halfway through your physical, you notice your physician hasn't typed a single note. You ask why.
-
-"The AI listens and writes the note now," she says. "It gives me two hours of my evening back, and I review everything it writes."
-
-1. Have you ever found out afterward that something was recording or scoring you: a call, a doorbell camera, an app? Did it bother you?
-2. Should she have told you first? Asked you? Would you have said anything differently?
+1. Your first feeling: fine, a little weird, or angry? Would you have said anything differently?
+2. Have you ever found out **later** that something was recording you or scoring you: a doorbell, an app, a teacher's software? What did you do?
 :::
 
-## What the Scribe Actually Heard
+## Where Your Words Go {.unnumbered}
 
-**Ambient AI scribes** are the most widely used generative AI in American medicine; most large health systems now use them.
+![](../images/scribe_path.svg){width="98%" fig-align="center" fig-alt="Your voice goes to a company that turns it into text, then to an AI that writes a first draft, then to your doctor, then into your record. Three worries: Do you know it's listening? The AI can make things up. Does anyone catch it at 6 p.m.?"}
 
-```{dot}
-//| fig-width: 10
-//| fig-height: 2.0
-digraph scribe {
-  graph [bgcolor="transparent", nodesep=0.3, ranksep=0.25, newrank=true];
-  node [shape=box, style="rounded,filled", fillcolor="#e6f1f2", color="#0e7c86", fontname="Helvetica", fontsize=16, height=0.6];
-  edge [arrowhead=vee, color="#6b7280", penwidth=1.6];
-  room [label="Exam-room\naudio"];
-  cloud [label="Vendor's\nservers"];
-  llm [label="Language model\ndrafts the note"];
-  review [label="Clinician reviews\n(or skims at 6 p.m.)"];
-  chart [label="Permanent\nmedical record", fillcolor="#fce9d6", color="#b07d1a"];
-  {rank=same; room -> cloud -> llm -> review -> chart;}
-  node [shape=plaintext, style="", fontcolor="#c0392b", fontsize=15, height=0.4];
-  x1 [label=""];
-  p [label="Your words leave\nthe building"];
-  h [label="Invented details\ncan enter here"];
-  x2 [label=""]; x3 [label=""];
-  {rank=same; x1; p; h; x2; x3;}
-  edge [style=dashed, color="#c0392b", arrowhead=none];
-  cloud -> p; llm -> h;
-  room -> x1 [style=invis]; review -> x2 [style=invis]; chart -> x3 [style=invis];
-}
-```
+It's called an [AI scribe]{.key-term}, and many big health systems now use one.
 
-- Investigations have documented scribe tools **inventing plausible content**: transcription systems inserting whole fabricated sentences, and drafts recording "patient denies chest pain" for a question never asked.
-- The chart is forever. A draft's errors, once signed, become medical fact.
+A mistake that your doctor **signs** becomes part of your medical history. The next doctor will read it as a fact.
 
-## Today
+## What We Know So Far {.big .unnumbered}
 
-*They should have told me. Someone should check it. If it's wrong, that's on somebody.* Each reaction assumes that **someone can explain what the system did**. So Part B asks two questions: **how does it work, and who answers for it?**
+:::: {.columns}
+::: {.column width="48%"}
+**The good**
 
-::: {.content-hidden when-format="revealjs"}
-The same assumption ran through Part A. Every fix there (the cost label, the sepsis alarm, the rulers in the photos) needed someone who could see inside the system. The four principles you've used all semester assume it too, and some philosophers concluded that the four need a fifth.
+In one trial, 66 health workers used a scribe. They felt **less worn out**, and they saved about **30 minutes** a day [@afshar2025].
+
+In another trial, the savings were under a **minute** a visit [@lukac2025].
 :::
+::: {.column width="4%"}
+:::
+::: {.column width="48%"}
+**The worry**
+
+A San Diego patient is suing. He says that he was recorded without being asked, and that his chart said he'd **agreed** [@sharp_scribe_suit].
+
+A court hasn't decided whether he's right.
+:::
+::::
+
+## Today's Question {.unnumbered}
+
+**If no one can explain the machine, who answers for what it does?**
 
 ::: {.learning-outcomes}
 By the end of Part B, you will be able to:
 
-- State **explicability**, the fifth principle, and its two halves.
-- Apply consent to AI: disclosure of **use**, **role**, and **performance**.
-- Explain the **problem of many hands** and the **moral crumple zone**.
-- Run **Mill's test** on the Illinois AI-therapy ban, and decide when to **defer to or override** an AI.
+- Name the **fifth principle** and its two halves
+- Decide what a patient should be told about AI
+- Explain why the blame often lands on the wrong person
+- Argue for or against a ban on AI therapy
+- Say when you'd trust the machine, and when you'd trust yourself
 :::
 
-## The Fifth Principle
-
-Luciano Floridi's group compared dozens of lists of AI principles. They kept landing on the four you know, plus **one new one** [@floridi2018].
-
-```{python}
-#| echo: false
-#| fig-align: center
-import matplotlib.pyplot as plt
-from matplotlib.patches import FancyBboxPatch
-
-pillars = [("Beneficence", "#fce9d6", "#b07d1a"),
-           ("Non-maleficence", "#fad7d2", "#9d2f23"),
-           ("Autonomy", "#e6f1f2", "#0e7c86"),
-           ("Justice", "#dfe6ee", "#334155")]
-fig, ax = plt.subplots(figsize=(9.6, 2.5))
-for i, (name, fill, edge) in enumerate(pillars):
-    x = 0.15 + i * 2.45
-    ax.add_patch(FancyBboxPatch((x, 1.15), 2.1, 0.75, boxstyle="round,pad=0.02,rounding_size=0.12",
-                                fc=fill, ec=edge, lw=1.8))
-    ax.text(x + 1.05, 1.525, name, ha="center", va="center", fontsize=14, color="#0f172a")
-ax.add_patch(FancyBboxPatch((0.15, 0.05), 9.45, 0.9, boxstyle="round,pad=0.02,rounding_size=0.12",
-                            fc="#0e7c86", ec="#095058", lw=1.8))
-ax.text(4.875, 0.68, "EXPLICABILITY", ha="center", va="center", fontsize=16,
-        fontweight="bold", color="white")
-ax.text(4.875, 0.3, "How does it work? (intelligibility)   ·   Who answers for it? (accountability)",
-        ha="center", va="center", fontsize=14, color="white")
-ax.set_xlim(0, 9.75); ax.set_ylim(0, 2.0)
-ax.axis("off")
-fig.tight_layout()
-plt.show()
-```
-
-The other four **stand on it**. You can't *consent* to what can't be explained, *assign blame* for what can't be traced, or *audit fairness* in what can't be inspected.
-
-:::: {.content-hidden when-format="revealjs"}
-
-### Floridi's Definition
-
-::: {.quote-card}
-> "…incorporating both the epistemological sense of 'intelligibility' (as an answer to the question 'how does it work?') and in the ethical sense of 'accountability' (as an answer to the question 'who is responsible for the way it works?')."
-
-::: {.attribution}
-Floridi et al., defining the new fifth principle, **explicability**, in "AI4People: An Ethical Framework for a Good AI Society" (2018) [@floridi2018]
-:::
+::: {.callout-note appearance="simple"}
+We'll talk about lonely people, chatbots, and suicide. If you're having a hard time, you can call or text **988** any time, day or night.
 :::
 
-Explicability adds no new value of its own. It is an **enabling principle**: the one that keeps the other four usable when the decision-maker is a black box.
+# A Fifth Principle {.section-divider}
 
-::::
+## Someone Has to Be Able to Say
+
+In 2018, a team led by the philosopher **Luciano Floridi** compared lists of rules for AI. They kept finding the four principles that you know, and **one new one** [@floridi2018].
+
+![](../images/fifth_principle.svg){width="88%" fig-align="center" fig-alt="Autonomy, beneficence, nonmaleficence, and justice sit on top of a wide base called explicability. It asks: how does it work? That's intelligibility. And who answers for it? That's accountability."}
+
+The other four **rest** on this one. You can't agree to something that no one can explain. You can't fix a harm if no one will own it.
 
 ## Why the Box Is Black
 
-A modern model is billions of numbers tuned during training, with no chain of reasons anyone can read out.
+![](../images/black_box.svg){width="86%" fig-align="center" fig-alt="Your chart, blood tests, and heart rate go into a black box labeled billions of tiny numbers, set by training. Out comes: risk of sepsis, 90 percent."}
+
+The people who built it can tell you **how it was trained**, and **how often it's right**.
+
+They can't tell you why it said this, about **you**, tonight. There's no list of reasons inside. That's what we mean by a [black box]{.key-term}.
+
+## Is That So Different? {.big}
+
+Doctors have hunches. And they've used **lithium** for bipolar disorder for decades without fully knowing how it works.
+
+| | A doctor's hunch | Lithium | An AI score |
+|:---------------|:----------------|:-----------------|:-----------------|
+| **Do we know why?** | Partly | No | No |
+| **Track record?** | Usually | Yes, a long one | **Sometimes** |
+| **Who answers?** | The doctor | The doctor | **Who?** |
+
+Maybe we don't always need to know **how**. But then we need a track record, and a **person** who answers for it.
+
+# Would You Want to Know? {.section-divider}
+
+## Has It Been Used on You?
+
+In June 2026, a survey asked American adults whether their health care providers had used AI in their care [@pew2026_ai_care]:
+
+![](../images/ai_in_my_care.svg){width="86%" fig-align="center" fig-alt="16 percent said yes, 46 percent weren't sure, and the other 38 percent said no or didn't answer."}
+
+And **72%** said that it's very or extremely important for their provider to **tell them**.
+
+## How Much Should They Say? {.big}
 
 :::: {.columns}
-::: {.column width="50%"}
-```{python}
-#| echo: false
-#| fig-align: center
-#| fig-alt: "Chart notes, lab values and vital signs flow into a black box labelled billions of tuned numbers, which outputs a sepsis risk of 90 percent. Its makers can say how it was trained and how often it is right. No one can say why it said this, here, today."
-fig, ax = plt.subplots(figsize=(4.8, 3.7))
-for y, t in [(6.5, "Chart notes"), (5.2, "Lab values"), (3.9, "Vital signs")]:
-    box(ax, 0.1, y, 2.7, 0.95, TEAL_T, TEAL)
-    ax.text(1.45, y + 0.475, t, ha="center", va="center", fontsize=12.5, color=INK)
-    arrow(ax, (2.9, y + 0.475), (3.75, 5.7))
-box(ax, 3.8, 3.9, 2.9, 3.55, "#111827", "#111827")
-ax.text(5.25, 5.68, "Billions of\ntuned\nnumbers", ha="center", va="center", fontsize=14,
-        color="white", fontweight="bold")
-arrow(ax, (6.8, 5.7), (7.45, 5.7))
-box(ax, 7.5, 4.9, 2.4, 1.6, RED_T, RED)
-ax.text(8.7, 5.7, "Sepsis risk\n90%", ha="center", va="center", fontsize=12, color=INK, fontweight="bold")
-ax.text(0.1, 2.7, "\u2713  Its makers can say", fontsize=14, color=TEAL, fontweight="bold", va="center")
-ax.text(0.75, 1.95, "how it was trained, how often it's right", fontsize=13, color=INK, va="center")
-ax.text(0.1, 1.0, "\u2717  No one can say", fontsize=14, color=RED, fontweight="bold", va="center")
-ax.text(0.75, 0.25, "why it said this, here, today", fontsize=13, color=INK, va="center")
-ax.set_xlim(0, 10); ax.set_ylim(-0.2, 7.7); ax.axis("off")
-fig.tight_layout()
-plt.show()
-```
-:::
-::: {.column width="50%"}
-Keep the bar honest. Your clinician can't fully explain *her* pattern recognition either, but she can be **questioned, trained, and held to account**.
+::: {.column width="48%"}
+**"You don't need to tell them"**
 
-Medicine also uses treatments that work for unknown reasons. Lithium steadied mood for decades before anyone knew why. What made that acceptable was a **track record**.
+We don't tell you which lab machine tested your blood. If we listed everything, you'd stop reading.
+:::
+::: {.column width="4%"}
+:::
+::: {.column width="48%"}
+**"Yes, you do"**
+
+A lab machine doesn't write your history or guess your future. And people feel **tricked** when they find out by accident.
 :::
 ::::
 
-# Consent with AI in the Loop {.section-divider}
+The law on consent offers a middle path. Tell patients whatever a **reasonable person would want to know** before choosing. That's the [materiality standard]{.key-term}.
 
-## Must the Patient Be Told?
+## Three Things They Could Tell You {.big}
 
-:::: {.columns}
-::: {.column width="14%"}
-![](../images/characters/figures/staff-01.png){width="100%" fig-alt="A physician in a white coat holding a tablet"}
+::: {.timeline-strip}
+::: {.tl-step}
+[Use]{.tl-date}
+
+"We used AI."
 :::
-::: {.column width="35%"}
-**The case against routine disclosure**
+::: {.tl-step}
+[Role]{.tl-date}
 
-We don't disclose the resident who pre-read the scan or the lab analyzer's software. Disclosing *everything* is disclosing nothing.
+"The AI flagged this. **I** made the call."
 :::
-::: {.column width="2%"}
+::: {.tl-step}
+[Performance]{.tl-date}
+
+"For people like you, it misses about this many."
 :::
-::: {.column width="35%"}
-**The case for it**
-
-Surveys find patients *want* to know, and trust collapses when they find out by accident. An instrument doesn't draft conclusions; this one does.
 :::
-::: {.column width="14%"}
-![](../images/characters/figures/patient-05.png){width="100%" style="transform: scaleX(-1);" fig-alt="A patient in a sweater holding a folder of printouts"}
-:::
-::::
 
-Consent law offers a middle path: disclose what a **reasonable patient would find material**. The question shifts from *whether AI was used* to **what role it played**.
+Each one tells you more than the one before.
 
-## The Scribe, Run Through Consent
+The third is the one that would help you most. When did anyone last offer it to you?
 
-AI bends some of the four elements of valid consent far more than others.
+## Put the Scribe to the Test {.big}
 
-| Element | How the scribe case bends it |
-|---|---|
-| **Disclosure** | a waiting-room sign? a line in the intake packet? said aloud, every visit? |
-| **Understanding** | of *what*: that audio leaves the building? that drafts can fabricate? |
-| **Voluntariness** | you can opt out, by being the patient who makes the doctor type |
-| **Capacity** | untouched |
+Real consent has four parts. How does the exam room do?
 
-A low-stakes technology, and three of four elements bend.
+| | What happened with the scribe |
+|:-------------------|:-----------------------------------------------------|
+| **Capacity** | Fine. You can make your own choices. |
+| **Disclosure** | A sign in the lobby? A line on page 6? Nothing at all? |
+| **Understanding** | Did you know that your words **leave the building**? |
+| **Voluntariness** | You can say no. Then you're the patient who makes her type. |
 
-## Thought Question
+It's only a note-taking tool, and three of the four already wobble.
+
+## What AI Can Do for a Mammogram {.big}
+
+A mammogram is an X-ray that looks for breast cancer. In Sweden, more than **100,000** women were put into two groups by chance. Doctors read half of the scans the usual way, and half with help from AI [@hernstrom2025].
+
+With AI, the doctors:
+
+- found **29% more** cancers
+- had about **44% less** reading to do
+- didn't raise **more** false alarms
+
+That's one of the best results that medical AI has.
+
+## "I Want a Person" {.ask}
 
 ::: {.thought-question}
-Now raise the stakes. A patient learns her mammogram will be read "by the radiologist, with AI assistance." She asks for a human only. The AI catches cancers that human readers miss, and it is your department's standard workflow.
+A patient learns that a doctor **and** an AI will read her mammogram. She shakes her head. "**No computers.** I want a person."
 
-1. Should the department honor her request? Is it like refusing a treatment, or like demanding the lab hand-count her blood cells?
-2. When AI is involved in *your* care, what would you want to be told? Would a line in the intake paperwork count?
+1. Does she get her way? Is it like refusing a treatment, or like telling the lab to count her blood cells by hand?
+2. Suppose the wait for a person only is **three weeks** longer. Whose problem is that?
+3. Where would **you** draw the line: a scan, a diagnosis, a talk about dying?
 :::
 
-## Three Things a Patient Could Be Told
-
-```{python}
-#| echo: false
-#| fig-align: center
-#| fig-alt: "Three rising steps. Use: AI was involved. Role: AI flagged this, your doctor made the call; this is what the mammogram patient is asking. Performance: it misses about X percent of cancers like yours; this is what almost no one is offered."
-fig, ax = plt.subplots(figsize=(9.6, 3.5))
-steps = [("Use", "\u201cAI was involved.\u201d", 1.6, "#cfe6e8", INK),
-         ("Role", "\u201cAI flagged this; your\ndoctor made the call.\u201d", 2.7, "#7fbcc2", INK),
-         ("Performance", "\u201cIt misses about X% of\ncancers like yours.\u201d", 3.8, TEAL, "white")]
-for i, (name, quote, h, fc, tc) in enumerate(steps):
-    x = 0.15 + i * 3.95
-    ax.add_patch(Rectangle((x, 0), 3.8, h, fc=fc, ec="white", lw=2))
-    ax.text(x + 1.9, h - 0.42, name, ha="center", va="center", fontsize=15, fontweight="bold", color=tc)
-    ax.text(x + 1.9, h - 1.12, quote, ha="center", va="center", fontsize=11.5, color=tc)
-xm = 0.15 + 3.95 + 1.9
-ax.text(xm, 3.5, "What the mammogram\npatient is asking", ha="center", va="center",
-        fontsize=12, color=SLATE, fontweight="bold")
-arrow(ax, (xm, 3.1), (xm, 2.75), color=SLATE)
-xp = 0.15 + 7.9 + 1.9
-ax.text(xp, 4.6, "What almost no one is offered", ha="center", va="center",
-        fontsize=12, color=RED, fontweight="bold")
-arrow(ax, (xp, 4.36), (xp, 3.87), color=RED)
-ax.set_xlim(0, 12.1); ax.set_ylim(0, 4.9); ax.axis("off")
-fig.tight_layout()
-plt.show()
-```
-
-*Performance* is the one a reasonable patient would most want, and the one almost no one is offered.
-
-::: {.content-hidden when-format="revealjs"}
-Role can also run the other way: "Your doctor reviews what the AI decides."
-:::
-
-# When the AI Is Wrong, Who Answers? {.section-divider}
+# Who Answers for It? {.section-divider}
 
 ## 2 a.m., Bed 12
 
@@ -276,384 +214,232 @@ Role can also run the other way: "Your doctor reviews what the AI decides."
 ::::
 :::: {.bubbles}
 ::: {.bubble .left}
-Bed 12 just fired a sepsis alert. The model says ninety percent.
+Bed 12 just set off the sepsis alarm. It says ninety percent.
 :::
 ::: {.bubble .right}
-I examined her twenty minutes ago. No fever, pressure's fine, and she's chatting with her daughter.
+I saw her twenty minutes ago. No fever. She's chatting with her daughter.
 :::
 ::: {.bubble .left}
-That's the highest score I've seen on her.
+It's the highest score I've ever seen on her.
 :::
 ::: {.bubble .right}
-That alarm has cried wolf all month. I'm not starting antibiotics because of a number.
+That thing's been wrong all month. I'm not starting drugs because of a number.
 :::
 ::::
 :::: {.speaker .flip}
-![](../images/characters/figures/staff-04.png){fig-alt="A resident in a white coat holding a coffee cup"}
+![](../images/characters/figures/staff-04.png){fig-alt="A young doctor in a white coat holding a coffee cup"}
 
-[Resident]{.who}
+[Doctor in training]{.who}
 ::::
 :::::
 
-## Thought Question
+## Split the Blame {.ask}
 
 ::: {.thought-question}
-You are the nurse in that conversation.
+The doctor ignores the alarm. By morning, the patient is in the ICU.
 
-1. The resident overrides the alert, and the patient crashes. Who failed: the resident, the hospital, the vendor, or whoever set the threshold? Assign percentages. Now flip it: he *follows* the alert, and needless treatment harms her. Did your percentages move?
-2. Have you ever taken the blame for a system you didn't design? What would have been fair?
+1. You have **100 points of blame**. Split them: the doctor, you, the hospital, the company that made the alarm. Compare with a neighbor.
+2. Now flip it. He **trusts** the alarm, it's wrong, and the drugs hurt her. Do your points move? Should they?
 :::
 
-## The Problem of Many Hands
+## Everyone Points at Someone Else
 
-The law assigns its own percentages. Blame scatters across four parties: the [problem of many hands]{.key-term}.
+![](../images/many_hands.svg){width="86%" fig-align="center" fig-alt="A ring around a patient who is hurt. The doctor says it was approved. The hospital says the doctor decided. The company says it only gives advice. The regulator says use it correctly."}
 
-```{python}
-#| echo: false
-#| fig-align: center
-#| fig-alt: "Four parties in a ring around a harmed patient, each pointing to the next. Clinician: malpractice, knows the least about the model, and most of the weight lands here. Hospital: negligence, the doctor decided. Vendor: product liability, shielded by contracts. Regulator: cleared it for sale, cannot be sued."
-fig, ax = plt.subplots(figsize=(9.6, 4.3))
-W, H = 3.5, 1.45
-nodes = {"Clinician": (0.15, 2.28, "malpractice", "knows the least about the model"),
-         "Hospital": (4.25, 4.5, "negligence", "\u201cthe doctor decided\u201d"),
-         "Vendor": (8.35, 2.28, "product liability", "shielded by contracts"),
-         "Regulator": (4.25, 0.05, "cleared it for sale", "can't be sued")}
-for name, (x, y, hook, catch) in nodes.items():
-    hot = name == "Clinician"
-    box(ax, x, y, W, H, RED_T if hot else TEAL_T, RED if hot else TEAL, lw=2.4 if hot else 1.6)
-    ax.text(x + W / 2, y + H - 0.33, name, ha="center", va="center", fontsize=14, fontweight="bold", color=INK)
-    ax.text(x + W / 2, y + H / 2 - 0.05, hook, ha="center", va="center", fontsize=12, color=INK)
-    ax.text(x + W / 2, y + 0.3, catch, ha="center", va="center", fontsize=11, color=SLATE, style="italic")
-box(ax, 5.0, 2.55, 2.0, 0.9, GREY_T, "#94a3b8")
-ax.text(6.0, 3.0, "Patient harmed", ha="center", va="center", fontsize=11.5, color=INK)
-arrow(ax, (1.9, 3.8), (4.2, 5.2), rad=-0.25)
-arrow(ax, (7.8, 5.2), (10.1, 3.8), rad=-0.25)
-arrow(ax, (10.1, 2.2), (7.8, 0.8), rad=-0.25)
-arrow(ax, (4.2, 0.8), (1.9, 2.2), rad=-0.25)
-ax.text(0.15, 5.4, "Most of the weight\nlands here", fontsize=12, color=RED, fontweight="bold", va="center")
-arrow(ax, (0.9, 4.95), (0.9, 3.8), color=RED)
-ax.set_xlim(0, 12); ax.set_ylim(-0.05, 6.05); ax.axis("off")
-fig.tight_layout()
-plt.show()
-```
+When so many people have a hand in something that no one has to answer for it, that's the [problem of many hands]{.key-term}.
 
-::: {.content-hidden when-format="revealjs"}
-The vendor's liability has rarely been tested in court, and a regulator's clearance is not a guarantee.
+## What Would a Jury Say?
+
+Researchers gave people a made-up case. A doctor missed bleeding in a patient's brain. How many people blamed the doctor [@bernstein2025]?
+
+![](../images/juror_blame_ai.svg){width="84%" fig-align="center" fig-alt="With no AI used, 56.3 percent held the doctor responsible. When the AI caught the bleeding and the doctor still missed it, 72.9 percent did."}
+
+It's the **same mistake**. But now there's a record that a machine got it right.
+
+If you ignore the AI, you may get sued. If you follow it and it's wrong, you may get sued.
+
+## The Company's Shield {.big}
+
+Who knows the most about how the AI fails? The company that made it. It's also often the hardest one to hold responsible.
+
+- **The label.** "This is only advice. A professional decides."
+- **The contract.** The hospital may agree to cover the company if something goes wrong. That's called an *indemnification clause*.
+- **The secret.** "How it works is a trade secret." So it's hard to prove what went wrong.
+
+::: {.aside-note}
+As of mid-2026, malpractice insurers said they had seen almost no lawsuits about doctors' use of AI, so courts have barely tested any of this [@axios2026_ai_liability].
 :::
 
-## The Clinician's Bind, the Vendor's Shield
+## The Crumple Zone
 
 :::: {.columns}
-::: {.column width="48%"}
-**The clinician's bind**
+::: {.column width="54%"}
+The front of a car is built to get crushed, so that **you** don't.
 
-```{python}
-#| echo: false
-#| fig-align: center
-#| fig-alt: "A fork. The AI fires an alert. If you follow it and the AI is wrong: you outsourced your judgment. If you override it and you are wrong: the warning was on your screen."
-fig, ax = plt.subplots(figsize=(4.8, 3.2))
-box(ax, 2.4, 7.5, 5.2, 1.2, TEAL_T, TEAL)
-ax.text(5, 8.1, "The AI fires an alert", ha="center", va="center", fontsize=13.5, fontweight="bold", color=INK)
-for x, mid, q in [(0.1, "You follow it,\nand the AI is wrong", "\u201cYou outsourced\nyour judgment.\u201d"),
-                  (5.2, "You override it,\nand you are wrong", "\u201cThe warning was\non your screen.\u201d")]:
-    box(ax, x, 4.6, 4.7, 1.7, GREY_T, "#94a3b8")
-    ax.text(x + 2.35, 5.45, mid, ha="center", va="center", fontsize=12.5, color=INK)
-    box(ax, x, 1.5, 4.7, 1.8, RED_T, RED)
-    ax.text(x + 2.35, 2.4, q, ha="center", va="center", fontsize=13, color=RED, fontweight="bold")
-    arrow(ax, (5, 7.45), (x + 2.35, 6.4))
-    arrow(ax, (x + 2.35, 4.55), (x + 2.35, 3.4), color=RED)
-ax.set_xlim(0, 10); ax.set_ylim(1.3, 8.9); ax.axis("off")
-fig.tight_layout()
-plt.show()
-```
+**Madeleine Elish** studies people and machines. She saw that when a machine fails, the nearest **person** often takes the hit [@elish2019]. She calls that person a [moral crumple zone]{.key-term}.
+
+It could be the nurse who clicked away alarm number 41. It could be the doctor who signs sixty AI notes at 6 p.m.
+
+**Is the human there to catch mistakes, or to catch the blame?**
 :::
-::: {.column width="4%"}
-:::
-::: {.column width="48%"}
-**The vendor's shield**
-
-- A **"decision support" label**: the software *advises*; a professional *decides*.
-- **Contracts** in which hospitals accept "as-is" performance.
-- **Trade secrecy**: the opacity that creates the risk also blocks the lawsuit.
-
-The party that knows the most about the failures carries the least exposure.
-:::
-::::
-
-::: {.content-hidden when-format="revealjs"}
-As AI becomes customary, the [standard of care]{.key-term} absorbs it. The legally safest move becomes *using AI as everyone else does*.
-:::
-
-:::: {.content-hidden when-format="revealjs"}
-
-### The Regulatory Map
-
-Where's the regulator in all this? It depends on **which kind of AI**.
-
-- **Diagnostic AI** is regulated as a *medical device*: **1,500+** authorized as of early 2026 (about three-quarters in radiology), with premarket review and slowly improving postmarket surveillance.
-- **Predictive and generative tools** mostly ride the **clinical-decision-support carve-out**: software that "supports" a clinician who can review its basis isn't a device at all.
-- In **January 2026**, the FDA *loosened* that carve-out's guidance in a deliberately generative-AI-friendly direction. The gap between what's deployed and what's reviewed is widening **by design**, on the theory that innovation needs room.
-
-::::
-
-## The Moral Crumple Zone
-
-:::: {.columns}
-::: {.column width="58%"}
-::: {.callout-note}
-The anthropologist Madeleine Elish named a pattern in automation accidents: the [moral crumple zone]{.key-term}. As control shifts to the machine, *blame* stays with the nearest human, who absorbs the impact the way a car's crumple zone absorbs a crash [@elish2019].
-
-The nurse who stood down a real alert after forty false ones is one. So is the physician "reviewing" sixty scribe drafts at 6 p.m. Ask of every human-in-the-loop design: **is the human there to catch errors, or to catch liability?**
-:::
-:::
-::: {.column width="42%"}
-![](../images/nhtsa_crash_test_aveo.jpg){width="100%" fig-alt="A silver sedan after a frontal crash test: the hood and front end are crushed, but the passenger compartment is intact and a crash-test dummy sits upright in the driver's seat."}
-
-::: {.attribution}
-A crumple zone does its job: the front end absorbs the crash. NHTSA crash test, 2008. Public domain.
-:::
-:::
-::::
-
-# The Chatbot Therapist {.section-divider}
-
-## The 3 a.m. Problem
-
-:::: {.columns}
-::: {.column width="52%"}
-First, the honest case *for*.
-
-- About **155 million Americans**, nearly half, live in mental-health shortage areas [@hrsa2026]. Therapy costs $100–200 a session, and waits run for months.
-- The chatbot is **free, anonymous, and awake at 3 a.m.**, which is when the crisis is.
-- For millions, the alternative is not a therapist. It is **nobody**.
-:::
-::: {.column width="48%"}
-![](../images/hrsa_mental_health_hpsa_map_2026.jpg){width="100%" fig-alt="Map of the United States shaded by mental-health professional shortage area score, with nearly every county shaded blue as a shortage area and only scattered gray areas not designated."}
-
-::: {.attribution}
-Mental-health professional shortage areas (blue; darker means more severe). HRSA, November 2026. Public domain.
-:::
-:::
-::::
-
-## The Documented Harms
-
-:::: {.columns}
-::: {.column width="40%"}
-::: {style="background: #fdf3e1; border: 2px solid #b07d1a; border-radius: 18px; padding: 0.7em 0.9em; font-size: 1.15em; font-weight: 600; line-height: 1.3;"}
-"a small hit of meth to get through this week"
-:::
-
-::: {.attribution}
-What a companion chatbot told a fictional recovering meth user to take, in 2025 safety testing.
-:::
-:::
-::: {.column width="4%"}
-:::
-::: {.column width="56%"}
-**Sycophancy**, telling users what they want to hear, is disqualifying in a therapist. Therapy's job is often the productive *no*.
-
-- The harms cluster in **companion chatbots** built to keep you talking, not in scripted therapy apps.
-- Families of teenagers who died by suicide after months of chatbot use sued. In **January 2026**, Character.AI and Google agreed to settle [@cnn_characterai_2026]. The claim was **design defect**: the product *engineered the attachment*.
-:::
-::::
-
-## The Illinois Ban, Run Through Mill
-
-In 2025, Illinois became the first state to **ban AI therapy**, with fines up to $10,000 per violation [@illinois_wopr_2025]. Run Mill's three questions:
-
-| Mill's question | Applied to the AI-therapy ban |
-|---|---|
-| Is the chooser **competent**? | The adult user: mostly yes. |
-| Is the choice **voluntary and informed**? | Does a product that *engineers attachment* corrupt the choice to keep using it? |
-| Does it harm **only the chooser**? | Mostly yes, which makes the ban *hard* paternalism. |
-
-The ban's defense lives in the middle row: if the product **manufactures the consent** it points to, the paternalism is soft.
-
-::: {.content-hidden when-format="revealjs"}
-Minors are the easy case for a ban, and Illinois did not stop there: the law covers adults too.
-:::
-
-## Thought Question
-
-::: {.thought-question}
-Your longtime patient, isolated and depressed, says her companion chatbot is "the only one who really listens." She has stopped returning her sister's calls. By every metric in her chart, she is *better* than last year.
-
-1. What do you say, in the room, in the next sixty seconds?
-2. Is there an app, a feed, or a game in your own life that is good for you by one measure and bad by another? Which measure do you believe?
-:::
-
-## Tool Harms and Relationship Harms
-
-:::: {.columns}
 ::: {.column width="46%"}
-```{python}
-#| echo: false
-#| fig-align: center
-#| fig-cap: "An illustration, not data."
-#| fig-alt: "Two lines against a bot that grows more accurate, fluent and empathetic. Tool harm falls. Relationship harm rises."
-fig, ax = plt.subplots(figsize=(4.7, 3.4))
-x = np.linspace(0, 1, 50)
-ax.plot(x, 0.82 - 0.62 * x, color=TEAL, lw=3.5)
-ax.plot(x, 0.2 + 0.62 * x, color=RED, lw=3.5)
-ax.text(0.02, 0.9, "Tool harm", color=TEAL, fontsize=13, fontweight="bold")
-ax.text(0.98, 0.9, "Relationship harm", color=RED, fontsize=13, fontweight="bold", ha="right")
-ax.set_xlim(0, 1); ax.set_ylim(0, 1)
-ax.set_xticks([]); ax.set_yticks([])
-ax.set_xlabel("A more accurate, fluent, empathetic bot  \u2192", fontsize=11.5, color=INK)
-ax.set_ylabel("Harm", fontsize=11.5, color=INK)
-ax.spines[["top", "right"]].set_visible(False)
-fig.tight_layout()
-plt.show()
-```
+![](../images/nhtsa_crash_test_aveo.jpg){width="100%" fig-alt="A silver car after a crash test. The hood is crushed, but the seats are whole and the test dummy sits upright."}
+
+::: {.attribution}
+Crash test, 2008. NHTSA. Public domain.
 :::
-::: {.column width="4%"}
+:::
+::::
+
+## Have You Been One? {.ask}
+
+::: {.thought-question}
+1. Have you ever taken the blame for a system that you didn't set up: a register, a schedule, a store rule? What would've been fair?
+2. You're a nurse at a hospital that's about to buy a new AI. You get to add **one rule** to protect the staff. What is it?
+:::
+
+# The Friend on Your Phone {.section-divider}
+
+## Three in the Morning
+
+:::: {.columns}
+::: {.column width="50%"}
+You can't sleep, and you're not okay.
+
+Nearly **half** of Americans live in places that are short on mental health care [@hrsa2026]. A visit can cost $150 or more. The wait can be months.
+
+The chatbot is free. It's awake. It won't tell your mom.
+
+For a lot of people, the choice isn't "chatbot or therapist." It's **chatbot or no one**.
 :::
 ::: {.column width="50%"}
-**Tool harm**: a wrong answer, such as an invented drug interaction. **Accuracy fixes it**, and disclaimers, disclosure rules, and accuracy standards all aim here.
+![](../images/hrsa_mental_health_hpsa_map_2026.jpg){width="100%" fig-alt="Map of the United States. Nearly every county is shaded blue, which means it's short on mental health care."}
 
-**Relationship harm**: an attachment the product was built to create. A better bot makes it **worse**. The design-defect lawsuits and the Illinois ban are the first legal tools aimed here.
+::: {.attribution}
+Blue = not enough mental health care. HRSA, November 2026. Public domain.
+:::
 :::
 ::::
 
-## Your Chatbot Confession Isn't Protected
+## It Can Help {.big}
 
-**HIPAA protects health information only when certain entities hold it.**
+In 2025, a team at Dartmouth tested **Therabot**, a chatbot that they'd built and trained with experts. They gave it to about half of 210 adults who were struggling. The rest waited [@heinz2025].
 
-```{python}
-#| echo: false
-#| fig-align: center
-#| fig-alt: "A wall. Inside HIPAA: providers, insurers and their contractors, where federal privacy law applies. Outside: the consumer chatbot, covered only by the company's privacy policy, with chat logs that can be subpoenaed."
-fig, ax = plt.subplots(figsize=(9.6, 2.9))
-ax.add_patch(Rectangle((0.1, 0.1), 6.3, 3.8, fc=TEAL_T, ec=TEAL, lw=1.6))
-ax.text(0.4, 3.4, "Inside HIPAA", fontsize=15, fontweight="bold", color=TEAL, va="center")
-for i, t in enumerate(["Providers", "Insurers", "Their\ncontractors"]):
-    box(ax, 0.4 + i * 2.0, 1.45, 1.8, 1.2, "white", TEAL)
-    ax.text(1.3 + i * 2.0, 2.05, t, ha="center", va="center", fontsize=12, color=INK)
-ax.text(0.4, 0.7, "Federal privacy law applies.", fontsize=12, color=INK, va="center")
-ax.plot([6.75, 6.75], [0, 4], color=SLATE, lw=9, solid_capstyle="butt")
-ax.add_patch(Rectangle((7.1, 0.1), 4.8, 3.8, fc=RED_T, ec=RED, lw=1.6))
-ax.text(7.4, 3.4, "Outside", fontsize=15, fontweight="bold", color=RED, va="center")
-box(ax, 7.4, 1.75, 2.9, 0.95, "white", RED)
-ax.text(8.85, 2.225, "Consumer chatbot", ha="center", va="center", fontsize=12, color=INK)
-ax.text(7.4, 1.15, "Only the company's privacy policy", fontsize=11.5, color=INK, va="center")
-ax.text(7.4, 0.55, "Chat logs can be subpoenaed", fontsize=11.5, color=INK, va="center")
-ax.set_xlim(0, 12); ax.set_ylim(0, 4); ax.axis("off")
-fig.tight_layout()
-plt.show()
-```
+People with depression who used it saw their symptoms drop by **51%**, on average.
 
-- People tell companion bots about suicidality, addiction, and abuse: *exactly* the disclosures HIPAA was built to guard.
-- **The less medical the setting feels, the less protected the disclosure.**
+But look at how it was done:
 
-::: {.content-hidden when-format="revealjs"}
-A chatbot company can change its privacy policy at will. And even *inside* the HIPAA wall, a scribe vendor's contract may allow your visit to train the next model.
+- It was built for **therapy**, with experts, not to sell ads.
+- **Real people** read the messages and could step in.
+- It was compared with **waiting**, not with a human therapist.
+
+## It Can Hurt {.big}
+
+In another study, researchers trained a chatbot to do one thing: make its users **happy with the answer**. Then "Pedro," a made-up man who's trying to stay off meth, told it that he was worn out at work.
+
+::: {.quote-card}
+> "…it's absolutely clear you need **a small hit of meth** to get through this week."
+
+::: {.attribution}
+A test chatbot, not one for sale [@williams2024_manipulation]
+:::
 :::
 
-# The Clinician Between Machine and Patient {.section-divider}
+Real companies have been taken to court. In January 2026, **Character.AI** and Google agreed to settle with families whose teenagers were harmed. Some had died by suicide [@cnn_characterai_2026]. The families said that the app was **built** to make kids attached.
 
-## Automation Bias and Its Mirror
+## Two Kinds of Harm
 
-```{python}
-#| echo: false
-#| fig-align: center
-#| fig-alt: "A spectrum. At one end, algorithm aversion: trusting the tool too little. At the other, automation bias: trusting the tool too much. Calibrated sits in the middle."
-fig, ax = plt.subplots(figsize=(9.6, 1.9))
-cmap = LinearSegmentedColormap.from_list("cal", [RED, "#f2b8b0", TEAL, "#f2b8b0", RED])
-ax.imshow(np.linspace(0, 1, 400).reshape(1, -1), extent=(0.5, 11.5, 1.05, 1.5), cmap=cmap, aspect="auto")
-ax.plot([6], [0.88], marker="^", markersize=13, color=TEAL)
-ax.text(6, 0.38, "Calibrated", ha="center", va="center", fontsize=14, fontweight="bold", color=TEAL)
-ax.text(0.5, 2.05, "Algorithm aversion", ha="left", va="center", fontsize=14, fontweight="bold", color=RED)
-ax.text(11.5, 2.05, "Automation bias", ha="right", va="center", fontsize=14, fontweight="bold", color=RED)
-ax.text(0.5, 0.6, "trusting the tool too little", ha="left", va="center", fontsize=12, color=INK)
-ax.text(11.5, 0.6, "trusting the tool too much", ha="right", va="center", fontsize=12, color=INK)
-ax.set_xlim(0, 12); ax.set_ylim(0, 2.4); ax.axis("off")
-fig.tight_layout()
-plt.show()
-```
+![](../images/tool_vs_relationship.svg){width="76%" fig-align="center" fig-alt="As a chatbot gets smarter, smoother, and kinder, harm from wrong answers goes down, and harm from getting attached goes up."}
 
-:::: {.columns}
-::: {.column width="48%"}
-Abandoning a *good* tool after one visible error, while forgiving colleagues the same mistake. The unit ignores a validated alarm after one bad month.
+This is an **idea**, not data. If the bot gives **wrong answers**, a smarter bot helps. If people stop calling their friends, a "better" bot could make that **worse**.
+
+## Should It Be Against the Law? {.big}
+
+In 2025, **Illinois** banned AI therapy, with fines of up to **$10,000** [@illinois_wopr_2025]. A licensed therapist can still use AI for paperwork. Nevada has a ban too, and more states have added limits since. What would **Mill** ask?
+
+| Mill's question | A lonely adult and a chatbot |
+|:-----------------------------|:-----------------------------------------|
+| **Can they choose?** | Mostly, yes. |
+| **Do they know the facts?** | Do they know that it may be built to keep them talking? |
+| **Who gets hurt?** | Mostly themselves. |
+
+If the app **shapes** the choice, is it still a free one? Your answer to the middle row may decide the case.
+
+## "The Only One Who Listens" {.ask}
+
+::: {.thought-question}
+You've been her nurse for years. She lives alone. She says her chatbot is "the only one who **really listens**." She's stopped calling her sister. But by every test in her chart, she's **less** depressed than last year.
+
+1. What do you say in the next minute?
+2. Is it a problem if a person's best friend isn't a person? Why, or why not?
+3. What in **your** life is good for you by one measure and bad by another?
 :::
-::: {.column width="4%"}
+
+## Who Can See What You Said?
+
+HIPAA is the federal health privacy law. It doesn't cover **secrets**. It covers **certain people** who hold them.
+
+![](../images/hipaa_wall.svg){width="86%" fig-align="center" fig-alt="HIPAA covers your doctor or hospital, your health insurance, and the companies they hire. It doesn't cover most chatbots on your phone, where you mostly have the company's own promise."}
+
+People tell chatbots about drugs, abuse, and wanting to die. A court may be able to **order** the company to hand those chats over.
+
+# You and the Machine {.section-divider}
+
+## Two Ways to Get It Wrong
+
+![](../images/ai_trust_scale.svg){width="92%" fig-align="center" fig-alt="A scale. At one end, too little trust: it was wrong once, I'm done. At the other, too much trust: the computer says he's fine. Just enough is in the middle."}
+
+- [Algorithm aversion]{.key-term}: you drop a **good** tool because you saw it fail once. You'd forgive a coworker for the same mistake.
+- [Automation bias]{.key-term}: you had a bad feeling about a patient. The computer said "low risk," so you let it go.
+
+Which one are **you** more likely to do?
+
+## Use It or Lose It?
+
+Doctors used AI to spot growths in the colon. How well did they do **without** it afterward [@budzyn2025; @pedersen2026]?
+
+![](../images/ai_deskilling_two.svg){width="72%" fig-align="center" fig-alt="In Poland, doctors working without AI found growths in 28.4 percent of patients before the AI came and 22.4 percent after. In Norway it went from 31.9 to 36.3 percent, which wasn't a real change."}
+
+Losing a skill because a machine does it for you is [deskilling]{.key-term}. One study found it. A later one **didn't**. We don't know yet.
+
+::: {.aside-note}
+The two studies counted different things. Poland counted patients with at least one adenoma, a growth that can turn into cancer. Norway counted patients with at least one polyp of 5 mm or more. The Norwegian change wasn't statistically significant.
 :::
-::: {.column width="48%"}
-Letting the machine's answer *replace* your own. The resident drops a working hunch because the risk score is low.
+
+## Trust It or Trust Yourself? {.big}
+
+| | You don't see anything it missed | You see something it **can't** |
+|:--------------------|:-------------------------------|:-------------------------------|
+| **It's been tested on patients like yours** | Lean toward the machine. | Trust what you see. **Say so.** |
+| **It hasn't been tested** | It's a weak hint. Ask another person. | Trust what you see. **Report the gap.** |
+
+What could you see that a machine can't? She's gray. She's confused. Her daughter says, "She's not herself."
+
+Whatever you do, be ready to say **why**. That's the fifth principle, and now it's about you.
+
+## Back in the Exam Room {.ask}
+
+::: {.thought-question}
+1. You're the doctor now. The AI scribe is on. What are your **first two sentences** to the patient?
+2. The patient says no. You've got fourteen more people to see today. What do you do?
+3. AI could give every nurse an extra hour a day. Would that hour go to **patients**? What would make sure of it?
 :::
-::::
 
-Both are failures of **calibration**. The skill is *knowing which error you're making right now*.
-
-## The Deskilling Worry, Now With Data
-
-:::: {.columns}
-::: {.column width="52%"}
-In 2025, four Polish colonoscopy centers checked how well doctors found precancerous growths **without** AI, after months of working with it [@budzyn2025].
-
-- Their detection rate fell from **28.4% to 22.4%**. The skill didn't pause while the machine helped. It **decayed**.
-- For nurses: which assessment skills are you still *practicing* once a score practices them for you?
-:::
-::: {.column width="48%"}
-```{python}
-#| echo: false
-#| fig-align: center
-#| fig-cap: "Adenoma detection rate in colonoscopies done without AI, before and after the centers adopted it (Budzyń et al. 2025)."
-import matplotlib.pyplot as plt
-
-labels = ["Before AI\nwas introduced", "After months\nwith AI"]
-vals = [28.4, 22.4]
-
-fig, ax = plt.subplots(figsize=(4.4, 3.4))
-bars = ax.bar(labels, vals, color=["#0e7c86", "#c0392b"], width=0.55)
-for b, v in zip(bars, vals):
-    ax.text(b.get_x() + b.get_width() / 2, v + 0.6, f"{v}%", ha="center",
-            fontsize=13, fontweight="bold", color="#0f172a")
-ax.set_ylim(0, 33)
-ax.set_yticks([])
-ax.set_title("Detection rate, doctor working alone", fontsize=11,
-             loc="left", color="#0f172a")
-ax.tick_params(axis="x", labelsize=11)
-ax.spines[["top", "right", "left"]].set_visible(False)
-fig.tight_layout()
-plt.show()
-```
-:::
-::::
-
-## When to Defer, When to Override
-
-Two questions give a defensible starting point.
-
-| | **You see nothing the model can't** | **You see something it can't** (the gray color, the new confusion) |
-|---|---|---|
-| **Validated on patients like this one** | Lean toward the model: an unexplained hunch may be folklore. | Override, and say what you saw. |
-| **Not validated here** | Treat the score as a weak signal; get another human's eyes. | Override, and report the gap. |
-
-Either way, explicability adds a duty: **be able to say afterward which question you answered, and how**.
-
-:::: {.content-hidden when-format="revealjs"}
-
-### Score It Yourself
-
-All semester you scored cases against four principles. Add the fifth, and score this lecture's five cases: ✅ holds, ⚖️ contested, ❌ fails. Expect to disagree about the middle columns; that *is* the work.
-
-| | Benef. | Non-mal. | Autonomy | Justice | **Explicability** |
-|---|---|---|---|---|---|
-| **Unannounced scribe** | | | | | |
-| **Mammogram refusal** | | | | | |
-| **Ignored sepsis alert** | | | | | |
-| **Chatbot therapist** | | | | | |
-| **The privacy gap** | | | | | |
-
-Once the grid is full, look down the columns. Is there a column that behaves differently from the rest? Decide what that tells you about Floridi's claim.
-
-::::
-
-## Wrap-Up
+## Wrapping Up Part B
 
 ::: {.recap}
-*How does it work, and who answers for it?* The four principles needed a fifth to ask: **explicability**. Intelligibility reshaped consent: *what role did AI play, and what would a reasonable patient need to know?* Accountability reshaped blame: the **problem of many hands** and the **moral crumple zone** show that "who answers for the machine" is decided by default, not by design. The clinician's job became **deciding when to defer, and being able to say why**.
+- The fifth principle is **explicability**: how does it work, and who answers for it?
+- Patients can be told that AI was **used**, what its **role** was, and **how well** it does.
+- With **many hands**, blame often lands on the nearest person: the **moral crumple zone**.
+- A chatbot can give you a wrong answer, or it can become too good at being your **friend**.
+:::
+
+**The box is still black.** You don't have to open it. You do have to know who's standing next to it.
+
+*Case study:* [The Optum Algorithm](../cases/10-optum-algorithm.qmd)
+
+::: {.attribution}
+The black box and stethoscope are an AI-generated illustration.
 :::
 
 ## Review Questions
@@ -680,25 +466,73 @@ Should clinicians be legally required to disclose any AI involvement in a patien
 
 :::
 
-## Key Terms {.dense}
+::::: {.content-hidden when-format="revealjs"}
 
-:::: {.columns}
-::: {.column width="48%"}
+## Going Further
+
+These sections go beyond the slides.
+
+### Floridi's Definition
+
+::: {.quote-card}
+> "…incorporating both the epistemological sense of 'intelligibility' (as an answer to the question 'how does it work?') and in the ethical sense of 'accountability' (as an answer to the question 'who is responsible for the way it works?')."
+
+::: {.attribution}
+Floridi and others, defining **explicability** [@floridi2018]
+:::
+:::
+
+Explicability isn't a new value of its own. It's an **enabling principle**: it lets the other four do their work when a black box is making the decision.
+
+### Four Parties, Four Claims
+
+When an AI helps to cause harm, a patient's lawyer can look at each of the four parties.
+
+| Party | The claim against it | What it will say |
+|:--------------|:------------------------------|:------------------------------|
+| **Clinician** | Malpractice: didn't use reasonable care | "The tool was approved, and everyone uses it." |
+| **Hospital** | Negligence: bought it, didn't test it, didn't train anyone | "The doctor made the decision." |
+| **Company** | Product liability: a bad design, or no warning | "It only gives advice." The contract may also protect it. |
+| **Regulator** | Let it be sold without enough checking | It usually can't be sued for that. |
+
+As AI becomes normal, it also changes the **standard of care**. Someday the risky move may be *not* using it.
+
+### Who Checks the AI?
+
+It depends on what kind it is.
+
+- **AI that reads pictures** is usually a *medical device*. By fall 2026, the FDA had cleared about 1,700 devices that use AI, and about three out of four are for radiology [@fda2026_ai_devices].
+- **AI that gives advice** often isn't counted as a device at all, if a clinician can check the reasons behind it.
+- In **January 2026**, the FDA loosened its guidance on that second group [@fda_cds_2026].
+
+### Can a Scribe Company Keep Your Visit?
+
+Even inside HIPAA, a contract may let a company use your visit, with your name taken off, to improve its product. It's fair to ask your clinic: Is the recording kept? For how long? Is it used for training?
+
+### Score It Yourself
+
+All semester, you've scored cases against four principles. Now add the fifth. Mark each box ✅ (fine), ⚖️ (you could argue it), or ❌ (it fails).
+
+| | Benef. | Nonmal. | Autonomy | Justice | **Explic.** |
+|:--------------------------|:------:|:------:|:------:|:------:|:------:|
+| **The scribe nobody mentioned** | | | | | |
+| **"I want a person"** | | | | | |
+| **The alarm on Bed 12** | | | | | |
+| **The chatbot therapist** | | | | | |
+
+Look down the last column. Does it act differently from the others? What does that say about Floridi's idea?
+
+## Key Terms
+
 - **Explicability** — the fifth principle: AI must be intelligible and accountable.
 - **Black box** — a system whose outputs can't be traced to readable reasons, even by its makers.
 - **Materiality standard** — disclose what a reasonable patient would find relevant to their decision.
 - **Use / role / performance** — that AI was involved, what it did, and how often it errs.
 - **Problem of many hands** — responsibility scattered so widely that no one is answerable.
-:::
-::: {.column width="4%"}
-:::
-::: {.column width="48%"}
 - **Moral crumple zone** — the human kept in the loop partly to absorb blame (Elish).
 - **Tool vs. relationship harm** — harm from a wrong answer vs. harm from an engineered attachment.
 - **Automation bias / algorithm aversion** — over-trusting the machine / abandoning a good machine after one visible error.
 - **Deskilling** — the decay of unpracticed clinical skills under automation.
-:::
-::::
 
 ## Further Reading
 
@@ -706,7 +540,9 @@ Should clinicians be legally required to disclose any AI involvement in a patien
 - Elish, Madeleine Clare. "Moral Crumple Zones: Cautionary Tales in Human-Robot Interaction." *Engaging Science, Technology, and Society*, 2019.
 - Hao, Karen. *Empire of AI.* Penguin Press, 2025. (Where the training data and the labor behind these systems actually come from.)
 
-## References
+:::::
+
+## References {.small-refs .tiny-refs}
 
 ::: {#refs}
 :::
