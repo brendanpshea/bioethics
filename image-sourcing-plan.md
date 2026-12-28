@@ -65,7 +65,7 @@ Drawn for Lecture 8B: `one_operation_three_prices.svg` and `maria_coverage_life.
 Drawn for Lecture 9A: `herd_immunity_dots.svg` (a simple model, not data), `measles_us_2024_2026.svg` (update the
 last bar each term), `freedom_ladder.svg`, `smoking_1965_2025.svg`, `two_cities_1918.svg`, and
 `mary_two_detentions.svg`. `john_snow_map_center.jpg` is a crop of `john_snow_map.jpg` (public domain). Object art:
-`long-bill.png` (8B) and `water-pump.png` (9A). `phone-vaccine.png` (9B) and `xray-lightbox.png` (10A). `black-box.png` (10B) and `signpost.png` (11A).
+`long-bill.png` (8B) and `water-pump.png` (9A). `phone-vaccine.png` (9B) and `xray-lightbox.png` (10A). `black-box.png` (10B) and `signpost.png` (11A). `wheelchair-steps.png` (11B) and `mouse-cage.png` (12A).
 Drawn for Lecture 10B: `scribe_path.svg`, `fifth_principle.svg`, `black_box.svg`, `ai_in_my_care.svg` (Pew, 2026; 38% is
 the remainder), `many_hands.svg`, `juror_blame_ai.svg` (Bernstein and others, 2025), `tool_vs_relationship.svg` (an idea, not
 data), `hipaa_wall.svg`, `ai_trust_scale.svg`, and `ai_deskilling_two.svg` (Budzyń 2025; Pedersen 2026). Drawn for Lecture 11A:

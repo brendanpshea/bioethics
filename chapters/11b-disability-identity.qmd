@@ -13,553 +13,476 @@ format:
     output-file: 11b-disability-identity-slides.html
 ---
 
-```{python}
-#| include: false
-import matplotlib.pyplot as plt
-import numpy as np
-from matplotlib.patches import FancyBboxPatch, FancyArrowPatch, Rectangle
-
-TEAL, RED, SLATE, INK = "#0e7c86", "#c0392b", "#334155", "#0f172a"
-TEAL_T, RED_T, GREY_T = "#e6f1f2", "#fad7d2", "#eef2f6"
-
-def box(ax, x, y, w, h, fc, ec, lw=1.6):
-    ax.add_patch(FancyBboxPatch((x, y), w, h, boxstyle="round,pad=0.02,rounding_size=0.15",
-                                fc=fc, ec=ec, lw=lw))
-
-def arrow(ax, a, b, color="#6b7280", rad=0.0, lw=1.8):
-    ax.add_patch(FancyArrowPatch(a, b, arrowstyle="-|>", mutation_scale=16, color=color,
-                                 lw=lw, connectionstyle=f"arc3,rad={rad}"))
-```
-
-# A Prediction You're About to Get Wrong {.section-divider}
-
-## A Case to Sit With
-
-::: {.thought-question}
-**You are the nurse admitting Daniel, 34**, paralyzed from the chest down since a diving accident four years ago. The intake form asks for your impression of his *quality of life, 0–10*, before you've really talked to him.
-
-Picture his life. Then write a number.
-
-1. What number did you put, and what was it based on?
-2. Daniel fills out the *same* scale an hour later. Will his number be higher than yours, lower, or the same? If his is much higher, which of you is wrong?
-:::
-
-## What Clinicians Guess, What Patients Say
+## The Box on the Form {.unnumbered}
 
 :::: {.columns}
-::: {.column width="46%"}
-Most clinicians put a low number. Most patients like Daniel put a high one, and the gap is large and well documented [@gerhart1994].
-
-The gap shows our **predictions** are off. It does *not* settle whether disability is bad in itself, or simply a different way of having a body.
+::: {.column width="38%"}
+![](../images/objects/wheelchair-steps.png){.nostretch width="310px" fig-alt="An empty wheelchair parked at the bottom of three concrete steps"}
 :::
-::: {.column width="54%"}
-```{python}
-#| echo: false
-#| fig-align: center
-#| fig-cap: "Emergency providers imagining life after a severe spinal cord injury, vs. what 128 survivors had reported (Gerhart et al. 1994)."
-#| fig-alt: "Bar chart. Glad to be alive: 18 percent of providers imagining it, 92 percent of survivors living it. Average or better quality of life: 17 percent of providers, 86 percent of survivors."
-groups = ["Glad to be alive", "Average or better\nquality of life"]
-providers = [18, 17]
-survivors = [92, 86]
-x = np.arange(len(groups))
+::: {.column width="62%"}
+You're the nurse. **Daniel**, 34, is being admitted for an infection. Four years ago he dived into a lake and broke his neck. He's paralyzed from the chest down.
 
-fig, ax = plt.subplots(figsize=(4.8, 3.5))
-b1 = ax.bar(x - 0.2, providers, 0.38, color="#94a3b8", label="Providers imagining it")
-b2 = ax.bar(x + 0.2, survivors, 0.38, color="#0e7c86", label="Survivors living it")
-for bars in (b1, b2):
-    for b in bars:
-        ax.text(b.get_x() + b.get_width() / 2, b.get_height() + 2, f"{b.get_height():.0f}%",
-                ha="center", fontsize=11.5, fontweight="bold", color="#0f172a")
-ax.set_xticks(x, groups, fontsize=10.5)
-ax.set_ylim(0, 108)
-ax.set_yticks([])
-ax.spines[["top", "right", "left"]].set_visible(False)
-ax.legend(frameon=False, fontsize=9.5, loc="upper center", ncol=2, bbox_to_anchor=(0.5, 1.12))
-fig.tight_layout()
-plt.show()
-```
+You haven't really talked yet. But the form has a box:
+
+**Patient's quality of life, 0 to 10: ____**
+
+The computer won't let you go on until you fill it in.
 :::
 ::::
 
-::: {.content-hidden when-format="revealjs"}
-Those are two different claims, and they are easy to confuse: that our predictions about disabled lives are wrong, and that disability is not bad in itself.
+## Write a Number {.ask .unnumbered}
+
+::: {.thought-question}
+Picture Daniel's life. Write your number down. Don't show anyone.
+
+1. What did you picture? Where did that picture **come from**: someone you know, a movie, a guess?
+2. An hour later, Daniel fills in the same box. Will his number be higher than yours, lower, or the same?
 :::
 
-## Today
+## What People Guess, What People Say
 
-One question runs through Part B: **is disability bad in itself, or only bad because of how the world is arranged?**
+ER staff imagined living with a severe spinal cord injury. Then researchers compared **128 people who live with one** [@gerhart1994].
+
+![](../images/quality_of_life_guess.svg){width="82%" fig-align="center" fig-alt="Glad to be alive: 18 percent of ER staff guessing, 92 percent of people living it. Average or better life: 17 percent guessing, 86 percent living it."}
+
+If your number was low, you're in good company. You're also probably **wrong**.
+
+## Today's Question {.unnumbered}
+
+**Is disability bad in itself, or only bad because of how we've built the world?**
 
 ::: {.learning-outcomes}
 By the end of Part B, you will be able to:
 
-- Distinguish the **medical**, **social**, and **interactional** models of disability, and explain the **disability paradox**.
-- Lay out the **mere-difference** vs. **bad-difference** dispute, and apply it to selective abortion and to choosing a Deaf child.
-- Evaluate the case for amputating a healthy limb on request, and test its analogy to gender dysphoria.
+- Compare three answers to "where's the problem?"
+- Explain the **disability paradox**, and what it doesn't prove
+- Give both sides on testing before birth, and on choosing a Deaf child
+- Decide whether a surgeon may ever remove a healthy limb
+- Catch yourself before a guess about someone's life changes their care
 :::
 
-# Three Ways to See a Disability {.section-divider}
-
-## The Same Person, Three Lenses
-
-First, a prior question: **where does the problem live?**
-
-| Model | Where the problem lives | The fix it points to | Its blind spot |
-|---|---|---|---|
-| [Medical]{.key-term} | in the body: a deficit to diagnose | cure or correct the person | the building and the bus never come up for review |
-| [Social]{.key-term} | in the environment: barriers and design | change the world, not the body | some burdens (pain, fatigue) no ramp can fix |
-| [Interactional]{.key-term} | in the *meeting* of body and world | both, weighed case by case | demands judgment; there is no formula |
-
-The medical model is the frame of the chart and the care plan. The others ask what it leaves out.
-
-::: {.content-hidden when-format="revealjs"}
-All three answers have shaped law, medicine, and activism.
+::: {.callout-note appearance="simple"}
+About one in four American adults has a disability. So does someone in this room, probably, whether you can see it or not. **Nobody has to share, and nobody has to speak for a group.**
 :::
 
-## Same Body, Two Buildings
+# Where Is the Problem? {.section-divider}
+
+## Three Answers {.big}
+
+Daniel can't get into a restaurant. Where's the problem?
+
+| Model | The problem is in... | So fix... |
+|:---------------|:--------------------------|:-----------------------------|
+| **Medical** | his **body** | Daniel |
+| **Social** | the **building** | the steps |
+| **Interactional** | the **match** between the two | whichever you can, case by case |
+
+A hospital chart uses the first one almost all the time. What does it miss?
+
+## Same Person, Two Buildings
+
+![](../images/stairs_or_ramp.svg){width="78%" fig-align="center" fig-alt="A wheelchair user meets only stairs and can't get in. The same person meets a ramp and goes to work."}
+
+Disabled activists in the 1970s split one word into two:
+
+- [Impairment]{.key-term}: something about your **body**
+- [Disability]{.key-term}: what the **world** does with it
+
+The wheelchair didn't change. The building did.
+
+## Built for Some, Used by All
 
 :::: {.columns}
-::: {.column width="56%"}
-The social model, forged by disabled activists in the 1970s, splits **impairment** (a feature of your body) from **disability** (what a society does with that feature).
+::: {.column width="50%"}
+Wheelchair users fought for **curb cuts**, the little ramps at street corners.
 
-```{dot}
-//| fig-width: 5.4
-//| fig-height: 2.0
-digraph G {
-  rankdir=LR;
-  graph [bgcolor="transparent", nodesep=0.25, ranksep=0.35];
-  node [shape=box, style="rounded,filled", fontname="Helvetica", fontsize=14, fillcolor="#e6f1f2", color="#0e7c86"];
-  edge [arrowhead=vee, color="#6b7280"];
-  body [label="Uses a\nwheelchair"];
-  stairs [label="Only\nstairs"];
-  ramp [label="A ramp"];
-  out1 [label="Can't get in:\ndisabled", fillcolor="#fad7d2", color="#c0392b"];
-  out2 [label="Walks in:\nnot disabled", fillcolor="#dcefdc", color="#2e7d32"];
-  body -> stairs -> out1;
-  body -> ramp -> out2;
-}
-```
+Now think about who uses them:
 
-The wheelchair didn't change between the two rows. The **building** did.
+- parents with strollers
+- travelers with suitcases
+- delivery workers
+- you, on the day you hurt your knee
+
+Who else gets left out until someone changes the **design**?
 :::
-::: {.column width="44%"}
-![](../images/curb_cut.jpg){width="100%" fig-alt="A sidewalk ramp sloping down to a curb cut with tactile paving at a street crossing"}
+::: {.column width="4%"}
+:::
+::: {.column width="46%"}
+![](../images/curb_cut.jpg){fig-alt="A sidewalk ramp sloping down to a curb cut with tactile paving at a street crossing"}
 
 ::: {.attribution}
-Curb cuts, won by wheelchair users, now serve strollers, suitcases, and bad knees. Ezekielf, via Wikimedia Commons. CC0 1.0.
+Ezekielf, via Wikimedia Commons. CC0 1.0.
 :::
 :::
 ::::
 
-## Shakespeare's "Both" Position
+## Ramps Don't Fix Pain {.big}
 
-Tom Shakespeare says, from inside the disability movement, that the pure social model overreaches [@shakespeare2006]. Build every ramp in the world, and a degenerative condition still brings pain and fatigue.
+**Tom Shakespeare** is a disabled scholar. He says that the social model goes too far [@shakespeare2006].
 
-- His **interactional model**: disability is real, and it is **relational**, produced where a particular body meets a particular world.
-- Some of the burden is social and removable (the stairs). Some is intrinsic and stays (the pain).
-- The honest question is **how much of this burden is which**, and the answer changes case by case.
+Put a ramp on every building on earth. Some people will still have **pain**. Some will still be **exhausted** by noon.
+
+So he takes the third view, the [interactional model]{.key-term}. Disability happens where a certain body meets a certain world.
+
+His question is a practical one: **how much of this can we fix by changing the world, and how much can't we?**
+
+## Walk the Building {.ask}
+
+::: {.thought-question}
+1. Think of a time when you couldn't use something: a broken leg, a language you didn't speak, a sign you couldn't read. Was the problem in **you** or in the **place**?
+2. Walk this building in your mind, from the parking lot to your seat. Where would Daniel get stuck? Where would someone who's blind, or who can't take noise?
+:::
 
 # The Disability Paradox {.section-divider}
 
-## What Patients Report
+## Fifty-Four in a Hundred
 
-In 1999, Gary Albrecht and Patrick Devlieger interviewed 153 people with disabilities. Outsiders, including health professionals, predicted the opposite of what they heard [@albrecht1999].
+![](../images/disability_paradox_dots.svg){width="78%" fig-align="center" fig-alt="One hundred dots. Fifty-four are colored."}
 
-:::: {.columns}
-::: {.column width="40%"}
-```{python}
-#| echo: false
-#| fig-align: center
-#| fig-alt: "A grid of 100 squares with 54 filled in: 54 percent of people with moderate to serious disabilities reported good or excellent quality of life."
-fig, ax = plt.subplots(figsize=(4.2, 3.9))
-for k in range(100):
-    r, c = divmod(k, 10)
-    ax.add_patch(Rectangle((c, 9 - r), 0.86, 0.86, color=TEAL if k < 54 else "#cbd5e1"))
-ax.text(0, -0.9, "54% reported good or excellent", fontsize=13, color=TEAL, fontweight="bold")
-ax.text(0, -2.0, "quality of life", fontsize=13, color=TEAL, fontweight="bold")
-ax.text(0, 10.5, "People with moderate to serious disabilities", fontsize=11, color=INK)
-ax.set_xlim(0, 10); ax.set_ylim(-2.6, 11.2)
-ax.set_aspect("equal"); ax.axis("off")
-fig.tight_layout()
-plt.show()
-```
+Two researchers interviewed 153 people with disabilities. Of those with **serious** ones, **54%** said that their quality of life was good or excellent [@albrecht1999].
+
+Outsiders don't expect that. The gap has a name: the [disability paradox]{.key-term}.
+
+Is it really a paradox? Or does it only look like one from the **outside**?
+
+## How Can That Be? {.big}
+
+::: {.timeline-strip}
+::: {.tl-step}
+[You adapt]{.tl-date}
+
+The first month is awful. By year four, you've learned how to do things.
 :::
-::: {.column width="60%"}
-- It is a "paradox" only from the *outside*, where people imagine the disability but not the life around it.
-- Explanations: **adaptation** (people adjust), **response shift** (what counts as a good day rescales), and the relationships, work, and meaning a diagnosis never mentions.
-- At the bedside, it is a **patient-safety issue**: a low prediction can steer counseling and even resuscitation decisions.
-:::
-::::
+::: {.tl-step}
+[Your yardstick moves]{.tl-date}
 
-## What the Paradox Does and Doesn't Show
+What counts as a good day changes. This is called **response shift**.
+:::
+::: {.tl-step}
+[Life is still there]{.tl-date}
+
+Friends, jokes, work, love, a dog. The guessers forgot all of that.
+:::
+:::
+
+When we imagine a disability, we picture **only the disability**. Nobody lives only that.
+
+## What It Proves, and What It Doesn't {.big}
 
 :::: {.columns}
 ::: {.column width="48%"}
-**What it shows**
+**It proves**
 
-Your quality-of-life predictions about disabled patients are **systematically miscalibrated**. Ask; don't assume.
+Our guesses are bad, and they lean one way. So **ask the person**.
+
+This is a safety issue. A low guess can change what a doctor offers, even in an emergency.
 :::
 ::: {.column width="4%"}
 :::
 ::: {.column width="48%"}
-**What it doesn't show**
+**It doesn't prove**
 
-That disability is *no loss at all*. Critics argue adaptation can mask real deprivation: a person can rescale "a good day" and report contentment while still being worse off on things that matter.
+That nothing was lost. People can get used to things that they shouldn't **have** to get used to.
+
+You can be happy and still be missing something that matters.
 :::
 ::::
 
-So the paradox unsettles the bedside, but it does not settle the philosophy.
+So the paradox changes what we do at the bedside. It doesn't settle today's question.
 
-# Is Disability Bad in Itself? {.section-divider}
+## Your Own Yardstick {.ask}
 
-## Mere Difference or Bad Difference?
+::: {.thought-question}
+1. Think of something that you were sure would ruin your life, and then it didn't. What did you get wrong when you imagined it?
+2. Someone says, "Of course he **says** he's happy. He's just used to it." Is that wise, or is it insulting? Could you say it about your own life?
+:::
 
-**Is disability bad in itself, or only bad because of how the world is arranged?**
+# Is It Bad in Itself? {.section-divider}
+
+## Two Philosophers {.big}
+
+Imagine a perfectly fair world. Every door opens. Nobody stares. Is it still worse to be disabled?
 
 :::: {.columns}
 ::: {.column width="48%"}
-::: {.context-box}
-[Mere difference]{.key-term}
+**"No."** [Mere difference]{.key-term}
 
-**Elizabeth Barnes**: disability is a difference, like being gay or left-handed, not in itself a harm [@barnes2016]. Its burdens are largely social, and it can carry goods: community, perspective, skills.
-:::
+**Elizabeth Barnes**: it's a way of being different, like being left-handed. It has costs, and it can have **gifts** too [@barnes2016].
 :::
 ::: {.column width="4%"}
 :::
 ::: {.column width="48%"}
-::: {.context-box}
-[Bad difference]{.key-term}
+**"Often, yes."** [Bad difference]{.key-term}
 
-**Greg Bognar** and others: disability is, on balance, a real bad that we have reason to prevent, even in a perfectly just society [@bognar2016]. A just world removes the *stairs*, not the *condition*.
-:::
+**Greg Bognar**: a fair world takes away the stairs. It doesn't take away the loss. We have reason to **prevent** it [@bognar2016].
 :::
 ::::
 
-Both sides accept the paradox data. They disagree about what it shows.
+Both of them believe Daniel when he says that he's happy. Let's test their views on three hard cases.
 
-::: {.content-hidden when-format="revealjs"}
-We'll track the two views across three hard cases: selective abortion after prenatal testing, choosing a Deaf embryo, and amputating a healthy limb on request. The aim is to record what each view **would say**, not which view wins, so you can see what holding a view consistently costs you.
+## Case One: A Test Before Birth {.big}
+
+A blood test early in pregnancy can look for signs of **Down syndrome**. Many people who get a sure diagnosis end the pregnancy.
+
+**Adrienne Asch** was a bioethicist, and she was blind. She was **pro-choice**. But she worried about *how* we offer the test: as routine, with a list of everything that can go wrong [@asch1999].
+
+She wanted parents to hear about the **life**, too. In one survey of 284 people with Down syndrome, nearly **99%** said that they were happy with their lives [@skotko2011].
+
+::: {.aside-note}
+The survey was filled in by people aged 12 and up who could answer it, through family support groups. People in support groups may be doing better than others. It's still evidence that most parents never hear.
 :::
 
-## The Expressivist Objection
-
-Prenatal screening lets parents test for conditions like Down syndrome and end the pregnancy. **Adrienne Asch**, a bioethicist who was herself blind, pressed the [expressivist objection]{.key-term}: selecting against a trait *says something* about people who live with it [@asch1999].
+## What Does It Say? {.big}
 
 :::: {.columns}
-::: {.column width="48%"}
-::: {.context-box}
-**What she did not argue**
-
-For banning abortion, or against reproductive choice. Her target was the **framing**: testing offered as routine, with disability described only as a list of deficits.
-:::
-:::
-::: {.column width="4%"}
-:::
-::: {.column width="48%"}
-::: {.context-box}
-**What she demanded**
-
-An honest picture of the *life*, not just the diagnosis: what a day with Down syndrome is actually like, from people who live it.
-:::
-:::
-::::
-
-## The Objection in Standard Form
-
-:::: {.columns}
-::: {.column width="60%"}
+::: {.column width="56%"}
 ::: {.objection}
 ::: {.arg-name}
 The Expressivist Objection
 :::
 ::: {.arg-source}
-After Adrienne Asch, "Prenatal Diagnosis and Selective Abortion" (1999)
+After Adrienne Asch
 :::
 
-1. Selecting against a trait, *because of that trait*, acts on the judgment that it makes a life go worse.
-2. Doing that publicly, through medicine, sends a message about everyone who already lives with the trait.
-3. Disability does not make a life go worse in the way that message assumes.
-4. So routine selective abortion for disability sends a false and harmful message about disabled people.
+1. Choosing against a trait, just because of that trait, says that it makes life worse.
+2. When all of medicine does it, everyone who has the trait hears the message.
+3. The message isn't true.
+4. Doing this as routine is wrong.
 :::
+:::
+::: {.column width="4%"}
 :::
 ::: {.column width="40%"}
-**The replies**
+**Replies**
 
-- Declining *this* pregnancy need not be a verdict on *existing people*.
-- It is the surrounding attitudes, not the bare choice, that carry a message.
+- "This is about what **I** can handle. It isn't about **you**."
+- Maybe the message comes from the way doctors **talk**, and not from the choice.
 
-Everything rides on **premise 3**. If disability *is* a bad difference, the "message" may be true rather than a slander.
+Look at line 3. That's Barnes against Bognar again.
 :::
 ::::
 
-## Thought Question
+## What Should the Doctor Say? {.ask}
+
+::: {.thought-question}
+The test came back positive for Down syndrome. The doctor has five minutes with the parents.
+
+1. What should those first five minutes sound like? What would you **leave out**?
+2. A man with Down syndrome works at the hospital coffee shop. Should parents get to talk with someone like him before they decide? Would that be information, or pressure?
+:::
+
+# Choosing a Deaf Child {.section-divider}
+
+## Case Two: A True Story
 
 :::: {.columns}
-::: {.column width="64%"}
-::: {.thought-question}
-A Deaf couple comes to your fertility clinic. Both are fluent in ASL and deeply embedded in the Deaf community. They ask to select an embryo that will be Deaf, as another couple might hope for a child who shares their language. You are on the clinic's ethics committee.
+::: {.column width="56%"}
+In 2002, a Deaf couple told the *Washington Post* about their new baby. They'd asked a friend to be their sperm donor. His family had been deaf for **five generations** [@spriggs2002].
 
-1. Is there something about you or your family (a language, a faith, a culture, a trait) that outsiders might count as a disadvantage, but that you would want your child to share?
-2. The committee has to vote. Do you allow it? Is selecting *for* Deafness morally different from selecting *against* it?
+They **hoped** for a Deaf child, and they had one.
+
+They signed. Their friends signed. They saw being Deaf as a **language and a culture**, not as something broken.
+
+A lot of people were furious.
 :::
+::: {.column width="4%"}
 :::
-::: {.column width="36%"}
-![](../images/asl_workshop_usaf.jpg){width="100%" fig-alt="A smiling sign-language interpreter signs in American Sign Language to a learner seen from behind."}
+::: {.column width="40%"}
+![](../images/asl_workshop_usaf.jpg){fig-alt="A smiling sign-language interpreter signs in American Sign Language to a learner seen from behind."}
 
 ::: {.attribution}
-An ASL interpreter teaches the basics, RAF Mildenhall, 2018. U.S. Air Force photo by Brandon Esau. Public domain.
+An ASL class. US Air Force photo by Brandon Esau. Public domain.
 :::
 :::
 ::::
 
-## Choosing a Deaf Child
+## The Case Against {.big}
 
-Some Deaf couples have sought to do exactly this. Savulescu's [procreative beneficence]{.key-term} says no [@savulescu2001_procreative].
-
-:::: {.columns}
-::: {.column width="52%"}
 ::: {.argument}
 ::: {.arg-name}
-Against Selecting for Deafness
+Choose the Best Life You Can
 :::
 ::: {.arg-source}
 After Julian Savulescu, "Procreative Beneficence" (2001)
 :::
 
-1. Choosing among possible children, parents have reason to pick the one expected to have the best life.
-2. Other things equal, a hearing child has access to goods (spoken language, more careers) that a Deaf child lacks.
-3. So, other things equal, parents have reason **not** to select for Deafness.
-:::
-:::
-::: {.column width="35%"}
-::: {.callout-note}
-**The mere-difference reply** attacks premise 2. Deafness opens a language and a community as much as it closes options. The lives aren't ranked, just *different*.
-:::
-:::
-::: {.column width="13%"}
-![](../images/characters/figures/family-08.png){width="100%" style="transform: scaleX(-1);" fig-alt="A Deaf woman in a denim jacket, signing"}
-:::
-::::
-
-## Two Kinds of Reasons
-
-:::: {.columns}
-::: {.column width="48%"}
-::: {.context-box}
-**A welfarist asks**
-
-Does the child's life go well *for the child*?
-:::
-:::
-::: {.column width="4%"}
-:::
-::: {.column width="48%"}
-::: {.context-box}
-**A perfectionist asks**
-
-Is a capacity (hearing) worth having in itself, however content its absence leaves you?
-:::
-:::
-::::
-
-Most "select out but not in" policies rely on a perfectionist premise (hearing is better, full stop) while presenting themselves as neutral. That doesn't make the policy wrong. It locates its real commitment.
-
-# A Healthy Limb, and a Patient Who Wants It Gone {.section-divider}
-
-## Body Integrity Dysphoria
-
-Some people feel a persistent, distressing sense that a healthy limb is *not theirs* and should be removed: [body integrity dysphoria]{.key-term}.
-
-```{python}
-#| echo: false
-#| fig-align: center
-#| fig-alt: "A sequence of four steps. Late 1990s, Falkirk, Scotland: surgeon Robert Smith amputates the healthy legs of two patients. The cases become public and the hospital stops the practice. 2005: Michael First's study finds the desire stable, specific and long-standing. ICD-11: the WHO classifies body integrity dysphoria."
-fig, ax = plt.subplots(figsize=(9.6, 2.4))
-steps = [("Late 1990s, Falkirk", "Surgeon Robert Smith\namputates the healthy\nlegs of two patients"),
-         ("The cases go public", "The hospital\nstops the practice"),
-         ("2005", "Michael First's study:\nthe desire is stable,\nspecific, long-standing"),
-         ("ICD-11", "The WHO classifies\nbody integrity\ndysphoria")]
-for i, (head, body) in enumerate(steps):
-    x = 0.1 + i * 3.0
-    box(ax, x, 0.15, 2.6, 2.5, TEAL_T, TEAL)
-    ax.text(x + 1.3, 2.25, head, ha="center", va="center", fontsize=12.5, fontweight="bold", color=INK)
-    ax.text(x + 1.3, 1.1, body, ha="center", va="center", fontsize=11.5, color=INK)
-    if i < 3:
-        arrow(ax, (x + 2.65, 1.4), (x + 3.0, 1.4))
-ax.set_xlim(0, 11.8); ax.set_ylim(0, 2.8); ax.axis("off")
-fig.tight_layout()
-plt.show()
-```
-
-::: {.content-hidden when-format="revealjs"}
-Both patients had sought the operation for years, and both reported relief afterward. First found the desire was not a delusion or a passing wish [@first2005]. The request pushes respect for autonomy to its edge.
+1. Parents should pick the child who's likely to have the best life.
+2. A hearing child can do things that a Deaf child can't, and can still learn to sign.
+3. Parents have a reason **not** to choose a Deaf child.
 :::
 
-When a competent adult calmly and persistently asks to remove a healthy part of their own body, what does respect for autonomy require?
+He calls this rule [procreative beneficence]{.key-term} [@savulescu2001_procreative]. He'd let the couple decide. He just thinks that they'd be deciding **wrong**.
 
-## What Autonomy Might Require
+## The Case For {.big}
+
+- **Line 2 is the problem.** A Deaf child in a Deaf family gets a full language from day one. That child has a whole community waiting.
+- Every parent closes some doors. You picked your child's language, town, and faith, or you will. You didn't ask first.
+- And who's **harmed**? With another donor, *this* child would never have been born.
+
+If you'd let a couple choose **against** deafness, what's your reason for not letting them choose **for** it?
+
+## Then a Treatment Arrived {.big}
+
+In April 2026, the FDA approved the first **gene therapy for deafness**. It's for one rare type, about **50 babies a year** in the US. In the study, hearing improved for about **8 in 10** patients within six months [@fda2026_otarmeni].
+
+Good news? Many families say yes.
+
+The **National Association of the Deaf** says that it opposes using gene therapy to change whether someone can hear. It says that trying to get rid of deafness echoes **eugenics** [@nad2026].
+
+The baby can't vote. And **language** can't wait: babies need one early, signed or spoken.
+
+## You're on the Committee {.ask}
+
+::: {.thought-question}
+A Deaf couple is doing IVF. They ask your clinic for help choosing an embryo that will be Deaf.
+
+1. Is there something about your family (a language, a faith, a way of life) that outsiders might pity, but that you'd want your child to share?
+2. Vote: yes or no? Now a second couple asks you to choose **against** deafness. Did your vote change? Say why.
+:::
+
+# A Leg That Feels Wrong {.section-divider}
+
+## Case Three {.big}
+
+Some people feel, for years, that one of their limbs **isn't theirs**. The leg is healthy. It works. They want it gone.
+
+It's called [body integrity dysphoria]{.key-term}. It's rare, and it's in the world's official list of diagnoses.
+
+They aren't confused. They know that it's their leg and that it works. When a researcher interviewed 52 of them, he found that most had felt this way since **childhood** [@first2005].
+
+A calm adult asks you to remove a healthy leg. What does **respect** look like?
+
+## Some Surgeons Said Yes {.big}
+
+::: {.timeline-strip}
+::: {.tl-step}
+[Late 1990s]{.tl-date}
+
+A Scottish surgeon removes the healthy legs of **two men**. Both say that they feel better.
+:::
+::: {.tl-step}
+[2000]{.tl-date}
+
+The news gets out. The hospital says: **never again**.
+:::
+::: {.tl-step}
+[2024]{.tl-date}
+
+Doctors report on a man, 20, who had **two fingers** removed. A year later, he's well.
+:::
+::: {.tl-step}
+[2025]{.tl-date}
+
+Doctors report on a man who was told **no**. He hurt his leg so badly that it had to come off.
+:::
+:::
+
+These are single stories, not studies. What would you need to know before you trusted them?
+
+::: {.aside-note}
+The two-finger case is [@nadeau2024]. The 2025 case is [@monkcunliffe2025].
+:::
+
+## The Case for Saying Yes {.big}
 
 ::: {.argument}
 ::: {.arg-name}
 The Autonomy Argument for Amputation
 :::
 ::: {.arg-source}
-After Tim Bayne and Neil Levy, "Amputees by Choice" (2005)
+After Tim Bayne and Neil Levy, "Amputees by Choice" [@bayne2005]
 :::
 
-1. A competent adult's settled, informed request about their own body should normally be honored, even when others find it strange.
-2. The desire in body integrity dysphoria is competent, settled, and informed: stable for decades, not a delusion.
-3. Surgery reliably relieves the distress, and no other treatment reliably does.
-4. So refusing the amputation, not performing it, is what fails to respect the patient.
+1. Adults get to make big choices about their own bodies.
+2. This wish is calm, clear, and lasts for decades.
+3. Surgery helps, and nothing else reliably does.
+4. It can be right to say yes.
 :::
 
-**Pushback:** premise 1 (removing healthy tissue may exceed a doctor's role) and premise 3 ("nothing else works" is far from settled).
+**Push back:** Is this a doctor's job? Is line 3 true? (We have few cases.)
 
-## Two Colleagues, One Analogy
+## Two Colleagues Argue
 
 ::::: {.dialogue}
 :::: {.speaker}
 ![](../images/characters/figures/staff-06.png){fig-alt="A man in his fifties in a cardigan, holding a folder"}
 
-[Colleague]{.who}
+[Colleague A]{.who}
 ::::
 :::: {.bubbles}
 ::: {.bubble .left}
-Body integrity dysphoria and gender dysphoria have the same shape: distress at a bodily feature, a request to alter the body, relief when we do.
-:::
-::: {.bubble .left}
-If we accommodate one, consistency demands we treat them alike.
+Last time, we talked about gender dysphoria. Isn't this the same? Distress about the body, a wish to change it, relief after.
 :::
 ::: {.bubble .right}
-Same shape, different substance. The analogy is a rhetorical trap.
+Same **shape**. That doesn't make it the same **thing**. Lots of care has that shape. So does a nose job.
+:::
+::: {.bubble .left}
+Then what's the difference?
+:::
+::: {.bubble .right}
+You have to **look**. How good are the studies? What does it cost the person? What happens if we don't?
 :::
 ::::
 :::: {.speaker .flip}
 ![](../images/characters/figures/staff-07.png){fig-alt="A woman in her sixties with silver hair and a green blazer, hands clasped"}
 
-[Colleague]{.who}
+[Colleague B]{.who}
 ::::
 :::::
 
-## Thought Question
+## "That's Just Like..." {.ask}
 
 ::: {.thought-question}
-You sit on the hospital ethics board with them.
+People use this comparison to argue **for** both kinds of care, and to argue **against** both.
 
-1. Think of a time someone told you "that's just like…" about two things you felt were different. What made the comparison fair, or unfair?
-2. Which colleague do you side with? What is the best point the other one has?
+1. When did someone tell you, "That's just like..." and you thought, "No, it isn't"? What had they missed?
+2. Which colleague is closer to right? What's the best point that the **other** one has?
 :::
 
-## Same Structure, Same Evidence?
+# Back to the Bedside {.section-divider}
 
-```{python}
-#| echo: false
-#| fig-align: center
-#| fig-alt: "Two layers. Structure, which the two conditions share: distress at a bodily feature, a request to alter the body, relief afterward. Evidence, which has to be asked of each condition separately: how large the outcome studies are, how reversible the intervention is, and how the diagnosis behaves over time. The cells for body integrity dysphoria and for gender dysphoria are left as open questions."
-fig, ax = plt.subplots(figsize=(9.6, 3.3))
-ax.text(0.1, 5.75, "Structure: shared", fontsize=13.5, fontweight="bold", color=INK, va="center")
-for i, t in enumerate(["Distress at a\nbodily feature", "A request to\nalter the body", "Relief\nafterward"]):
-    x = 3.3 + i * 2.95
-    box(ax, x, 4.55, 2.6, 1.0, GREY_T, "#94a3b8")
-    ax.text(x + 1.3, 5.05, t, ha="center", va="center", fontsize=11.5, color=INK)
-    if i < 2:
-        arrow(ax, (x + 2.65, 5.05), (x + 2.95, 5.05))
-ax.plot([0.1, 11.9], [4.15, 4.15], color="#94a3b8", lw=1.2, ls="--")
-ax.text(0.1, 3.55, "Evidence: ask of\neach one separately", fontsize=13.5, fontweight="bold", color=INK, va="center")
-for i, t in enumerate(["How large are the\noutcome studies?", "How reversible is\nthe intervention?", "How does the diagnosis\nbehave over time?"]):
-    x = 3.3 + i * 2.95
-    ax.text(x + 1.3, 3.55, t, ha="center", va="center", fontsize=11.5, color=INK)
-for j, name in enumerate(["Body integrity dysphoria", "Gender dysphoria"]):
-    y = 1.75 - j * 1.25
-    ax.text(0.1, y + 0.5, name, fontsize=12, color=INK, va="center")
-    for i in range(3):
-        x = 3.3 + i * 2.95
-        box(ax, x, y, 2.6, 1.0, TEAL_T, TEAL)
-        ax.text(x + 1.3, y + 0.5, "?", ha="center", va="center", fontsize=16, fontweight="bold", color=TEAL)
-ax.set_xlim(0, 12); ax.set_ylim(0.3, 6.1); ax.axis("off")
-fig.tight_layout()
-plt.show()
-```
+## "It's Just His CP"
 
-An argument that rides the shared structure all the way to "treat them identically" has skipped the evidential question. The analogy **holds at the level of form and may break at the level of evidence.**
+![](../images/overshadowing_two_men.svg){width="78%" fig-align="center" fig-alt="Two men have the same new chest pain. The man with no disability gets tests. The man with cerebral palsy is told it's just his CP."}
 
-# Bringing It to the Bedside {.section-divider}
+[Diagnostic overshadowing]{.key-term} means blaming a new problem on an old disability, and not checking.
 
-## The Paradox Has a Name in the Chart
+**The habit that fixes it:** ask, "Would I order this test for someone **without** the disability?" If yes, order it.
 
-[Diagnostic overshadowing]{.key-term}: blaming a patient's new symptoms on their *existing* disability instead of investigating them as you would in anyone else.
+## What Doctors Told Researchers
 
-```{python}
-#| echo: false
-#| fig-align: center
-#| fig-alt: "The same new symptom, chest pain, in two patients. In a patient without a disability, it is investigated. In a patient with cerebral palsy, it is filed under his baseline."
-fig, ax = plt.subplots(figsize=(9.6, 2.5))
-box(ax, 0.1, 1.05, 2.6, 1.3, GREY_T, "#94a3b8")
-ax.text(1.4, 1.7, "New symptom:\nchest pain", ha="center", va="center", fontsize=12.5, fontweight="bold", color=INK)
-rows = [(2.05, "A patient without a disability", "Investigated", TEAL_T, TEAL),
-        (0.15, "A patient with cerebral palsy", "Filed under “his baseline”", RED_T, RED)]
-for y, who, what, fc, ec in rows:
-    box(ax, 3.7, y, 3.9, 1.2, "white", "#94a3b8")
-    ax.text(5.65, y + 0.6, who, ha="center", va="center", fontsize=12, color=INK)
-    box(ax, 8.5, y, 3.4, 1.2, fc, ec)
-    ax.text(10.2, y + 0.6, what, ha="center", va="center", fontsize=12.5, fontweight="bold", color=INK)
-    arrow(ax, (2.75, 1.7), (3.65, y + 0.6))
-    arrow(ax, (7.65, y + 0.6), (8.45, y + 0.6), color=ec)
-ax.set_xlim(0, 12); ax.set_ylim(0, 3.4); ax.axis("off")
-fig.tight_layout()
-plt.show()
-```
+![](../images/doctors_disability_survey.svg){width="82%" fig-align="center" fig-alt="82 percent think a serious disability means a worse quality of life. 57 percent strongly agree that they welcome patients with disabilities. 41 percent are very confident that they can give equal care."}
 
-The countermeasure is a habit: **ask whether you'd order this workup for a patient without the disability**, and if so, order it.
+That's from 714 US doctors [@iezzoni2021]. They weren't being cruel. They were **guessing**, just like you did with that box on the form.
 
-::: {.content-hidden when-format="revealjs"}
-This is the miscalibration from earlier, under its clinical name. Another example: a patient with an intellectual disability grows withdrawn, and no one checks for depression or pain.
+## Weighed at the Zoo {.big}
+
+Some clinics can't weigh a person who uses a wheelchair. In one study, doctors said that patients had been sent to a **supermarket**, a **grain elevator**, or a **zoo** to get a weight [@lagu2022].
+
+Drug doses often depend on weight.
+
+Since July 2026, a federal rule says that most clinics that take federal health money need at least **one scale** and **one exam table** that everyone can use [@hhs2026_mde].
+
+Which model is that rule using: medical, social, or interactional?
+
+::: {.aside-note}
+The rule applies to providers who use scales and exam tables at all. In September 2026, a federal judge in Texas threw out some other parts of the same set of rules, about serving disabled people in the community. Reports say that the equipment deadline still stands. Check for changes.
 :::
 
-## The Access Gap Is Measurable
+## Talk to the Person
 
 :::: {.columns}
-::: {.column width="46%"}
-Disabled patients get worse care, and not mainly because of their bodies.
+::: {.column width="52%"}
+- Speak **to Daniel**, not to the friend who came with him.
+- **Ask** before you help. Don't grab the chair.
+- "Person with a disability" or "disabled person"? People differ. Many Deaf and autistic people prefer the second kind. **Use the words that they use.**
 
-- Exam tables that don't lower and scales that can't weigh a wheelchair user mean basics like cancer screening happen *less* often.
-- In a 2021 national survey, most physicians believed disabled people have a worse quality of life, and fewer than half felt very confident they could give them equal care [@iezzoni2021].
+The movement has a motto: ***Nothing about us without us.***
 :::
-::: {.column width="54%"}
-```{python}
-#| echo: false
-#| fig-align: center
-#| fig-cap: "Survey of 714 U.S. physicians, 2019–20 (Iezzoni et al. 2021)."
-#| fig-alt: "Bar chart of 714 U.S. physicians. 82 percent think disabled people have a worse quality of life. 57 percent strongly agree they welcome disabled patients. 41 percent are very confident they can give disabled patients equal care."
-labels = ["Think disabled people have\na worse quality of life",
-          "Strongly agree they welcome\ndisabled patients",
-          "Very confident they can give\ndisabled patients equal care"]
-vals = [82.4, 56.5, 40.7]
-
-fig, ax = plt.subplots(figsize=(5.2, 3.2))
-bars = ax.barh(labels[::-1], vals[::-1], color=["#0e7c86", "#94a3b8", "#c0392b"][::-1], height=0.55)
-for b, v in zip(bars, vals[::-1]):
-    ax.text(v + 1.5, b.get_y() + b.get_height() / 2, f"{v:.0f}%", va="center",
-            fontsize=12, fontweight="bold", color="#0f172a")
-ax.set_xlim(0, 100)
-ax.set_xticks([])
-ax.tick_params(axis="y", labelsize=10)
-ax.spines[["top", "right", "bottom"]].set_visible(False)
-fig.tight_layout()
-plt.show()
-```
+::: {.column width="4%"}
 :::
-::::
-
-## How You Talk Is Part of the Care
-
-:::: {.columns}
-::: {.column width="58%"}
-**Person-first or identity-first?** "Person with a disability" puts the person first. "Disabled person" (and capital-D **Deaf**, **Autistic**) is claimed with pride by many. There's no single correct form: **ask, and use what the patient uses.**
-
-**"Nothing about us without us."** At the bedside: speak *to* the patient, not the companion pushing the chair. Presume capacity. Ask what help they want before you give it.
-:::
-::: {.column width="42%"}
-![](../images/disabled_and_here_notes.jpg){width="100%" fig-alt="A young woman seated in her wheelchair takes handwritten notes at a table during a meeting."}
+::: {.column width="44%"}
+![](../images/disabled_and_here_notes.jpg){fig-alt="A young woman seated in her wheelchair takes handwritten notes at a table during a meeting."}
 
 ::: {.attribution}
 Chona Kasinger for Disabled And Here. CC BY 4.0.
@@ -567,22 +490,40 @@ Chona Kasinger for Disabled And Here. CC BY 4.0.
 :::
 ::::
 
-## The Commitments Map
+## Three Cases, Two Views {.big}
 
-What each view **would say** about the three hard cases, not which view wins.
+| | **"Mere difference"** might say | **"Bad difference"** might say |
+|:----------------|:-----------------------------|:-----------------------------|
+| **Testing before birth** | The way we offer it rests on a mistake | It can prevent a real loss. Still, watch the message. |
+| **Choosing a Deaf child** | Fine, like sharing any part of your life | It gives a child fewer chances |
+| **Removing a healthy leg** | Maybe. It's a different body, not a worse one. | No. Treat the distress. |
 
-| Case | Mere difference would say… | Bad difference would say… |
-|---|---|---|
-| Selective abortion | screening framed as tragedy rests on a false premise | a real loss may be prevented, but the *message* still warrants care |
-| Choosing a Deaf embryo | selecting *for* Deafness is coherent, like any valued trait | choosing a worse-off life for a child who can't consent |
-| Amputating a healthy limb | a settled identity claim deserving accommodation | distress to be treated, not a difference to affirm |
+Read **down** one column. Can you live with all three answers? If you can't, which one makes you want to switch?
 
-Read **down** a column: can either view hold up across all three cases? Read **across** a row: how much was fixed by a premise chosen early? The map decides nothing; it shows where the decision lives.
+## Daniel Fills In the Box {.ask}
 
-## Wrap-Up
+::: {.thought-question}
+Daniel laughs at the form. "Eight," he says. "Seven today, because of this place."
+
+1. Look at the number that you wrote down. What will you do **differently** with the next patient?
+2. Should that box be on the form at all? If you'd keep it, who should fill it in, and what should happen next?
+:::
+
+## Wrapping Up Part B
 
 ::: {.recap}
-*Is disability bad in itself, or only bad because of how the world is arranged?* We began with a gap: clinicians predict low quality of life for disabled patients, and patients report high. That **disability paradox** unsettles the bedside but leaves the question open. We tracked *mere difference* and *bad difference* across selective abortion, Deaf embryo selection, and body integrity dysphoria, and tested the analogy to gender dysphoria by mapping it rather than asserting it. The disagreements are about premises and evidence, not about who cares more.
+- The problem can be in the body, in the world, or in the **match** between them.
+- Outsiders guess too low. That's the **disability paradox**. It tells us to ask. It doesn't tell us that nothing was lost.
+- **Mere difference** or **bad difference**? Your answer shapes what you say about testing, Deaf children, and healthy limbs.
+- Bad guesses turn into bad care. Would you order the test for someone else?
+:::
+
+**The wheelchair still sits at the bottom of the steps.** Now you know three ways to see that picture.
+
+*Case study:* [*U.S. v. Skrmetti*](../cases/11-skrmetti.qmd)
+
+::: {.attribution}
+The wheelchair and steps are an AI-generated illustration.
 :::
 
 ## Review Questions
@@ -609,25 +550,49 @@ Should a competent adult with body integrity dysphoria ever be able to obtain su
 
 :::
 
-## Key Terms {.dense}
+::::: {.content-hidden when-format="revealjs"}
 
-:::: {.columns}
-::: {.column width="48%"}
+## Going Further
+
+These sections go beyond the slides.
+
+
+### Two Kinds of Reasons for Choosing
+
+When people say that a hearing child is the better choice, they could mean two things.
+
+- A **welfarist** asks: will this child's life go well *for the child*?
+- A **perfectionist** asks: is hearing worth having *in itself*, however happy you'd be without it?
+
+The answers can come apart. If Deaf children in signing families do about as well, and feel about as well, as hearing children, then the welfarist has little to complain about. The perfectionist still does. Many clinic policies let parents choose against deafness but not for it. They often sound like welfarist rules, but they may rest on a perfectionist one. That doesn't make them wrong. It does mean that somebody should say the reason out loud.
+
+### Same Shape, Same Evidence?
+
+Body integrity dysphoria and gender dysphoria share a **structure**: distress about the body, a request to change it, and relief that some patients report afterward. An argument that goes straight from there to "so treat them the same" has skipped a step. For each condition you'd want to ask, separately:
+
+- How many people have been studied, and how well?
+- What does the treatment take away, and can it be undone?
+- How does the condition behave over time?
+- What happens to people who are refused?
+
+For body integrity dysphoria, almost all we have is a handful of case reports and surveys. For gender dysphoria there are many more studies, though as we saw in Part A, much of the evidence about minors is rated low certainty. The comparison can be used by either side: "you accept one, so accept both," or "you reject one, so reject both." Both versions need the evidence, not just the shape.
+
+### The Law, and What It Left Out
+
+The Americans with Disabilities Act (1990) and Section 504 of the Rehabilitation Act (1973) both say that health care can't turn people away, or give them worse care, because of a disability. More than three decades later, over a third of the doctors in one national survey said that they knew little or nothing about what the ADA asks of them. A law can order a ramp. It has a harder time ordering someone to stop guessing.
+
+
+## Key Terms
+
 - **Medical / social / interactional model** — disability located in the body / in the environment / where the two meet.
 - **Impairment vs. disability** — a bodily feature vs. what a society does to people who have it.
 - **Disability paradox** — disabled people report far higher quality of life than outsiders, including clinicians, predict.
 - **Mere vs. bad difference** — not in itself a harm (Barnes) vs. a genuine bad worth preventing (Bognar).
 - **Expressivist objection** — selecting against a disability sends a message about people who have it (Asch).
-:::
-::: {.column width="4%"}
-:::
-::: {.column width="48%"}
 - **Procreative beneficence** — parents should choose the possible child expected to have the best life (Savulescu).
 - **Welfarist vs. perfectionist** — good *for the person* vs. worth having in itself.
 - **Body integrity dysphoria** — persistent distress that a healthy limb is not one's own (ICD-11).
 - **Diagnostic overshadowing** — blaming a disabled patient's new symptoms on their existing disability.
-:::
-::::
 
 ## Further Reading
 
@@ -635,7 +600,9 @@ Should a competent adult with body integrity dysphoria ever be able to obtain su
 - Shakespeare, Tom. *Disability Rights and Wrongs Revisited*. Routledge, 2014.
 - Johnson, Harriet McBryde. "Unspeakable Conversations." *The New York Times Magazine*, 2003. (The disability-rights case against Peter Singer, by a lawyer who met him.)
 
-## References
+:::::
+
+## References {.small-refs .tiny-refs}
 
 ::: {#refs}
 :::
