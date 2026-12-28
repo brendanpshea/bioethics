@@ -1,16 +1,21 @@
 # Bioethics — Essay Questions
 
-There is **one question for each of the twelve case studies**. In each essay session you will be
-given **one** case, drawn from the chapters that exam covers:
+There is **one question for each of the twelve case studies**. You will write **two** essays this
+semester. In each essay session you will be given **one** case, drawn from this list:
 
 | Session | Cases you might be given |
 |---|---|
-| **Exam 1** | 1 Dax Cowart · 2 Tuskegee & Guatemala · 3 Lesné & Aβ\*56 · 4 Kate Cox & Karsan |
-| **Exam 2** | 5 Adriana Smith · 6 He Jiankui · 7 Noelia Castillo · 8 Singapore |
-| **Exam 3** | 9 Wakefield & MMR · 10 Optum · 11 *Skrmetti* · 12 David Bennett |
+| **Essay 1** | 1 Dax Cowart · 2 Tuskegee & Guatemala · 3 Lesné & Aβ\*56 · 4 Kate Cox & Karsan |
+| **Essay 2** | 5 Adriana Smith · 6 He Jiankui · 7 Noelia Castillo · 8 Singapore · 9 Wakefield & MMR · 10 Optum · 11 *Skrmetti* |
 
-You will not know which one you are getting, so work through all four. **The case text will be on
-your screen** — you are not being tested on recall.
+You will not know which one you are getting, so prepare every case on the list. **The case text will
+be on your screen** — you are not being tested on recall.
+
+Case 12 (David Bennett) comes after Essay 2, so it will not be an essay. Its question is here for
+practice: Chapter 12 is on the final exam.
+
+The two **exams** are separate from the essays. They are objective tests (multiple choice, matching,
+and short identification). The syllabus says what each one covers.
 
 ## The basics, in one box
 
@@ -353,7 +358,7 @@ minor. Whose autonomy is actually at stake here — the teenager's, or the paren
 
 ---
 
-## 12 — David Bennett and the Pig-Heart Transplant
+## 12 — David Bennett and the Pig-Heart Transplant (practice only)
 *Paired with: Animal Ethics (Ch 12)*
 
 Bennett was dying and out of options. He consented to an organ no human being had ever received.
@@ -382,10 +387,10 @@ obtain honestly, or harder?
 
 ## Preparing
 
-You cannot prepare by memorizing an essay — you will not know which of the four cases you are given,
-and a pre-written answer to the wrong question earns nothing.
+You cannot prepare by memorizing an essay — you will not know which case you will be given, and a
+pre-written answer to the wrong question earns nothing.
 
-For each case in your exam's range, work through this once:
+For each case on the list for your next essay, work through this once:
 
 1. Find the case's named arguments. Every case has them.
 2. Work out **what premise the two sides actually disagree about**. That one sentence is your ¶3.
@@ -393,4 +398,4 @@ For each case in your exam's range, work through this once:
 4. Practice defining the "explain like I'm 12" terms out loud, in plain words, without notes.
 5. Decide which rung of the ladder you would use for ¶5, and why it fits your position.
 
-Four ten-minute plans per exam. That is the whole job.
+One ten-minute plan per case: four for Essay 1, and seven for Essay 2. That is the whole job.
