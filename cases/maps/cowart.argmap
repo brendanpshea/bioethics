@@ -1,0 +1,12 @@
+C*: It was wrong to treat Dax Cowart against his will
+P1: A competent adult may refuse any treatment
+P2: Dax was competent when he refused
+O2: Burn doctors: Most patients like him are glad later
+R2: Dax: I am glad. It was still my decision to make
+O1: His doctors: Extreme pain and shock took away his ability to choose
+R1: Dax's side: Two psychiatrists said that he could decide
+P1 + P2 -> C
+O1 -x P2
+R1 -x O1
+O2 -x C
+R2 -x O2

@@ -64,6 +64,9 @@ div.csl-indent {
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
 <link href="../site_libs/bootstrap/bootstrap-46941449b6866cdf6bbd6877005ab7e7.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script src="../site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
+<link href="../site_libs/quarto-contrib/glightbox/glightbox.min.css" rel="stylesheet">
+<link href="../site_libs/quarto-contrib/glightbox/lightbox.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -1016,6 +1019,7 @@ div.csl-indent {
   <li><a href="#the-reply-this-was-an-experiment-dressed-as-treatment" id="toc-the-reply-this-was-an-experiment-dressed-as-treatment" class="nav-link" data-scroll-target="#the-reply-this-was-an-experiment-dressed-as-treatment">The reply: this was an experiment dressed as treatment</a></li>
   <li><a href="#the-counter-reply-desperate-patients-can-still-choose" id="toc-the-counter-reply-desperate-patients-can-still-choose" class="nav-link" data-scroll-target="#the-counter-reply-desperate-patients-can-still-choose">The counter-reply: desperate patients can still choose</a></li>
   <li><a href="#the-reframing-move-it-was-never-only-about-the-patient" id="toc-the-reframing-move-it-was-never-only-about-the-patient" class="nav-link" data-scroll-target="#the-reframing-move-it-was-never-only-about-the-patient">The reframing move: it was never only about the patient</a></li>
+  <li><a href="#the-argument-so-far" id="toc-the-argument-so-far" class="nav-link" data-scroll-target="#the-argument-so-far">The argument so far</a></li>
   <li><a href="#the-move-that-hasnt-ended-from-rescue-to-routine" id="toc-the-move-that-hasnt-ended-from-rescue-to-routine" class="nav-link" data-scroll-target="#the-move-that-hasnt-ended-from-rescue-to-routine">The move that hasn’t ended: from rescue to routine</a></li>
   </ul></li>
   <li><a href="#discussion-questions" id="toc-discussion-questions" class="nav-link" data-scroll-target="#discussion-questions">Discussion Questions</a></li>
@@ -1227,6 +1231,21 @@ div.csl-indent {
 </div>
 </div>
 <p>This reframes the decision from a private one — patient and doctor — into a public one. If the risk is shared by people who never agreed to it, then perhaps patient and surgeon alone should never have held the whole decision. Some body speaking for the community arguably belongs in the room.</p>
+</section>
+<section id="the-argument-so-far" class="level3">
+<h3 class="anchored" data-anchor-id="the-argument-so-far">The argument so far</h3>
+<p>Here is the exchange so far on one page. Start at the top. <strong>Green</strong> arrows are reasons for the claim above them. <strong>Red</strong> arrows push back on it. The box with a <strong>dashed</strong> border is something the argument takes for granted but never says. The boxes are short summaries, not quotations.</p>
+<div id="fig-map" class="lightbox quarto-float quarto-figure quarto-figure-center anchored" alt="Argument map. Main conclusion: it was right to give David Bennett the pig heart. Two reasons support it together: he was dying, and he chose it freely, knowing the risks; and, unstated, nobody else was put at risk. Critics object to the first: he was desperate, and may have taken an experiment for a cure. Defenders reply that if desperation cancels consent, no dying person could ever volunteer. Critics object to the second: a pig virus could spread to people who never agreed.">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-map-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<a href="../images/argmap_bennett.png" class="lightbox" data-gallery="quarto-lightbox-gallery-1" title="Figure&nbsp;1: The argument for giving David Bennett the pig heart. One objection is about him. The other is about everyone else."><img src="../images/argmap_bennett.png" class="img-fluid figure-img" alt="Argument map. Main conclusion: it was right to give David Bennett the pig heart. Two reasons support it together: he was dying, and he chose it freely, knowing the risks; and, unstated, nobody else was put at risk. Critics object to the first: he was desperate, and may have taken an experiment for a cure. Defenders reply that if desperation cancels consent, no dying person could ever volunteer. Critics object to the second: a pig virus could spread to people who never agreed." width="505"></a>
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-map-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;1: The argument for giving David Bennett the pig heart. One objection is about him. The other is about everyone else.
+</figcaption>
+</figure>
+</div>
+<p>Look at the dashed box. The first round of the debate never mentioned it, and it may be the hardest part to defend. The pig is not on the map at all. Where would you put it?</p>
 </section>
 <section id="the-move-that-hasnt-ended-from-rescue-to-routine" class="level3">
 <h3 class="anchored" data-anchor-id="the-move-that-hasnt-ended-from-rescue-to-routine">The move that hasn’t ended: from rescue to routine</h3>
@@ -1699,6 +1718,38 @@ United Therapeutics Corporation. 2025. <em>FDA Clears First Clinical Trial of Ge
 </div>
   </div>
 </footer>
+<script>var lightboxQuarto = GLightbox({"closeEffect":"zoom","descPosition":"bottom","loop":false,"openEffect":"zoom","selector":".lightbox"});
+(function() {
+  let previousOnload = window.onload;
+  window.onload = () => {
+    if (previousOnload) {
+      previousOnload();
+    }
+    lightboxQuarto.on('slide_before_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      const href = trigger.getAttribute('href');
+      if (href !== null) {
+        const imgEl = window.document.querySelector(`a[href="${href}"] img`);
+        if (imgEl !== null) {
+          const srcAttr = imgEl.getAttribute("src");
+          if (srcAttr && srcAttr.startsWith("data:")) {
+            slideConfig.href = srcAttr;
+          }
+        }
+      } 
+    });
+  
+    lightboxQuarto.on('slide_after_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      if (window.Quarto?.typesetMath) {
+        window.Quarto.typesetMath(slideNode);
+      }
+    });
+  
+  };
+  
+})();
+          </script>
 
 
 

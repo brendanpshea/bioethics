@@ -1,0 +1,10 @@
+C*: It was right to give David Bennett the pig heart
+P1: He was dying, and he chose it freely, knowing the risks
+U (unstated): Nobody else was put at risk
+O1: Critics: He was desperate, and may have taken an experiment for a cure
+R1: Defenders: If desperation cancels consent, no dying person could ever volunteer
+O2: Critics: A pig virus could spread to people who never agreed
+P1 + U -> C
+O1 -x P1
+R1 -x O1
+O2 -x U

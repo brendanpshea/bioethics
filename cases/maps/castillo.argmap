@@ -1,0 +1,13 @@
+C*: It was right to honor Noelia Castillo's request to die
+P1: A competent adult may decide how much suffering to bear
+P2: Castillo was competent to decide
+U (unstated): She had other real choices
+O1: Her father: The wish to die may have been a symptom of her illness
+R1: Her defenders: We take the same wish seriously when the pain is physical
+O2: Critics: Poverty, trauma, and too little help had left her few
+R2: Her defenders: You could cancel almost any choice that way
+P1 + P2 + U -> C
+O1 -x P2
+R1 -x O1
+O2 -x U
+R2 -x O2

@@ -64,6 +64,9 @@ div.csl-indent {
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
 <link href="../site_libs/bootstrap/bootstrap-46941449b6866cdf6bbd6877005ab7e7.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script src="../site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
+<link href="../site_libs/quarto-contrib/glightbox/glightbox.min.css" rel="stylesheet">
+<link href="../site_libs/quarto-contrib/glightbox/lightbox.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -1016,6 +1019,7 @@ div.csl-indent {
   <li><a href="#why-correction-falls-short" id="toc-why-correction-falls-short" class="nav-link" data-scroll-target="#why-correction-falls-short">Why correction falls short</a></li>
   <li><a href="#sometimes-the-distrust-is-earned" id="toc-sometimes-the-distrust-is-earned" class="nav-link" data-scroll-target="#sometimes-the-distrust-is-earned">Sometimes the distrust is earned</a></li>
   <li><a href="#health-freedom-and-the-trouble-with-bundles" id="toc-health-freedom-and-the-trouble-with-bundles" class="nav-link" data-scroll-target="#health-freedom-and-the-trouble-with-bundles">Health freedom, and the trouble with bundles</a></li>
+  <li><a href="#the-argument-so-far" id="toc-the-argument-so-far" class="nav-link" data-scroll-target="#the-argument-so-far">The argument so far</a></li>
   <li><a href="#the-move-that-hasnt-ended" id="toc-the-move-that-hasnt-ended" class="nav-link" data-scroll-target="#the-move-that-hasnt-ended">The move that hasn’t ended</a></li>
   </ul></li>
   <li><a href="#discussion-questions" id="toc-discussion-questions" class="nav-link" data-scroll-target="#discussion-questions">Discussion Questions</a></li>
@@ -1171,6 +1175,21 @@ Figure&nbsp;1: The measles rash. Before the vaccine, nearly every American child
 </div>
 <p>The vaccine scientists Paul Offit and Peter Hotez push back hard <span class="citation" data-cites="offit2011 hotez2021">(<a href="#ref-offit2011" role="doc-biblioref">Offit 2011</a>; <a href="#ref-hotez2021" role="doc-biblioref">Hotez 2021</a>)</span>. To engage, they argue, is to lend your credibility to the false parts. Shaking hands on diet can legitimize a leader who also spreads vaccine lies. Stand next to such a figure on a stage, and you have endorsed the whole stage. Hotez goes further. He calls organized anti-vaccine activism a lethal force, one that has killed people who trusted it. You do not negotiate with that, he argues. You name it.</p>
 <p>The disputed premise is 3: that engagement builds trust rather than laundering falsehood. Larson’s side answers that refusing to engage has its own cost. Treat every doubter as an enemy, and you push the merely worried into the arms of the truly committed. The clinician feels this directly. Lecture the mother, and she may never come back. Listen to her, and you keep the door open — but you may also seem to grant that her fears are reasonable. Which risk is worse is not a question of science. It is a question of strategy and ethics, and it is unresolved.</p>
+</section>
+<section id="the-argument-so-far" class="level3">
+<h3 class="anchored" data-anchor-id="the-argument-so-far">The argument so far</h3>
+<p>Here is the first part of the exchange on one page. Start at the top. <strong>Green</strong> arrows are reasons for the claim above them. <strong>Red</strong> arrows push back on it. The boxes are short summaries, not quotations.</p>
+<div id="fig-map" class="lightbox quarto-float quarto-figure quarto-figure-center anchored" alt="Argument map. Main conclusion: the cure for vaccine fear is better facts, clearly told. Two reasons support it together: parents say no because they have the facts wrong; and if you correct the facts, they will say yes. Larson objects to the first: some distrust is earned, because drug companies have hidden real harms. The studies count against the second: facts can change the belief and still not change the choice.">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-map-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<a href="../images/argmap_wakefield.png" class="lightbox" data-gallery="quarto-lightbox-gallery-1" title="Figure&nbsp;2: The argument that better facts are enough. Nobody on this map doubts that the vaccine is safe. They disagree about how to help people who do."><img src="../images/argmap_wakefield.png" class="img-fluid figure-img" alt="Argument map. Main conclusion: the cure for vaccine fear is better facts, clearly told. Two reasons support it together: parents say no because they have the facts wrong; and if you correct the facts, they will say yes. Larson objects to the first: some distrust is earned, because drug companies have hidden real harms. The studies count against the second: facts can change the belief and still not change the choice." width="510"></a>
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-map-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;2: The argument that better facts are enough. Nobody on this map doubts that the vaccine is safe. They disagree about how to help people who do.
+</figcaption>
+</figure>
+</div>
+<p>If either red box is right, facts alone won’t be enough. That is where the next fight begins: Offit and Hotez say to hold the line, and Larson’s side says to listen first.</p>
 </section>
 <section id="the-move-that-hasnt-ended" class="level3">
 <h3 class="anchored" data-anchor-id="the-move-that-hasnt-ended">The move that hasn’t ended</h3>
@@ -1675,6 +1694,38 @@ Wood, Thomas, and Ethan Porter. 2019. <span>“The Elusive Backfire Effect: Mass
 </div>
   </div>
 </footer>
+<script>var lightboxQuarto = GLightbox({"closeEffect":"zoom","descPosition":"bottom","loop":false,"openEffect":"zoom","selector":".lightbox"});
+(function() {
+  let previousOnload = window.onload;
+  window.onload = () => {
+    if (previousOnload) {
+      previousOnload();
+    }
+    lightboxQuarto.on('slide_before_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      const href = trigger.getAttribute('href');
+      if (href !== null) {
+        const imgEl = window.document.querySelector(`a[href="${href}"] img`);
+        if (imgEl !== null) {
+          const srcAttr = imgEl.getAttribute("src");
+          if (srcAttr && srcAttr.startsWith("data:")) {
+            slideConfig.href = srcAttr;
+          }
+        }
+      } 
+    });
+  
+    lightboxQuarto.on('slide_after_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      if (window.Quarto?.typesetMath) {
+        window.Quarto.typesetMath(slideNode);
+      }
+    });
+  
+  };
+  
+})();
+          </script>
 
 
 

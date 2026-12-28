@@ -64,6 +64,9 @@ div.csl-indent {
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
 <link href="../site_libs/bootstrap/bootstrap-46941449b6866cdf6bbd6877005ab7e7.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script src="../site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
+<link href="../site_libs/quarto-contrib/glightbox/glightbox.min.css" rel="stylesheet">
+<link href="../site_libs/quarto-contrib/glightbox/lightbox.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -1016,6 +1019,7 @@ div.csl-indent {
   <li><a href="#the-capacity-challenge-symptom-or-choice" id="toc-the-capacity-challenge-symptom-or-choice" class="nav-link" data-scroll-target="#the-capacity-challenge-symptom-or-choice">The capacity challenge: symptom or choice?</a></li>
   <li><a href="#the-reply-a-double-standard" id="toc-the-reply-a-double-standard" class="nav-link" data-scroll-target="#the-reply-a-double-standard">The reply: a double standard</a></li>
   <li><a href="#the-vulnerability-counter-a-free-choice-or-a-failed-society" id="toc-the-vulnerability-counter-a-free-choice-or-a-failed-society" class="nav-link" data-scroll-target="#the-vulnerability-counter-a-free-choice-or-a-failed-society">The vulnerability counter: a free choice, or a failed society?</a></li>
+  <li><a href="#the-argument-so-far" id="toc-the-argument-so-far" class="nav-link" data-scroll-target="#the-argument-so-far">The argument so far</a></li>
   <li><a href="#the-unresolved-frontier" id="toc-the-unresolved-frontier" class="nav-link" data-scroll-target="#the-unresolved-frontier">The unresolved frontier</a></li>
   </ul></li>
   <li><a href="#discussion-questions" id="toc-discussion-questions" class="nav-link" data-scroll-target="#discussion-questions">Discussion Questions</a></li>
@@ -1158,6 +1162,21 @@ div.csl-indent {
 </ol>
 </div>
 <p>Notice that this argument does not call Castillo incompetent. It grants everything the double-standard reply demands — and still finds something wrong. The Spanish bishops, in their own register, made a parallel point: the case showed “an accumulation of personal suffering and institutional shortcomings that calls the whole of society into question.”</p>
+</section>
+<section id="the-argument-so-far" class="level3">
+<h3 class="anchored" data-anchor-id="the-argument-so-far">The argument so far</h3>
+<p>Here is the exchange so far on one page. Start at the top. <strong>Green</strong> arrows are reasons for the claim above them. <strong>Red</strong> arrows push back on it. The box with a <strong>dashed</strong> border is something the argument takes for granted but never says. The boxes are short summaries, not quotations.</p>
+<div id="fig-map" class="lightbox quarto-float quarto-figure quarto-figure-center anchored" alt="Argument map. Main conclusion: it was right to honor Noelia Castillo's request to die. Three reasons support it together: a competent adult may decide how much suffering to bear; Castillo was competent to decide; and, unstated, she had other real choices. Her father objects to the second: the wish to die may have been a symptom of her illness. Her defenders reply that we take the same wish seriously when the pain is physical. Critics object to the third: poverty, trauma, and too little help had left her few. Her defenders reply that you could cancel almost any choice that way.">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-map-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<a href="../images/argmap_castillo.png" class="lightbox" data-gallery="quarto-lightbox-gallery-1" title="Figure&nbsp;1: The argument over Noelia Castillo’s request. Her father asks whether she was able to choose. The other critics ask what she had to choose from."><img src="../images/argmap_castillo.png" class="img-fluid figure-img" alt="Argument map. Main conclusion: it was right to honor Noelia Castillo's request to die. Three reasons support it together: a competent adult may decide how much suffering to bear; Castillo was competent to decide; and, unstated, she had other real choices. Her father objects to the second: the wish to die may have been a symptom of her illness. Her defenders reply that we take the same wish seriously when the pain is physical. Critics object to the third: poverty, trauma, and too little help had left her few. Her defenders reply that you could cancel almost any choice that way." width="750"></a>
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-map-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;1: The argument over Noelia Castillo’s request. Her father asks whether she was able to choose. The other critics ask what she had to choose from.
+</figcaption>
+</figure>
+</div>
+<p>The two red paths are separate. You could think that Castillo was fully able to decide and still worry about the choices she was given.</p>
 </section>
 <section id="the-unresolved-frontier" class="level3">
 <h3 class="anchored" data-anchor-id="the-unresolved-frontier">The unresolved frontier</h3>
@@ -1622,6 +1641,38 @@ Rueda, Jon, Rosana Triviño-Caballero, Iris Parra Jounou, Stuart Youngner, and D
 </div>
   </div>
 </footer>
+<script>var lightboxQuarto = GLightbox({"closeEffect":"zoom","descPosition":"bottom","loop":false,"openEffect":"zoom","selector":".lightbox"});
+(function() {
+  let previousOnload = window.onload;
+  window.onload = () => {
+    if (previousOnload) {
+      previousOnload();
+    }
+    lightboxQuarto.on('slide_before_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      const href = trigger.getAttribute('href');
+      if (href !== null) {
+        const imgEl = window.document.querySelector(`a[href="${href}"] img`);
+        if (imgEl !== null) {
+          const srcAttr = imgEl.getAttribute("src");
+          if (srcAttr && srcAttr.startsWith("data:")) {
+            slideConfig.href = srcAttr;
+          }
+        }
+      } 
+    });
+  
+    lightboxQuarto.on('slide_after_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      if (window.Quarto?.typesetMath) {
+        window.Quarto.typesetMath(slideNode);
+      }
+    });
+  
+  };
+  
+})();
+          </script>
 
 
 

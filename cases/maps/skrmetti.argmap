@@ -1,0 +1,8 @@
+C*: Tennessee's law breaks the promise of equal protection
+P1: A law that sorts people by sex must pass a hard test, and this one can't
+P2: This law sorts people by sex
+O1: Tennessee: It sorts by age and by what the drug is for. Boys and girls get the same rule
+R1: The dissent: Virginia said the same about its ban on interracial marriage. It was still about race
+P1 + P2 -> C
+O1 -x P2
+R1 -x O1

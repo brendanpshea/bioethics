@@ -64,6 +64,9 @@ div.csl-indent {
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
 <link href="../site_libs/bootstrap/bootstrap-46941449b6866cdf6bbd6877005ab7e7.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script src="../site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
+<link href="../site_libs/quarto-contrib/glightbox/glightbox.min.css" rel="stylesheet">
+<link href="../site_libs/quarto-contrib/glightbox/lightbox.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -1017,6 +1020,7 @@ div.csl-indent {
   <li><a href="#cowarts-counter-a-good-outcome-doesnt-make-the-choice-yours" id="toc-cowarts-counter-a-good-outcome-doesnt-make-the-choice-yours" class="nav-link" data-scroll-target="#cowarts-counter-a-good-outcome-doesnt-make-the-choice-yours">Cowart’s counter: a good outcome doesn’t make the choice yours</a></li>
   <li><a href="#burts-relational-counter-i-wont-abandon-you" id="toc-burts-relational-counter-i-wont-abandon-you" class="nav-link" data-scroll-target="#burts-relational-counter-i-wont-abandon-you">Burt’s relational counter: “I won’t abandon you”</a></li>
   <li><a href="#the-arnoldmenzel-procedure-turning-principles-into-a-process" id="toc-the-arnoldmenzel-procedure-turning-principles-into-a-process" class="nav-link" data-scroll-target="#the-arnoldmenzel-procedure-turning-principles-into-a-process">The Arnold–Menzel procedure: turning principles into a process</a></li>
+  <li><a href="#the-argument-so-far" id="toc-the-argument-so-far" class="nav-link" data-scroll-target="#the-argument-so-far">The argument so far</a></li>
   <li><a href="#the-argument-that-hasnt-ended-the-empirical-turn" id="toc-the-argument-that-hasnt-ended-the-empirical-turn" class="nav-link" data-scroll-target="#the-argument-that-hasnt-ended-the-empirical-turn">The argument that hasn’t ended: the empirical turn</a></li>
   </ul></li>
   <li><a href="#discussion-questions" id="toc-discussion-questions" class="nav-link" data-scroll-target="#discussion-questions">Discussion Questions</a></li>
@@ -1300,6 +1304,21 @@ Figure&nbsp;1: The Arnold–Menzel “end of the day” procedure. Burt asked wh
 </div>
 </div>
 </div>
+</section>
+<section id="the-argument-so-far" class="level3">
+<h3 class="anchored" data-anchor-id="the-argument-so-far">The argument so far</h3>
+<p>Here is the main exchange on one page. Start at the top. <strong>Green</strong> arrows are reasons for the claim above them. <strong>Red</strong> arrows push back on it. The boxes are short summaries, not quotations.</p>
+<div id="fig-map" class="lightbox quarto-float quarto-figure quarto-figure-center anchored" alt="Argument map. Main conclusion: it was wrong to treat Dax Cowart against his will. Two reasons support it together: a competent adult may refuse any treatment, and Dax was competent when he refused. His doctors object to the second reason: extreme pain and shock took away his ability to choose. Dax's side replies that two psychiatrists said he could decide. Burn doctors object to the conclusion: most patients like him are glad later. Dax replies: I am glad, and it was still my decision to make.">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-map-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<a href="../images/argmap_cowart.png" class="lightbox" data-gallery="quarto-lightbox-gallery-1" title="Figure&nbsp;2: The argument over treating Dax Cowart. The doctors attack it in two places: whether he could decide, and whether a good outcome makes it all right."><img src="../images/argmap_cowart.png" class="img-fluid figure-img" alt="Argument map. Main conclusion: it was wrong to treat Dax Cowart against his will. Two reasons support it together: a competent adult may refuse any treatment, and Dax was competent when he refused. His doctors object to the second reason: extreme pain and shock took away his ability to choose. Dax's side replies that two psychiatrists said he could decide. Burn doctors object to the conclusion: most patients like him are glad later. Dax replies: I am glad, and it was still my decision to make." width="750"></a>
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-map-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;2: The argument over treating Dax Cowart. The doctors attack it in two places: whether he could decide, and whether a good outcome makes it all right.
+</figcaption>
+</figure>
+</div>
+<p>Two ideas are not on the map, because they change the question. Burt asks what it means to stay with someone who says no. Arnold and Menzel ask <em>when</em> the team has to stop. Where would you add them?</p>
 </section>
 <section id="the-argument-that-hasnt-ended-the-empirical-turn" class="level3">
 <h3 class="anchored" data-anchor-id="the-argument-that-hasnt-ended-the-empirical-turn">The argument that hasn’t ended: the empirical turn</h3>
@@ -1807,6 +1826,38 @@ White, Robert B. 1974. <em>Please Let Me Die [Film]</em>. University of Texas Me
 </div>
   </div>
 </footer>
+<script>var lightboxQuarto = GLightbox({"closeEffect":"zoom","descPosition":"bottom","loop":false,"openEffect":"zoom","selector":".lightbox"});
+(function() {
+  let previousOnload = window.onload;
+  window.onload = () => {
+    if (previousOnload) {
+      previousOnload();
+    }
+    lightboxQuarto.on('slide_before_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      const href = trigger.getAttribute('href');
+      if (href !== null) {
+        const imgEl = window.document.querySelector(`a[href="${href}"] img`);
+        if (imgEl !== null) {
+          const srcAttr = imgEl.getAttribute("src");
+          if (srcAttr && srcAttr.startsWith("data:")) {
+            slideConfig.href = srcAttr;
+          }
+        }
+      } 
+    });
+  
+    lightboxQuarto.on('slide_after_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      if (window.Quarto?.typesetMath) {
+        window.Quarto.typesetMath(slideNode);
+      }
+    });
+  
+  };
+  
+})();
+          </script>
 
 
 

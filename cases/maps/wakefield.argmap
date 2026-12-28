@@ -1,0 +1,8 @@
+C*: The cure for vaccine fear is better facts, clearly told
+P1: Parents say no because they have the facts wrong
+P2: Correct the facts, and they will say yes
+O1: Larson: Some distrust is earned. Drug companies have hidden real harms
+O2: The studies: Facts can change the belief and still not change the choice
+P1 + P2 -> C
+O1 -x P1
+O2 -x P2

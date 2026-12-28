@@ -129,6 +129,15 @@ Each major move's argument is reconstructed in a `::: {.argument}` block: a **bo
 
 The surrounding prose must (a) explain each premise in plain language, (b) identify **which single premise is actually in dispute**, and (c) hand off to the next move by attacking exactly that premise. Reconstruct 4–5 arguments across the dialogue — enough to trace the exchange, not so many it becomes a logic worksheet. Keep boxes short (2–4 premises); the nuance lives in the prose, not in twelve sub-premises.
 
+### Argument maps (optional)
+
+Some cases have a one-page map of the exchange, in a `### The argument so far` section just before the final move. Use one when the objections aim at specific premises. Skip it when the debate changes subject along the way.
+
+- Write the map in `cases/maps/<name>.argmap` (syntax: the `argument_maps` repo, `decks/README.md`). Draw it with `cases/maps/render.mts`, which saves `images/argmap_<name>.png`.
+- Keep it to eight boxes or fewer, at most three across, and one short sentence per box. Start each objection or reply with the speaker ("Tennessee: …").
+- Say in one line how to read it. Write out the whole map in the `fig-alt` text.
+- The explanation comes first, in the prose. The map only repeats it. Don't let the map look like a verdict.
+
 ## Citations
 
 - Pandoc/Chicago author-date, same as lectures: `@author2020` in text, `[@author2020]` parenthetical, `[@a2019; @b2021]` for multiple.
