@@ -15,7 +15,7 @@ date: last-modified
 
 ## The Case
 
-Many American hospitals give their patients a number. It comes from a computer program, and it is called a [risk score]{.key-term}. Most patients never hear about it. At the hospital in this story, if your score was in the top three percent, you were signed up for extra help.
+Many American hospitals give their patients a number. It comes from a computer program, and it is called a [risk score]{.key-term}. Most patients never hear about it. At the hospital in this story, if your score was in the top three percent, you were automatically picked out for extra help.
 
 ::: {.context-box}
 **What the extra help is.** Some patients are much sicker than others. *Care-management programs* give them a nurse who calls to check in, help with their medicines, and quick appointments when something goes wrong. The programs can keep people out of the emergency room. But there aren't enough spots for everybody, so somebody, or something, has to choose.
@@ -25,7 +25,7 @@ Ziad Obermeyer had worked for years as an emergency doctor. He had seen how ofte
 
 They got something that outsiders almost never get. They could see the scores, *and* they could see the patients' medical records. So they could ask a simple question. Take a Black patient and a white patient with the same score. The computer says that they need the same amount of help. Are they equally sick?
 
-They were not. At the same score, Black patients had about **26 percent more** chronic illnesses. Their blood pressure was higher. Their diabetes was worse. Their kidneys were in worse shape [@obermeyer2019].
+They were not. At the cutoff for automatic help, Black patients had about **26 percent more** chronic illnesses than white patients with the same score. Their blood pressure was higher. Their diabetes was worse. Their kidneys were in worse shape [@obermeyer2019].
 
 Then the team asked what would happen if you picked patients by how sick they really were. The share of Black patients getting extra help would go from **17.7 percent to 46.5 percent**.
 
@@ -39,7 +39,7 @@ The problem was something else. They wanted the computer to find people who woul
 **A stand-in.** A *proxy variable* is something you can measure that stands in for something you can't. Your grade in a class is a proxy for how much you learned. Proxies are everywhere, and many are fine. The trouble starts when a proxy works well for some people and badly for others.
 :::
 
-Cost is a bad stand-in for some people. Less money is spent on Black patients than on white patients *who are just as sick*. There are many reasons. The clinic may be far away. The job may not give time off. Some doctors take Black patients' pain less seriously and order fewer tests. And some patients stay away, because they have good reasons not to trust the system.
+Cost is a bad stand-in for some people. Less money is spent on Black patients than on white patients *who are just as sick*: in this study, about \$1,800 less per person each year [@obermeyer2019]. There are many reasons. The clinic may be far away. The job may not give time off. Some doctors take Black patients' pain less seriously and order fewer tests. And some patients stay away, because they have good reasons not to trust the system.
 
 The computer saw none of that. It saw low spending, and it said "not very sick."
 
@@ -62,7 +62,7 @@ digraph loop {
 
 The study made news around the world. New York State wrote to the company behind the tool and demanded proof that it did not discriminate. The study didn't name the tool, but reporters soon did. It was sold by Optum, which is part of UnitedHealth Group. The company disagreed with some of the coverage.
 
-Then something unusual happened. The researchers worked with the company to fix it. They had the program predict a mix of health and cost, instead of cost alone. That one change removed about **84 percent** of the bias.
+Then something unusual happened. The researchers worked with the company to fix it. They had the program predict a mix of health and cost, instead of cost alone. The team measured bias by counting the extra illnesses that Black patients had at the same score. That one change cut the number by about **84 percent**.
 
 So it's a story with a happy ending. Or is it?
 

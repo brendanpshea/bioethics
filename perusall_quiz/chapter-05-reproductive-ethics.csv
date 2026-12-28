@@ -18,17 +18,17 @@ MC,,,Johnson v Calvert is associated with what legal test?,3,Wrongful death,The 
 MC,,,Adriana Smith was declared brain-dead at about how many weeks pregnant?,4,18 weeks,32 weeks,22 weeks,Nine weeks,
 MC,,,What did the hospital cite as reason to continue support?,1,HIPAA rule,The Belmont Report,The federal Common Rule,Georgia's LIFE Act,
 MC,,,Under whole-brain death a patient is legally what?,3,Critically ill,Unconscious,Legally dead already,Recovering,
-MC,,,Carr's 2025 letter said the LIFE Act required what after brain death?,3,Court order,Immediate delivery,Nothing in the statute,IRB review,
-MC,,,About how long was Smith kept on somatic support?,4,Four days,Four years,Four hours,Four months,
-MC,,,At about how many weeks was Chance delivered?,3,32 weeks,18 weeks,22 weeks,12 weeks,
+MC,,,"According to Georgia's attorney general, what does the LIFE Act say hospitals must do after brain death?",3,Get a court order,Deliver the baby immediately,Nothing about life support,Ask a review board,
+MC,,,About how long did machines keep Adriana Smith's body going?,4,Four days,Four years,Four hours,Four months,
+MC,,,At about how many weeks was Chance delivered?,3,32 weeks,18 weeks,25 weeks,12 weeks,
 MC,,,How was Chance classified at birth in the case?,3,Full term infant,Late preterm,Extremely preterm,Post-term infant,
-MC,,,Caplan argued prolonged somatic gestation in Smith's case was what rather than care?,1,Experimental medical practice,Routine bedside nursing,Ordinary comfort care,Private mourning,
+MC,,,Arthur Caplan argued that keeping Smith's body going for months was closer to what?,1,A medical experiment,Routine bedside nursing,Ordinary comfort care,A legal requirement,
 MC,,,Conscription of the dead means using what for someone else's benefit?,4,A court docket,A birth record,Public money alone,The dead body,
 MC,,,What Georgia statute shaped the hospital's legal reading?,1,Georgia's LIFE Act,The HIPAA privacy law,Comstock,Belmont,
 MC,,,Which critic argued commercial surrogacy can intrinsically degrade women and children?,4,John Robertson's defense,Dorothy Roberts,Philosopher Susan Sherwin,Elizabeth Anderson,
 MC,,,Which defender argued surrogacy is protected by procreative liberty?,4,Dorothy Roberts,Philosopher Susan Sherwin,Bioethicist Arthur Caplan,John Robertson's defense,
 MC,,,Which two-word frame asks whose reproduction is constrained by social conditions?,1,The reproductive-justice frame,Genuine clinical equipoise,Publicly shareable reasons,Lingering moral residue,
-MC,,,What kind of review did Emory not seek for the four-month regimen?,3,Tax ruling,Peer grading,IRB review,Custody trial,
+MC,,,How did Ariane Lewis and her co-authors answer Caplan's claim?,3,The law clearly required it,Smith had agreed to it,It had been done before,The machines kept her alive,
 MR,,,Which ideas organize the debate over paternalism and pregnancy?,"1,2,3,4",Partial autonomy,Mill's harm principle,Deterrence-of-care,Soft and hard paternalism,Commodification
 MR,,,Which concepts structure the chapter's discussion of surrogacy and reproductive markets?,"1,2,3,4",Robertson's procreative liberty,The parenthood intent test,The reproductive-justice frame,Commodification,Fair subject selection
 MR,,,Which of the following statements about Adriana Smith are true?,"2,3,4,5",Mechanical support was permanently ended in February 2025.,She was declared brain-dead at about nine weeks pregnant.,Adriana Smith worked as a registered nurse in Atlanta.,Her family said the hospital gave them no real choice.,Chance was delivered months later by emergency cesarean.
@@ -38,4 +38,4 @@ MR,,,Which details support the statutory reply against Emory's reading?,"1,2,4,5
 MR,,,Which concerns support the deterrence-of-care objection?,"1,3,4,5",Delayed treatment can worsen both maternal and fetal outcomes.,Punitive laws generally increase trust in clinicians and hospitals.,Patients may disclose less honestly when they expect punishment.,Criminal penalties can push patients away from prenatal care.,Fear of prosecution can make patients hide risky behavior.
 MR,,,Which statements distinguish gestational from traditional surrogacy?,"1,3",In traditional surrogacy the surrogate's own egg is used.,Traditional surrogacy always prevents later parental disputes.,In gestational surrogacy the surrogate has no genetic link.,Gestational surrogacy is always unpaid and never commercial.,
 MR,,,Which issues are central to the reproductive markets and embryo debate?,"1,2,3,5",Which parenthood test should settle surrogacy disputes,Whether reproduction can be bought and sold,When best interests should decide custody disputes,How Tuskegee shaped federal vaccine policy debates,How donor anonymity survives consumer DNA databases
-MR,,,Which absences made Smith's case extraordinary?,"1,2,4,5",No published protocols guided such prolonged somatic gestation.,No advance-directive guidance from Smith addressed this scenario.,There was no detectable fetal heartbeat at any point.,Emory had no published institutional policy for the situation.,No IRB reviewed the four-month regimen.
+MR,,,Which kinds of medical situations does Smith's case resemble without quite fitting?,"1,2,4",Donating organs after death,Stopping treatment for a dying patient,Vaccinating a child,Running a medical experiment,
