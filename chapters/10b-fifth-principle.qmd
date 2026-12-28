@@ -276,7 +276,7 @@ As of mid-2026, malpractice insurers said they had seen almost no lawsuits about
 ::: {.column width="54%"}
 The front of a car is built to get crushed, so that **you** don't.
 
-**Madeleine Elish** studies people and machines. She saw that when a machine fails, the nearest **person** often takes the hit [@elish2019]. She calls that person a [moral crumple zone]{.key-term}.
+**Madeleine Elish** studies people and machines. She saw that when a machine fails, the nearest **person** often takes the blame, even if they had little control over it [@elish2019]. She calls that person a [moral crumple zone]{.key-term}.
 
 It could be the nurse who clicked away alarm number 41. It could be the doctor who signs sixty AI notes at 6 p.m.
 
@@ -390,7 +390,7 @@ People tell chatbots about drugs, abuse, and wanting to die. A court may be able
 ![](../images/ai_trust_scale.svg){width="92%" fig-align="center" fig-alt="A scale. At one end, too little trust: it was wrong once, I'm done. At the other, too much trust: the computer says he's fine. Just enough is in the middle."}
 
 - [Algorithm aversion]{.key-term}: you drop a **good** tool because you saw it fail once. You'd forgive a coworker for the same mistake.
-- [Automation bias]{.key-term}: you had a bad feeling about a patient. The computer said "low risk," so you let it go.
+- [Automation bias]{.key-term}: you trust the machine over good reasons to doubt it. You had a bad feeling about a patient. The computer said "low risk," so you let it go.
 
 Which one are **you** more likely to do?
 

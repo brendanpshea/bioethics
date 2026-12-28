@@ -211,7 +211,7 @@ digraph rct {
 }
 ```
 
-[Randomization]{.key-term} means that chance picks who gets what. Then the two groups start out alike.
+[Randomization]{.key-term} means that chance picks who gets what. Then the two groups start out alike, on average, even in ways that nobody thought to measure.
 
 What if parents or doctors chose? Families who sign up may be richer or healthier. Then you'd be comparing **families**, not vaccines.
 
@@ -225,17 +225,17 @@ Part of the 1954 study did it the weaker way. In some areas, second graders whos
 ::: {.column width="72%"}
 A child has a slightly weak leg. Mild polio, or nothing? The doctor has to judge.
 
-If the doctor **knows** the child was vaccinated, and hopes the vaccine works, it is easy to say "nothing." Nobody has to lie.
+If the doctor **knows** the child got the vaccine, and hopes it works, it is easy to say "nothing." Nobody has to lie.
 :::
 ::: {.column width="28%"}
 ![](../images/objects/pill-bottles.png){.nostretch width="165px" fig-alt="Two identical pill bottles with blank labels"}
 :::
 ::::
 
-[Blinding]{.key-term} fixes this. The other group gets a [placebo]{.key-term}, a fake treatment that looks the same.
+[Blinding]{.key-term} fixes this. The other group gets a look-alike fake, called a [placebo]{.key-term}.
 
-- **Single-blind:** the patient doesn't know which one they got.
-- **Double-blind:** the people judging the results don't know either.
+- **Single-blind:** the patients don't know which one they got.
+- **Double-blind:** the people treating and judging them don't, either.
 
 ## What They Found
 
@@ -260,7 +260,7 @@ It is 1954. A form comes home from your child's school. Your child may get the r
 
 ## When Is a Coin Flip OK?
 
-Only when the experts **honestly don't know** which treatment is better. That is called [clinical equipoise]{.key-term}.
+Only when the experts, as a group, **honestly don't know** which treatment is better. That is called [clinical equipoise]{.key-term}.
 
 - If we already knew, flipping a coin would mean giving some people the worse treatment on purpose.
 - "Just give everyone the new drug" assumes that new means better. Often it doesn't.
@@ -330,7 +330,7 @@ Aspirin works, **unless you are a Gemini or a Libra**.
 
 It was a joke with a point. Cut any study into enough slices, and some slice will look strange by chance.
 
-"**Statistically significant**" means "probably not just luck." It doesn't mean big, important, or certain. That is why studies get repeated.
+"**Statistically significant**" means that a difference this big would be **unlikely** if the treatment did nothing. It doesn't mean big, important, or certain. That is why studies get repeated.
 
 ::: {.aside-note}
 The sentence in the box is our summary, not a quotation from the paper.
@@ -344,7 +344,7 @@ An ad says: "**95% of people who finished our program lost weight!**" Here are a
 
 It worked for 38 out of 100. The ad isn't lying. It left out the people who quit, and people often quit *because* it isn't working.
 
-A fair study counts **everyone who started** ([intention-to-treat]{.key-term}). *(This example is made up.)*
+A fair study counts **everyone who started**, in the group they were first put in, even if they quit ([intention-to-treat]{.key-term}). *(This example is made up.)*
 
 ::: {.aside-note}
 Some people never get in at all. Many studies leave out patients who are old, pregnant, or have more than one illness. Those may be the patients you will be treating.
@@ -404,7 +404,7 @@ Regulators sometimes approve a drug because it improves a surrogate, and ask for
 |---|---|---|
 | **I** | Is it safe? What dose? | 45 people |
 | **II** | Does it seem to work? | Hundreds |
-| **III** | Does it beat what we have now? | 30,000 and 44,000 people |
+| **III** | Does it beat a placebo or the usual treatment? | 30,000 and 44,000 people |
 | **IV** | What shows up after it's approved? | Tens of millions |
 
 Phase IV found a rare heart problem, **myocarditis**, mostly in young men. It was too rare for even a 30,000-person study to catch.
