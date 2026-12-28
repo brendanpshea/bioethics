@@ -138,14 +138,14 @@ Conscience protections in medicine were built for the clinician who **refuses**.
 - **¶2 — The case.** The conflict is between a physician's professional judgment and a criminal
   statute. Include **one specific detail** — what Karsan risked, what the Texas exception required,
   or what the court said about "reasonable medical judgment."
-- **¶3 — The class material.** Use **The Integrity Argument for Refusal** and **The Argument for
-  Conscientious Provision**. Both appeal to professional integrity. Say exactly where they part
-  company.
+- **¶3 — The class material.** We protect a pharmacist who won't act against conscience. A doctor who
+  is made to *withhold* care may be acting against conscience too. How are the two alike, and exactly
+  where do they differ?
   - 🔍 **Explain like I'm 12:** *conscientious refusal*, *conscientious provision*, *professional
     integrity*.
-- **¶4 — The other side.** The strongest objection is **The Stahl-Emanuel Reply**: refusal asks only
-  to be left out, while provision asks the profession to underwrite breaking the law. State it in its
-  most forceful form before you answer it.
+- **¶4 — The other side.** A person who refuses asks only to be left out. A person who provides may be
+  asking to do what the law forbids, and some people believe that the law protects an unborn child.
+  Choose one of these objections. State it in its strongest form before you answer it.
 - **¶5 — You.** Think of a time your job, your training, or your role required you to do something you
   thought was wrong — or stopped you from doing something you thought was right. What did you do, and
   what did it cost? *This case touches on abortion; if you would rather not write from personal
@@ -248,7 +248,7 @@ courts to perform?
 ## 8 — Singapore's Health Care System
 *Paired with: Justice & Health Care Allocation (Ch 8)*
 
-Singapore spends about a quarter of what the US spends per person and beats it on most headline
+Singapore spends a much smaller share of its economy on health care than the US and beats it on most headline
 measures. It also excludes a large migrant workforce from its subsidies.
 
 > **Question: Can the United States learn from Singapore, or is the result inseparable from the
@@ -258,12 +258,12 @@ measures. It also excludes a large migrant workforce from its subsidies.
 - **¶2 — The case.** The conflict is between admiring an outcome and importing the machinery that
   produced it. Include **one specific detail** — the spending gap, the life-expectancy gap, or the
   share paid out of pocket.
-- **¶3 — The class material.** Use **The Emulation Argument** and **The Whole-System Argument**. The
-  second says you cannot lift one piece out of a system that only works as a whole. Name the premise
-  they disagree about.
+- **¶3 — The class material.** Some people say that we should copy what works. Others say that the
+  savings accounts work only because the government also controls prices, so you can't take one piece.
+  What exactly do they disagree about?
   - 🔍 **Explain like I'm 12:** *out-of-pocket cost*, *forced savings (MediSave)*, *single-payer*.
-- **¶4 — The other side.** Bring in **The Exclusion Argument**. If the headline outcomes depend partly
-  on who is left out of the count, what happens to the comparison?
+- **¶4 — The other side.** Singapore's migrant workers don't get the help with bills that citizens
+  get. Does that change what the good averages show? Consider the reply that the workers chose the deal.
 - **¶5 — You.** Think about a time cost shaped a health decision for you or someone in your family —
   a bill, a deductible, a prescription not filled, a visit put off. Would Singapore's design have
   helped or hurt in that situation?

@@ -41,7 +41,7 @@ Because these are meant to be **citable, discoverable artifacts**, `cases/_metad
 
 ## Length
 
-- Target **~3,000 words** of body text (roughly 2,700–3,300). Excludes front-matter, discussion questions, and references.
+- Target **2,000–2,700 words** of body text. Excludes front-matter, discussion questions, and references.
 - This is long enough for narrative texture and counter-argument, short enough to assign as one reading. If a draft runs long, cut exposition, not the story or the dissent.
 
 ## Writing Style
@@ -50,7 +50,7 @@ Because these are meant to be **citable, discoverable artifacts**, `cases/_metad
 - **Show, then name.** Tell what concretely happened to real, named people *before* you label it ("this is a conflict between autonomy and beneficence"). The concept should feel earned by the story.
 - Narrative prose carries the story. Vary sentence length. No subheading-and-fragment outlining inside the narrative.
 - **Use bulleted or numbered lists when the content is genuinely list-shaped** — a process with discrete steps, a set of parallel criteria, a chain of approval, a clinical checklist, an enumerated chain of consequences. Prose paragraphs that read "first … second … third …" or "a, b, and c" are usually a list trying to escape. Don't bullet narrative beats, argumentative moves, or anything that depends on connective tissue between sentences.
-- Take the **opposing view seriously**. A case where one side is obviously right is not worth 3,000 words. Give the strongest version of each position, in the voice of someone who holds it.
+- Take the **opposing view seriously**. A case where one side is obviously right is not worth writing up. Give the strongest version of each position, in the voice of someone who holds it.
 - Restrained authorial presence: the essay can have a point of view but should not moralize or hand the reader the answer the discussion questions are meant to open.
 
 ### Readability targets
@@ -64,11 +64,11 @@ These cases are assigned to first- and second-year nursing students, including P
 
 ## Structure (the section spine)
 
-Use these sections, in this order. The top-level headings are fixed; the prose and the H3 subsections inside them are yours.
+The card, the story, the five questions, and the references are fixed. The middle is up to you.
 
 1. **`::: {.case-at-a-glance}` block** — the orienting card (see below). First thing on the page.
 2. **`## The Case`** — the central narrative. Usually a **classic, canonical case** told as a story: scene, people, the decision, what happened. The bulk of the narrative word budget lives here. **There is no separate "Context Students Need" section** — clinical/legal/scientific scaffolding goes in `::: {.context-box}` blocks placed *inside whatever section first needs them* (often here, often in an argument subsection).
-3. **`## The Argument <Subject> Started`** — the analytic heart of the case, and where most of the intellectual work happens. This **replaces** the old "Ethical Issues / From Then to Now / Multiple Perspectives" trio. It must be a **connected dialogue**, not a list of views: a sequence of H3 subsections, each a *move* answering the one before. Roughly five moves (see "The Argument Dialogue", below). The contemporary/empirical material is the **final move of the dialogue**, not a detached section — it is what keeps the argument live.
+3. **The argument, in whatever shape fits the case.** Use as many `##` sections as you need, with headings that say something ("Did It Matter?", "Who Counts as 'Everyone'?"). See "Choosing a Shape", below. Somewhere in it, put at least one argument in standard form, give the strongest reply, and connect the case to something recent.
 4. **`## Discussion Questions`** — **exactly 5** (see below).
 5. **`## Further Reading`** — accessible follow-ups (films, book chapters, obituaries), distinct from works cited.
 6. **`## References`** — the `::: {#refs}` block.
@@ -94,30 +94,27 @@ Every term of art (clinical, legal, philosophical) is, on **first use**:
 
 A reader must never meet a bolded term they cannot define from the page. Do not re-mark later uses. A `::: {.context-box}` carrying a definition goes **wherever the term first does work** — inside `## The Case` for clinical facts the narrative needs, inside an argument subsection for a concept a premise turns on. Place each box next to the contested point it supports, not in a glossary dump.
 
-## The Argument Dialogue (the analytic core)
+## Choosing a Shape
 
-The single biggest requirement: the back half of the case must read as **one connected argument unfolding over time**, not three disconnected sections (the old "Ethical Issues / From Then to Now / Multiple Perspectives" failure mode). Structure `## The Argument <Subject> Started` as ~5 H3 *moves*, each answering the previous one:
+Let the case decide. Do not force it into a fixed number of moves. Shapes that have worked:
 
-1. **The central argument** — usually the protagonist's own position, in standard form.
-2. **The principal reply** — the strongest objection, typically attacking the one disputed premise of move 1 (name which premise, explicitly).
-3. **The counter-reply** — how the protagonist or their defenders answer the reply; this is where an ethical-theory concept (moral residue, treating persons as ends, etc.) usually earns its place.
-4. **A reframing move** — a thinker who accepts much of the exchange but shifts the frame (relational, procedural, institutional).
-5. **The move that hasn't ended** — the **contemporary/empirical turn**: a documented present-day analogue (a named law, ruling, study, or practice) and **≥2 recent sources** (ideally within ~10 years, real `refs.bib` keys) that *reopen* rather than close the argument. This is the required contemporary bridge, delivered as the live edge of the dialogue.
+- **A back-and-forth** (Cowart): claim, objection, answer. Best when two sides truly answer each other.
+- **Competing answers** (Tuskegee): "What went wrong?" gets three answers, and each points to a different fix. A small table can compare them.
+- **A chain of questions** (Lesné): each section answers one question and raises the next.
+- **Two sides of one idea** (Cox): the familiar version first, then its mirror image.
+- **Two halves** (Singapore): what works, then who pays for it.
 
-Every move needs **connective tissue**: open each subsection by stating what the previous move forced, and close it by stating what it now invites. A reader should be able to say, after each subsection, "so the next question is ___." Avoid false equivalence in the final move: name what is genuinely parallel *and* what has changed. End on an unresolved question, not a verdict (balanced tension).
+Whatever the shape:
 
-### The framing paragraph (the section's first lines)
-
-The short paragraph under `## The Argument <Subject> Started` is where most cases go generic. It must do **two concrete jobs**, and nothing else:
-
-1. **Locate the case in a longer argument.** Almost every case is the *latest round* of a fight that predates it — name that older argument and the position the case inherited or disturbed (Kate Cox: the classical debate over the conscientious *refuser*, now inverted to *provision*; He Jiankui: a standing near-unanimous consensus he chose to ignore). If the case is genuinely novel, say precisely what is new and why the old tools don't fit. Do not write as though the argument *began* with this case.
-2. **Name the one thing actually in dispute** — the specific hinge the five moves will turn on — in plain, concrete terms. Not "a hard disagreement," but *what* is disagreed about.
-
-Give it a point of view and a concrete detail; show the stakes rather than labeling them. **Do not** open by asserting that the disagreement is high-quality, that both sides are reasonable, that there are "no villains," or that everyone acted in good faith — that flattens the tension the dialogue is supposed to earn, and it states a conclusion the reader should reach by the end. (If "serious people genuinely disagree" *is* the real thesis, it must be earned with the specific reason, not used as a reflexive opener.) **Do not** narrate the document's own structure ("what follows is a connected exchange; each move answers the last") — the H3 sequence and the connective-tissue rule already do that work.
+- Tell the whole story before the argument starts. Do not leave major events for later sections.
+- Name real people, and let them speak.
+- Write in plain, short sentences and full paragraphs. Use bullets only for real lists.
+- Give each side its best case. End on an open question, not a verdict.
+- Say what is known, what is alleged, and what nobody knows.
 
 ## Arguments in Standard Form (required)
 
-Each major move's argument is reconstructed in a `::: {.argument}` block: a **bold title**, then an **ordered list** whose items are the premises and whose **last item is the conclusion** (write it as a "Therefore, …" sentence so it reads as the conclusion even where CSS is absent, e.g. in DOCX). The CSS marks the last item with `∴` and a rule.
+Each main argument is set out in a `::: {.argument}` block: a **bold title**, then an **ordered list** whose items are the premises and whose **last item is the conclusion** (write it as a "Therefore, …" sentence so it reads as the conclusion even where CSS is absent, e.g. in DOCX). The CSS marks the last item with `∴` and a rule.
 
 ::: {.argument}
 **The <Name> Argument**
@@ -127,7 +124,7 @@ Each major move's argument is reconstructed in a `::: {.argument}` block: a **bo
 3. Therefore, the conclusion.
 :::
 
-The surrounding prose must (a) explain each premise in plain language, (b) identify **which single premise is actually in dispute**, and (c) hand off to the next move by attacking exactly that premise. Reconstruct 4–5 arguments across the dialogue — enough to trace the exchange, not so many it becomes a logic worksheet. Keep boxes short (2–4 premises); the nuance lives in the prose, not in twelve sub-premises.
+The surrounding prose explains the premises in plain language and says what someone could doubt. Two to five arguments is usually enough. Keep boxes short (2–4 premises); the nuance lives in the prose, not in twelve sub-premises.
 
 ### Argument maps (optional)
 
@@ -142,7 +139,7 @@ Some cases have a one-page map of the exchange, in a `### The argument so far` s
 
 - Pandoc/Chicago author-date, same as lectures: `@author2020` in text, `[@author2020]` parenthetical, `[@a2019; @b2021]` for multiple.
 - **Use real `refs.bib` keys only. Never invent a key.** If a needed source isn't in `refs.bib`, add a correct entry first.
-- Contemporary facts (a recent law, a figure) may be stated in prose without a citation if correct, but empirical claims in *From Then to Now* should be sourced.
+- Contemporary facts (a recent law, a figure) may be stated in prose without a citation if correct, but research findings and statistics should be sourced.
 
 ## Discussion Questions (exactly 5)
 
@@ -158,7 +155,7 @@ Across the five, include at least:
 - **one** that asks about students' own experience (never require anyone to share something private; on sensitive cases, open with "*You never have to share anything personal to answer these.*");
 - **one** that puts the student in a clinical role, in a specific moment ("The lawyer hasn't called back. What do you say to the sister tonight?");
 - **one** that puts pressure on a main argument, in everyday words;
-- **one** that uses the contemporary move of the dialogue.
+- **one** that uses the recent part of the case.
 
 Avoid `L#` lecture codes. Don't tilt the wording toward one side.
 
@@ -172,15 +169,15 @@ Avoid `L#` lecture codes. Don't tilt the wording toward one side.
 ## Banned Patterns
 
 - A standalone "Context Students Need" section, or a glossary dump of context-boxes detached from the points they support.
-- The back half written as disconnected sections ("Ethical Issues", "Multiple Perspectives", a detached "From Then to Now") instead of one connected dialogue with hand-offs between moves.
-- An argument box with no surrounding prose, or prose that never says which premise is in dispute.
+- Sections that do not connect to each other.
+- An argument box with no surrounding prose.
 - Bulleted "notes" in place of narrative prose.
 - A bolded key term with no definition on the page.
 - A one-sided case with a strawman opponent; resolving the dialogue with a verdict instead of an open question.
-- A framing paragraph that opens on "the *quality of the disagreement*," "both sides are reasonable," "no villains," or "acted in good faith" — or that narrates structure ("what follows is a connected exchange; each move answers the last") instead of locating the case in an older argument and naming the specific point in dispute.
+- Praising the quality of the debate, or describing how the page is organized, instead of getting on with it.
 - "Read for next class" / assignment framing.
 - More or fewer than 5 discussion questions.
-- Invented citation keys or unsourced empirical claims in the contemporary move.
+- Invented citation keys or unsourced statistics.
 - `L#` cross-references; inter-lecture metacommentary.
 
 # ============================================================
@@ -197,7 +194,7 @@ Avoid `L#` lecture codes. Don't tilt the wording toward one side.
 
 ## The Case
 
-[The central, classic narrative — magazine prose, real names/dates/numbers, ~1,300–1,600 words. Show before you name. Introduce each [key term]{.key-term} with its definition on first use. Drop a `::: {.context-box}` in right where the narrative first needs that clinical/legal fact:]
+[The central, classic narrative — plain prose, real names, dates, and numbers. Show before you name. Introduce each [key term]{.key-term} with its definition on first use. Drop a `::: {.context-box}` in right where the narrative first needs that clinical/legal fact:]
 
 ::: {.context-box}
 **[Concept the narrative needs here]**
@@ -205,15 +202,11 @@ Avoid `L#` lecture codes. Don't tilt the wording toward one side.
 Two to four plain-language sentences. Scaffolding only — no ethics yet.
 :::
 
-[End the narrative by stating the *question* the case raises — the one the dialogue below will argue about.]
+[End the narrative by stating the *question* the case raises.]
 
-## The Argument [Subject] Started
+## [A heading that says something — see "Choosing a Shape"]
 
-[One short framing paragraph doing the two jobs from "The framing paragraph" above: (1) locate this case as the latest round of an older argument (or say precisely what is new); (2) name the one specific thing in dispute. Concrete, with a point of view. Do NOT assert both sides are reasonable / acted in good faith / there are no villains, and do NOT narrate the structure ("what follows is a connected exchange…").]
-
-### [The central argument — usually the protagonist's position]
-
-[Prose setting up the position in their own words/quote.]
+[Set up the first position in plain prose, in its holder's own words if you can.]
 
 ::: {.argument}
 **The [Name] Argument**
@@ -223,33 +216,7 @@ Two to four plain-language sentences. Scaffolding only — no ethics yet.
 3. Therefore, [conclusion].
 :::
 
-[State which single premise is actually in dispute, and hand off to the reply that attacks it. Put the `::: {.context-box}` for any concept *that premise* turns on right here.]
-
-### [The principal reply — attacks the disputed premise]
-
-[Prose, in the objector's voice. Then the reconstructed reply:]
-
-::: {.argument}
-**The [Name] Reply**
-
-1. [Premise.]
-2. [Premise.]
-3. Therefore, [conclusion].
-:::
-
-[Name the soft spot in the reply; hand off to the counter-reply.]
-
-### [The counter-reply — where an ethical-theory concept earns its place]
-
-[Reconstruct it; connect to moral residue / persons-as-ends / etc.]
-
-### [A reframing move — relational, procedural, or institutional]
-
-[A thinker who accepts much of the exchange but shifts the frame. If procedural, this is the natural home for a Graphviz `{dot}` decision diagram — give it an expanded plain-language intro paragraph and a caption that walks a non-specialist through it.]
-
-### [The move that hasn't ended — the contemporary/empirical turn]
-
-[A documented present-day analogue + ≥2 recent sources [@key2020; @key2022] that *reopen* the argument. Name what is parallel and what has changed. End on an open question, not a verdict.]
+[Say what someone could doubt about it. Give the strongest reply. Add as many sections as the case needs, connect it to something recent [@key2020; @key2022], and end on an open question.]
 
 ## Discussion Questions
 
@@ -261,7 +228,7 @@ Two to four plain-language sentences. Scaffolding only — no ethics yet.
 
 4. **[Short title.]** [A clinical role, in one specific moment.]
 
-5. **[Short title.]** [Uses the contemporary move of the dialogue.]
+5. **[Short title.]** [Uses the recent part of the case.]
 
 ## Further Reading
 

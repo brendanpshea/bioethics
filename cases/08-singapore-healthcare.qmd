@@ -6,149 +6,141 @@ date: last-modified
 ---
 
 ::: {.case-at-a-glance}
-- **What:** Singapore covers everyone, lives longer than almost anyone, and spends about a quarter of what the US spends — through an unusual mix of forced savings, catastrophic insurance, subsidies, and heavy government control.
-- **The numbers:** Singapore spends **~5% of GDP** on health; the US spends **~18%**. Life expectancy is **83.5** years vs. **79.0** in the US (2024). **100%** of Singaporeans have public coverage.
-- **The shadow:** roughly **one in five** people in Singapore is a lower-paid migrant worker on a work permit, **excluded** from government subsidies. COVID-19 exposed this sharply.
-- **Why it matters:** Singapore is the system US reformers on the **left and right** both point to. This case asks whether the US can learn from it — and whether its success can be separated from the trade-offs that produce it.
+- **What:** Singapore covers all of its citizens. They live longer than Americans, and the country spends a much smaller share of its economy on health care. It does this with forced savings, insurance for huge bills, and a government that controls prices.
+- **The numbers:** Singapore spends about **5%** of its economy on health care. The US spends about **18%**. Life expectancy is about **83.5** years in Singapore and **79** in the US.
+- **Who's left out:** About **one in five** people in Singapore is there on a work permit. They build the towers and care for the children, and they don't get the help with medical bills that citizens get.
+- **Why it matters:** American politicians on the left and the right both say that we should learn from Singapore. What exactly would we be copying?
 - **Pair with:** Why US Health Care Costs So Much
 :::
 
 ## The Case
 
-Every American who studies health policy eventually runs into Singapore, and has the same reaction: *how?*
+In February 2020, a construction worker from Bangladesh went to a hospital in Singapore with what his wife thought was a normal flu. His name was Raju Sarker. He was thirty-nine, and she was seven months pregnant, back home.
 
-The United States spends close to **18% of its entire economy** on health care — about **$15,500 per person** (2024) — and gets middling results. Singapore spends roughly **5% of GDP**, a quarter of the US share. Yet Singaporeans live to **83.5** on average, about four and a half years longer than Americans, and **everyone** is covered [@commonwealth_singapore]. On paper, Singapore looks like it solved the puzzle the US can't.
+It was COVID-19. He was one of the first people in Singapore to get it, and it nearly killed him. The virus hurt his lungs, his brain, and his kidneys. He spent about two months in intensive care. His son was born while he was there. In April he saw the baby for the first time, over video. In late June, after almost five months, he walked out of the hospital. He had lost more than fifty pounds [@dailystar2020raju; @who2020raju].
 
-It did not do so by building a British-style national health service, or a Canadian single-payer plan, or a German system of insurance funds. It built something stranger.
+Singaporeans sent diapers and toys. One official said that Raju had "inspired a whole country."
+
+It is a story about a very good health system. Singapore's doctors saved a man that many hospitals would have lost. It is also a story about a very unequal one. While he was in the hospital, the virus was racing through the crowded buildings where hundreds of thousands of workers like him slept.
+
+Both things are true. To see how, start with what Singapore does so well.
+
+### How it works
+
+| | Singapore | United States |
+|---|:---:|:---:|
+| Share of the economy spent on health care | about 5% | about 18% |
+| Average length of life | 83.5 years | 79.0 years |
+| Citizens with health coverage | all | most |
+
+: Two rich countries, two results [@commonwealth_singapore]. {#tbl-compare}
+
+Imagine Mrs. Lim, a retired teacher in Singapore. She falls and breaks her hip. (We made her up, but the system is real.)
+
+First, she picks a bed. She can have a private room and pay close to the full price. Or she can have a bed in a room with several other people, and the government will pay up to **80%** of the bill. The doctors are the same. She picks the shared room.
+
+Next comes the rest of the bill. A broken hip is expensive, so her insurance helps. Everyone has this insurance, and nobody can be turned down for being sick. It is built for big bills, not small ones.
+
+What's left comes out of her own medical savings account. All through her career, Singapore made her put part of every paycheck into it. She couldn't spend it on a vacation. It was for this.
+
+And if she had nothing left? There is a public fund for people who still can't pay.
 
 ::: {.context-box}
-**The "S+3Ms" framework.** Singapore funds health care through four layers [@commonwealth_singapore].
-
-- **Subsidies:** the government pays up to **80%** of the bill in public hospital wards, with the biggest subsidies for those who choose the most basic accommodations.
-- **MediSave (1984):** a [compulsory savings]{.key-term} account. Workers must set aside **8–10.5% of every paycheck** in a personal medical account they can later spend on care.
-- **MediShield Life (2015):** mandatory national insurance for **catastrophic** bills — big hospital stays and costly treatments. Everyone is in it, including people with pre-existing conditions.
-- **MediFund:** a government endowment that catches those who still can't pay after the other three layers.
+**The four parts, with their names.** *Subsidies*: the government pays part of the bill, and it pays more if you choose a basic room. *MediShield Life*: insurance that everyone must have, for very large bills. *MediSave*: a savings account that workers must pay into, 8 to 10.5 percent of each paycheck. This is called [compulsory savings]{.key-term}. *MediFund*: a safety net for people who can't pay the rest [@commonwealth_singapore].
 :::
 
-The design has a philosophy. Singapore wants you to feel the cost of routine care, so you spend your own MediSave dollars on small things. It pools money only for the **big, unpredictable** bills that would bankrupt a family. And it keeps a safety net under everyone who falls through.
+The idea behind it is simple. For small things, you should feel the price, so that you think twice. For huge things, everybody should share the cost, so that one bad day doesn't ruin a family. Patients in Singapore pay about a quarter of all health costs out of their own pockets. That is more than in most rich countries.
 
-This system was not built in one stroke. It grew piece by piece over forty years — MediSave in 1984, MediShield in 1990, MediFund in 1993, and finally MediShield Life in 2015, which closed the gaps by making coverage truly universal and lifelong. Each step added a layer rather than replacing the system, much as the US did. The difference is that Singapore was building toward a **plan**, while the US was patching an accident.
+### Then the virus came
 
-The money still comes from a mix of sources. In 2022 the government paid about **57%** of all health spending, and individuals paid roughly **a quarter out of pocket** — a higher share than in most rich countries [@commonwealth_singapore]. Singapore is comfortable making patients pay at the point of care, on the theory that a price you can feel is a price you think about. Whether that restraint is wise or harsh is part of what the case is about.
+At first, Singapore looked like the best place in the world to be in a pandemic. It tested early. It could trace who had been near whom. Among citizens, the virus stayed under control for months.
 
-The system also nudges behavior in ways Americans would find startling. Public hospital wards are **tiered**: a "C" ward holds many beds in one room and is heavily subsidized; an "A" ward is a private room with little or no subsidy. You can have comfort, or you can have a big subsidy, but not both. The choice quietly sorts people by what they're willing to pay for — a form of rationing that patients impose on themselves.
+Then it reached the dormitories. The men who build Singapore's towers come from Bangladesh, India, and China. Many live in large dormitories, often a dozen or more to a room, and share kitchens and toilets. You can't keep six feet away from people in a room like that. The government locked the buildings down, and for months the men were mostly not allowed to leave [@koh2020_migrant].
 
-::: {.context-box}
-**The part that's easy to miss.** Behind the savings accounts sits a powerful government hand. Singapore's state **owns most of the acute hospitals**, controls how many are built, and **negotiates or sets the prices** of drugs and procedures. This is [supply-side control]{.key-term} — managing the cost and amount of care from the top, not just the demand for it. Much of Singapore's low spending comes from this control, not from the savings accounts alone [@haseltine2013].
-:::
+By December 2020, blood tests showed that **47%** of the workers in the dormitories had been infected. Because most were young and healthy, only two of them had died of it [@moh2020dorm]. Among everyone else in Singapore, infection was rare.
 
-Then came the test no one plans for.
+One country had two pandemics. That is worth remembering when somebody says, "Let's do what Singapore does."
 
-When COVID-19 arrived, Singapore looked like a global model. It moved early and hard. National apps — **TraceTogether** and **SafeEntry** — let officials trace contacts within hours. When community spread grew, the country imposed a "circuit breaker" lockdown. Later it ran one of the world's most successful vaccination drives, reaching more than **96%** of eligible people. Its **case-fatality rate settled at about 0.08% — among the very lowest on Earth.**
-
-But the worst outbreak did not happen among citizens. It tore through the **dormitories of migrant workers** — the men who build Singapore's towers and clean its streets. Hundreds of thousands of them live packed into shared rooms, often a dozen or more to a unit. The virus moved through that crowding fast. At the peak, well over **47% of dormitory workers** had been infected, and for months they made up the overwhelming majority of Singapore's cases [@koh2020_migrant].
-
-Very few of these workers **died** — most are young men, so the dormitory outbreak was enormous in cases but small in deaths. Yet they had been living in conditions that made an outbreak almost certain, in a country famous for control and order. Nearly a third of the people in Singapore are not citizens or permanent residents. Work-permit holders like these men, together with migrant domestic workers, make up roughly a fifth of everyone there [@singapore_pib2026]. They are **not** eligible for the government subsidies that protect citizens.
-
-So Singapore's celebrated COVID numbers told a true story and hid one at the same time. The country protected its citizens superbly. It had also built a second, lower track for the people it depended on most — and the pandemic shoved that track into view. The low *national* death rate was partly a fact about Singapore's system, and partly a fact about who was counted as fully inside it.
-
-## The Argument Singapore Started
-
-Singapore is not really one argument. It is a screen onto which people project the system they already wanted. The exchange below tries to separate what Singapore actually does from what its admirers wish it did.
-
-### The case for copying it
-
-Start with the appeal, because it is real and bipartisan.
+## What Exactly Would We Copy?
 
 ::: {.argument}
-**The Emulation Argument**
+**The "Copy Singapore" Argument**
 
-1. A just and efficient health system should deliver good health outcomes for everyone at a sustainable cost.
-2. Singapore delivers near-top outcomes, universal coverage, and long lives at about a quarter of the US cost.
-3. Therefore, the US should adopt the key features of Singapore's system.
+1. A good health system keeps everyone healthy at a price that the country can afford.
+2. Singapore gets better results than the US for a much smaller share of its money.
+3. Therefore, the US should copy Singapore.
 :::
 
-What makes this argument unusual is **who** makes it. American conservatives love **MediSave**: people spend their own money, feel the cost, and avoid waste — personal responsibility built into the system. It is the dream behind US health savings accounts. American progressives love that coverage is **universal**, that the **government sets prices** and owns the hospitals, and that no one goes bankrupt from a hospital bill. It is the dream behind a public system.
+Many Americans like this argument. The trouble is that they are looking at different Singapores.
 
-Both camps look at Singapore and see their own ideals confirmed. A system claimed as proof by people who agree on nothing is usually doing something more complicated than either story admits — and each side is describing only the part that flatters its own view.
+A conservative sees the savings accounts. People spend their own money, so they don't waste it. A progressive sees the government. It covers everybody, it owns most of the big hospitals, and it holds down prices. Each one says, "See? It works." They are pointing at different parts of the same machine.
 
-### Which model is it?
-
-::: {.context-box}
-**The four classic models.** Most countries build their system on one of four templates [@reid2009].
-
-- **Beveridge:** the government owns the hospitals and pays for care from taxes (the UK's NHS).
-- **National Health Insurance:** care is delivered privately, but a single government insurer pays the bills (Canada).
-- **Bismarck:** private providers and private nonprofit insurance "funds," tightly regulated so everyone is covered (Germany).
-- **Out-of-pocket:** there is no system; you pay for what you can afford (much of the developing world).
-:::
-
-Singapore fits **none** of them cleanly.
-
-- Its forced **savings accounts** look like a regulated version of *out-of-pocket* — you pay, but from a mandated account.
-- Its **catastrophic insurance** (MediShield Life) looks like *National Health Insurance* for big bills.
-- Its **government-owned hospitals and price-setting** look like *Beveridge*.
-
-It is, in effect, a **fifth model** — a deliberate hybrid. In the US debate, each faction grabs the one piece that resembles its preferred model and ignores the rest. The conservative sees the out-of-pocket gear; the progressive sees the Beveridge gear. Singapore only works because it bolts them together.
-
-### The hidden engine
-
-This is where the most common American lesson goes wrong.
-
-The popular story is that Singapore is cheap because patients spend their own money and shop carefully. There is something to that. But it is not the main engine, and Haseltine's history of the system makes the point plainly: Singapore's low costs come mostly from the **government's heavy hand on supply and prices** [@haseltine2013].
+So which part does the work? William Haseltine, who wrote a history of the system, gives a lot of the credit to the government [@haseltine2013]. It decides how many hospitals get built. It buys drugs for the whole country and bargains hard. It publishes what hospitals charge. Economists call this [supply-side control]{.key-term}: managing how much care there is and what it costs, not just how much people ask for.
 
 ::: {.argument}
-**The Whole-System Argument**
+**The Whole-Machine Argument**
 
-1. Singapore's low costs depend on the government owning hospitals, limiting their number, and setting prices — not mainly on patient cost-sharing.
-2. A reform that imports the savings accounts (MediSave) **without** the government's supply-side control would keep US prices high.
-3. The features of Singapore's system work as an interlocking whole, not as parts you can take one at a time.
-4. Therefore, "copy MediSave" is not a coherent lesson from Singapore; the price control is doing the heavy lifting.
+1. Savings accounts keep costs down only if the prices are reasonable to begin with.
+2. In Singapore, prices are reasonable because the government controls them.
+3. Therefore, if the US copied only the savings accounts, it would not get Singapore's results.
 :::
 
-What does that control look like in practice? The government decides how many hospitals get built and where, so supply does not balloon. It publishes the prices hospitals charge and pressures them to stay in line. It buys drugs in bulk for the whole country and negotiates hard, the way Canada or the UK does — leverage the fragmented US system never has. None of this is the savings accounts. It is the state acting as the dominant buyer and planner of care.
+Think about being a careful shopper in an American emergency room. You can feel the price all you like. You still can't bargain, and you may not even find out the price until the bill comes.
 
-There is also a cultural engine Americans tend to skip. Singapore's government is openly **paternalistic**. It tells citizens how much to save, steers them toward basic wards, and ran national tracking systems during COVID that most Americans would reject outright. The savings accounts only restrain spending because a strong state stands behind them, shaping what things cost in the first place. Remove the state, and the savings accounts restrain nothing: a patient shopping carefully at American prices still gets American bills.
+The government's role goes further than prices. It tells people how much to save. It nudges them toward the plain room. The same party has run the country since the 1950s, so it can make big changes without much of a fight. Some people would call that good management. Others would call it bossy, or worse. Philosophers call it *paternalism*: limiting people's choices for their own good.
 
-### The shadow: who's left out
+But you can push back on the Whole-Machine Argument too. Countries borrow ideas from each other all the time, and they rarely borrow everything. Canada bargains over drug prices without making anyone open a savings account.
 
-Now the hardest move, and the moral heart of the case.
+| If we borrowed… | …we would also have to accept… |
+|-----------------|-------------------------------|
+| Forced savings | The government takes part of your paycheck and tells you what it's for. |
+| Government-set prices | Drug companies and hospitals earn less, and may offer less. |
+| Insurance only for huge bills | People pay for ordinary care themselves, and some will skip it. |
+| Cheap shared rooms | People with money are more comfortable than people without. |
 
-A defender says: *Singapore proves you can cover everyone well and cheaply.* But "everyone" hides a choice. Singapore's superb averages rest partly on a population it does **not** fully include — the migrant workers who are barred from subsidies and were left in crowded dormitories when the virus came.
+: Every part comes with a price. {#tbl-borrow}
 
-::: {.context-box}
-**Why this is a justice problem, not just a footnote.** Philosophers who study health justice argue that a society's duties run to **all** the people whose labor sustains it, and that health is shaped by [social determinants]{.key-term} — housing, work, and income, not just clinics [@sep_justice_health]. On a Rawlsian view, a system should be judged by how it treats its **worst-off** members. By that test, Singapore's dormitory residents are exactly the people the numbers leave out.
-:::
+None of these is just a technical fix. Each one is a decision about what people owe each other.
+
+## Who Counts as "Everyone"?
+
+People often say that Singapore covers *everyone*. It covers every citizen and permanent resident. But nearly a third of the people who live there are neither, and about a fifth are lower-paid workers on permits [@singapore_pib2026]. They don't get the subsidies.
+
+They aren't left with nothing. Their employers have to buy them hospital insurance that covers at least 60,000 Singapore dollars a year. Since 2022, workers in dormitories and in construction have also had a basic plan that lets them see a doctor for a few dollars [@mom2024care]. But the help depends on the boss, not on the country.
 
 ::: {.argument}
 **The Exclusion Argument**
 
-1. A health system should be judged by how it treats its worst-off members, not only by its averages.
-2. Singapore achieves part of its low cost and high averages by excluding migrant workers — roughly a fifth of its population — from full coverage.
-3. Excellent averages bought partly through exclusion do not show that a system is **just**.
-4. Therefore, Singapore's headline success cannot be read, on its own, as a model of justice for others to copy.
+1. A just health system has to do right by the people who are worst off, not only have good averages.
+2. In Singapore, the workers who are worst off get less help than citizens and live in conditions that make them sick.
+3. Therefore, good averages do not show that Singapore's system is just.
 :::
 
-Singapore's achievement is real; the exclusion changes what it shows. The efficiency Americans admire may not be **separable** from it — tidy national numbers and a hidden second track may simply come together.
+Premise 1 fits the ideas of the philosopher John Rawls. He asks us to judge a society from the bottom. Notice also what premise 2 says about *health*. What made these men sick was not a lack of doctors. It was where they slept. Housing, pay, and working conditions are called [social determinants]{.key-term} of health, and they often matter more than medicine does [@sep_justice_health].
 
-The US is in no position to feel superior. It has its own excluded groups: undocumented immigrants who get only emergency care, and the millions who fall into the coverage gap between Medicaid and the exchanges. Every health system draws a line around who fully counts. Singapore's line is just unusually visible — drawn between citizens and the workers who build the city. The US draws lines too, and its own are not obviously easier to defend.
+A defender of Singapore has an answer.
 
-### Can it transfer?
+::: {.argument}
+**The "Fair Deal" Reply**
 
-Suppose the US wanted to learn the real lessons anyway. Could it?
+1. The workers chose to come, and they earn more in Singapore than they could at home.
+2. Every country gives its own citizens things that it doesn't give to visitors.
+3. Therefore, giving the workers less than citizens get is not unjust.
+:::
 
-Several features that make Singapore work may not cross the ocean.
+There is something to this. The men aren't prisoners. Many support a whole family with what they send home, and if Singapore stopped hiring them, those families would be poorer.
 
-- **Scale.** Singapore is a wealthy **city-state** of about six million. The US is a continent of 340 million, with fifty states and no single health authority.
-- **Governance.** Singapore is run by one dominant party that can impose forced savings, set prices, and track citizens with little pushback. US politics blocks far smaller moves.
-- **Culture.** Singapore's system assumes a level of trust in government, and acceptance of paternalism, that the US does not share.
-- **Membership.** Singapore's model depends on a sharp line between citizens, who are protected, and non-citizens, who are not. The US draws lines too, but a model built on that exclusion sits badly with its stated ideals.
+But look at the word "visitors." Some of these men work in Singapore for ten or twenty years. Many borrow a lot of money to pay the agents who get them the job, so quitting is not a real option. And the deal was written by one side. Is a deal fair just because a person with few choices said yes?
 
-Some pieces might still travel. The US could borrow Singapore's **supply-side price control** — public price-setting and bulk drug purchasing — without forcing anyone to open a savings account. It could add **catastrophic-only** public insurance, so that no illness bankrupts a family, while leaving routine care to the market. It could fund a real safety net like MediFund for those who exhaust everything else.
+### Closer to home
 
-But notice that each of these "lessons" is really a **value choice** dressed as a technical fix. Price control means deciding that the government, not the market, sets what care is worth. Catastrophic-only insurance means deciding that people *should* feel the cost of routine care — a stance that looks like prudence to one person and cruelty to another. Singapore did not stumble into these answers. It chose them, and accepted the trade-offs. The US cannot borrow the answers without making the same choices.
+It would be easy for an American to feel superior here, and it would be a mistake. The people who pick our vegetables, cut up our meat, and put on our roofs often have no health insurance at all. Many are in the country without legal papers, and they can't get most public coverage. During COVID-19, some of the worst outbreaks in the Midwest were in meatpacking plants, where people worked shoulder to shoulder. Every health system draws a line around who counts. Singapore's is just easier to see.
 
-What Singapore really offers the US is not a blueprint. It is a mirror. Each side sees the system it wanted and calls it proof. The honest lesson may be the uncomfortable one: that Singapore's enviable numbers come bundled with state control and a two-track membership most Americans say they would refuse — and that you cannot reliably buy the outcomes without buying the trade-offs.
+After the outbreak, Singapore made new rules. New dormitories could have no more than twelve men in a room, with a toilet and a shower for every six. Each man would get about 45 square feet, roughly twice the size of a twin bed. Older dormitories were given until 2030 to improve.
+
+Then the city ran short of beds. In November 2026, the government announced that it would loosen the rules for a while. Starting in January 2027, a room can hold up to fourteen men [@hca2026dorm].
+
+The buildings still have to be built. The beds still have to go somewhere. If you lived in the tower that those fourteen men put up, what would you owe them?
 
 ## Discussion Questions
 
@@ -161,6 +153,12 @@ What Singapore really offers the US is not a blueprint. It is a mirror. Each sid
 4. **At the clinic.** You are a nurse in Minnesota. A patient has no insurance and doesn't qualify for any. He needs a test that he can't pay for, and he is getting up to leave. What do you do today? What would you change so that it doesn't happen again tomorrow?
 
 5. **Pack one thing.** You get to bring one thing home from Singapore: the forced savings, the prices set by the government, the insurance for huge bills, or the cheap shared rooms. What do you bring? What comes with it that you might not like? Would it still work here?
+
+## Further Reading
+
+- William A. Haseltine, *Affordable Excellence: The Singapore Healthcare Story* (Brookings, 2013) [@haseltine2013] — a friendly history of how the system was built.
+- T. R. Reid, *The Healing of America* (Penguin, 2009) [@reid2009] — a reporter takes his sore shoulder to doctors around the world. Easy to read and often funny.
+- World Health Organization, "The Migrant Worker Whose COVID-19 Story Inspired Singapore" [@who2020raju] — Raju Sarker's story.
 
 ## References
 
