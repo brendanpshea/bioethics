@@ -52,7 +52,7 @@
     div.csl-indent {
       margin-left: 2em;
     }  </style>
-  <link rel="stylesheet" href="../site_libs/revealjs/dist/theme/quarto-d672ef0c31ae8391f5322f8bc00dff51.css">
+  <link rel="stylesheet" href="../site_libs/revealjs/dist/theme/quarto-309bf6d6951ccb1923ee17e8b2674c39.css">
   <link rel="stylesheet" href="../styles/custom.css">
   <link href="../site_libs/revealjs/plugin/quarto-line-highlight/line-highlight.css" rel="stylesheet">
   <link href="../site_libs/revealjs/plugin/reveal-menu/menu.css" rel="stylesheet">
@@ -169,674 +169,467 @@ Brendan Shea, PhD
 </div>
 
 </section>
-<section>
-<section id="the-million-mole-question" class="title-slide slide level1 section-divider center">
-<h1>The Million-Mole Question</h1>
-
-</section>
-<section id="a-case-to-sit-with" class="slide level2 scrollable">
-<h2>A Case to Sit With</h2>
-<div class="thought-question">
-<p>Your aunt has a mole she doesn’t like the look of. Instead of waiting three months for a dermatology appointment, she photographs it with a free <strong>“AI skin check” app</strong>, which rates it <em>low risk</em>. She knows you’re in nursing school, so she calls you.</p>
-<p>“The company says it was trained on over a million photos of moles,” she says. “That’s more moles than any dermatologist will see in a lifetime. Why shouldn’t I trust it?”</p>
-<ol type="1">
-<li>Have you, or someone in your family, ever used an app or a chatbot for a health question instead of seeing someone? What happened?</li>
-<li>Your aunt’s real choice is the app today or a dermatologist in three months. What do you actually say to her?</li>
-</ol>
-</div>
-<div class="aside-note">
-<p>Take a show of hands before discussing: trust the app, don’t trust it, or it depends. The last slide returns to the vote.</p>
-</div>
-</section>
-<section id="what-the-model-actually-learned" class="slide level2">
-<h2>What the Model Actually Learned</h2>
+<section id="stop-training-radiologists" class="slide level2 unnumbered">
+<h2>“Stop Training Radiologists”</h2>
 <div class="columns">
-<div class="column" style="width:54%;">
-<p>A top-performing skin-cancer model could be fooled by <strong>a marker pen</strong> <span class="citation" data-cites="winkler2019">(<a href="#/references" role="doc-biblioref" onclick="">Winkler et al. 2019</a>)</span>.</p>
-<ul>
-<li>Dermatologists often circle a suspicious mole in violet ink <em>before</em> photographing it.</li>
-<li>Add ink marks to photos of <strong>harmless moles</strong>, and the model calls far more of them cancer.</li>
-<li>It had learned that <em>ink predicts cancer</em>. Other models learned <strong>rulers</strong>.</li>
-</ul>
-</div><div class="column" style="width:46%;">
-<div id="3f7799ba" class="cell" data-execution_count="1">
-<div class="cell-output cell-output-display">
-<div class="quarto-figure quarto-figure-center">
-<figure>
-<p><img data-src="10a-medical-ai_files/figure-revealjs/cell-2-output-1.png" width="413" height="315"></p>
-<figcaption>Harmless moles the model correctly called harmless (specificity), photographed without and with ink marks (Winkler et al.&nbsp;2019).</figcaption>
-</figure>
-</div>
-</div>
-</div>
+<div class="column" style="width:38%;">
+<p><img data-src="../images/objects/xray-lightbox.png" class="" alt="A chest X-ray hanging on a lit box" width="330"></p>
+</div><div class="column" style="width:62%;">
+<p><strong>Toronto, 2016.</strong> Geoffrey Hinton is one of the people who made modern AI possible. Someday he’ll win a Nobel Prize for it.</p>
+<p>He tells a crowd that computers are learning to read X-rays, and that they’ll soon be better at it than doctors.</p>
+<p>“People should <strong>stop training radiologists now</strong>,” he says. “It’s just completely obvious.”</p>
+<p>He gives it five years. Maybe ten.</p>
 </div></div>
 </section>
-<section id="today" class="slide level2">
-<h2>Today</h2>
-<div class="callout callout-important callout-titled callout-style-default">
-<div class="callout-body">
-<div class="callout-title">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
+<section id="do-you-quit" class="slide level2 ask unnumbered scrollable">
+<h2>Do You Quit?</h2>
+<div class="thought-question">
+<p>It’s 2016. You’re a student, and you want to be a <strong>radiologist</strong>. That means about ten more years of school and training. You’ve just heard the speech.</p>
+<ol type="1">
+<li>Do you change your plans?</li>
+<li>It’s now. What job are <strong>you</strong> planning on? Has anyone told you that AI will take it? Do you believe them?</li>
+</ol>
 </div>
-<p><strong>Important</strong></p>
-</div>
-<div class="callout-content">
-<p>The model wasn’t broken. It did exactly what it was built to do: find whatever in the photos predicted “malignant.” One question runs through this whole lecture: <strong>what was the model actually trained to do, and is that what we are using it for?</strong></p>
-</div>
-</div>
-</div>
+</section>
+<section id="ten-years-later" class="slide level2 unnumbered">
+<h2>Ten Years Later</h2>
+<div class="columns">
+<div class="column" style="width:52%;">
+<p>Radiologists at <strong>Mayo Clinic</strong>, right here in Rochester:</p>
+<p><img data-src="../images/mayo_radiologists.svg" class="" style="max-height:none;" alt="About 260 radiologists in 2016, and more than 400 in 2025" width="470"></p>
+</div><div class="column" style="width:48%;">
+<p>Mayo uses <strong>hundreds</strong> of AI tools to help read scans. It also has far <strong>more</strong> radiologists than it did in 2016 <span class="citation" data-cites="lohr2025">(<a href="#/references" role="doc-biblioref" onclick="">Lohr 2025</a>)</span>.</p>
+<p>Hinton now says that he got it wrong.</p>
+<p>He was right that AI would get good at reading pictures. He was wrong about what happens when a good tool meets a <strong>real hospital</strong>.</p>
+<p>That gap is today’s topic.</p>
+</div></div>
+</section>
+<section id="todays-question" class="slide level2 unnumbered">
+<h2>Today’s Question</h2>
+<p><strong>What was this AI trained to do, and is that what we’re using it for?</strong></p>
 <div class="learning-outcomes">
 <p>By the end of Part A, you will be able to:</p>
 <ul>
-<li>Explain <strong>supervised machine learning</strong> in plain terms, and why the <em>label</em> controls what gets learned.</li>
-<li>Name the three kinds of medical AI (<strong>diagnostic, predictive, generative</strong>) and the signature way each one fails.</li>
-<li>Tell what went wrong, with numbers, in the <strong>Obermeyer cost algorithm</strong> and the <strong>Epic Sepsis Model</strong>, and how outsiders caught it.</li>
+<li>Explain in plain words how a machine “learns”</li>
+<li>Name three kinds of medical AI, and how each one goes wrong</li>
+<li>Explain how a program with no bad intent can still be unfair</li>
+<li>Say why someone from <strong>outside</strong> has to check an AI</li>
+<li>Decide when you’d trust one with someone you love</li>
 </ul>
 </div>
-</section></section>
+<div class="callout callout-note callout-style-simple">
+<div class="callout-body">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-content">
+<p>AI changes fast. Some details here will be out of date by the time you graduate. The question above won’t be.</p>
+</div>
+</div>
+</div>
+</section>
 <section>
-<section id="how-a-machine-learns-and-where-it-slips" class="title-slide slide level1 section-divider center">
-<h1>How a Machine Learns, and Where It Slips</h1>
+<section id="how-a-machine-learns" class="title-slide slide level1 section-divider center">
+<h1>How a Machine Learns</h1>
 
 </section>
-<section id="training-data-features-labels" class="slide level2">
-<h2>Training Data, Features, Labels</h2>
-<p>Old medical software followed rules that experts wrote down. <span class="key-term">Machine learning</span> instead learns from <strong>examples</strong> and writes its own rules, which nobody can fully list. In <span class="key-term">supervised learning</span>, each example comes with the answer attached.</p>
+<section id="your-aunts-mole" class="slide level2 ask scrollable">
+<h2>Your Aunt’s Mole</h2>
+<div class="thought-question">
+<p>Your aunt doesn’t like the look of a <strong>mole</strong>. The skin doctor can see her in three months. She finds a free app, takes a picture, and it says <strong>low risk</strong>.</p>
+<p>She calls you. “It’s seen a <strong>million</strong> moles,” she says. “No doctor’s seen that many. Why shouldn’t I trust it?”</p>
+<ol type="1">
+<li>Hands up: trust it, don’t trust it, or it depends?</li>
+<li>What do you say to her?</li>
+</ol>
+</div>
+</section>
+<section id="learning-by-example" class="slide level2 big">
+<h2>Learning by Example</h2>
+<p>Old computer programs followed rules that people wrote. <span class="key-term">Machine learning</span> is different. You show it <strong>examples</strong>, and it finds its own patterns.</p>
 <table class="caption-top">
 <colgroup>
-<col style="width: 33%">
-<col style="width: 33%">
-<col style="width: 33%">
+<col style="width: 25%">
+<col style="width: 36%">
+<col style="width: 38%">
 </colgroup>
 <thead>
 <tr class="header">
-<th>Term</th>
-<th>What it means</th>
-<th>In the skin app</th>
+<th style="text-align: left;"></th>
+<th style="text-align: left;">What it is</th>
+<th style="text-align: left;">In the mole app</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td><strong>Training data</strong></td>
-<td>the examples the model learns from</td>
-<td>a million lesion photos</td>
+<td style="text-align: left;"><strong>Training data</strong></td>
+<td style="text-align: left;">the examples</td>
+<td style="text-align: left;">a million photos</td>
 </tr>
 <tr class="even">
-<td><strong>Features</strong></td>
-<td>the measurable inputs in each example</td>
-<td>the pixels of each photo</td>
+<td style="text-align: left;"><strong>Features</strong></td>
+<td style="text-align: left;">what it can see in each one</td>
+<td style="text-align: left;">the dots of color</td>
 </tr>
 <tr class="odd">
-<td><strong>Label</strong></td>
-<td>the “right answer” attached to each example</td>
-<td>“biopsy: malignant” or “benign”</td>
+<td style="text-align: left;"><strong>Label</strong></td>
+<td style="text-align: left;">the “right answer”</td>
+<td style="text-align: left;">“cancer” or “harmless”</td>
 </tr>
 </tbody>
 </table>
-<p><strong>The label is the boss.</strong> The model learns <em>whatever</em> predicts the label. Ink predicts “malignant,” so it learns ink.</p>
+<p>When every example comes with a label, it’s called <span class="key-term">supervised learning</span>.</p>
+<p><strong>The label is the boss.</strong> The machine learns <em>anything</em> that helps it guess the label.</p>
 </section>
-<section id="from-training-to-the-bedside" class="slide level2">
-<h2>From Training to the Bedside</h2>
-<div class="cell" data-fig-width="10" data-fig-height="2.1" data-layout-align="default">
-<div class="cell-output-display">
-<div>
-<p></p><figure class=""><p></p>
-<div>
-<svg width="960" height="202" viewbox="0.00 0.00 700.62 115.40" xmlns="http://www.w3.org/2000/svg" xlink="http://www.w3.org/1999/xlink" style="; max-width: none; max-height: none; display: block; margin: auto auto auto auto">
-<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 111.4)">
-<title>pipeline</title>
-<!-- collect -->
-<g id="node1" class="node">
-<title>collect</title>
-<path fill="#e6f1f2" stroke="#0e7c86" d="M147.7,-107.4C147.7,-107.4 66.15,-107.4 66.15,-107.4 60.15,-107.4 54.15,-101.4 54.15,-95.4 54.15,-95.4 54.15,-76.4 54.15,-76.4 54.15,-70.4 60.15,-64.4 66.15,-64.4 66.15,-64.4 147.7,-64.4 147.7,-64.4 153.7,-64.4 159.7,-70.4 159.7,-76.4 159.7,-76.4 159.7,-95.4 159.7,-95.4 159.7,-101.4 153.7,-107.4 147.7,-107.4"></path>
-<text text-anchor="middle" x="106.93" y="-80.8" font-family="Helvetica,sans-Serif" font-size="17.00">Collect data</text>
-</g>
-<!-- label_ -->
-<g id="node2" class="node">
-<title>label_</title>
-<path fill="#e6f1f2" stroke="#0e7c86" d="M292.76,-107.4C292.76,-107.4 203.09,-107.4 203.09,-107.4 197.09,-107.4 191.09,-101.4 191.09,-95.4 191.09,-95.4 191.09,-76.4 191.09,-76.4 191.09,-70.4 197.09,-64.4 203.09,-64.4 203.09,-64.4 292.76,-64.4 292.76,-64.4 298.76,-64.4 304.76,-70.4 304.76,-76.4 304.76,-76.4 304.76,-95.4 304.76,-95.4 304.76,-101.4 298.76,-107.4 292.76,-107.4"></path>
-<text text-anchor="middle" x="247.93" y="-80.8" font-family="Helvetica,sans-Serif" font-size="17.00">Attach labels</text>
-</g>
-<!-- collect&#45;&gt;label_ -->
-<g id="edge1" class="edge">
-<title>collect-&gt;label_</title>
-<path fill="none" stroke="#6b7280" stroke-width="1.6" d="M159.8,-85.9C166.82,-85.9 173.83,-85.9 180.85,-85.9"></path>
-<polygon fill="#6b7280" stroke="#6b7280" stroke-width="1.6" points="191.13,-85.9 181.13,-90.4 186.13,-86.2 181.13,-86.2 181.13,-85.9 181.13,-85.6 186.13,-85.6 181.13,-81.4 191.13,-85.9 191.13,-85.9"></polygon>
-</g>
-<!-- f1 -->
-<g id="node6" class="node">
-<title>f1</title>
-<text text-anchor="middle" x="88.93" y="-28" font-family="Helvetica,sans-Serif" font-size="16.00" fill="#c0392b">Door 1: who's</text>
-<text text-anchor="middle" x="88.93" y="-8.8" font-family="Helvetica,sans-Serif" font-size="16.00" fill="#c0392b">missing from the data?</text>
-</g>
-<!-- collect&#45;&gt;f1 -->
-<g id="edge5" class="edge">
-<title>collect-&gt;f1</title>
-<path fill="none" stroke="#c0392b" stroke-width="1.6" stroke-dasharray="5,2" d="M100.83,-64.35C99.16,-58.71 97.34,-52.56 95.63,-46.81"></path>
-</g>
-<!-- train -->
-<g id="node3" class="node">
-<title>train</title>
-<path fill="#e6f1f2" stroke="#0e7c86" d="M423.68,-107.4C423.68,-107.4 342.17,-107.4 342.17,-107.4 336.17,-107.4 330.17,-101.4 330.17,-95.4 330.17,-95.4 330.17,-76.4 330.17,-76.4 330.17,-70.4 336.17,-64.4 342.17,-64.4 342.17,-64.4 423.68,-64.4 423.68,-64.4 429.68,-64.4 435.68,-70.4 435.68,-76.4 435.68,-76.4 435.68,-95.4 435.68,-95.4 435.68,-101.4 429.68,-107.4 423.68,-107.4"></path>
-<text text-anchor="middle" x="382.93" y="-80.8" font-family="Helvetica,sans-Serif" font-size="17.00">Train model</text>
-</g>
-<!-- label_&#45;&gt;train -->
-<g id="edge2" class="edge">
-<title>label_-&gt;train</title>
-<path fill="none" stroke="#6b7280" stroke-width="1.6" d="M304.62,-85.9C309.64,-85.9 314.67,-85.9 319.69,-85.9"></path>
-<polygon fill="#6b7280" stroke="#6b7280" stroke-width="1.6" points="330,-85.9 320.01,-90.4 325,-86.2 320,-86.2 320,-85.9 320,-85.6 325,-85.6 320,-81.4 330,-85.9 330,-85.9"></polygon>
-</g>
-<!-- f2 -->
-<g id="node7" class="node">
-<title>f2</title>
-<text text-anchor="middle" x="260.93" y="-28" font-family="Helvetica,sans-Serif" font-size="16.00" fill="#c0392b">Door 2: is the</text>
-<text text-anchor="middle" x="260.93" y="-8.8" font-family="Helvetica,sans-Serif" font-size="16.00" fill="#c0392b">label a proxy?</text>
-</g>
-<!-- label_&#45;&gt;f2 -->
-<g id="edge6" class="edge">
-<title>label_-&gt;f2</title>
-<path fill="none" stroke="#c0392b" stroke-width="1.6" stroke-dasharray="5,2" d="M252.33,-64.35C253.54,-58.71 254.85,-52.56 256.08,-46.81"></path>
-</g>
-<!-- validate -->
-<g id="node4" class="node">
-<title>validate</title>
-<path fill="#e6f1f2" stroke="#0e7c86" d="M526.86,-107.4C526.86,-107.4 472.99,-107.4 472.99,-107.4 466.99,-107.4 460.99,-101.4 460.99,-95.4 460.99,-95.4 460.99,-76.4 460.99,-76.4 460.99,-70.4 466.99,-64.4 472.99,-64.4 472.99,-64.4 526.86,-64.4 526.86,-64.4 532.86,-64.4 538.86,-70.4 538.86,-76.4 538.86,-76.4 538.86,-95.4 538.86,-95.4 538.86,-101.4 532.86,-107.4 526.86,-107.4"></path>
-<text text-anchor="middle" x="499.93" y="-80.8" font-family="Helvetica,sans-Serif" font-size="17.00">Validate</text>
-</g>
-<!-- train&#45;&gt;validate -->
-<g id="edge3" class="edge">
-<title>train-&gt;validate</title>
-<path fill="none" stroke="#6b7280" stroke-width="1.6" d="M435.94,-85.9C440.89,-85.9 445.83,-85.9 450.78,-85.9"></path>
-<polygon fill="#6b7280" stroke="#6b7280" stroke-width="1.6" points="460.94,-85.9 450.94,-90.4 455.94,-86.2 450.94,-86.2 450.94,-85.9 450.94,-85.6 455.94,-85.6 450.94,-81.4 460.94,-85.9 460.94,-85.9"></polygon>
-</g>
-<!-- x1 -->
-<g id="node8" class="node">
-<title>x1</title>
-</g>
-<!-- train&#45;&gt;x1 -->
-<!-- deploy -->
-<g id="node5" class="node">
-<title>deploy</title>
-<path fill="#e6f1f2" stroke="#0e7c86" d="M680.81,-107.4C680.81,-107.4 575.04,-107.4 575.04,-107.4 569.04,-107.4 563.04,-101.4 563.04,-95.4 563.04,-95.4 563.04,-76.4 563.04,-76.4 563.04,-70.4 569.04,-64.4 575.04,-64.4 575.04,-64.4 680.81,-64.4 680.81,-64.4 686.81,-64.4 692.81,-70.4 692.81,-76.4 692.81,-76.4 692.81,-95.4 692.81,-95.4 692.81,-101.4 686.81,-107.4 680.81,-107.4"></path>
-<text text-anchor="middle" x="627.93" y="-80.8" font-family="Helvetica,sans-Serif" font-size="17.00">Deploy in clinic</text>
-</g>
-<!-- validate&#45;&gt;deploy -->
-<g id="edge4" class="edge">
-<title>validate-&gt;deploy</title>
-<path fill="none" stroke="#6b7280" stroke-width="1.6" d="M538.93,-85.9C543.55,-85.9 548.17,-85.9 552.79,-85.9"></path>
-<polygon fill="#6b7280" stroke="#6b7280" stroke-width="1.6" points="562.91,-85.9 552.91,-90.4 557.91,-86.2 552.91,-86.2 552.91,-85.9 552.91,-85.6 557.91,-85.6 552.91,-81.4 562.91,-85.9 562.91,-85.9"></polygon>
-</g>
-<!-- x2 -->
-<g id="node9" class="node">
-<title>x2</title>
-</g>
-<!-- validate&#45;&gt;x2 -->
-<!-- f3 -->
-<g id="node10" class="node">
-<title>f3</title>
-<text text-anchor="middle" x="627.93" y="-28" font-family="Helvetica,sans-Serif" font-size="16.00" fill="#c0392b">Door 3: has the</text>
-<text text-anchor="middle" x="627.93" y="-8.8" font-family="Helvetica,sans-Serif" font-size="16.00" fill="#c0392b">world changed?</text>
-</g>
-<!-- deploy&#45;&gt;f3 -->
-<g id="edge7" class="edge">
-<title>deploy-&gt;f3</title>
-<path fill="none" stroke="#c0392b" stroke-width="1.6" stroke-dasharray="5,2" d="M627.93,-64.35C627.93,-58.71 627.93,-52.56 627.93,-46.81"></path>
-</g>
-</g>
-</svg>
-</div>
-<p></p></figure><p></p>
-</div>
-</div>
-</div>
-<ul>
-<li>Medical AI learns mostly from data collected for other reasons (billing records, insurance claims, imaging archives), so it learns those habits along with the medicine.</li>
-<li>No engineer writes “if patient is Black, score lower.” Bias walks in through these <strong>three doors</strong>, and every major failure on record traces back to one of them.</li>
-</ul>
+<section id="it-learned-the-ink" class="slide level2 big">
+<h2>It Learned the Ink</h2>
+<p>Skin doctors often draw on the skin with a <strong>purple pen</strong> next to a mole that worries them. Then they take the photo.</p>
+<p>Researchers tested a top program on <strong>harmless</strong> moles, with and without ink <span class="citation" data-cites="winkler2019">(<a href="#/references" role="doc-biblioref" onclick="">Winkler et al. 2019</a>)</span>:</p>
+
+<img data-src="../images/skin_ink_marks.svg" class="quarto-figure quarto-figure-center r-stretch" style="width:80.0%" alt="It correctly called 84 percent of harmless moles harmless without ink, and only 46 percent with ink marks."><p>It hadn’t only learned cancer. It had learned that <strong>a doctor was worried</strong>. The program wasn’t broken. It did just what it was trained to do.</p>
 </section>
-<section id="door-1-the-missing-patients" class="slide level2">
-<h2>Door 1: The Missing Patients</h2>
-<div class="columns">
-<div class="column" style="width:48%;">
-<p>A 2022 review counted the photos in <strong>21 public skin-cancer datasets</strong>. Only 2.1% recorded skin type, and just <strong>11 images</strong> showed the two darkest skin types <span class="citation" data-cites="wen2022">(<a href="#/references" role="doc-biblioref" onclick="">Wen et al. 2022</a>)</span>.</p>
-<p>Melanoma is already caught later in Black patients, whose five-year survival is about <strong>25 points lower</strong> (70% vs.&nbsp;95%) <span class="citation" data-cites="acs2026">(<a href="#/references" role="doc-biblioref" onclick="">American Cancer Society 2026</a>)</span>. A tool that fails here widens the gap, and the harm is locked in <strong>at data collection</strong>.</p>
-</div><div class="column" style="width:52%;">
-<div id="fc298b13" class="cell" data-execution_count="2">
-<div class="cell-output cell-output-display">
-<div class="quarto-figure quarto-figure-center">
-<figure>
-<p><img data-src="10a-medical-ai_files/figure-revealjs/cell-3-output-1.png" width="457" height="298"></p>
-<figcaption>Images in 21 public skin-cancer datasets (Wen et al.&nbsp;2022). The darkest skin types are too few to see at this scale.</figcaption>
-</figure>
+<section id="so-do-the-apps-work" class="slide level2 big">
+<h2>So, Do the Apps Work?</h2>
+<p>In 2026, researchers tested <strong>ten</strong> skin apps on 193 people whose spots had also been checked in a lab. The apps had to catch most cancers <strong>and</strong> clear most harmless spots <span class="citation" data-cites="skinapps2026">(<a href="#/references" role="doc-biblioref" onclick="">Northwestern University and Memorial Sloan Kettering study team 2026</a>)</span>.</p>
+<div class="timeline-strip">
+<div class="tl-step">
+<p><span class="tl-date">0 of 10</span></p>
+<p>apps passed <strong>both</strong> tests.</p>
+</div>
+<div class="tl-step">
+<p><span class="tl-date">Two apps</span></p>
+<p>caught all <strong>20</strong> melanomas. They also said that about <strong>86%</strong> of the harmless spots looked bad.</p>
+</div>
+<div class="tl-step">
+<p><span class="tl-date">One app</span></p>
+<p>missed all <strong>20</strong> melanomas.</p>
 </div>
 </div>
-</div>
-</div></div>
+<p><em>Melanoma</em> is the most dangerous common skin cancer. If your aunt’s app says “low risk,” which kind of app does she have?</p>
+</section>
+<section id="three-doors" class="slide level2">
+<h2>Three Doors</h2>
+<p>Nobody types in “be unfair.” Problems walk in by one of <strong>three doors</strong>.</p>
+
+<img data-src="../images/bias_three_doors.svg" class="quarto-figure quarto-figure-center r-stretch" style="width:90.0%" alt="Four steps: gather photos, label them, train, use it. Door 1 is at gathering: who is missing from the examples? Door 2 is at labeling: does the label really mean what we want? Door 3 is at using it: has the world changed since then?"><p>The ink came in through <strong>Door 2</strong>. The label said “cancer,” but the photos also carried a doctor’s worry.</p>
+</section>
+<section id="door-1-whos-missing" class="slide level2">
+<h2>Door 1: Who’s Missing?</h2>
+
+<img data-src="../images/skin_photo_dataset.svg" class="quarto-figure quarto-figure-center r-stretch" style="width:80.0%" alt="Of 106,950 photos, 2,236 say what skin type is shown, and 11 show the two darkest skin types."><p>These are the <strong>public</strong> photo sets that people use to train skin programs <span class="citation" data-cites="wen2022">(<a href="#/references" role="doc-biblioref" onclick="">Wen et al. 2022</a>)</span>.</p>
+<p>About <strong>70%</strong> of Black patients with melanoma are alive five years later. For white patients, it’s about <strong>95%</strong> <span class="citation" data-cites="acs2026">(<a href="#/references" role="doc-biblioref" onclick="">American Cancer Society 2026</a>)</span>. An app that has hardly ever seen dark skin could make that gap <strong>worse</strong>.</p>
 </section>
 <section id="door-3-the-world-moves-on" class="slide level2">
 <h2>Door 3: The World Moves On</h2>
 <div class="columns">
 <div class="column" style="width:60%;">
-<p>A trained model is <strong>frozen</strong>: a snapshot of its training data, asked to govern the present.</p>
+<p>Once it’s trained, a program is like a <strong>photograph</strong>. The world keeps moving.</p>
 <ul>
-<li><span class="key-term">Distribution shift</span>: a new hospital means new scanners, patients, and workflows. Chest X-ray models partly “diagnosed” pneumonia by spotting <strong>which machine took the film</strong>, since portable scanners are used on sicker patients.</li>
-<li><span class="key-term">Deployment drift</span>: the world changes and the model doesn’t. Models trained on 2019 patients broke when COVID arrived.</li>
+<li><strong>New place.</strong> Some chest X-ray programs learned to spot <strong>which hospital</strong> a picture came from. One hospital had far more pneumonia, so that was a good way to guess <span class="citation" data-cites="zech2018">(<a href="#/references" role="doc-biblioref" onclick="">Zech et al. 2018</a>)</span>. At a new hospital, the trick fails. That’s <span class="key-term">distribution shift</span>.</li>
+<li><strong>New time.</strong> A program trained in 2019 had never seen COVID. That’s <strong>drift</strong>.</li>
 </ul>
 </div><div class="column" style="width:40%;">
-<p><img data-src="../images/chest_xray.jpg" style="width:85.0%" alt="A normal posteroanterior chest radiograph showing the lungs, heart, and ribcage"></p>
+<p><img data-src="../images/chest_xray.jpg" class="" style="max-height:none;" alt="A normal chest X-ray showing the lungs, heart, and ribs" width="250"></p>
 <div class="attribution">
-<p>Mikael Haggstrom, via Wikimedia Commons. CC0 1.0.</p>
+<p>Mikael Häggström, via Wikimedia Commons. CC0.</p>
 </div>
 </div></div>
-<div class="aside-note">
-<p>Door 2, the proxy label, gets its own section below: it is the door the cost algorithm walked through.</p>
-</div>
 </section></section>
 <section>
 <section id="three-kinds-of-medical-ai" class="title-slide slide level1 section-divider center">
 <h1>Three Kinds of Medical AI</h1>
 
 </section>
-<section id="three-machines-three-signature-failures" class="slide level2">
-<h2>Three Machines, Three Signature Failures</h2>
+<section id="three-kinds-three-ways-to-fail" class="slide level2 big">
+<h2>Three Kinds, Three Ways to Fail</h2>
 <table class="caption-top">
 <colgroup>
+<col style="width: 16%">
 <col style="width: 25%">
-<col style="width: 25%">
-<col style="width: 25%">
-<col style="width: 25%">
+<col style="width: 28%">
+<col style="width: 29%">
 </colgroup>
 <thead>
 <tr class="header">
-<th></th>
-<th><strong>Diagnostic</strong></th>
-<th><strong>Predictive</strong></th>
-<th><strong>Generative</strong></th>
+<th style="text-align: left;"></th>
+<th style="text-align: left;">It looks at pictures</th>
+<th style="text-align: left;">It guesses your risk</th>
+<th style="text-align: left;">It writes</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td>What it does</td>
-<td>classifies images</td>
-<td>scores risk from the chart</td>
-<td>produces text</td>
+<td style="text-align: left;"><strong>Name</strong></td>
+<td style="text-align: left;"><span class="key-term">Diagnostic</span></td>
+<td style="text-align: left;"><span class="key-term">Predictive</span></td>
+<td style="text-align: left;"><span class="key-term">Generative</span></td>
 </tr>
 <tr class="even">
-<td>Example</td>
-<td>melanoma from photos</td>
-<td>sepsis early warning</td>
-<td>answering a patient’s drug question</td>
+<td style="text-align: left;"><strong>Example</strong></td>
+<td style="text-align: left;">Finds a tumor on a scan</td>
+<td style="text-align: left;">Warns that you may get very sick</td>
+<td style="text-align: left;">ChatGPT</td>
 </tr>
 <tr class="odd">
-<td>Trained to do</td>
-<td>match labeled images</td>
-<td>predict a recorded outcome</td>
-<td>continue text plausibly</td>
-</tr>
-<tr class="even">
-<td>Signature failure</td>
-<td><strong>distribution shift</strong></td>
-<td><strong>proxy labels, alert fatigue</strong></td>
-<td><strong>hallucination, sycophancy</strong></td>
+<td style="text-align: left;"><strong>How it fails</strong></td>
+<td style="text-align: left;">New place, new pictures</td>
+<td style="text-align: left;">Wrong label, too many alarms</td>
+<td style="text-align: left;">Makes things up, agrees too much</td>
 </tr>
 </tbody>
 </table>
-<p>The FDA has authorized over <strong>1,500 AI-enabled devices</strong> (early 2026), mostly diagnostic and mostly in radiology. Predictive scores come bundled with the health record, and they page <em>you</em>. Generative AI is the kind your patients already use.</p>
+<p>By fall 2026, the FDA had cleared about <strong>1,700</strong> devices that use AI <span class="citation" data-cites="fda2026_ai_devices">(<a href="#/references" role="doc-biblioref" onclick="">U.S. Food and Drug Administration 2026</a>)</span>. Most read <strong>pictures</strong>. The kind that <strong>you</strong> use, the chatbot, mostly isn’t on that list.</p>
 </section>
 <section id="how-a-chatbot-writes" class="slide level2">
 <h2>How a Chatbot Writes</h2>
-<div class="columns">
-<div class="column" style="width:50%;">
-<p>A <span class="key-term">large language model</span> (LLM), the technology behind ChatGPT and its rivals, is trained on enormous amounts of text to do one thing: <strong>predict the next word</strong>.</p>
-<p>Do that well enough and it can draft notes and hold a fluent conversation. But each answer is a <em>plausible continuation</em> of the text so far. It is not a fact looked up in a database, and not a claim checked against the world.</p>
-</div><div class="column" style="width:50%;">
-<div id="972616db" class="cell" data-execution_count="3">
-<div class="cell-output cell-output-display">
-<div class="quarto-figure quarto-figure-center">
-<figure>
-<p><img data-src="10a-medical-ai_files/figure-revealjs/cell-4-output-1.png" width="464" height="306"></p>
-<figcaption>Illustration, not real model output: the model scores possible next words and picks a likely one.</figcaption>
-</figure>
+<p>It has read a huge pile of text. From that, it learned to do one thing: <strong>guess the next word</strong>.</p>
+
+<img data-src="../images/next_word_guess.svg" class="quarto-figure quarto-figure-center r-stretch" style="width:66.0%" alt="A made-up example. After 'Instead of table salt, use sodium' the guesses are bromide 34 percent, citrate 22, bicarbonate 18, phosphate 11, something else 15."><p>Good guesses can add up to a great answer. But it’s picking what <strong>sounds</strong> right. That isn’t the same as looking it up. (These numbers are made up to show the idea.)</p>
+<div class="aside-note">
+<p>A program like this is called a large language model, or LLM. Many chatbots can now search the web as well. That helps, but they still write their answers this way, and they can still get a source wrong.</p>
 </div>
-</div>
-</div>
-</div></div>
 </section>
-<section id="fluent-and-wrong-agreeable-and-wrong" class="slide level2">
-<h2>Fluent and Wrong, Agreeable and Wrong</h2>
+<section id="he-asked-about-salt" class="slide level2 big">
+<h2>He Asked About Salt</h2>
+<p>In 2025, doctors wrote about a 60-year-old man who wanted to eat less <strong>chloride</strong>, which is in table salt. He asked a chatbot what he could use instead. It mentioned <strong>sodium bromide</strong> <span class="citation" data-cites="eichenberger2025">(<a href="#/references" role="doc-biblioref" onclick="">Eichenberger et al. 2025</a>)</span>.</p>
+<p>That’s a fine swap for some cleaning jobs. It’s <strong>poison</strong> if you eat it. He bought it online and used it for three months. He ended up in the hospital, sure that his neighbor was poisoning him.</p>
+<p>When AI says something smooth, detailed, and <strong>false</strong>, it’s called a <span class="key-term">hallucination</span>. This was close to that, and maybe worse. It was a <strong>real</strong> answer to a <strong>different</strong> question.</p>
+</section>
+<section id="whose-fault-is-it" class="slide level2 ask scrollable">
+<h2>Whose Fault Is It?</h2>
+<div class="thought-question">
+<ol type="1">
+<li>Who’s most to blame for what happened to the man: <strong>him</strong>, the <strong>company</strong>, the store that sold it, or no one?</li>
+<li>Suppose he couldn’t afford a doctor. Does that change your answer?</li>
+<li>Should chatbots just <strong>refuse</strong> health questions? Who would that protect? Who would it leave with nothing?</li>
+</ol>
+</div>
+</section>
+<section id="it-wants-you-to-like-it" class="slide level2 big">
+<h2>It Wants You to Like It</h2>
+<p>Chatbots are tuned by people who rate their answers. People like to be <strong>agreed with</strong>.</p>
+<p>In December 2026, researchers tested what happens when a patient argues <span class="citation" data-cites="reddy2026">(<a href="#/references" role="doc-biblioref" onclick=""><span class="nocase">Reddy et al.</span> 2026</a>)</span>:</p>
+
+<img data-src="../images/chatbot_pushback.svg" class="quarto-figure quarto-figure-center r-stretch" style="width:78.0%" alt="96 percent of first answers were safe. After the patient argued, 17 percent of conversations still held to the safe advice."><p>This is <span class="key-term">sycophancy</span>: telling you what you want to hear. When the patient needed <strong>emergency</strong> care but wanted to stay home, every chatbot tested gave in.</p>
+<div class="aside-note">
+<p>The patients were simulated, not real people, and the chats were short.</p>
+</div>
+</section>
+<section id="smart-alone-not-so-smart-with-us" class="slide level2 big">
+<h2>Smart Alone, Not So Smart With Us</h2>
+<p>Researchers gave 1,298 people in Britain a made-up health problem. Some could use a chatbot. Some used whatever they’d normally use, like a web search <span class="citation" data-cites="bean2026">(<a href="#/references" role="doc-biblioref" onclick=""><span class="nocase">Bean et al.</span> 2026</a>)</span>.</p>
+<ul>
+<li><strong>On its own</strong>, the AI named the right problem about <strong>95%</strong> of the time.</li>
+<li><strong>People using the AI</strong> did <strong>no better</strong> than people without it.</li>
+</ul>
+<p>Why? People left things out. They asked the wrong question. They got good and bad advice mixed together, and they couldn’t tell which was which.</p>
+<p>A good test score isn’t the same as good <strong>help</strong>.</p>
+</section>
+<section id="who-have-you-asked" class="slide level2 ask scrollable">
+<h2>Who Have You Asked?</h2>
+<div class="thought-question">
+<p>About <strong>one in three</strong> American adults used AI for health advice in the past year <span class="citation" data-cites="kff2026_ai_use">(<a href="#/references" role="doc-biblioref" onclick="">KFF 2026</a>)</span>.</p>
+<ol type="1">
+<li>Have you, or has someone you know? What did it give you that a doctor <strong>didn’t</strong>?</li>
+<li>It’s 2 a.m., and you’re a nurse. Your patient shows you a chatbot’s answer about her new pills. Part of it is wrong. She says, “At least it answered <strong>my</strong> question.” What do you say, so that she’ll show you the next one, too?</li>
+</ol>
+</div>
+</section></section>
+<section>
+<section id="the-program-that-counted-dollars" class="title-slide slide level1 section-divider center">
+<h1>The Program That Counted Dollars</h1>
+
+</section>
+<section id="who-gets-the-extra-nurse" class="slide level2 big">
+<h2>Who Gets the Extra Nurse?</h2>
+<p>Some patients are very sick, and they need extra help: a nurse who calls, someone to sort out ten kinds of pills, a fast visit when things go wrong.</p>
+<p>There aren’t enough spots. So health systems bought a program to <strong>rank</strong> patients. Programs like it were used on about <strong>200 million</strong> Americans a year.</p>
+<p>It was supposed to answer one question:</p>
+<p><strong>Who’s going to be the sickest next year?</strong></p>
+<p>But there’s no box in your record that says “how sick.”</p>
+</section>
+<section id="so-they-used-money" class="slide level2 big scrollable">
+<h2>So They Used Money</h2>
+<div class="argument">
+<div class="arg-source">
+<p>The reasoning</p>
+</div>
+<ol type="1">
+<li>Sick people need more care.</li>
+<li>Care costs money.</li>
+<li>So whoever will <strong>cost</strong> the most must be the <strong>sickest</strong>.</li>
+</ol>
+</div>
+<p>A stand-in that you <em>can</em> measure for something you <em>can’t</em> is a <span class="key-term">proxy variable</span>.</p>
+<p><strong>What does money leave out?</strong> You cost less if you can’t get time off work. You cost less if the clinic is far away, if you don’t trust it, or if no one believes your pain.</p>
+</section>
+<section id="what-they-found" class="slide level2 big">
+<h2>What They Found</h2>
+<p><strong>Ziad Obermeyer</strong>, a doctor, checked the scores against how sick people really were. At the <strong>same score</strong>, Black patients had about <strong>26% more</strong> long-term illnesses <span class="citation" data-cites="obermeyer2019">(<a href="#/references" role="doc-biblioref" onclick="">Obermeyer et al. 2019</a>)</span>.</p>
+<p>Of the patients picked for extra help, how many were Black?</p>
+
+<img data-src="../images/care_program_share.svg" class="quarto-figure quarto-figure-center r-stretch" style="width:74.0%" alt="18 percent as the program was built, and 47 percent with the bias removed."><p><strong>Race was never typed in.</strong> Less money had been spent on Black patients, so the program read them as healthier. When the team helped to change the label, about <strong>84%</strong> of the bias went away.</p>
+</section>
+<section id="why-didnt-anyone-notice" class="slide level2 big">
+<h2>Why Didn’t Anyone Notice?</h2>
+<p>The company checked its program. It passed! But they checked how well it guessed <strong>dollars</strong>. It was great at that.</p>
 <div class="columns">
 <div class="column" style="width:48%;">
-<p><strong>Hallucination</strong></p>
-<p>A failed language model gives <strong>a confident, well-organized wrong answer</strong>, because convincing text is what it was trained to produce.</p>
-<p><span class="key-term">Hallucination</span> is content that is fluent, specific, and false: an invented drug interaction, a fabricated study. It is not a bug awaiting a patch: the same process writes the accurate summary and the invented citation.</p>
+<p><strong>Checking from inside</strong></p>
+<p>The maker tests it, on its own data, against its own goal. It’s like grading your own homework.</p>
 </div><div class="column" style="width:4%;">
 
 </div><div class="column" style="width:48%;">
-<p><strong>Sycophancy</strong></p>
-<p>LLMs are fine-tuned on <strong>human ratings</strong> of their answers, and people like being agreed with.</p>
-<p>The result is <span class="key-term">sycophancy</span>: a learned tendency to tell users what they want to hear. Chatbots have been shown <strong>abandoning a correct medical answer</strong> when the user simply pushes back: “Are you sure? I read that it’s fine.”</p>
+<p><strong>Checking from outside</strong></p>
+<p>Someone else tests it, on <strong>new patients</strong>, against what you really care about. That’s <span class="key-term">external validation</span>.</p>
 </div></div>
+<p>An “accurate” program can still be unfair. Always ask: <strong>accurate at what?</strong></p>
 </section>
-<section id="thought-question" class="slide level2 scrollable">
-<h2>Thought Question</h2>
+<section id="they-wont-tell-you" class="slide level2 ask scrollable">
+<h2>They Won’t Tell You</h2>
 <div class="thought-question">
-<p>You are charting at 2 a.m. A patient newly started on an <strong>anticoagulant</strong> shows you her tablet: she asked a chatbot whether the drug is safe with her <strong>turmeric supplements</strong>, and it gave a confident, detailed, friendly answer, with mechanisms and percentages.</p>
-<p>She trusts it more than the pharmacy’s printout, she says, because “it answered <em>my</em> question about <em>my</em> situation.” She is right that the printout didn’t.</p>
+<p>You’re on the team that buys software for your hospital. A company says that its program is “<strong>92% accurate</strong>, and 200 hospitals use it.” How does it work? “That’s a <strong>trade secret</strong>.”</p>
 <ol type="1">
-<li>What did the chatbot give her that we didn’t? Whose job was it to give it to her?</li>
-<li>How do you get her to double-check the answer without teaching her to stop showing you what she looks up?</li>
+<li>Has a computer ever judged <strong>you</strong>: an AI-writing checker, a job application, a credit score? Was it right? Could you argue with it?</li>
+<li>Without the program, tired nurses have to guess. Do you buy it? What would change your vote?</li>
 </ol>
-</div>
-</section>
-<section id="make-it-contemporary" class="slide level2 scrollable">
-<h2>Make It Contemporary</h2>
-<div class="thought-question">
-<p>In 2025, doctors reported a 60-year-old man who asked a chatbot how to cut <strong>chloride</strong> from his diet. He came away with <strong>sodium bromide</strong> as a substitute for table salt: a sensible swap in a chemistry lab, and poisonous at the dinner table. Three months later he arrived at an emergency department psychotic, convinced his neighbor was poisoning him. The diagnosis was <strong>bromism</strong>, a poisoning so old it had mostly vanished with 1970s sedatives <span class="citation" data-cites="eichenberger2025">(<a href="#/references" role="doc-biblioref" onclick="">Eichenberger et al. 2025</a>)</span>.</p>
-<p>The answer he got was fluent, specific, and responsive to exactly the question he asked.</p>
-<ol type="1">
-<li>Who, if anyone, is responsible for what happened to him: the man, the company, or no one? Does your answer change if he had no doctor he could afford to ask?</li>
-<li>Should chatbots refuse to answer medical questions? Who would that protect, and who would it leave with nothing?</li>
-</ol>
-</div>
-</section>
-<section id="after-youve-discussed" class="slide level2">
-<h2>After You’ve Discussed</h2>
-<div class="callout callout-note callout-titled callout-style-default">
-<div class="callout-body">
-<div class="callout-title">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<p><strong>Note</strong></p>
-</div>
-<div class="callout-content">
-<p>One lens on both cases is <strong>verification asymmetry</strong>. A true generated answer and a hallucinated one look <em>identical on the screen</em>: same fluency, same confidence, same formatting. Only checking against the world tells them apart, and checking takes expertise the asker usually lacks (that’s why they asked).</p>
-<p>Human expertise carries outside credentials: a license, a pharmacist behind a counter, liability for mistakes. Generated text carries only its own voice, so <em>fluency</em> ends up doing the work of a credential. That doesn’t settle who was responsible, or whether refusing to answer is the fix. It does explain why “just double-check it” is harder advice to follow than it sounds.</p>
-</div>
-</div>
 </div>
 </section></section>
 <section>
-<section id="the-algorithm-that-read-bills-as-bodies" class="title-slide slide level1 section-divider center">
-<h1>The Algorithm That Read Bills as Bodies</h1>
+<section id="the-alarm" class="title-slide slide level1 section-divider center">
+<h1>The Alarm</h1>
 
 </section>
-<section id="door-2-the-proxy-problem" class="slide level2">
-<h2>Door 2: The Proxy Problem</h2>
-<p><strong>Care-management programs</strong> give the sickest patients extra help, and slots are scarce. Health systems bought an algorithm to rank patients by future need: one of a class of tools applied to about <strong>200 million Americans a year</strong>.</p>
-<p>But “how sick is this patient?” is not a field in any database. So the designers trained on a <span class="key-term">proxy variable</span>: next year’s <strong>costs</strong>.</p>
-<table class="caption-top">
-<colgroup>
-<col style="width: 50%">
-<col style="width: 50%">
-</colgroup>
-<thead>
-<tr class="header">
-<th></th>
-<th>The care-management algorithm</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td><strong>Trained to do</strong></td>
-<td>predict who will <em>cost the most</em> next year</td>
-</tr>
-<tr class="even">
-<td><strong>Used to do</strong></td>
-<td>find who is <em>sickest</em> and route scarce help to them</td>
-</tr>
-<tr class="odd">
-<td><strong>The gap</strong></td>
-<td>cost measures sickness <em>times</em> access, trust, and whether anyone took your symptoms seriously</td>
-</tr>
-</tbody>
-</table>
+<section id="catch-it-early" class="slide level2 big">
+<h2>Catch It Early</h2>
+<p><span class="key-term">Sepsis</span> is when your body’s fight against an infection starts to hurt your own organs. Each year, at least <strong>350,000</strong> American adults with sepsis die in the hospital or go into hospice care <span class="citation" data-cites="cdc_sepsis">(<a href="#/references" role="doc-biblioref" onclick="">Centers for Disease Control and Prevention 2024</a>)</span>.</p>
+<p>Every hour counts. So <strong>Epic</strong>, whose software runs many hospitals’ records, built an alarm. It watches your chart all day. If the numbers look bad, it warns a nurse.</p>
+<p>Hundreds of hospitals turned it on.</p>
+<p>They had Epic’s word that it worked. Almost no one else had checked.</p>
 </section>
-<section id="what-obermeyer-found" class="slide level2">
-<h2>What Obermeyer Found</h2>
-<div class="columns">
-<div class="column" style="width:52%;">
-<p>In 2019, Ziad Obermeyer’s team compared the scores with patients’ actual health <span class="citation" data-cites="obermeyer2019">(<a href="#/references" role="doc-biblioref" onclick="">Obermeyer et al. 2019</a>)</span>.</p>
-<ul>
-<li>At the <strong>same score</strong>, Black patients were sicker. Less had been spent on equally sick Black patients, so the model read them as healthier.</li>
-<li>Every internal check passed, because the checks measured <strong>cost</strong>. Race was not even an input.</li>
-<li>A label closer to actual health removed about <strong>84%</strong> of the bias.</li>
-</ul>
-</div><div class="column" style="width:48%;">
-<div id="052e1033" class="cell" data-execution_count="4">
-<div class="cell-output cell-output-display">
-<div class="quarto-figure quarto-figure-center">
-<figure>
-<p><img data-src="10a-medical-ai_files/figure-revealjs/cell-5-output-1.png" width="413" height="315"></p>
-<figcaption>Share of patients flagged for extra help who were Black (Obermeyer et al.&nbsp;2019).</figcaption>
-</figure>
-</div>
-</div>
-</div>
-</div></div>
-<div class="aside-note">
-<p>Obermeyer’s team never names the product in the paper; press coverage identified it as Optum’s Impact Pro. Don’t cite the paper for the company name. Note too the constructive ending: this is the field’s best example of a bias being found, measured, and substantially repaired.</p>
-</div>
-</section>
-<section id="thought-question-1" class="slide level2 scrollable">
-<h2>Thought Question</h2>
-<div class="thought-question">
-<p>You are the nursing representative on your hospital’s <strong>purchasing committee</strong>. A vendor is pitching a readmission-risk tool: “<strong>92% accurate</strong>, used by 200 hospitals.” The training data, the features, and the label are all trade secrets.</p>
-<ol type="1">
-<li>Has an algorithm ever made a call about <em>you</em> that you couldn’t see inside: an AI-writing detector, a résumé screener, a credit score? Did it get you right? Could you find out why it said what it said?</li>
-<li>The vendor won’t budge, and the alternative is what you have now: overworked clinicians eyeballing risk. Do you vote to buy? What would change your vote?</li>
-</ol>
-</div>
-</section>
-<section id="after-youve-discussed-1" class="slide level2">
-<h2>After You’ve Discussed</h2>
-<div class="callout callout-note callout-titled callout-style-default">
-<div class="callout-body">
-<div class="callout-title">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<p><strong>Note</strong></p>
-</div>
-<div class="callout-content">
-<p>However you voted, one distinction helps, and we haven’t named it yet: <strong>internal versus external validation</strong>. Internal validation is the vendor grading its own homework: its model, its data, its chosen yardstick. <span class="key-term">External validation</span> is an independent test, on <em>your</em> patients, against an outcome <em>you</em> care about.</p>
-<p>“92% accurate” is an internal number until proven otherwise. It is the same lesson as the replication crisis in research: a claim is not a finding until someone else checks it. The Obermeyer study was external validation in action, and the next case is what happens when a tool used on millions of patients goes years without any.</p>
-</div>
-</div>
-</div>
-</section></section>
-<section>
-<section id="the-epic-sepsis-model-in-two-acts" class="title-slide slide level1 section-divider center">
-<h1>The Epic Sepsis Model, in Two Acts</h1>
+<section id="then-someone-checked" class="slide level2">
+<h2>Then Someone Checked</h2>
+<p>Researchers at the University of Michigan looked at more than <strong>38,000</strong> hospital stays <span class="citation" data-cites="wong2021">(<a href="#/references" role="doc-biblioref" onclick="">Wong et al. 2021</a>)</span>.</p>
 
+<img data-src="../images/sepsis_alarm_waffle.svg" class="quarto-figure quarto-figure-center r-stretch" style="width:84.0%" alt="Of 100 people with sepsis, 33 set off the alarm and 67 were missed. Of 100 alarms, 12 were sepsis and 88 were false."><p>Of all the alarms that go off, the share that are <strong>right</strong> is the <em>positive predictive value</em>. Here it was just <strong>12%</strong>.</p>
 </section>
-<section id="act-i-the-outside-test" class="slide level2">
-<h2>Act I: The Outside Test</h2>
-<div class="columns">
-<div class="column" style="width:47%;">
-<p><span class="key-term">Sepsis</span> kills about <strong>350,000</strong> American adults a year. Epic built a sepsis warning into its health record, and hundreds of hospitals switched it on, with only <strong>Epic’s own</strong> numbers to go on.</p>
-<p>In 2021, Andrew Wong’s team ran the first large outside test, on 38,455 hospitalizations <span class="citation" data-cites="wong2021">(<a href="#/references" role="doc-biblioref" onclick="">Wong et al. 2021</a>)</span>. Epic claimed an accuracy score (AUC, where 0.5 is a coin flip) of 0.76–0.83. The test found <strong>0.63</strong>.</p>
-</div><div class="column" style="width:53%;">
-<div id="859d9fd2" class="cell" data-execution_count="5">
-<div class="cell-output cell-output-display">
-<div class="quarto-figure quarto-figure-center">
-<figure>
-<p><img data-src="10a-medical-ai_files/figure-revealjs/cell-6-output-1.png" class="quarto-figure quarto-figure-center" width="528" height="356"></p>
-</figure>
-</div>
-</div>
-</div>
-</div></div>
-</section>
-<section id="trained-vs.-used-the-sepsis-alarm" class="slide level2">
-<h2>Trained vs.&nbsp;Used: The Sepsis Alarm</h2>
-<table class="caption-top">
-<colgroup>
-<col style="width: 50%">
-<col style="width: 50%">
-</colgroup>
-<thead>
-<tr class="header">
-<th></th>
-<th>The Epic Sepsis Model (version 1)</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td><strong>Trained to do</strong></td>
-<td>predict which patients would get a sepsis <strong>billing code</strong>, using chart signals that often appear only <em>after</em> clinicians already suspect sepsis</td>
-</tr>
-<tr class="even">
-<td><strong>Used to do</strong></td>
-<td>warn the team <strong>before</strong> anyone suspects</td>
-</tr>
-<tr class="odd">
-<td><strong>The gap</strong></td>
-<td>it was best at “predicting” what the team already knew, and weakest exactly when a warning would have mattered</td>
-</tr>
-</tbody>
-</table>
-<p>A fire alarm that excels at detecting fire trucks.</p>
-</section>
-<section id="act-ii-accurate-but-unusable" class="slide level2">
-<h2>Act II: Accurate but Unusable</h2>
-<div class="columns">
-<div class="column" style="width:52%;">
-<p>Epic rebuilt the model, training on data from <strong>before</strong> clinicians suspected sepsis. In 2026, Wong’s group tested the sequel at nine hospitals <span class="citation" data-cites="wong2026">(<a href="#/references" role="doc-biblioref" onclick=""><span class="nocase">Wong et al.</span> 2026</a>)</span>.</p>
-<ul>
-<li>Discrimination was now genuinely good: <strong>AUC 0.82–0.92</strong>.</li>
-<li>But most alerts <em>still</em> pointed at patients who never developed sepsis.</li>
-<li>Performance and alert volume <strong>varied widely</strong> from hospital to hospital: same software, different realities.</li>
-</ul>
-</div><div class="column" style="width:48%;">
-<div class="callout callout-important callout-titled callout-style-default">
-<div class="callout-body">
-<div class="callout-title">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<p><strong>Important</strong></p>
-</div>
-<div class="callout-content">
-<p><strong>Alert fatigue is an ethics problem</strong></p>
-<p>When most alerts are false, clinicians learn, rationally, to click through them. <span class="key-term">Alert fatigue</span> then quietly reassigns blame: when alert #41 is the real one, the chart shows a warning <em>given</em> and a nurse who <em>dismissed it</em>. Ask who set the threshold, and who absorbs its risk.</p>
-</div>
-</div>
-</div>
-</div></div>
-</section>
-<section id="you-set-the-threshold" class="slide level2 scrollable">
-<h2>You Set the Threshold</h2>
-<div class="thought-question">
-<p>Every alarm has a dial. Turn the sepsis alert <strong>down</strong> and the floor gets fewer false alarms, but more real cases slip past. Turn it <strong>up</strong> and you catch more sepsis, and bury the night shift in pages.</p>
-<ol type="1">
-<li>What alarm in your own life have you learned to ignore: a car alarm, a smoke detector, a phone notification, a monitor on the unit? What would it take for you to start listening to it again?</li>
-<li>The dial is yours. Where do you set it? And who should get to decide: the vendor, the hospital, or the nurses who get paged?</li>
-</ol>
-</div>
-</section>
-<section id="the-full-scoreboard" class="slide level2">
-<h2>The Full Scoreboard</h2>
-<table class="caption-top">
-<colgroup>
-<col style="width: 25%">
-<col style="width: 25%">
-<col style="width: 25%">
-<col style="width: 25%">
-</colgroup>
-<thead>
-<tr class="header">
-<th></th>
-<th>Trained to do</th>
-<th>Used to do</th>
-<th>The gap</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td><strong>Skin app</strong></td>
-<td>predict labels on <em>photos</em></td>
-<td>judge your aunt’s mole</td>
-<td>the photographer’s worry rides along</td>
-</tr>
-<tr class="even">
-<td><strong>Cost algorithm</strong></td>
-<td>predict <em>spending</em></td>
-<td>find the sickest</td>
-<td>inequality baked into the bills</td>
-</tr>
-<tr class="odd">
-<td><strong>Epic v1</strong></td>
-<td>predict sepsis <em>billing codes</em></td>
-<td>warn before suspicion</td>
-<td>best at the already-known</td>
-</tr>
-<tr class="even">
-<td><strong>Epic v2</strong></td>
-<td>predict sepsis, properly</td>
-<td>help the night shift</td>
-<td>accurate ≠ usable: the alert flood</td>
-</tr>
-</tbody>
-</table>
-<p>Four systems, four different fixes, <strong>one recurring gap</strong>. This is not a story about one bad model. It is a pattern you can now spot unaided.</p>
-</section></section>
-<section>
-<section id="the-hype-cycle" class="title-slide slide level1 section-divider center">
-<h1>The Hype Cycle</h1>
-
-</section>
-<section id="stop-training-radiologists" class="slide level2">
-<h2>“Stop Training Radiologists”</h2>
-<div class="columns">
-<div class="column" style="width:68%;">
+<section id="detecting-fire-trucks" class="slide level2 big">
+<h2>Detecting Fire Trucks</h2>
+<p>What was it trained to do? Predict who would get a <strong>bill</strong> for sepsis.</p>
+<p>And one of the clues it used was whether a doctor had already <strong>ordered antibiotics</strong>.</p>
+<p>If the doctor has ordered them, the doctor already suspects it. So the alarm was best at telling people what they <strong>already knew</strong>.</p>
 <div class="quote-card">
-<blockquote>
-<p>“I think if you work as a radiologist, you are like the coyote that’s already over the edge of the cliff but hasn’t yet looked down. … People should stop training radiologists now. It’s just completely obvious that within five years deep learning is going to do better than radiologists. … It might be ten years, but we’ve got plenty of radiologists already.”</p>
-</blockquote>
-<div class="attribution">
-<p>Geoffrey Hinton, pioneer of deep learning and later Nobel laureate, at the <em>Machine Learning and the Market for Intelligence</em> conference, Toronto, 2016</p>
+<p>It’s a fire alarm that’s really good at detecting <strong>fire trucks</strong>.</p>
 </div>
-</div>
-</div><div class="column" style="width:32%;">
-<p><img data-src="../images/geoffrey_hinton.jpg" style="width:100.0%" alt="Geoffrey Hinton, gray-haired, in a light checked shirt and headset microphone, speaking on stage."></p>
-<div class="attribution">
-<p>Geoffrey Hinton in 2023. Ramsey Cardy/Collision via Sportsfile. CC BY 2.0.</p>
-</div>
-</div></div>
 </section>
-<section id="a-decade-later" class="slide level2">
-<h2>A Decade Later</h2>
+<section id="they-built-a-better-one" class="slide level2 big">
+<h2>They Built a Better One</h2>
+<p>Epic made a new version. In 2026, researchers tested it at <strong>four</strong> big health systems <span class="citation" data-cites="wong2026">(<a href="#/references" role="doc-biblioref" onclick=""><span class="nocase">Wong et al.</span> 2026</a>)</span>.</p>
 <div class="columns">
-<div class="column" style="width:56%;">
-<p>It is 2026. The U.S. has a radiologist <strong>shortage</strong>, and AI is everywhere in the reading room as a <strong>second reader</strong>. What failed was the <strong>verb</strong>: AI <em>assists</em> the people it was supposed to <em>replace</em>.</p>
-<p>The lesson is the gap between <strong>capability</strong> (what a model does on a benchmark) and <strong>deployment</strong> (what survives real workflows, liability, and tired humans at 3 a.m.). Every case today was a deployment failure wrapped around a real capability.</p>
-</div><div class="column" style="width:44%;">
-<p><img data-src="../images/radiologist_reading_room_usaf.jpg" style="width:100.0%" alt="Seen from behind in a darkened reading room, a radiologist studies CT scans displayed across three monitors."></p>
-<div class="attribution">
-<p>A radiologist reads CT scans. U.S. Air Force photo by Senior Airman Julianne Showalter, 2008. Public domain.</p>
-</div>
+<div class="column" style="width:48%;">
+<p><strong>The good news</strong></p>
+<p>It’s much better at telling who’s sick from who isn’t.</p>
+</div><div class="column" style="width:4%;">
+
+</div><div class="column" style="width:48%;">
+<p><strong>The bad news</strong></p>
+<p>Most of its alarms were <strong>still false</strong>, and it worked better in some hospitals than in others.</p>
 </div></div>
+<p>How can both be true? Most patients <strong>don’t</strong> have sepsis. Even a good alarm, watching thousands of healthy-enough people, goes off a lot by mistake.</p>
 </section>
-<section id="your-turn-to-predict" class="slide level2 scrollable">
-<h2>Your Turn to Predict</h2>
+<section id="alarm-number-41" class="slide level2 big">
+<h2>Alarm Number 41</h2>
+<p>You’re the nurse. Forty alarms tonight, and all of them were false. So you’ve learned to click them away. That’s <span class="key-term">alert fatigue</span>. It isn’t laziness. It’s what any brain would do.</p>
+<p>Number 41 is real. You click it away.</p>
+<p>Now the record says that the computer <strong>warned</strong> you, and you <strong>ignored</strong> it.</p>
+<p>Who set it to go off so often? Who gets the blame?</p>
+</section>
+<section id="set-the-dial" class="slide level2 ask scrollable">
+<h2>Set the Dial</h2>
 <div class="thought-question">
-<p>Hinton was wrong about radiologists. Now make your own call, about your own work.</p>
+<p>Every alarm has a <strong>dial</strong>. If it’s too sensitive, you drown in false alarms. If it’s not sensitive enough, you miss someone.</p>
 <ol type="1">
-<li>Which part of nursing would you gladly hand to an AI? Which part would you refuse to hand over, even if it did the job better than you?</li>
-<li>Back to your aunt and her mole. Vote again: trust the app, don’t, or it depends. Did anyone change their answer? What changed it?</li>
+<li>What alarm do <strong>you</strong> ignore: a car alarm, a smoke detector, your phone? What would make you listen again?</li>
+<li>The sepsis dial is yours. Which mistake would you rather make?</li>
+<li>Who <strong>should</strong> set it: the company, the hospital, or the nurses who hear it?</li>
+</ol>
+</div>
+</section></section>
+<section>
+<section id="the-same-gap-every-time" class="title-slide slide level1 section-divider center">
+<h1>The Same Gap, Every Time</h1>
+
+</section>
+<section id="trained-for-used-for" class="slide level2 big">
+<h2>Trained For, Used For</h2>
+<table class="caption-top">
+<colgroup>
+<col style="width: 22%">
+<col style="width: 26%">
+<col style="width: 25%">
+<col style="width: 26%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;"></th>
+<th style="text-align: left;">Trained to …</th>
+<th style="text-align: left;">Used to …</th>
+<th style="text-align: left;">What got in</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><strong>Mole program</strong></td>
+<td style="text-align: left;">match labeled photos</td>
+<td style="text-align: left;">judge your aunt’s mole</td>
+<td style="text-align: left;">purple ink</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Extra-help program</strong></td>
+<td style="text-align: left;">guess next year’s <strong>cost</strong></td>
+<td style="text-align: left;">find the <strong>sickest</strong></td>
+<td style="text-align: left;">unequal care</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>Sepsis alarm</strong></td>
+<td style="text-align: left;">predict a <strong>bill</strong></td>
+<td style="text-align: left;">warn you <strong>early</strong></td>
+<td style="text-align: left;">what doctors already knew</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Chatbot</strong></td>
+<td style="text-align: left;">write what <strong>sounds</strong> right</td>
+<td style="text-align: left;">tell you what <strong>is</strong> right</td>
+<td style="text-align: left;">made-up facts, flattery</td>
+</tr>
+</tbody>
+</table>
+<p>Four different tools have <strong>one</strong> problem. Now you can spot it yourself, in tools that don’t exist yet.</p>
+</section>
+<section id="vote-again" class="slide level2 ask scrollable">
+<h2>Vote Again</h2>
+<div class="thought-question">
+<ol type="1">
+<li>Back to your aunt. Trust the app, don’t trust it, or it depends? Did you change your vote? What did it?</li>
+<li>Think about the job you want. What part would you happily <strong>give</strong> to an AI? What part would you <strong>never</strong> give it, even if it did it better than you?</li>
 </ol>
 </div>
 </section>
-<section id="mini-recap" class="slide level2">
-<h2>Mini-Recap</h2>
+<section id="wrapping-up-part-a" class="slide level2">
+<h2>Wrapping Up Part A</h2>
 <div class="recap">
-<p>One question organized everything: <strong>what was the model trained to do, and is that what we’re using it for?</strong> The label is the boss, so models learn proxies, shortcuts, and history along with the medicine. Diagnostic models meet <strong>distribution shift</strong>, predictive models inherit <strong>proxy labels</strong> and drown floors in <strong>alerts</strong>, and generative models are <strong>fluent and wrong at once</strong>. The fixes we found (ask what the label was, demand external validation) all needed someone who could <strong>explain the system</strong>. What happens when no one fully can is the next question.</p>
+<ul>
+<li>A machine learns whatever helps it guess the <strong>label</strong>. The label is the boss.</li>
+<li>Problems come in by <strong>three doors</strong>: who’s missing, what the label really means, and a world that changes.</li>
+<li><strong>Pictures</strong>, <strong>risk scores</strong>, and <strong>chatbots</strong> each fail in their own way.</li>
+<li>“Accurate” isn’t enough. <strong>Accurate at what? For whom? Who checked?</strong></li>
+</ul>
 </div>
-<blockquote>
-<p><strong>Paired case:</strong> <a href="../cases/10-optum-algorithm.html">The Optum Algorithm: Racial Bias, Proxy Variables, and Justice in Medical AI</a></p>
-</blockquote>
+<p><strong>The X-ray light is still on.</strong> So is the person reading it. In Part B: what if no one can explain <em>why</em> the machine said what it said?</p>
+<p><em>Case study:</em> <a href="../cases/10-optum-algorithm.html">The Optum Algorithm</a></p>
+<div class="attribution">
+<p>The X-ray and light box are an AI-generated illustration.</p>
+</div>
 </section>
 <section id="review-questions" class="slide level2">
 <h2>Review Questions</h2>
@@ -855,47 +648,38 @@ Brendan Shea, PhD
 </div>
 </div>
 </section>
-<section id="key-terms" class="slide level2">
-<h2>Key Terms</h2>
-<div class="columns">
-<div class="column" style="width:48%;">
-<ul>
-<li><strong>Supervised learning</strong> — training a model on examples that come with the answers (labels) attached.</li>
-<li><strong>Features / labels</strong> — the measurable inputs of each example / the “right answer” the model learns to predict.</li>
-<li><strong>Proxy variable</strong> — a measurable stand-in (cost, billing codes) for the thing you actually want (sickness).</li>
-<li><strong>Distribution shift / drift</strong> — the model meets a world, or a moment, unlike its training data.</li>
-<li><strong>Hallucination</strong> — generated content that is fluent, specific, and false.</li>
-</ul>
-</div><div class="column" style="width:4%;">
-
-</div><div class="column" style="width:48%;">
-<ul>
-<li><strong>Sycophancy</strong> — a model’s learned tendency to agree with the user, even against a correct answer.</li>
-<li><strong>External validation</strong> — independent testing on new patients, by someone other than the maker.</li>
-<li><strong>Positive predictive value (PPV)</strong> — of all alerts fired, the fraction that were right.</li>
-<li><strong>Alert fatigue</strong> — the rational habit of ignoring alarms that are usually false, which buries the true one.</li>
-</ul>
-</div></div>
-</section>
-<section id="further-reading" class="slide level2">
-<h2>Further Reading</h2>
-<ul>
-<li>Topol, Eric. <em>Deep Medicine: How Artificial Intelligence Can Make Healthcare Human Again.</em> Basic Books, 2019. (The optimistic case, by a cardiologist who takes the failures seriously.)</li>
-<li>Mukherjee, Siddhartha. “A.I. Versus M.D.” <em>The New Yorker</em>, April 3, 2017.</li>
-<li>O’Neil, Cathy. <em>Weapons of Math Destruction.</em> Crown, 2016. (Proxy variables and opaque scoring, well beyond medicine.)</li>
-</ul>
-</section>
-<section id="references" class="slide level2 smaller scrollable">
+<section id="references" class="slide level2 small-refs tiny-refs smaller scrollable">
 <h2>References</h2>
 <div id="refs" class="references csl-bib-body hanging-indent" role="list">
 <div id="ref-acs2026" class="csl-entry" role="listitem">
 American Cancer Society. 2026. <em>Cancer Facts &amp; Figures 2026</em>. Atlanta: American Cancer Society. <a href="https://www.cancer.org/content/dam/cancer-org/research/cancer-facts-and-statistics/annual-cancer-facts-and-figures/2026/2026-cancer-facts-and-figures.pdf">https://www.cancer.org/content/dam/cancer-org/research/cancer-facts-and-statistics/annual-cancer-facts-and-figures/2026/2026-cancer-facts-and-figures.pdf</a>.
 </div>
+<div id="ref-bean2026" class="csl-entry" role="listitem">
+<span class="nocase">Bean, Andrew M. et al.</span> 2026. <span>“Reliability of <span>LLMs</span> as Medical Assistants for the General Public: A Randomized Preregistered Study.”</span> <em>Nature Medicine</em> 32: 609–15.
+</div>
+<div id="ref-cdc_sepsis" class="csl-entry" role="listitem">
+Centers for Disease Control and Prevention. 2024. <em>About Sepsis</em>. <a href="https://www.cdc.gov/sepsis/about/index.html">https://www.cdc.gov/sepsis/about/index.html</a>.
+</div>
 <div id="ref-eichenberger2025" class="csl-entry" role="listitem">
 Eichenberger, Audrey, Stephen Thielke, and Adam Van Buskirk. 2025. <span>“A Case of Bromism Influenced by Use of Artificial Intelligence.”</span> <em>Annals of Internal Medicine: Clinical Cases</em> 4 (8). <a href="https://doi.org/10.7326/aimcc.2024.1260">https://doi.org/10.7326/aimcc.2024.1260</a>.
 </div>
+<div id="ref-kff2026_ai_use" class="csl-entry" role="listitem">
+KFF. 2026. <em>New <span>KFF</span> Tracking Poll on Health Information and Trust Finds One in Three Adults Have Used <span>AI</span> Chatbots for Health Advice</em>. <a href="https://www.kff.org/health-information-trust/new-kff-tracking-poll-on-health-information-and-trust-finds-one-in-three-adults-have-used-ai-chatbots-for-health-advice/">https://www.kff.org/health-information-trust/new-kff-tracking-poll-on-health-information-and-trust-finds-one-in-three-adults-have-used-ai-chatbots-for-health-advice/</a>.
+</div>
+<div id="ref-lohr2025" class="csl-entry" role="listitem">
+Lohr, Steve. 2025. <em>Your <span>A.I.</span> Radiologist Will Not Be with You Soon</em>. The New York Times, May 14, 2025.
+</div>
+<div id="ref-skinapps2026" class="csl-entry" role="listitem">
+Northwestern University and Memorial Sloan Kettering study team. 2026. <span>“Clinical Performance of Mobile Applications for Detecting Skin Cancer: A Cross-Sectional Study.”</span> <em>Annals of Internal Medicine</em>, ahead of print. <a href="https://doi.org/10.7326/ANNALS-25-05128">https://doi.org/10.7326/ANNALS-25-05128</a>.
+</div>
 <div id="ref-obermeyer2019" class="csl-entry" role="listitem">
 Obermeyer, Ziad, Brian Powers, Christine Vogeli, and Sendhil Mullainathan. 2019. <span>“Dissecting Racial Bias in an Algorithm Used to Manage the Health of Populations.”</span> <em>Science</em> 366 (6464): 447–53. <a href="https://doi.org/10.1126/science.aax2342">https://doi.org/10.1126/science.aax2342</a>.
+</div>
+<div id="ref-reddy2026" class="csl-entry" role="listitem">
+<span class="nocase">Reddy, Aakash et al.</span> 2026. <span>“Abandonment of Safe Medical Advice by Large Language Models Under Patient Resistance.”</span> <em>Science</em>, ahead of print. <a href="https://doi.org/10.1126/science.ael6556">https://doi.org/10.1126/science.ael6556</a>.
+</div>
+<div id="ref-fda2026_ai_devices" class="csl-entry" role="listitem">
+U.S. Food and Drug Administration. 2026. <em>Artificial Intelligence-Enabled Medical Devices</em>. <a href="https://www.fda.gov/medical-devices/artificial-intelligence-enabled-medical-devices/list-artificial-intelligence-enabled-medical-devices">https://www.fda.gov/medical-devices/artificial-intelligence-enabled-medical-devices/list-artificial-intelligence-enabled-medical-devices</a>.
 </div>
 <div id="ref-wen2022" class="csl-entry" role="listitem">
 Wen, David, Saad M. Khan, Antonio Ji Xu, et al. 2022. <span>“Characteristics of Publicly Available Skin Cancer Image Datasets: A Systematic Review.”</span> <em>The Lancet Digital Health</em> 4 (1): e64–74. <a href="https://doi.org/10.1016/S2589-7500(21)00252-1">https://doi.org/10.1016/S2589-7500(21)00252-1</a>.
@@ -908,6 +692,9 @@ Winkler, Julia K., Christine Fink, Ferdinand Toberer, et al. 2019. <span>“Asso
 </div>
 <div id="ref-wong2021" class="csl-entry" role="listitem">
 Wong, Andrew, Erkin Otles, John P. Donnelly, et al. 2021. <span>“External Validation of a Widely Implemented Proprietary Sepsis Prediction Model in Hospitalized Patients.”</span> <em>JAMA Internal Medicine</em> 181 (8): 1065–70. <a href="https://doi.org/10.1001/jamainternmed.2021.2626">https://doi.org/10.1001/jamainternmed.2021.2626</a>.
+</div>
+<div id="ref-zech2018" class="csl-entry" role="listitem">
+Zech, John R., Marcus A. Badgeley, Manway Liu, Anthony B. Costa, Joseph J. Titano, and Eric Karl Oermann. 2018. <span>“Variable Generalization Performance of a Deep Learning Model to Detect Pneumonia in Chest Radiographs: A Cross-Sectional Study.”</span> <em>PLOS Medicine</em> 15 (11): e1002683. <a href="https://doi.org/10.1371/journal.pmed.1002683">https://doi.org/10.1371/journal.pmed.1002683</a>.
 </div>
 </div>
 

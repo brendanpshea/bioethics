@@ -65,7 +65,7 @@ Drawn for Lecture 8B: `one_operation_three_prices.svg` and `maria_coverage_life.
 Drawn for Lecture 9A: `herd_immunity_dots.svg` (a simple model, not data), `measles_us_2024_2026.svg` (update the
 last bar each term), `freedom_ladder.svg`, `smoking_1965_2025.svg`, `two_cities_1918.svg`, and
 `mary_two_detentions.svg`. `john_snow_map_center.jpg` is a crop of `john_snow_map.jpg` (public domain). Object art:
-`long-bill.png` (8B) and `water-pump.png` (9A).
+`long-bill.png` (8B) and `water-pump.png` (9A). `phone-vaccine.png` (9B) and `xray-lightbox.png` (10A).
 Drawn for Lecture 5B: `one_child_five_people.svg` and `one_donor_197.svg` (one dot per child). Drawn for
 Lecture 6A: `pku_two_diets.svg`, `reference_one_man.svg`, `risk_score_accuracy.svg` (Martin and others, 2019;
 to scale), and `cousin_tree.svg`.

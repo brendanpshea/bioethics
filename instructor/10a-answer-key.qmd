@@ -1,0 +1,69 @@
+---
+title: "Discussion Notes"
+subtitle: "Lecture 10 · Part A — How Medical AI Works and Where It Goes Wrong"
+author: "Brendan Shea, PhD"
+format:
+  html:
+    toc: true
+---
+
+::: {.callout-important}
+**Instructor copy. Not part of the student book.** Nothing in `instructor/` is published.
+:::
+
+The slides ask seven discussion questions. If time is short, keep **Your Aunt's Mole**, **Who Have You Asked?**, and
+**Set the Dial**.
+
+## Do You Quit?
+
+- Ask who in the room works at Mayo, or has family who does. What AI do they see?
+- Not every job will go like radiology. One wrong guess doesn't make the next one wrong.
+
+## Your Aunt's Mole
+
+- Count the votes and leave them on the board for the end.
+- Her real choice is the app **now** or a doctor in **three months**. A good answer finds a third way: call and say that
+  the mole is changing, ask to be on the cancellation list, or see a regular doctor this week.
+- A false "you're fine" is worse than a false alarm if it makes her cancel the visit.
+
+## Whose Fault Is It?
+
+- The doctors never saw his actual chat. They asked a chatbot a similar question later, and it did mention bromide,
+  without a health warning. So the slide says "it mentioned."
+- For question 3, push on both sides. A chatbot that refuses everything protects the company first.
+
+## Who Have You Asked?
+
+- Don't shame anyone. The useful question is what it gave them: time, privacy, no cost, plain words.
+- A good line for question 2: "I'm glad you showed me. Let's look at it together." Then fix the wrong part.
+
+## They Won't Tell You
+
+- "92% accurate" at what? If 8% of patients come back to the hospital, a program that says "no one will" is 92%
+  accurate.
+- Good conditions for a yes: a trial on **our** patients, results split by race and age, and a way to turn it off.
+
+## Set the Dial
+
+- There's no right setting. Missing a case can kill someone. So can a floor full of ignored alarms.
+- Many students say "the nurses." Ask whether nurses would set it too low on a bad night, and who'd answer for that.
+
+## Vote Again
+
+- Ask the people who **changed** their vote to speak first.
+- "Never, even if it did it better" is the deep part. What's left if AI is better at it? Being there? Being
+  responsible? Part B picks this up.
+
+## Facts to Check Before Class
+
+- **Mayo:** "about 260" and "more than 400" come from a May 2025 *New York Times* story. Look for a newer count.
+- **Hinton:** in 2025 and 2026 interviews, he said that his guess was wrong.
+- **FDA count:** 1,709 devices through September 2026, from people who track the FDA's list. The list updates often.
+- **Skin app study:** published around December 1, 2026. Most of the patients had light skin, so it can't tell us how
+  the apps do on dark skin.
+- **Chatbots that give in:** published in *Science* on December 24, 2026. The patients were simulated. News reports
+  disagree on how many chatbots were tested, so the slide doesn't say.
+- **Oxford study:** the chatbots named the right problem 95% of the time on their own, but they chose the right next
+  step only 56% of the time.
+- **Sepsis alarm:** the earlier slides said "nine hospitals" for the 2026 test. The paper's summary says four health
+  systems.

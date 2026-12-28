@@ -13,663 +13,489 @@ format:
     output-file: 09b-public-health-beliefs-slides.html
 ---
 
-# The Patient Who Won't Believe You {.section-divider}
-
-## A Case to Sit With
+## Fifteen Minutes {.unnumbered}
 
 :::: {.columns}
-::: {.column width="62%"}
+::: {.column width="34%"}
+![](../images/objects/phone-vaccine.png){.nostretch width="270px" fig-alt="A smartphone next to a small vaccine bottle"}
+:::
+::: {.column width="66%"}
+You're the nurse. A mother is here with her 14-month-old son. He's healthy, and he's due for his **MMR** shot. That's measles, mumps, and rubella.
+
+She says no. She's sure that it causes **autism**.
+
+She's kind. She's smart. She went to college. She's read about this for weeks, and it's all on her phone.
+
+You have about **fifteen minutes**.
+:::
+::::
+
+## What Do You Say? {.ask .unnumbered}
+
 ::: {.thought-question}
-A mother brings her healthy 14-month-old to your clinic. She is warm, college-educated, and devoted to her child. She refuses the **MMR vaccine**, certain it causes autism. She has read widely, and she is not careless.
+She holds out her phone. "Have you even *looked* at this?"
 
-You have about **15 minutes**.
+1. What are the first words out of your mouth?
+2. You have a study of 657,461 children in Denmark. It found **no link** between the shot and autism. You hand it to her. What happens next?
+:::
 
-1. What would you actually *say* to her? Be specific.
-2. If you hand her the studies showing no link, what do you expect to happen?
-3. She is choosing for her child. Is her refusal a choice you must respect, or something else?
+::: {.aside-note}
+The Danish study is Hviid and colleagues, 2019 [@hviid2019].
+:::
+
+## She Isn't the Only One {.unnumbered}
+
+US kindergartners **without** both measles shots on record:
+
+![](../images/mmr_unprotected_kindergarten.svg){width="80%" fig-align="center" fig-alt="4.8 percent in 2019-20, rising to 7.6 percent in 2025-26. The dashed line is at 5 percent."}
+
+In Part A, we saw what happened next: more than **9,000** measles cases in 2026 [@cdc2026_measles].
+
+## Where the Idea Came From {.big .unnumbered}
+
+::: {.timeline-strip}
+::: {.tl-step}
+[1998]{.tl-date}
+
+**Andrew Wakefield**, a British doctor, writes about **12 children**. He links the shot to autism.
+:::
+::: {.tl-step}
+[The money]{.tl-date}
+
+Lawyers planning to sue vaccine makers had paid him. It came to more than **£435,000**.
+:::
+::: {.tl-step}
+[2010]{.tl-date}
+
+The journal **takes the paper back**. He loses his license.
+:::
+::: {.tl-step}
+[Since then]{.tl-date}
+
+Studies of **millions** of children find no link.
 :::
 :::
-::: {.column width="38%"}
-![](../images/vaccination_visit_cdc.jpg){width="100%" fig-alt="A smiling nurse in duck-print scrubs gives a vaccine in the thigh of a happy baby, who sits on his smiling mother's lap in a clinic exam room."}
 
-::: {.attribution}
-CDC Public Health Image Library #9346. Photo: James Gathany, 2006. Public domain.
-:::
-:::
-::::
+A reporter, **Brian Deer**, dug up the money and showed that the children's records had been changed [@deer2011].
 
-## After You've Discussed
+So the science is settled. Why isn't she?
 
-:::: {.columns}
-::: {.column width="50%"}
-::: {.callout-note}
-Her problem is *not* a shortage of information. She has plenty, much of it false, all of it confidently held. Handing her more facts may do little.
+## Today's Question {.unnumbered}
 
-She is not alone. Fewer U.S. kindergartners are protected against measles each year, and vaccine exemptions reached a record **4.2%** in 2025–26.
-
-To help her, we first have to understand how a smart, caring person ends up here.
-:::
-:::
-::: {.column width="50%"}
-```{python}
-#| echo: false
-#| fig-align: center
-#| fig-cap: "U.S. kindergartners without documented MMR vaccination (CDC). Above the dashed line, about 5% unprotected, measles can spread."
-import matplotlib.pyplot as plt
-
-# CDC national estimates of 2-dose MMR coverage among kindergartners
-# (MMWR 2021-2024; SchoolVaxView and data.cdc.gov/d/ijqb-a7ye for 2024-26).
-years = ["2019–20", "2020–21", "2021–22", "2022–23", "2023–24", "2024–25", "2025–26"]
-mmr   = [95.2, 93.9, 93.0, 93.1, 92.7, 92.5, 92.4]
-gap   = [round(100 - m, 1) for m in mmr]
-
-fig, ax = plt.subplots(figsize=(4.8, 3.6))
-bars = ax.bar(range(len(years)), gap, color="#c0392b", width=0.62, zorder=2)
-bars[0].set_color("#94a3b8")
-ax.axhline(5, color="#0f172a", lw=1.4, ls="--", zorder=3)
-ax.text(-0.45, 8.6, "dashed line = 5%", fontsize=9.5, color="#0f172a", va="top")
-for b, g in zip(bars, gap):
-    ax.text(b.get_x() + b.get_width() / 2, g + 0.12, f"{g}%", ha="center",
-            va="bottom", fontsize=9.5, color="#334155")
-ax.set_xticks(range(len(years)), years, fontsize=8.5, rotation=30)
-ax.set_ylim(0, 9)
-ax.set_ylabel("% without both MMR doses")
-ax.spines[["top", "right"]].set_visible(False)
-fig.tight_layout()
-plt.show()
-```
-:::
-::::
-
-## Today
-
-::: {.callout-important}
-**If giving people the facts does not fix false medical beliefs, what may a clinician or a state do instead, without manipulating people or simply declaring them irrational?**
-:::
+**When facts don't change someone's mind, what are we allowed to do next?**
 
 ::: {.learning-outcomes}
 By the end of Part B, you will be able to:
 
-- Explain why "just give them the facts" often fails, using **Kahan's** identity-protective cognition and **Nguyen's** bubble/echo-chamber distinction.
-- Tell **earned distrust** from **manufactured doubt**, and use two diagnostic questions to choose a response.
-- Distinguish **persuasion**, **manipulation**, and **coercion**, and place a response on the **correction ladder**.
+- Explain why "just give them the facts" often isn't enough
+- Tell a **bubble** from an **echo chamber**
+- Tell distrust that was **earned** from doubt that was **sold**
+- Say where persuading someone turns into manipulating them
+- Plan what you'd really say in those fifteen minutes
+:::
+
+::: {.callout-note appearance="simple"}
+Some people here may have skipped a shot, or have family who did. You don't have to share. Nobody here is a "dummy" or a "sheep."
 :::
 
 # Why Facts Bounce Off {.section-divider}
 
-## The Deficit Model, Tested
+## The Simple Idea {.big}
 
-::: {.context-box}
-**The deficit model** says people believe false things because they are *missing* information: fill the gap, and the belief dissolves. If so, the people who know the most science should agree the most. But on climate change, Kahan found the most science-literate and numerate people were the **most divided** [@kahan2012].
+::: {.argument}
+::: {.arg-source}
+The deficit model
 :::
 
-```{python}
-#| echo: false
-#| fig-align: center
-import numpy as np
-import matplotlib.pyplot as plt
-
-x = np.linspace(0, 1, 100)
-fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(9.6, 2.4), sharey=True)
-panels = [
-    (ax1, "What the deficit model predicts", 0.30 * (1 - x)),
-    (ax2, "What Kahan found", 0.06 + 0.30 * x),
-]
-for ax, title, gap in panels:
-    ax.plot(x, 0.5 + gap, color="#2c7fb8", lw=3)
-    ax.plot(x, 0.5 - gap, color="#c0392b", lw=3)
-    ax.fill_between(x, 0.5 - gap, 0.5 + gap, color="#f0e6c8", alpha=0.6, zorder=0)
-    ax.set_title(title, fontsize=12, color="#0f172a", loc="left")
-    ax.set_xlabel("Science literacy and numeracy →", fontsize=10)
-    ax.set_xticks([]); ax.set_yticks([])
-    ax.set_ylim(0.1, 0.9)
-    ax.spines[["top", "right"]].set_visible(False)
-ax1.set_ylabel("Sees climate change\nas a serious risk →", fontsize=10)
-ax2.text(0.42, 0.72, "egalitarian, community-minded", ha="center", va="bottom",
-         fontsize=10, color="#2c7fb8", rotation=10)
-ax2.text(0.42, 0.28, "hierarchical, individualist", ha="center", va="top",
-         fontsize=10, color="#c0392b", rotation=-10)
-fig.text(0.99, 0.01, "A sketch of the pattern, not the data.", ha="right",
-         fontsize=9, color="#64748b", style="italic")
-fig.tight_layout()
-plt.show()
-```
-
-## Kahan: Reasoning Defends the Group
-
-:::: {.columns}
-::: {.column width="54%"}
-Dan Kahan calls the pattern [identity-protective cognition]{.key-term}. On issues that have become badges of group identity, people reason to **protect their standing in their group**, not to track the truth [@kahan2012].
-
-- The mind quietly asks "What does someone *like me* believe?" before "What is true?"
-- More skill does not fix it. A skilled reasoner is a better lawyer for the side they already favor.
-- Liberals and conservatives, the educated and the not: everyone does it.
+1. People believe false things because they're **missing facts**.
+2. If you give them the facts, the false belief goes away.
+3. So the way to fix a false belief is **more facts**.
 :::
-::: {.column width="46%"}
-::: {.callout-important}
-**What this does *not* mean**
 
-It does not mean people are stupid, and it does not mean there is no truth. The MMR–autism link is false either way.
+It sounds right. It's why we have fact sheets. It's called the [deficit model]{.key-term}, because it says that people have a deficit, or shortage, of facts.
 
-It changes the *strategy*, not the *facts*: on a badge issue, a fact that threatens someone's group will be fought, not weighed.
+Line 2 is where the trouble is.
+
+## Has It Ever Worked on You? {.ask}
+
+::: {.thought-question}
+1. Think of a time you **changed your mind** about something that mattered. What did it? A fact? A person? Something that happened to you?
+2. Now think of a time when someone proved you wrong **in front of other people**. How did that go?
 :::
+
+## Someone Tested It
+
+If the simple idea is right, people who know a lot of science should **agree more**. **Dan Kahan** and his team asked about 1,500 Americans how risky climate change is [@kahan2012].
+
+![](../images/kahan_two_panels.svg){width="84%" fig-align="center" fig-alt="Left, what you would expect: two groups come together as they know more science. Right, what they found: the groups move further apart."}
+
+The people who knew the **most** science were the **furthest apart**.
+
+::: {.aside-note}
+This is a sketch of the pattern, not the data. Kahan sorted people by their values. Group A leaned toward equality and community. Group B leaned toward independence and clear lines of authority.
 :::
-::::
 
-## Vaccines Became a Badge
+## Protecting Your Place {.big}
 
-:::: {.columns}
-::: {.column width="44%"}
-For decades, childhood vaccines were not a badge. In 2001, Democrats and Republicans gave Gallup nearly the same answer. By 2024 the gap was **37 points**, almost all of it from Republicans [@gallup2024].
+Kahan calls it [identity-protective cognition]{.key-term}. We often think in ways that keep us in good standing with **our own people**.
 
-**Ivermectin** became a badge even faster. Trials found it did not work against COVID, but demand tracked politics, not evidence.
+- Before "Is it true?", the mind asks, "What do people like me think?"
+- If you're wrong about climate, nothing happens to you. If you break with your friends, you may lose them.
+- Being smart doesn't fix it. Smart people are just better at **defending their side**.
+
+Everyone does it. It doesn't mean that nothing is true.
+
+## How a Shot Picked a Team
+
+![](../images/vaccines_by_party.svg){width="82%" fig-align="center" fig-alt="In 2001, 66 percent of Democrats and 62 percent of Republicans said it was extremely important. In 2026 it was 66 and 27."}
+
+In 2001, Democrats and Republicans gave almost the same answer. The shots didn't change. What they **say about you** did [@gallup2024; @gallup2026_vaccines].
+
+## Facts Do Something {.big}
+
+Don't give up on facts. In tests with more than 10,000 people, corrections usually **did** fix the wrong fact [@wood2019].
+
+But look at the parents who were most worried about vaccines. When they saw proof that MMR doesn't cause autism, fewer of them believed the myth. Then they were asked whether they'd vaccinate [@nyhan2014]:
+
+![](../images/mmr_correction.svg){width="72%" fig-align="center" fig-alt="70 percent of those not shown the facts said they would vaccinate, and 45 percent of those shown the facts."}
+
+You can win the point and **lose the shot**.
+
+# Who Do You Trust? {.section-divider}
+
+## You Take It on Trust, Too {.big}
+
+Germs make you sick. Have you ever checked?
+
+Probably not. You've never grown the germs or run the test. You believe it because people you trust told you. So do I. No one has time to check everything.
+
+So "Why won't she think for herself?" is the wrong question. She's doing what we all do.
+
+The better question is **"Who does she trust, and why?"**
+
+## A Bubble or an Echo Chamber?
+
+![](../images/bubble_echo_chamber.svg){width="86%" fig-align="center" fig-alt="In a bubble, a group has no contact with doctors, studies, or news. In an echo chamber, the group hears them but blocks them all."}
+
+The philosopher **C. Thi Nguyen** calls the first an [epistemic bubble]{.key-term} and the second an [echo chamber]{.key-term}. They look alike, but they need different help [@nguyen2020].
+
+## Which One Is She In? {.big}
+
+| | Epistemic bubble | Echo chamber |
+|:---------------|:---------------------------|:-----------------------------------|
+| **What's wrong?** | She hasn't seen the evidence | She's been told that it's a lie |
+| **How did it happen?** | Often by accident | Someone taught her |
+| **What does a fact sheet do?** | It can pop the bubble | It proves that you're one of "them" |
+| **What comes first?** | The facts | Trust, and *then* the facts |
+
+*Epistemic* just means "about knowing."
+
+## What's in Your Feed? {.ask}
+
+::: {.thought-question}
+1. Whose posts do you **never** see? Did you choose that, or did the app?
+2. Is there a person or a news source that your friends or family say you can **never** believe? Who told you so? Could they be right?
 :::
-::: {.column width="56%"}
-```{python}
-#| echo: false
-#| fig-align: center
-#| fig-cap: "Gallup: % saying it is extremely important that parents vaccinate their children. Party includes leaners."
-import matplotlib.pyplot as plt
 
-yrs = [2001, 2015, 2019, 2024]
-dem = [66, 59, 67, 63]
-rep = [62, 52, 52, 26]
+## "But Science Gets Things Wrong" {.big}
 
-fig, ax = plt.subplots(figsize=(5.2, 3.8))
-ax.plot(yrs, dem, color="#2c7fb8", lw=3, marker="o", ms=7)
-ax.plot(yrs, rep, color="#c0392b", lw=3, marker="o", ms=7)
-for y, d, r in zip(yrs, dem, rep):
-    ax.annotate(f"{d}", (y, d), textcoords="offset points", xytext=(0, 8),
-                ha="center", fontsize=10, color="#2c7fb8")
-    ax.annotate(f"{r}", (y, r), textcoords="offset points", xytext=(0, -16),
-                ha="center", fontsize=10, color="#c0392b")
-ax.text(2025.3, 63, "Democrats", va="center", fontsize=10.5, color="#2c7fb8")
-ax.text(2025.3, 26, "Republicans", va="center", fontsize=10.5, color="#c0392b")
-ax.set_xticks(yrs)
-ax.set_xlim(2000, 2032)
-ax.set_ylim(0, 80)
-ax.set_ylabel("% extremely important")
-ax.spines[["top", "right"]].set_visible(False)
-fig.tight_layout()
-plt.show()
-```
+It does. Doctors once told people that smoking was fine. Studies fall apart. So why trust it?
+
+**Naomi Oreskes**, who studies the history of science, says not to trust it because scientists are smart or nice. Trust it because of what a claim has to **live through** [@oreskes2019].
+
+- Other scientists try to **prove it wrong**. They'd love to.
+- If many different people, with different biases, can't knock it down, that means something.
+
+Wakefield's paper is the proof. It was **caught**. Who checks the video on her phone?
+
+## Who People Trust Now {.big}
+
+Americans who trust each one at least "a fair amount" for health information, 2026 [@kff2026_trust]:
+
+![](../images/trust_doctor_cdc.svg){width="76%" fig-align="center" fig-alt="86 percent trust their own doctor. 51 percent trust the CDC."}
+
+Look at who's on top. It isn't a famous expert or an agency. It's the person **in the room with you**.
+
+In that exam room, that's you.
+
+## The Website Changed {.ask}
+
+::: {.thought-question}
+For years, the CDC's website said that vaccines don't cause autism. In **November 2025**, under a new health secretary, the page was changed. It now said that the claim is "not an evidence-based claim." Doctors' groups and autism researchers objected. The big studies hadn't changed [@npr2025_cdc_autism].
+
+1. The mother shows you that page. What do you say?
+2. When experts fight, how is a regular person supposed to choose?
 :::
-::::
 
-## Bubbles and Echo Chambers
-
-You have never run the experiments behind germ theory. Almost everything we know about medicine, we take on trust. So the real question is not "Why won't they think for themselves?" but **"Whom do they trust?"** The philosopher **C. Thi Nguyen** separates two ways trust goes wrong [@nguyen2020].
-
-```{python}
-#| echo: false
-#| fig-align: center
-import numpy as np
-import matplotlib.pyplot as plt
-from matplotlib.patches import Circle
-
-teal, grey, red = "#0e7c86", "#64748b", "#c0392b"
-ang = np.linspace(0, 2 * np.pi, 7)[:-1] + np.pi / 6
-pts = np.c_[0.42 * np.cos(ang), 0.42 * np.sin(ang)]
-outside = [(1.45, 0.62, "doctor"), (1.62, 0.0, "CDC"), (1.45, -0.62, "study")]
-
-fig, axes = plt.subplots(1, 2, figsize=(10, 3.0))
-for ax, kind in zip(axes, ["bubble", "chamber"]):
-    for i in range(6):
-        for j in range(i + 1, 6):
-            ax.plot(*zip(pts[i], pts[j]), color=teal, alpha=0.25, lw=1, zorder=1)
-    ax.scatter(pts[:, 0], pts[:, 1], s=170, color=teal, zorder=3)
-    if kind == "bubble":
-        ax.add_patch(Circle((0, 0), 0.72, fill=False, lw=1.6, ls="--", color=teal))
-        ax.text(1.0, 0.0, "no\ncontact", ha="center", va="center",
-                fontsize=9.5, color=grey, style="italic")
-        title = "Epistemic bubble"
-        note = "Outside voices are simply missing.\nShow them, and the bubble can pop."
-    else:
-        ax.add_patch(Circle((0, 0), 0.72, fill=False, lw=4, color=red))
-        for x, y, _ in outside:
-            a = np.arctan2(y, x)
-            bx, by = 0.86 * np.cos(a), 0.86 * np.sin(a)
-            ax.annotate("", xy=(bx, by), xytext=(x - 0.12, y),
-                        arrowprops=dict(arrowstyle="-|>", color=red, lw=1.6))
-            ax.text(bx - 0.03, by, "×", color=red, fontsize=17, ha="center",
-                    va="center", fontweight="bold")
-        title = "Echo chamber"
-        note = "Outside voices get in, but arrive pre-labeled:\n\"they're paid to say that.\" Exposure can confirm it."
-    for x, y, lab in outside:
-        ax.scatter([x], [y], s=230, color=grey, zorder=3)
-        ax.text(x + 0.15, y, lab, va="center", fontsize=10.5, color="#334155")
-    ax.set_title(title, fontsize=13, color="#0f172a", loc="left")
-    ax.text(-0.85, -1.0, note, fontsize=10, color="#334155", va="top")
-    ax.set_xlim(-0.9, 2.2); ax.set_ylim(-1.45, 0.95)
-    ax.set_aspect("equal"); ax.axis("off")
-fig.tight_layout()
-plt.show()
-```
-
-## Is She in a Bubble or a Chamber?
-
-| | If a **bubble** | If an **echo chamber** |
-|---|---|---|
-| What's wrong | she hasn't seen the evidence | she's been taught the evidence is a lie |
-| What works | calm exposure to good information | trust must come first |
-| Your first move | inform | connect, *then* inform |
-
-- **Corrections usually fix facts.** Across 52 issues and 10,000+ people, none backfired [@wood2019].
-- **Behavior is harder.** Debunking the autism myth reduced the belief, but among the most hesitant parents, intent to vaccinate *fell* from 70% to 45% [@nyhan2014].
-
-# Earned Distrust and Manufactured Doubt {.section-divider}
-
-## "But Science Gets Things Wrong"
-
-:::: {.columns}
-::: {.column width="48%"}
-The skeptic has a real point, and we should grant it. Many published findings fail to replicate, and landmark studies have been retracted [@ioannidis2005].
-
-::: {.callout-important}
-But from "**science sometimes gets it wrong**" it does not follow that "**so my podcast is just as likely to be right.**" A method that catches its own errors is in a different class from one that never checks itself.
-:::
-:::
-::: {.column width="4%"}
-:::
-::: {.column width="48%"}
-The historian **Naomi Oreskes** says: trust the process, not the genius [@oreskes2019].
-
-- Scientists are as biased as anyone. Science's authority rests on [organized skepticism]{.key-term}: peer review, replication, and attack from rivals.
-- The warrant is not "a smart person said so." It is "**this survived a community trying to prove it wrong.**"
-:::
-::::
+# Sold or Earned? {.section-divider}
 
 ## "Doubt Is Our Product"
 
 :::: {.columns}
-::: {.column width="70%"}
+::: {.column width="72%"}
 ::: {.quote-card}
-> "Doubt is our product since it is the best means of competing with the 'body of fact' that exists in the mind of the general public. It is also the means of establishing a controversy."
+"Doubt is our product since it is the best means of competing with the 'body of fact' that exists in the mind of the general public."
 
 ::: {.attribution}
-Brown & Williamson Tobacco, "Smoking and Health Proposal," internal memo [-@bw1969]
+From a tobacco company memo, about 1969 [@bw1969]
 :::
 :::
 
-You don't have to disprove science to defeat it. You only have to [manufacture doubt]{.key-term}.
+Tobacco companies didn't have to prove that smoking was safe. They only had to make people say, **"I guess nobody really knows."**
+
+That's [manufactured doubt]{.key-term}.
 :::
-::: {.column width="30%"}
-![](../images/philip_morris_doctors_ad_1943.jpg){width="80%" fig-alt="A 1943 Philip Morris magazine ad: a smiling bellboy holds out a pack of cigarettes under the headline 'Eminent doctors proved Philip Morris far less irritating to the nose and throat!'"}
+::: {.column width="28%"}
+![](../images/philip_morris_doctors_ad_1943.jpg){.nostretch width="235px" style="max-height:none; height:390px; object-fit:cover; object-position:top;" fig-alt="A 1943 magazine ad. A smiling bellboy holds out cigarettes under the words 'Eminent doctors proved Philip Morris far less irritating to the nose and throat!'"}
 
 ::: {.attribution}
-Philip Morris ad, 1943: the industry borrowed doctors' authority long before it manufactured doubt. Public domain (no copyright notice).
+Cigarette ad, 1943. Public domain.
+:::
+:::
+::::
+
+## How to Sell Doubt {.big}
+
+::: {.timeline-strip}
+::: {.tl-step}
+[Step 1]{.tl-date}
+
+**Find a few experts** who will say what you want. Pay them if you need to.
+:::
+::: {.tl-step}
+[Step 2]{.tl-date}
+
+**Ask for more proof.** However much there is, say that it isn't enough.
+:::
+::: {.tl-step}
+[Step 3]{.tl-date}
+
+**Ask for "both sides."** Now one expert looks equal to a thousand.
+:::
+:::
+
+Oreskes and **Erik Conway** found the same moves, and some of the same people, in fights over smoking, acid rain, and climate change [@oreskesConway2010].
+
+It works because honest scientists **admit** what they don't know. So ask: *who gets paid if I doubt this?*
+
+## Sometimes Distrust Is Earned
+
+:::: {.columns}
+::: {.column width="58%"}
+For forty years, the US government watched Black men in **Tuskegee**, Alabama, go without treatment for syphilis, and **lied** to them about it. You read about it in Lecture 2.
+
+It came out in **1972**. One study found that older Black men then went to the doctor less, and died sooner [@alsan2018].
+
+Were they being foolish? They learned something **true** about who had lied to them. That's [earned distrust]{.key-term}.
+:::
+::: {.column width="42%"}
+![](../images/tuskegee_blood_draw_1953.jpg){.nostretch width="410px" style="max-height:none;" fig-alt="A white health worker draws blood from the arm of an older Black man outdoors, while a Black nurse and two other Black men stand nearby."}
+
+::: {.attribution}
+Taking blood from a man in the study, 1953. National Archives. Public domain.
 :::
 :::
 ::::
 
 ::: {.aside-note}
-The memo's wording follows the transcription in the UCSF Truth Tobacco Industry Documents archive (Bates 690010951–690010959); published versions differ slightly in punctuation. The 1969 date is the archive's, since the document itself is undated.
+The size of the effect is debated. The authors put the loss at up to 1.5 years of life for Black men at age 45. In 2024, the economist Robert Kaestner argued in *Econ Journal Watch* that the study's methods can't support that number. The study's lies aren't in dispute.
 :::
 
-## The Doubt Playbook
+## It Isn't Only History
 
-:::: {.columns}
-::: {.column width="48%"}
-**Tobacco, then everything else**
+White medical students and young doctors who thought it was at least *possibly* true that **"Black people's skin is thicker than white people's"**:
 
-- Oreskes and Conway showed that the **same few scientists and think tanks** reused the tobacco playbook on acid rain and climate change [@oreskesConway2010].
-- The goal was never to win the science. It was to make the public think "the experts can't agree," so nothing gets done.
+![](../images/skin_thicker_belief.svg){width="70%" fig-align="center" fig-alt="40 percent of first-year students, 42 percent of second-year, 22 percent of third-year, and 25 percent of doctors in training."}
+
+It's false. And those who believed things like this rated a Black patient's **pain** as lower [@hoffman2016].
+
+So wrong beliefs aren't only a **patient** problem.
+
+## Close to Home {.big}
+
+In 2006, **92%** of two-year-olds in Minnesota's **Somali** community had their measles shot. By early 2026, it was about **24%** [@mpr2026_somali_measles].
+
+::: {.timeline-strip}
+::: {.tl-step}
+[About 2008]{.tl-date}
+
+Parents see many Somali kids in **autism** classes. They ask why. Many feel that no one answers.
 :::
-::: {.column width="4%"}
+::: {.tl-step}
+[2010–2011]{.tl-date}
+
+Someone does offer an answer. **Andrew Wakefield** comes to Minneapolis to meet with parents.
 :::
-::: {.column width="48%"}
-**And vaccines?**
+::: {.tl-step}
+[2017]{.tl-date}
 
-- There is no single paymaster: vaccine makers *want* people vaccinated.
-- But the study that started the MMR scare had one. Andrew Wakefield took more than **£435,000** from lawyers preparing to sue vaccine makers [@deer2011].
-:::
-::::
-
-Doubt is cheap to make because science is honest about uncertainty. The playbook turns that honesty into a weapon.
-
-## When Distrust Is a Reasonable Inference
-
-:::: {.columns}
-::: {.column width="60%"}
-Some distrust is [earned distrust]{.key-term}: a sensible conclusion from a real record. The defect is not in the reasoning but in the **evidence medicine supplied**.
-
-- For forty years, the U.S. Public Health Service watched Black men in Tuskegee go untreated for syphilis, and lied to them about it.
-- After the study became public in 1972, older Black men's trust in medicine and their doctor visits fell. Researchers estimate their life expectancy at 45 fell by **up to 1.5 years** [@alsan2018].
-:::
-::: {.column width="40%"}
-![](../images/tuskegee_blood_draw_1953.jpg){width="100%" fig-alt="A smiling white Public Health Service worker draws blood from the arm of an older Black man at an outdoor gathering; a Black nurse and two other Black men stand nearby."}
-
-::: {.attribution}
-A PHS worker draws blood from a study participant, Macon County, 1953. National Archives. Public domain.
+Minnesota has **75** measles cases. Most are Somali children.
 :::
 :::
-::::
+
+The parents had asked a **real question**. The wrong person showed up to answer it.
+
+## Who Should Knock? {.ask}
+
+::: {.thought-question}
+You run Minnesota's health department. You have money to hire **ten people** to go and talk with parents.
+
+1. Who do you hire: doctors, imams, moms who live there, autism experts? Why?
+2. A parent says, "You didn't answer us in 2008. Why should we listen now?" What do you say?
+:::
+
+## Ask Two Questions First
+
+![](../images/diagnose_belief.svg){width="86%" fig-align="center" fig-alt="A chart. If she hasn't seen the good evidence, share the facts calmly. If she has, ask why she doesn't trust it. If she was taught not to, send someone she trusts. If someone hurt her or people like her, admit it and earn it back. If her people would turn on her, don't make her choose between facts and family."}
+
+It's often more than one. Start with the strongest.
+
+# What Are We Allowed to Do? {.section-divider}
+
+## Three Ways to Move Someone {.big}
+
+| | What you do | Like this |
+|:------------------|:---------------------------|:------------------------------------|
+| [Persuasion]{.key-term} | Give **reasons** they can think about | "Here's what I've seen, and why I chose it for my kids." |
+| [Manipulation]{.key-term} | Go **around** their thinking | "Sign here. It's just routine." |
+| [Coercion]{.key-term} | Use **force** or a threat | "No shot, no school." |
+
+Here's a test. **Would you be OK with them knowing exactly what you were doing, and why?**
+
+"It worked" isn't the test. Lies work, too.
+
+## Fair, or Not? {.ask}
+
+::: {.thought-question}
+A nurse wants the mother to say yes. Is each of these **persuasion**, **manipulation**, or **coercion**?
+
+1. She shows a photo of a baby with measles. She says, "Every other mom today said yes," and it's not true.
+2. She spends ten minutes just being friendly, so that the mother will trust her.
+3. Her clinic says, "If you won't vaccinate, find another doctor." Should it?
+:::
+
+## How You Start
+
+Researchers filmed 111 visits with parents. How often did the parents push back [@opel2013]?
+
+![](../images/vaccine_opening_line.svg){width="82%" fig-align="center" fig-alt="26 percent pushed back when told 'We have to do some shots today.' 83 percent pushed back when asked 'What do you want to do about shots?'"}
+
+Is the first one **pushy**? Or is it just honest advice, like "You need antibiotics"? She can still say no.
 
 ::: {.aside-note}
-Tuskegee is told in full in Chapter 2 and its paired case study. Here it is *applied*: the question is what a reasonable person should conclude from it.
+The researchers watched visits; they didn't assign the opening line by chance. Some clinicians may have asked softly *because* they already expected a parent to say no.
 :::
 
-## Distrust Is Re-Taught in Ordinary Care
+## Or Start by Listening {.big}
 
-:::: {.columns}
-::: {.column width="46%"}
-False medical beliefs are not only a patient problem.
+::: {.timeline-strip}
+::: {.tl-step}
+[Ask]{.tl-date}
 
-In a 2016 study, **about half** of white medical students and residents endorsed at least one false belief about Black patients' bodies, such as "Black people's skin is thicker" [@hoffman2016].
-
-Those who held such beliefs **rated a Black patient's pain as lower** and made less accurate treatment recommendations. Each dismissed complaint teaches a patient: *this place does not believe me*.
+"What worries you the most?"
 :::
-::: {.column width="54%"}
-```{python}
-#| echo: false
-#| fig-align: center
-#| fig-cap: "% who said \"Black people's skin is thicker than White people's\" is possibly, probably, or definitely true (Hoffman et al. 2016)."
-import matplotlib.pyplot as plt
+::: {.tl-step}
+[Say it back]{.tl-date}
 
-groups = ["Laypeople", "1st-year\nmed students", "2nd-year", "3rd-year", "Residents"]
-vals = [58, 40, 42, 22, 25]
-colors = ["#94a3b8"] + ["#c0392b"] * 4
-
-fig, ax = plt.subplots(figsize=(5.2, 3.6))
-bars = ax.bar(groups, vals, color=colors, width=0.6)
-for b, v in zip(bars, vals):
-    ax.text(b.get_x() + b.get_width() / 2, v + 1.5, f"{v}%", ha="center",
-            fontsize=11.5, fontweight="bold", color="#0f172a")
-ax.set_ylim(0, 70)
-ax.set_yticks([])
-ax.tick_params(axis="x", labelsize=9.5)
-ax.spines[["top", "right", "left"]].set_visible(False)
-fig.tight_layout()
-plt.show()
-```
+"You're scared that you'd be the one who hurt him."
 :::
-::::
+::: {.tl-step}
+[Ask to share]{.tl-date}
 
-## Diagnose Before You Correct
+"Can I tell you what I've learned about that?"
+:::
+::: {.tl-step}
+[Let them choose]{.tl-date}
 
-Two questions sort most false medical beliefs. Most real beliefs run down more than one branch: find the strongest, and start there.
-
-```{dot}
-//| fig-height: 3.3
-digraph diagnose {
-  rankdir=LR;
-  graph [bgcolor="transparent", nodesep=0.22, ranksep=0.4];
-  node [shape=box, style="rounded,filled", fontname="Helvetica", fontsize=12, fillcolor="#f3f4f6", color="#94a3b8"];
-  edge [arrowhead=vee, color="#6b7280"];
-
-  q1 [label="1. Has she actually met\nthe good evidence?", fillcolor="#e6f1f2", color="#0e7c86"];
-  bub [label="No: a bubble.\nInformation is missing."];
-  q2 [label="Yes, and she rejects it.\n2. Why doesn't she\ntrust the source?", fillcolor="#e6f1f2", color="#0e7c86"];
-  taught [label="She was taught to\n(echo chamber,\nmanufactured doubt)"];
-  learned [label="She learned to\n(a real betrayal)"];
-  ident [label="Believing it marks\nher group (identity)"];
-  a1 [label="Inform: clear evidence,\ncalmly offered", fillcolor="#fce9d6", color="#b07d1a"];
-  a2 [label="Start with a messenger\nshe trusts; show who\nprofits from the doubt", fillcolor="#fce9d6", color="#b07d1a"];
-  a3 [label="Admit the wrong;\nearn the trust back", fillcolor="#fce9d6", color="#b07d1a"];
-  a4 [label="Don't make her choose\nbetween the facts\nand her people", fillcolor="#fce9d6", color="#b07d1a"];
-
-  q1 -> bub -> a1;
-  q1 -> q2;
-  q2 -> taught -> a2;
-  q2 -> learned -> a3;
-  q2 -> ident -> a4;
-  {rank=same; a1; a2; a3; a4;}
-}
-```
-
-::: {.aside-note}
-The branches feed each other, which is why these beliefs are so hard to move. Manufactured doubt seeds an echo chamber with ready-made suspicion; the chamber hardens the belief into identity; and earned distrust makes a person receptive to the chamber in the first place. Hand everyone the same fact sheet, and you help the few in a bubble while hardening everyone else.
+"What do you think? You can call me."
+:::
 :::
 
-:::: {.content-hidden when-format="revealjs"}
+It's called **motivational interviewing**. In France, midwives tried it with new mothers, while others just got a leaflet. The talk cut their doubts by about **a third**. The most worried mothers changed the **most** [@verger2023].
 
-### Worked Example: Ivermectin for COVID
+## It's Not Her Arm {.big}
 
-Ivermectin is a cheap, safe drug for **parasites**. During COVID some promoted it as a cure, and careful trials found it **did not work** against the virus. Run it through the two questions:
+Adults can refuse care for bad reasons. Plenty of us believe something false. If being wrong meant losing the right to choose, who would get to keep it?
 
-- *Had believers met the evidence?* Mostly yes. It was widely reported.
-- *Why didn't they trust the source?* Chiefly **identity**: the drug became a political badge. An **echo chamber** recast official warnings as proof of a cover-up, and real early uncertainty was stretched into doubt about everything.
+But this isn't her arm. It's **his**.
 
-So the first move was not another official statement. It was an **in-group voice**: a doctor, pastor, or neighbor the person already trusted. Here the messenger mattered more than the message.
+- When a parent decides, the question is what's **best for the child**.
+- Other people's babies are in the waiting room, too young for the shot.
 
-::::
+So "It's for your own good" is a weak reason to push. **"It's for him, and for them"** is a strong one.
 
-# What May We Do? {.section-divider}
-
-## Thought Question
+## Take It Down? {.ask}
 
 ::: {.thought-question}
-Back to the mother refusing MMR. You now suspect she is in an **echo chamber** where doctors are cast in advance as untrustworthy.
+A video says that the measles shot causes autism. It has **four million** views. You run the app.
 
-1. Knowing that facts alone may not move her, what is your *first* move, and why is it not the studies?
-2. Is it manipulative to lead with rapport and her values instead of evidence? Or is it just good care?
-3. Where is the line between *persuading* her and *handling* her?
+1. Do you delete it, add a warning label, show it to fewer people, or leave it alone?
+2. You delete it. Now the man in the video says, **"See? They're hiding the truth!"** His fans double. Were you wrong?
+3. Would your answer change if the **government** had asked you to?
 :::
 
-## Make It Contemporary
+## The Trap {.big}
 
-:::: {.columns}
-::: {.column width="68%"}
-::: {.thought-question}
-In South Africa, President **Thabo Mbeki**'s government questioned whether HIV causes AIDS and stalled proven antiretroviral drugs. Researchers estimate that from 2000 to 2005 this cost **more than 330,000 lives**, and that **35,000 babies** were born with HIV whom a prevention program could have protected [@chigwedere2008].
-
-Distrust of Western drug companies, a circle of dissident advisers, and manufactured doubt: the same forces, at the scale of a state.
-
-1. Does scale change the ethics of how officials should respond, or only the stakes?
-2. When a *government* holds the false belief, who is left to correct it?
-:::
-:::
-::: {.column width="32%"}
-![](../images/thabo_mbeki.jpg){width="100%" fig-alt="Head-and-shoulders photo of Thabo Mbeki, grey-haired and smiling, in a dark pinstriped suit and blue tie."}
-
-::: {.attribution}
-Thabo Mbeki, President of South Africa 1999–2008, in 2007. Ricardo Stuckert/PR, Agência Brasil. CC BY 3.0 BR.
-:::
-:::
-::::
-
-## After You've Discussed
-
-Three words the discussion has been circling:
-
-:::: {.columns}
-::: {.column width="32%"}
-::: {.context-box}
-[Persuasion]{.key-term}
-
-Moving someone by **reasons** they can examine. It respects their agency.
-:::
-:::
-::: {.column width="2%"}
-:::
-::: {.column width="32%"}
-::: {.context-box}
-[Manipulation]{.key-term}
-
-Moving someone by **going around** their reason: fear, framing, or pressure they don't see.
-:::
-:::
-::: {.column width="2%"}
-:::
-::: {.column width="32%"}
-::: {.context-box}
-[Coercion]{.key-term}
-
-Moving someone by **force** or threat.
-:::
-:::
-::::
-
-::: {.callout-note}
-Leading with rapport can be honest persuasion *or* quiet manipulation. The test is not "did it work?" (propaganda works). It is whether you treat her as a **reasoner** or as a set of **levers**: would she endorse what you're doing if she could see all of it?
-:::
-
-## Is a Misinformed Refusal Autonomous?
-
-:::: {.columns}
-::: {.column width="50%"}
-A competent patient's refusal is usually a conflict of **values**, not a misunderstanding to clear up. This refusal looks different: it rests on a false **fact**.
-
-That invites a tempting move: "She's misinformed, so her choice doesn't bind me."
-:::
-::: {.column width="50%"}
-::: {.callout-important}
-**Who decides which beliefs are "false enough"?** Usually you, and that is paternalism's foot in the door. Plenty of competent adults believe false things and keep the right to decide for themselves.
-:::
-:::
-::::
-
-But notice whose body the shot is for. She is deciding *for her child*, so the standard is the child's **best interest**, plus the risk to babies too young to be vaccinated. That case for pushing back is far stronger than "for her own good." Keep the two apart.
-
-## The Correction Ladder
-
-As with coercion, responses to false belief form a **ladder**, and each rung costs more in autonomy. Climb only as high as the case requires.
-
-| Rung | Tool | Autonomy cost |
-|:-:|:--------------------------|:------------|
-| 1 | **Inform**: offer good evidence | none: pure persuasion |
-| 2 | **Trusted messenger**: route it through a voice she already trusts | low |
-| 3 | **Nudge**: defaults, framing, how the choice is presented | contested: may go around reason |
-| 4 | **Restrict**: limit the reach of false claims (platform rules) | real: speech costs |
-| 5 | **Mandate**: attach consequences to the behavior (school-entry rules) | highest |
-
-Rungs 1–2 give reasons. From rung 3 up, we start **managing** people instead of convincing them.
-
-## Rung 3 in Your Exam Room
-
-:::: {.columns}
-::: {.column width="52%"}
-How you *open* the conversation matters. In 111 videotaped pediatric visits, parents pushed back far more often when the clinician **asked** than when they **presumed** [@opel2013].
-
-Is presuming a manipulative default, or an honest recommendation, like "You need antibiotics"? Apply the test: does she still get the reasons, and can she still say no?
-:::
-::: {.column width="48%"}
-```{python}
-#| echo: false
-#| fig-align: center
-#| fig-cap: "Parents who resisted the vaccine recommendation, by how the clinician opened the topic (Opel et al. 2013)."
-import matplotlib.pyplot as plt
-
-labels = ["Presumed\n\"We have to do\nsome shots\"", "Asked\n\"What do you want\nto do about shots?\""]
-vals = [26, 83]
-
-fig, ax = plt.subplots(figsize=(4.4, 3.6))
-bars = ax.bar(labels, vals, color=["#0e7c86", "#c0392b"], width=0.55)
-for b, v in zip(bars, vals):
-    ax.text(b.get_x() + b.get_width() / 2, v + 2, f"{v}%", ha="center",
-            fontsize=13, fontweight="bold", color="#0f172a")
-ax.set_ylim(0, 100)
-ax.set_yticks([])
-ax.tick_params(axis="x", labelsize=10)
-ax.spines[["top", "right", "left"]].set_visible(False)
-fig.tight_layout()
-plt.show()
-```
-:::
-::::
-
-## Mill's Wager Meets the Echo Chamber
-
-:::: {.columns}
-::: {.column width="64%"}
-**Mill's wager:** let truth and falsehood fight it out in the open, and truth wins. The cure for bad speech is more speech, not less. That is the case for staying on the low rungs.
-
-The echo chamber is the stress test. Mill's bet assumed people actually *hear* the other side. If exposure doesn't correct, the "marketplace of ideas" may not clear, and that is the best argument for climbing higher.
-:::
-::: {.column width="36%"}
-![](../images/mill.jpg){width="80%" fig-alt="Photograph of John Stuart Mill"}
-
-::: {.attribution}
-John Stuart Mill (1806–1873). Public domain.
-:::
-:::
-::::
-
-## The Suppression Paradox
-
-When the corrector is the **state**, a trap appears. The state is the *least* trusted messenger for exactly the people inside the chamber, and the chamber has predicted that "they" will silence the truth.
+That trap is the [suppression paradox]{.key-term}. If you silence a false claim, you can make it look **true**.
 
 :::: {.columns}
 ::: {.column width="48%"}
-::: {.callout-note}
-**Coercing behavior**
+**Making people *do* something**
 
-A school-entry vaccine rule changes what people *do*. It works whether or not anyone is persuaded.
-:::
+"No shot, no school" can work even if nobody changes their mind.
 :::
 ::: {.column width="4%"}
 :::
 ::: {.column width="48%"}
-::: {.callout-important}
-**Coercing belief**
+**Making people *believe* something**
 
-Removing or penalizing a false claim can **confirm the story** that authorities hide the truth. The correction becomes evidence of the cover-up.
-:::
+You can't force it. In an echo chamber, the force becomes proof.
 :::
 ::::
 
-So coercion against *belief* can defeat itself in a way coercion against *behavior* often does not.
+In 1859, John Stuart Mill bet that truth would win a fair fight, so let everyone talk. But his bet only works if people **listen** to the other side.
 
-## Thought Question
-
-::: {.thought-question}
-A social platform asks you to write its policy on COVID vaccine claims.
-
-1. Would you remove false claims, label them, down-rank them, or leave them up? Pick one and defend it.
-2. Does your answer change if removing them visibly **boosts** the believers' sense of persecution?
-3. Which rung of the ladder is this, and what would have to be true to justify going higher?
-:::
-
-# Earn the Right to Be Believed {.section-divider}
-
-## Become Worth Believing
-
-The aim is not to **engineer** the right beliefs in people's heads. It is to become, as a clinician and as an institution, **worth believing**.
-
-:::: {.columns}
-::: {.column width="48%"}
-- **Transparency:** show the reasoning and the evidence, including what you don't know.
-- **Honesty about uncertainty:** overclaiming spends trust you can't get back.
-:::
-::: {.column width="4%"}
-:::
-::: {.column width="48%"}
-- **Reciprocity:** when you ask people to bear a burden, acknowledge it and make it right.
-- **Repair:** name past wrongs plainly instead of asking the betrayed to "just trust the experts."
-:::
-::::
-
-Oreskes' point, turned practical: trust is earned by a **process**, not demanded by authority.
-
-## What Not to Do
+## How Not to Do It
 
 ::: {.quote-card}
-> "You are not a horse. You are not a cow. Seriously, y'all. Stop it."
+"You are not a horse. You are not a cow. Seriously, y'all. Stop it."
 
 ::: {.attribution}
-U.S. Food and Drug Administration, on ivermectin, social-media post, August 21, 2021
+US Food and Drug Administration, on Twitter, August 21, 2021
 :::
 :::
 
-- The post went viral. Doctors who prescribed ivermectin sued [@apter2023]. In 2024, the FDA agreed to delete the posts, without admitting wrongdoing.
-- Mockery tells the people you most need to reach that you hold them in contempt. It is a correction aimed at the bubble, delivered straight into the chamber.
+Some people were taking **ivermectin** for COVID. It treats parasites in people and in animals. Good studies found that it didn't help with COVID.
 
-## Back to the Clinic
+The post was a huge hit with people who **already agreed**. What did it sound like to everyone else? Doctors sued, and in 2024 the FDA took the posts down [@apter2023].
+
+It's hard to trust someone who's laughing at you.
+
+## Try It {.ask}
 
 ::: {.thought-question}
-Return to the mother from the start of class, with her toddler and her 15 minutes.
+Find a partner. One of you is the **mother**. One of you is the **nurse**. You have three minutes. Then switch.
 
-1. Run her belief through the two diagnostic questions. Which branch looks strongest?
-2. What is your first move now, and which rung of the ladder is it on?
-3. Compare it with what you said at the start. What changed, and why?
+1. **Mothers:** what made you want to keep talking? What made you want to leave?
+2. **Nurses:** what did you do this time that you wouldn't have done an hour ago?
+3. She still says no. Is the visit a failure?
 :::
 
-> **Paired case:** [Andrew Wakefield and the MMR-Autism Myth](../cases/09-wakefield-mmr.qmd): where the mother's belief came from, and the fight over how to answer it.
-
-## Wrap-Up
+## Wrapping Up Part B
 
 ::: {.recap}
-The **deficit model** is wrong for charged health topics: on badge issues people reason to protect their group (**Kahan**), and an **echo chamber** discredits outside sources in advance (**Nguyen**). Not all distrust is manufactured. Some is **earned**, so the first job is to diagnose whether a belief rests on missing information or missing trust. The ethics then turns on the difference between **persuasion** and **manipulation**: the honest path is not to engineer belief, but to become **worth believing**.
+- The **deficit model** says that people just need facts. Facts help, but they often aren't enough.
+- In a **bubble**, people haven't heard the evidence. In an **echo chamber**, they've been taught not to trust it.
+- Some doubt is **sold** to us. Some distrust is **earned**. Find out which before you speak.
+- Give reasons, and don't go around them. **Would you be OK with her seeing exactly what you're doing?**
+:::
+
+**She has a phone full of strangers.** She also has you, in the room, for fifteen minutes. Be someone worth believing.
+
+*Case study:* [Andrew Wakefield and the MMR-Autism Myth](../cases/09-wakefield-mmr.qmd)
+
+::: {.attribution}
+The phone and vaccine bottle are an AI-generated illustration.
 :::
 
 ## Review Questions
@@ -696,25 +522,118 @@ Should a government be allowed to remove medical misinformation from social medi
 
 :::
 
-## Key Terms {.dense}
+::::: {.content-hidden when-format="revealjs"}
+
+## Going Further
+
+These sections go beyond the slides.
+
+### How Far Can You Go?
+
+| Step | What you do | What it costs |
+|:------------|:------------------------------------------|:---------------------------|
+| **1. Tell** | Share good evidence | Nothing |
+| **2. Send a friend** | Let someone she trusts say it | Very little |
+| **3. Nudge** | Make "yes" the easy choice | It may skip her thinking |
+| **4. Take it down** | Limit false posts | Free speech |
+| **5. Require it** | No shot, no school | Real freedom |
+
+Start low. On steps 1 and 2, you're giving **reasons**. From step 3 up, you're starting to **manage** people.
+
+### Make It Contemporary
+
+:::: {.columns}
+::: {.column width="68%"}
+::: {.thought-question}
+In South Africa, President **Thabo Mbeki**'s government questioned whether HIV causes AIDS and stalled proven antiretroviral drugs. Researchers estimate that from 2000 to 2005 this cost **more than 330,000 lives**, and that **35,000 babies** were born with HIV whom a prevention program could have protected [@chigwedere2008].
+
+Distrust of Western drug companies, a circle of dissident advisers, and manufactured doubt: the same forces, at the scale of a state.
+
+1. Does scale change the ethics of how officials should respond, or only the stakes?
+2. When a *government* holds the false belief, who is left to correct it?
+:::
+:::
+::: {.column width="32%"}
+![](../images/thabo_mbeki.jpg){width="100%" fig-alt="Head-and-shoulders photo of Thabo Mbeki, grey-haired and smiling, in a dark pinstriped suit and blue tie."}
+
+::: {.attribution}
+Thabo Mbeki, President of South Africa 1999–2008, in 2007. Ricardo Stuckert/PR, Agência Brasil. CC BY 3.0 BR.
+:::
+:::
+::::
+
+### Mill's Wager Meets the Echo Chamber
+
+:::: {.columns}
+::: {.column width="64%"}
+**Mill's wager:** let truth and falsehood fight it out in the open, and truth wins. The cure for bad speech is more speech, not less. That is the case for staying on the low rungs.
+
+The echo chamber is the stress test. Mill's bet assumed people actually *hear* the other side. If exposure doesn't correct, the "marketplace of ideas" may not clear, and that is the best argument for climbing higher.
+:::
+::: {.column width="36%"}
+![](../images/mill.jpg){width="80%" fig-alt="Photograph of John Stuart Mill"}
+
+::: {.attribution}
+John Stuart Mill (1806–1873). Public domain.
+:::
+:::
+::::
+
+### The Suppression Paradox
+
+When the corrector is the **state**, a trap appears. The state is the *least* trusted messenger for exactly the people inside the chamber, and the chamber has predicted that "they" will silence the truth.
 
 :::: {.columns}
 ::: {.column width="48%"}
+::: {.callout-note}
+**Coercing behavior**
+
+A school-entry vaccine rule changes what people *do*. It works whether or not anyone is persuaded.
+:::
+:::
+::: {.column width="4%"}
+:::
+::: {.column width="48%"}
+::: {.callout-important}
+**Coercing belief**
+
+Removing or penalizing a false claim can **confirm the story** that authorities hide the truth. The correction becomes evidence of the cover-up.
+:::
+:::
+::::
+
+So coercion against *belief* can defeat itself in a way coercion against *behavior* often does not.
+
+### Become Worth Believing
+
+The aim is not to **engineer** the right beliefs in people's heads. It is to become, as a clinician and as an institution, **worth believing**.
+
+:::: {.columns}
+::: {.column width="48%"}
+- **Transparency:** show the reasoning and the evidence, including what you don't know.
+- **Honesty about uncertainty:** overclaiming spends trust you can't get back.
+:::
+::: {.column width="4%"}
+:::
+::: {.column width="48%"}
+- **Reciprocity:** when you ask people to bear a burden, acknowledge it and make it right.
+- **Repair:** name past wrongs plainly instead of asking the betrayed to "just trust the experts."
+:::
+::::
+
+Oreskes' point, turned practical: trust is earned by a **process**, not demanded by authority.
+
+## Key Terms
+
 - **Deficit model** — the mistaken view that false belief is simply missing information.
 - **Identity-protective cognition** — reasoning to protect one's group standing, not to track the truth (Kahan).
 - **Epistemic bubble** — a network that leaves out other voices; exposure can pop it (Nguyen).
 - **Echo chamber** — a network that discredits outside voices in advance; exposure can entrench it (Nguyen).
 - **Organized skepticism** — peer review, replication, and criticism: the source of science's authority (Oreskes).
-:::
-::: {.column width="4%"}
-:::
-::: {.column width="48%"}
 - **Manufactured doubt** — deliberately exploiting uncertainty to block action (Oreskes and Conway).
 - **Earned distrust** — suspicion that reasonably follows from a real history of betrayal.
 - **Persuasion / manipulation / coercion** — moving someone by reasons, by going around reason, or by force.
 - **Suppression paradox** — suppressing a false claim can confirm the story that truth is being hidden.
-:::
-::::
 
 ## Further Reading
 
@@ -723,7 +642,9 @@ Should a government be allowed to remove medical misinformation from social medi
 - Oreskes, Naomi. *Why Trust Science?* Princeton University Press, 2019.
 - Oreskes, Naomi, and Erik M. Conway. *Merchants of Doubt.* Bloomsbury Press, 2010.
 
-## References
+:::::
+
+## References {.small-refs .tiny-refs}
 
 ::: {#refs}
 :::
